@@ -68,55 +68,6 @@ A ==competência tributária== é ==indelegável== (CTN, art. 7º) e compreende 
 >
 > 🪤 Confundir competência (legislar) com capacidade ativa (arrecadar e fiscalizar).
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; a competência é irrenunciável, mesmo que não exercida.
->
-> - Letra B: Errada; atribuir capacidade ativa não transfere a competência legislativa.
->
-> - Letra D: Errada; a competência tem fundamento direto na Constituição.
->
-> - Letra E: Errada; a competência é indelegável, nem por lei complementar.
->
-
-> **Como já foi cobrado — CEBRASPE / 2026**
->
-> Em relação ao exercício da competência tributária, julgue os seguintes itens, com base no disposto no texto constitucional e no CTN. I O exercício da competência tributária é indelegável, mas as funções de arrecadação e fiscalização de tributos são passíveis de delegação. II À exceção da competência tributária residual, todas as demais competências tributárias são incaducáveis e irrenunciáveis. III O princípio da anualidade deve ser observado na instituição dos tributos, obrigação que não se estende à instituição das contribuições. Assinale a opção correta.
->
-> - A) Apenas o item I está certo.
->
-> - B) Apenas o item II está certo.
->
-> - C) Apenas os itens I e III estão certos.
->
-> - D) Apenas os itens II e III estão certos.
->
-> - E) Todos os itens estão certos.
->
-> **Gabarito:** A
->
-> **Resolução**
->
-> ⚖️ **Art. 7º** · CTN
->
-> 📌 A competência é indelegável, mas ==arrecadação e fiscalização== podem ser delegadas; todas as competências são incaducáveis e irrenunciáveis, e anualidade não é regra.
->
-> 🔑 indelegável · arrecadação e fiscalização · incaducáveis · anualidade
->
-> 🪤 Achar que a competência residual é caducável.
->
-> ⚠️ ERROS
->
-> - Letra B: Errada; o item II está errado, pois a competência residual também é incaducável e irrenunciável.
->
-> - Letra C: Errada; o item III está errado, pois a anualidade não é a regra do tema, e a conclusão destoa.
->
-> - Letra D: Errada; os itens II e III estão errados.
->
-> - Letra E: Errada; apenas o item I é correto.
->
-> 💡 Delega-se a função, não a competência.
->
 
 > **Pegadinha provável:** Confundir competência (legislar) com capacidade ativa (arrecadar e fiscalizar).
 
@@ -144,7 +95,25 @@ II - poderão ser estabelecidas condições de enquadramento diferenciadas por E
 
 III - o recolhimento será unificado e centralizado e a distribuição da parcela de recursos pertencentes aos respectivos entes federados será imediata, vedada qualquer retenção ou condicionamento; (Incluído pela Emenda Constitucional nº 42, de 19.12.2003)
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+IV - a arrecadação, a fiscalização e a cobrança poderão ser compartilhadas pelos entes federados, adotado cadastro nacional único de contribuintes. (Incluído pela Emenda Constitucional nº 42, de 19.12.2003)
+
+§ 1º A ==lei complementar== de que trata o inciso III, d, também poderá instituir um regime único de arrecadação dos impostos e contribuições da União, dos Estados, do Distrito Federal e dos Municípios, observado que: (Incluído pela Emenda Constitucional nº 132, de 2023)
+
+I - será opcional para o contribuinte; (Incluído pela Emenda Constitucional nº 132, de 2023)
+
+II - poderão ser estabelecidas condições de enquadramento diferenciadas por Estado; (Incluído pela Emenda Constitucional nº 132, de 2023)
+
+III - o recolhimento será unificado e centralizado e a distribuição da parcela de recursos pertencentes aos respectivos entes federados será imediata, vedada qualquer retenção ou condicionamento; (Incluído pela Emenda Constitucional nº 132, de 2023)
+
+IV - a arrecadação, a fiscalização e a cobrança poderão ser compartilhadas pelos entes federados, adotado cadastro nacional único de contribuintes. (Incluído pela Emenda Constitucional nº 132, de 2023)
+
+§ 2º É facultado ao optante pelo regime único de que trata o § 1º apurar e recolher os tributos previstos nos arts. 156-A e 195, V, nos termos estabelecidos nesses artigos, hipótese em que as parcelas a eles relativas não serão cobradas pelo regime único. (Incluído pela Emenda Constitucional nº 132, de 2023)
+
+§ 3º Na hipótese de o recolhimento dos tributos previstos nos arts. 156-A e 195, V, ser realizado por meio do regime único de que trata o § 1º, enquanto perdurar a opção: (Incluído pela Emenda Constitucional nº 132, de 2023)
+
+I - não será permitida a apropriação de créditos dos tributos previstos nos arts. 156-A e 195, V, pelo contribuinte optante pelo regime único; e (Incluído pela Emenda Constitucional nº 132, de 2023)
+
+II - será permitida a apropriação de créditos dos tributos previstos nos arts. 156-A e 195, V, pelo adquirente não optante pelo regime único de que trata o § 1º de bens materiais ou imateriais, inclusive direitos, e de serviços do optante, em montante equivalente ao cobrado por meio do regime único. (Incluído pela Emenda Constitucional nº 132, de 2023)
 
 
 > **Como já foi cobrado — CEBRASPE / 2026**
@@ -162,21 +131,6 @@ III - o recolhimento será unificado e centralizado e a distribuição da parcel
 > 🔑 lei ordinária · conflitos de competência · lei complementar
 >
 > 💡 Conflito de competência: LC.
->
-
-> **Como já foi cobrado — CEBRASPE / 2026**
->
-> A respeito do crédito tributário, julgue o item subsequente, de acordo com o Código Tributário Nacional (CTN), observada a jurisprudência do STF. Lei complementar estadual pode disciplinar prazos de prescrição do crédito tributário para os tributos de competência do respectivo estado, ainda que não coincida com as regras estabelecidas no CTN.
->
-> **Gabarito:** Errado
->
-> **Resolução**
->
-> ⚖️ **Art. 146** ▸ **III, b** · CF/1988
->
-> 📌 Prescrição e decadência tributárias são ==normas gerais== reservadas à ==lei complementar federal==; lei complementar ~~estadual~~ não pode fixar prazos próprios.
->
-> 🔑 Lei complementar estadual · prescrição · crédito tributário
 >
 
 **Art. 8 · CTN**
@@ -201,23 +155,6 @@ III - o recolhimento será unificado e centralizado e a distribuição da parcel
 > 💡 Competência fixa; capacidade móvel.
 >
 
-> **Como já foi cobrado — CEBRASPE / 2023**
->
-> Caso um estado da federação não exerça sua competência para criar determinado tributo, é facultado aos municípios daquele estado criar o respectivo tributo, que vigorará até que o estado o crie.
->
-> **Gabarito:** Errado
->
-> **Resolução**
->
-> ⚖️ **Art. 8º** · CTN
->
-> 📌 O ==não exercício== da competência ==não a transfere== a outro ente; não fica ~~facultado~~ ao Município criar o tributo do Estado.
->
-> 🔑 competência · municípios · criar o respectivo tributo
->
-> 💡 Não usou, não perdeu.
->
-
 **Art. 158 · CF**
 
 **Art. 158.** Pertencem aos Municípios:
@@ -236,7 +173,19 @@ b) do produto da arrecadação do imposto previsto no art. 156-A distribuída ao
 
 § 1º As parcelas de receita pertencentes aos Municípios mencionadas no inciso IV, "a", serão creditadas conforme os seguintes critérios: (Incluído pela Emenda Constitucional nº 132, de 2023) (Vide Emenda Constitucional nº 132, de 2023) Vigência
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+I - 65% (sessenta e cinco por cento), no mínimo, na proporção do valor adicionado nas operações relativas à circulação de mercadorias e nas prestações de serviços, realizadas em seus territórios; (Redação dada pela Emenda Constitucional nº 108, de 2020)
+
+II - até 35% (trinta e cinco por cento), de acordo com o que dispuser lei estadual, observada, obrigatoriamente, a distribuição de, no mínimo, 10 (dez) pontos percentuais com base em indicadores de melhoria nos resultados de aprendizagem e de aumento da equidade, considerado o nível socioeconômico dos educandos. (Redação dada pela Emenda Constitucional nº 108, de 2020)
+
+§ 2º As parcelas de receita pertencentes aos Municípios mencionadas no inciso IV, "b", serão creditadas conforme os seguintes critérios: (Incluído pela Emenda Constitucional nº 132, de 2023)
+
+I - 80% (oitenta por cento) na proporção da população; (Incluído pela Emenda Constitucional nº 132, de 2023)
+
+II - 10% (dez por cento) com base em indicadores de melhoria nos resultados de aprendizagem e de aumento da equidade, considerado o nível socioeconômico dos educandos, de acordo com o que dispuser lei estadual; (Incluído pela Emenda Constitucional nº 132, de 2023)
+
+III - 5% (cinco por cento) com base em indicadores de preservação ambiental, de acordo com o que dispuser lei estadual; (Incluído pela Emenda Constitucional nº 132, de 2023)
+
+IV - 5% (cinco por cento) em montantes iguais para todos os Municípios do Estado. (Incluído pela Emenda Constitucional nº 132, de 2023)
 
 
 > **Como já foi cobrado — CEBRASPE / 2025**
@@ -254,23 +203,6 @@ b) do produto da arrecadação do imposto previsto no art. 156-A distribuída ao
 > 🔑 ITR · fiscalizar e cobrar · metade do produto da arrecadação
 >
 > 💡 Cobrou por opção: fica com tudo.
->
-
-> **Como já foi cobrado — CEBRASPE / 2023**
->
-> Entre os impostos cuja receita é repartida entre diferentes entes da federação incluem-se o IPVA e o ICMS.
->
-> **Gabarito:** Certo
->
-> **Resolução**
->
-> ⚖️ **Art. 158** ▸ **III** e **IV** · CF
->
-> 📌 ==IPVA== e ==ICMS== são repartidos com os Municípios: 50% e 25%, respectivamente.
->
-> 🔑 repartida · IPVA · ICMS · entes da federação
->
-> 💡 IPVA metade; ICMS um quarto.
 >
 
 **Art. 147 · CF**
@@ -295,107 +227,12 @@ b) do produto da arrecadação do imposto previsto no art. 156-A distribuída ao
 > 💡 Território: União faz papel de estado.
 >
 
-> **Como já foi cobrado — CEBRASPE / 2022**
->
-> A capacidade legal do Distrito Federal para instituir impostos típicos dos estados e dos municípios é uma competência
->
-> - A) privativa.
->
-> - B) cumulativa.
->
-> - C) comum.
->
-> - D) residual.
->
-> - E) especial.
->
-> **Gabarito:** B
->
-> **Resolução**
->
-> ⚖️ **Art. 147** · CF/1988
->
-> 📌 O DF acumula competências estaduais e municipais, o que é competência ==cumulativa==, e não ~~privativa~~ ou residual.
->
-> 🔑 Distrito Federal · impostos · estados e municípios
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; privativa é a competência exclusiva de um ente.
->
-> - Letra C: Errada; competência comum é a das taxas e contribuições de melhoria entre os entes.
->
-> - Letra D: Errada; residual é a da União para novos impostos.
->
-> - Letra E: Errada; especial refere-se a empréstimos compulsórios e outras figuras, não à do DF.
->
-> 💡 DF = estado + município.
->
-
 **Art. 6 · CTN**
 
 **Art. 6º** A atribuição constitucional de ==competência tributária== compreende a competência legislativa plena, ressalvadas as limitações contidas na Constituição Federal, nas Constituições dos Estados e nas Leis Orgânicas do Distrito Federal e dos Municípios, e observado o disposto nesta Lei.
 
 Parágrafo único. Os tributos cuja receita seja distribuída, no todo ou em parte, a outras pessoas jurídicas de direito público pertencerá à competência legislativa daquela a que tenham sido atribuídos.
 
-
-> **Como já foi cobrado — CEBRASPE / 2024**
->
-> A respeito da competência tributária, assinale a opção correta, considerando a jurisprudência dos tribunais superiores e o disposto no Código Tributário Nacional (CTN).
->
-> - A) A competência tributária é delegável, mediante convênio, a pessoas jurídicas de direito público, ficando estas investidas, inclusive, do poder de legislar sobre o tributo objeto da delegação.
->
-> - B) Eventual revogação da delegação da competência tributária por prazo determinado só produzirá efeitos se ratificada pela pessoa jurídica de direito público delegatária.
->
-> - C) Os tributos cuja receita seja distribuída, no todo ou em parte, a outras pessoas jurídicas de direito público pertencem à competência legislativa daquela a que tenham sido atribuídos.
->
-> - D) O não exercício da competência tributária pelo município autoriza o seu exercício pelo estado-membro em que aquele se localiza, visto que a Constituição Federal de 1988 (CF) prescreve o dever fundamental de pagar tributos.
->
-> - E) A concessão de isenção pelo ente competente, no caso de tributos cuja receita seja distribuída, no todo ou em parte, a outras pessoas jurídicas de direito público, depende da anuência destas, sob pena de ofensa ao pacto federativo.
->
-> **Gabarito:** C
->
-> **Resolução**
->
-> ⚖️ **Art. 6º** · CTN
->
-> 📌 Tributo cuja receita é repartida pertence à competência legislativa do ente ao qual foi ==atribuído==, e não ~~ao que recebe a receita~~.
->
-> 🔑 competência legislativa · receita · delegação · isenção
->
-> 🪤 Achar que a repartição de receita exige anuência para isenção.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; a competência é indelegável e o poder de legislar não se transfere.
->
-> - Letra B: Errada; a delegação de funções pode ser revogada unilateralmente, sem ratificação.
->
-> - Letra D: Errada; o não exercício não transfere a competência a outro ente.
->
-> - Letra E: Errada; a isenção não depende de anuência dos beneficiários da receita, que têm outros mecanismos.
->
-> 💡 Quem tem competência legisla; quem recebe só recebe.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Os tributos cuja receita seja distribuída, no todo ou em parte, a outras pessoas jurídicas de direito público pertencem à competência legislativa da pessoa jurídica que receber a parcela da receita.
->
-> **Gabarito:** Errado
->
-> **Resolução**
->
-> ⚖️ **Art. 6º** ▸ **parágrafo único** · CTN
->
-> 📌 A competência tributária ==não se altera== pela distribuição da receita, que ~~não~~ a transfere à pessoa que recebe a parcela.
->
-> 🔑 receita distribuída · competência legislativa · outras pessoas jurídicas · parcela da receita
->
-> 💡 Quem recebe a receita não ganha a competência.
->
-
-> **Pegadinha provável:** Achar que a repartição de receita exige anuência para isenção.
 
 **Art. 157 · CF**
 
@@ -405,40 +242,6 @@ I - o produto da arrecadação do imposto da União sobre renda e proventos de q
 
 II - vinte por cento do produto da arrecadação do imposto que a União instituir no exercício da competência que lhe é atribuída pelo art. 154, I.
 
-
-> **Como já foi cobrado — CEBRASPE / 2023**
->
-> Pertence ao estado do Rio de Janeiro o produto da arrecadação do imposto da União sobre renda e proventos de qualquer natureza, incidente na fonte, sobre rendimentos pagos, a qualquer título, pelas fundações instituídas e mantidas por ele.
->
-> **Gabarito:** Certo
->
-> **Resolução**
->
-> ⚖️ **Art. 157** ▸ **I** · CF
->
-> 📌 O ==IR retido na fonte== sobre rendimentos pagos pelo Estado e suas fundações ==pertence ao próprio Estado==.
->
-> 🔑 imposto da União sobre renda · fundações · estado do Rio de Janeiro · incidente na fonte
->
-> 💡 Quem paga, fica com o IR retido.
->
-
-> **Como já foi cobrado — CEBRASPE / 2005**
->
-> Do produto da arrecadação do imposto extraordinário que a União vier a instituir, 20% são devidos aos estados e ao Distrito Federal (DF).
->
-> **Gabarito:** Errado
->
-> **Resolução**
->
-> ⚖️ **Art. 157** ▸ **II** · CF
->
-> 📌 A fatia de ==20%== a Estados e DF vale para o imposto ==residual==, e não para o ~~imposto extraordinário~~.
->
-> 🔑 imposto extraordinário · 20% · estados e ao Distrito Federal
->
-> 💡 20% é dos residuais, não do de guerra.
->
 
 **Art. 160 · CF**
 
@@ -453,22 +256,52 @@ II - ao cumprimento do disposto no art. 198, § 2º, incisos II e III. (Incluíd
 § 2º Os contratos, os acordos, os ajustes, os convênios, os parcelamentos ou as renegociações de débitos de qualquer espécie, inclusive tributários, firmados pela União com os entes federativos conterão cláusulas para autorizar a dedução dos valores devidos dos montantes a serem repassados relacionados às respectivas cotas nos Fundos de Participação ou aos precatórios federais. (Incluído pela Emenda Constitucional nº 113, de 2021)
 
 
-> **Como já foi cobrado — CEBRASPE / 2023**
->
-> É vedado ao estado do Rio de Janeiro firmar com a União renegociação de débito tributário que contenha cláusula para autorizar a dedução dos valores devidos dos montantes a serem repassados que estejam relacionados às respectivas cotas nos Fundos de Participação.
->
-> **Gabarito:** Errado
->
-> **Resolução**
->
-> ⚖️ **Art. 160** ▸ **§ 2º** · CF
->
-> 📌 A ==vedação de reter== os fundos ==admite exceção==: nas renegociações a União insere cláusula de dedução dos repasses, e não ~~é vedado~~ firmá-la.
->
-> 🔑 Fundos de Participação · renegociação · cláusula · dedução
->
-> 💡 Devedor da União pode ter repasse retido.
->
+**Art. 167 · CF**
+
+**Art. 167.** São vedados:
+
+I - o início de programas ou projetos não incluídos na lei orçamentária anual;
+
+II - a realização de despesas ou a assunção de obrigações diretas que excedam os créditos orçamentários ou adicionais;
+
+III - a realização de operações de créditos que excedam o montante das despesas de capital, ressalvadas as autorizadas mediante créditos suplementares ou especiais com finalidade precisa, aprovados pelo Poder Legislativo por maioria absoluta; (Vide Emenda constitucional nº 106, de 2020)
+
+IV - a vinculação de receita de impostos a órgão, fundo ou despesa, ressalvadas a repartição do produto da arrecadação dos impostos a que se referem os arts. 158 e 159, a destinação de recursos para as ações e serviços públicos de saúde, para manutenção e desenvolvimento do ensino e para realização de atividades da administração tributária, como determinado, respectivamente, pelos arts. 198, § 2º, 212 e 37, XXII, e a prestação de garantias às operações de crédito por antecipação de receita, previstas no art. 165, § 8º, bem como o disposto no § 4º deste artigo; (Redação dada pela Emenda Constitucional nº 42, de 19.12.2003)
+
+V - a abertura de crédito suplementar ou especial sem prévia autorização legislativa e sem indicação dos recursos correspondentes;
+
+VI - a transposição, o remanejamento ou a transferência de recursos de uma categoria de programação para outra ou de um órgão para outro, sem prévia autorização legislativa;
+
+VII - a concessão ou utilização de créditos ilimitados;
+
+VIII - a utilização, sem autorização legislativa específica, de recursos dos orçamentos fiscal e da seguridade social para suprir necessidade ou cobrir déficit de empresas, fundações e fundos, inclusive dos mencionados no art. 165, § 5º;
+
+IX - a instituição de fundos de qualquer natureza, sem prévia autorização legislativa.
+
+X - a transferência voluntária de recursos e a concessão de empréstimos, inclusive por antecipação de receita, pelos Governos Federal e Estaduais e suas instituições financeiras, para pagamento de despesas com pessoal ativo, inativo e pensionista, dos Estados, do Distrito Federal e dos Municípios. (Incluído pela Emenda Constitucional nº 19, de 1998)
+
+XI - a utilização dos recursos provenientes das contribuições sociais de que trata o art. 195, I, a, e II, para a realização de despesas distintas do pagamento de benefícios do regime geral de previdência social de que trata o art. 201. (Incluído pela Emenda Constitucional nº 20, de 1998)
+
+XII - na forma estabelecida na ==lei complementar== de que trata o § 22 do art. 40, a utilização de recursos de regime próprio de previdência social, incluídos os valores integrantes dos fundos previstos no art. 249, para a realização de despesas distintas do pagamento dos benefícios previdenciários do respectivo fundo vinculado àquele regime e das despesas necessárias à sua organização e ao seu funcionamento; (Incluído pela Emenda Constitucional nº 103, de 2019)
+
+XIII - a transferência voluntária de recursos, a concessão de avais, as garantias e as subvenções pela União e a concessão de empréstimos e de financiamentos por instituições financeiras federais aos Estados, ao Distrito Federal e aos Municípios na hipótese de descumprimento das regras gerais de organização e de funcionamento de regime próprio de previdência social. (Incluído pela Emenda Constitucional nº 103, de 2019)
+
+XIV - a criação de fundo público, quando seus objetivos puderem ser alcançados mediante a vinculação de receitas orçamentárias específicas ou mediante a execução direta por programação orçamentária e financeira de órgão ou entidade da administração pública. (Incluído pela Emenda Constitucional nº 109, de 2021)
+
+§ 1º Nenhum investimento cuja execução ultrapasse um exercício financeiro poderá ser iniciado sem prévia inclusão no plano plurianual, ou sem lei que autorize a inclusão, sob pena de crime de responsabilidade.
+
+§ 2º Os créditos especiais e extraordinários terão vigência no exercício financeiro em que forem autorizados, salvo se o ato de autorização for promulgado nos últimos quatro meses daquele exercício, caso em que, reabertos nos limites de seus saldos, serão incorporados ao orçamento do exercício financeiro subseqüente.
+
+§ 3º A abertura de crédito extraordinário somente será admitida para atender a despesas imprevisíveis e urgentes, como as decorrentes de guerra, comoção interna ou calamidade pública, observado o disposto no art. 62.
+
+§ 4º É permitida a vinculação das receitas a que se referem os arts. 155, 156, 156-A, 157, 158 e as alíneas "a", "b", "d", "e" e "f" do inciso I e o inciso II do caput do art. 159 desta Constituição para pagamento de débitos com a União e para prestar-lhe garantia ou contragarantia. (Redação dada pela Emenda Constitucional nº 132, de 2023)
+
+§ 5º A transposição, o remanejamento ou a transferência de recursos de uma categoria de programação para outra poderão ser admitidos, no âmbito das atividades de ciência, tecnologia e inovação, com o objetivo de viabilizar os resultados de projetos restritos a essas funções, mediante ato do Poder Executivo, sem necessidade da prévia autorização legislativa prevista no inciso VI deste artigo. (Incluído pela Emenda Constitucional nº 85, de 2015)
+
+§ 6º Para fins da apuração ao término do exercício financeiro do cumprimento do limite de que trata o inciso III do caput deste artigo, as receitas das operações de crédito efetuadas no contexto da gestão da dívida pública mobiliária federal somente serão consideradas no exercício financeiro em que for realizada a respectiva despesa. (Incluído pela Emenda Constitucional nº 109, de 2021)
+
+§ 7º A lei não imporá nem transferirá qualquer encargo financeiro decorrente da prestação de serviço público, inclusive despesas de pessoal e seus encargos, para a União, os Estados, o Distrito Federal ou os Municípios, sem a previsão de fonte orçamentária e financeira necessária à realização da despesa ou sem a previsão da correspondente transferência de recursos financeiros necessários ao seu custeio, ressalvadas as obrigações assumidas espontaneamente pelos entes federados e aquelas decorrentes da fixação do salário mínimo, na forma do inciso IV do caput do art. 7º desta Constituição. (Incluído pela Emenda Constitucional nº 128, de 2022)
+
 
 **Palavras-chave:** competência tributária · capacidade tributária ativa · lei complementar · indelegável · delegação · pessoa jurídica de direito público · arrecadar ou fiscalizar · conflitos de competência
 
@@ -550,7 +383,25 @@ a) patrimônio, renda ou serviços, uns dos outros;
 
 b) ==entidades religiosas== e templos de qualquer culto, inclusive suas organizações assistenciais e beneficentes; (Redação dada pela Emenda Constitucional nº 132, de 2023)
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+c) patrimônio, renda ou serviços dos partidos políticos, inclusive suas fundações, das entidades sindicais dos trabalhadores, das instituições de educação e de assistência social, sem fins lucrativos, atendidos os requisitos da lei;
+
+d) livros, jornais, periódicos e o papel destinado a sua impressão.
+
+e) fonogramas e videofonogramas musicais produzidos no Brasil contendo obras musicais ou literomusicais de autores brasileiros e/ou obras em geral interpretadas por artistas brasileiros bem como os suportes materiais ou arquivos digitais que os contenham, salvo na etapa de replicação industrial de mídias ópticas de leitura a laser. (Incluída pela Emenda Constitucional nº 75, de 15.10.2013)
+
+§ 1º A vedação do inciso III, b, não se aplica aos tributos previstos nos arts. 148, I, 153, I, II, IV e V; e 154, II; e a vedação do inciso III, c, não se aplica aos tributos previstos nos arts. 148, I, 153, I, II, III e V; e 154, II, nem à fixação da base de cálculo dos ==impostos== previstos nos arts. 155, III, e 156, I. (Redação dada pela Emenda Constitucional nº 42, de 19.12.2003)
+
+§ 2º A vedação do inciso VI, "a", é extensiva às autarquias e às fundações instituídas e mantidas pelo poder público e à empresa pública prestadora de serviço postal, no que se refere ao patrimônio, à renda e aos serviços vinculados a suas ==finalidades essenciais== ou às delas decorrentes. (Redação dada pela Emenda Constitucional nº 132, de 2023)
+
+§ 3º - As vedações do inciso VI, "a", e do parágrafo anterior não se aplicam ao patrimônio, à renda e aos serviços, relacionados com exploração de atividades econômicas regidas pelas normas aplicáveis a empreendimentos privados, ou em que haja contraprestação ou pagamento de preços ou tarifas pelo usuário, nem exonera o promitente comprador da obrigação de pagar imposto relativamente ao bem imóvel.
+
+§ 4º - As vedações expressas no inciso VI, alíneas "b" e "c", compreendem somente o patrimônio, a renda e os serviços, relacionados com as ==finalidades essenciais== das entidades nelas mencionadas.
+
+§ 5º - A lei determinará medidas para que os consumidores sejam esclarecidos acerca dos ==impostos== que incidam sobre mercadorias e serviços.
+
+§ 6º Qualquer subsídio ou isenção, redução de base de cálculo, concessão de crédito presumido, anistia ou remissão, relativos a ==impostos==, ==taxas== ou contribuições, só poderá ser concedido mediante lei específica, federal, estadual ou municipal, que regule exclusivamente as matérias acima enumeradas ou o correspondente tributo ou contribuição, sem prejuízo do disposto no art. 155, § 2.º, XII, g. (Redação dada pela Emenda Constitucional nº 3, de 1993)
+
+§ 7º A lei poderá atribuir a sujeito passivo de obrigação tributária a condição de responsável pelo pagamento de imposto ou contribuição, cujo fato gerador deva ocorrer posteriormente, assegurada a imediata e preferencial restituição da quantia paga, caso não se realize o fato gerador presumido. (Incluído pela Emenda Constitucional nº 3, de 1993)
 
 
 > **Como já foi cobrado — CEBRASPE / 2026**
@@ -579,58 +430,7 @@ b) ==entidades religiosas== e templos de qualquer culto, inclusive suas organiza
 >
 > 🪤 Imaginar que a imunidade musical cobre qualquer suporte importado só por conter obra de artista brasileiro.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; a Constituição alcança também as organizações assistenciais e beneficentes das entidades religiosas.
->
-> - Letra B: Errada; o STF não definiu que 100% do tributo em fraude seja confisco, e reprovou patamares maiores, como 150%.
->
-> - Letra C: Errada; os requisitos da imunidade das entidades beneficentes na seguridade social dependem de lei complementar.
->
-> - Letra E: Errada; no imóvel alugado de terceiros o contribuinte do IPTU é o proprietário, que não é o templo, e a TLP é taxa, não alcançada pela imunidade.
->
 > 💡 Musical: produzido no Brasil.
->
-
-> **Como já foi cobrado — CEBRASPE / 2026**
->
-> No que se refere às imunidades tributárias, assinale a opção correta.
->
-> - A) As imunidades tributárias alcançam os impostos, não se estendendo, em regra, às taxas e contribuições.
->
-> - B) A imunidade recíproca aplica-se a empresas públicas e sociedades de economia mista, independentemente da atividade exercida.
->
-> - C) A imunidade dos templos de qualquer culto restringe-se às atividades estritamente religiosas, não alcançando seu patrimônio.
->
-> - D) As imunidades configuram benefícios fiscais concedidos discricionariamente pelo ente tributante.
->
-> - E) Tais imunidades decorrem exclusivamente de lei complementar, podendo ser livremente alteradas pelo legislador ordinário.
->
-> **Gabarito:** A
->
-> **Resolução**
->
-> ⚖️ **Art. 150** ▸ **VI** · CF/1988
->
-> 📌 Imunidade alcança ==impostos==, e em regra não taxas e contribuições, e não ~~benefício discricionário~~ ou criação por lei complementar.
->
-> 🔑 imunidades tributárias · impostos · taxas · contribuições
->
-> ⚠️ As contribuições para a seguridade social têm imunidade própria para entidades beneficentes.
->
-> 🪤 Estender a imunidade a taxas e contribuições sem previsão constitucional.
->
-> ⚠️ ERROS
->
-> - Letra B: Errada; a imunidade recíproca não alcança empresas públicas e sociedades de economia mista que explorem atividade econômica com contraprestação ou em concorrência.
->
-> - Letra C: Errada; a imunidade dos templos alcança patrimônio, renda e serviços ligados às finalidades essenciais.
->
-> - Letra D: Errada; imunidades são limitações constitucionais, não benefício discricionário do ente tributante.
->
-> - Letra E: Errada; as imunidades decorrem da Constituição, e o legislador ordinário não pode alterá-las livremente.
->
-> 💡 Imunidade: Constituição, impostos.
 >
 
 > **Pegadinha provável:** Imaginar que a imunidade musical cobre qualquer suporte importado só por conter obra de artista brasileiro.
@@ -657,7 +457,7 @@ d) papel destinado exclusivamente à impressão de jornais, periódicos e livros
 
 § 1º O disposto no inciso IV não exclui a atribuição, por lei, às entidades nêle referidas, da condição de responsáveis pelos tributos que lhes caiba reter na fonte, e não as dispensa da prática de atos, previstos em lei, assecuratórios do cumprimento de obrigações tributárias por terceiros.
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+§ 2º O disposto na alínea a do inciso IV aplica-se, exclusivamente, aos serviços próprios das pessoas jurídicas de direito público a que se refere este artigo, e inerentes aos seus objetivos.
 
 
 > **Como já foi cobrado — CEBRASPE / 2025**
@@ -677,23 +477,6 @@ d) papel destinado exclusivamente à impressão de jornais, periódicos e livros
 > 🪤 Dizer que a entidade imune fica livre também das obrigações acessórias.
 >
 > 💡 Imune não paga, mas declara.
->
-
-> **Como já foi cobrado — IADES / 2023**
->
-> As pessoas imunes podem ser sujeito passivo da obrigação tributária acessória.
->
-> **Gabarito:** Certo
->
-> **Resolução**
->
-> ⚖️ **Art. 9º** ▸ **§ 1º** · CTN
->
-> 📌 Quem tem ==imunidade== continua obrigado às ==obrigações acessórias==: emitir nota, escriturar, declarar.
->
-> 🔑 pessoas imunes · sujeito passivo · obrigação tributária acessória
->
-> 💡 Imune paga zero, mas presta contas.
 >
 
 > **Pegadinha provável:** Dizer que a entidade imune fica livre também das obrigações acessórias.
@@ -730,23 +513,6 @@ III - manterem escrituração de suas receitas e despesas em livros revestidos d
 > 💡 Imune, se escritura em dia.
 >
 
-> **Como já foi cobrado — CEBRASPE / 2023**
->
-> Para o gozo do direito à imunidade por parte das instituições de educação, a CF exige apenas que conste, no estatuto dessas instituições, que sua natureza jurídica é sem fins lucrativos.
->
-> **Gabarito:** Errado
->
-> **Resolução**
->
-> ⚖️ **Art. 14** · CTN
->
-> 📌 A imunidade das ==instituições de educação== exige ==requisitos legais== cumulativos, e não ~~apenas~~ o estatuto sem fins lucrativos.
->
-> 🔑 instituições de educação · estatuto · sem fins lucrativos · requisitos legais
->
-> 💡 Estatuto não basta: tem de cumprir os requisitos.
->
-
 **Art. 225 · CF**
 
 **Art. 225.** Todos têm direito ao meio ambiente ecologicamente equilibrado, bem de uso comum do povo e essencial à sadia qualidade de vida, impondo-se ao Poder Público e à coletividade o dever de defendê-lo e preservá- lo para as presentes e futuras gerações.
@@ -767,7 +533,19 @@ VI - promover a educação ambiental em todos os níveis de ensino e a conscient
 
 VII - proteger a fauna e a flora, vedadas, na forma da lei, as práticas que coloquem em risco sua função ecológica, provoquem a extinção de espécies ou submetam os animais a crueldade. (Regulamento)
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+VIII - manter regime fiscal favorecido para os biocombustíveis e para o hidrogênio de baixa emissão de carbono, na forma de lei complementar, a fim de assegurar-lhes tributação inferior à incidente sobre os combustíveis fósseis, capaz de garantir diferencial competitivo em relação a estes, especialmente em relação às contribuições de que tratam o art. 195, I, "b", IV e V, e o art. 239 e aos ==impostos== a que se referem os arts. 155, II, e 156-A. (Redação dada pela Emenda Constitucional nº 132, de 2023)
+
+§ 2º Aquele que explorar recursos minerais fica obrigado a recuperar o meio ambiente degradado, de acordo com solução técnica exigida pelo órgão público competente, na forma da lei.
+
+§ 3º As condutas e atividades consideradas lesivas ao meio ambiente sujeitarão os infratores, pessoas físicas ou jurídicas, a sanções penais e administrativas, independentemente da obrigação de reparar os danos causados.
+
+§ 4º A Floresta Amazônica brasileira, a Mata Atlântica, a Serra do Mar, o Pantanal Mato-Grossense e a Zona Costeira são patrimônio nacional, e sua utilização far-se-á, na forma da lei, dentro de condições que assegurem a preservação do meio ambiente, inclusive quanto ao uso dos recursos naturais. (Regulamento) (Regulamento)
+
+§ 5º São indisponíveis as terras devolutas ou arrecadadas pelos Estados, por ações discriminatórias, necessárias à proteção dos ecossistemas naturais.
+
+§ 6º As usinas que operem com reator nuclear deverão ter sua localização definida em lei federal, sem o que não poderão ser instaladas.
+
+§ 7º Para fins do disposto na parte final do inciso VII do § 1º deste artigo, não se consideram cruéis as práticas desportivas que utilizem animais, desde que sejam manifestações culturais, conforme o § 1º do art. 215 desta Constituição Federal, registradas como bem de natureza imaterial integrante do patrimônio cultural brasileiro, devendo ser regulamentadas por lei específica que assegure o bem-estar dos animais envolvidos. (Incluído pela Emenda Constitucional nº 96, de 2017)
 
 
 > **Como já foi cobrado — CEBRASPE / 2026**
@@ -874,7 +652,25 @@ a) patrimônio, renda ou serviços, uns dos outros;
 
 b) entidades religiosas e templos de qualquer culto, inclusive suas organizações assistenciais e beneficentes; (Redação dada pela Emenda Constitucional nº 132, de 2023)
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+c) patrimônio, renda ou serviços dos partidos políticos, inclusive suas fundações, das entidades sindicais dos trabalhadores, das instituições de educação e de assistência social, sem fins lucrativos, atendidos os requisitos da lei;
+
+d) livros, jornais, periódicos e o papel destinado a sua impressão.
+
+e) fonogramas e videofonogramas musicais produzidos no Brasil contendo obras musicais ou literomusicais de autores brasileiros e/ou obras em geral interpretadas por artistas brasileiros bem como os suportes materiais ou arquivos digitais que os contenham, salvo na etapa de replicação industrial de mídias ópticas de leitura a laser. (Incluída pela Emenda Constitucional nº 75, de 15.10.2013)
+
+§ 1º A vedação do inciso III, b, não se aplica aos ==tributos== previstos nos arts. 148, I, 153, I, II, IV e V; e 154, II; e a vedação do inciso III, c, não se aplica aos ==tributos== previstos nos arts. 148, I, 153, I, II, III e V; e 154, II, nem à fixação da base de cálculo dos impostos previstos nos arts. 155, III, e 156, I. (Redação dada pela Emenda Constitucional nº 42, de 19.12.2003)
+
+§ 2º A vedação do inciso VI, "a", é extensiva às autarquias e às fundações instituídas e mantidas pelo poder público e à empresa pública prestadora de serviço postal, no que se refere ao patrimônio, à renda e aos serviços vinculados a suas finalidades essenciais ou às delas decorrentes. (Redação dada pela Emenda Constitucional nº 132, de 2023)
+
+§ 3º - As vedações do inciso VI, "a", e do parágrafo anterior não se aplicam ao patrimônio, à renda e aos serviços, relacionados com exploração de atividades econômicas regidas pelas normas aplicáveis a empreendimentos privados, ou em que haja contraprestação ou pagamento de preços ou tarifas pelo usuário, nem exonera o promitente comprador da obrigação de pagar imposto relativamente ao bem imóvel.
+
+§ 4º - As vedações expressas no inciso VI, alíneas "b" e "c", compreendem somente o patrimônio, a renda e os serviços, relacionados com as finalidades essenciais das entidades nelas mencionadas.
+
+§ 5º - A lei determinará medidas para que os consumidores sejam esclarecidos acerca dos impostos que incidam sobre mercadorias e serviços.
+
+§ 6º Qualquer subsídio ou isenção, redução de base de cálculo, concessão de crédito presumido, anistia ou remissão, relativos a impostos, taxas ou contribuições, só poderá ser concedido mediante lei específica, federal, estadual ou municipal, que regule exclusivamente as matérias acima enumeradas ou o correspondente tributo ou contribuição, sem prejuízo do disposto no art. 155, § 2.º, XII, g. (Redação dada pela Emenda Constitucional nº 3, de 1993)
+
+§ 7º A lei poderá atribuir a sujeito passivo de obrigação tributária a condição de responsável pelo pagamento de imposto ou contribuição, cujo fato gerador deva ocorrer posteriormente, assegurada a imediata e preferencial restituição da quantia paga, caso não se realize o fato gerador presumido. (Incluído pela Emenda Constitucional nº 3, de 1993)
 
 
 > **Como já foi cobrado — CEBRASPE / 2026**
@@ -903,34 +699,7 @@ b) entidades religiosas e templos de qualquer culto, inclusive suas organizaçõ
 >
 > 🪤 Admitir benefício fiscal por decreto ou por lei de objeto genérico.
 >
-> ⚠️ ERROS
->
-> - Letra B: Errada; mesmo em guerra externa a instituição de tributo exige lei, e a exceção é às anterioridades.
->
-> - Letra C: Errada; a imunidade recíproca não alcança serviços ligados a atividades econômicas regidas por normas de empreendimentos privados.
->
-> - Letra D: Errada; a imunidade dos templos veda impostos e não depende de contraprestação estatal.
->
-> - Letra E: Errada; a isonomia veda tratamento distinto entre contribuintes em situação equivalente, mesmo em tributo extrafiscal.
->
 > 💡 Benefício fiscal: lei específica.
->
-
-> **Como já foi cobrado — CEBRASPE / 2026**
->
-> De acordo com o princípio da irretroatividade tributária, uma lei não pode aumentar ou instituir tributo no mesmo ano de sua edição.
->
-> **Gabarito:** Errado
->
-> **Resolução**
->
-> ⚖️ **Art. 150** ▸ **III** ▸ **"b"** · CF
->
-> 📌 ==Mesmo exercício== é regra da ==anterioridade anual==; a ~~irretroatividade~~ veda tributar fatos anteriores à lei.
->
-> 🔑 irretroatividade tributária · mesmo ano · instituir tributo
->
-> 💡 Uma letra olha o passado; a outra olha o ano.
 >
 
 > **Pegadinha provável:** Admitir benefício fiscal por decreto ou por lei de objeto genérico.
@@ -972,34 +741,7 @@ III - instituir isenções de ==tributos== da competência dos Estados, do Distr
 >
 > 🪤 Exceção: tratado internacional e isenção heterônoma prevista na própria CF.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; isonomia veda tratamento desigual entre iguais, e não trata de quem concede a isenção.
->
-> - Letra B: Errada; uniformidade geográfica trata de tributos federais, e não de isenção heterônoma.
->
-> - Letra C: Errada; essa vedação trata de procedência ou destino, e não de isenção por outro ente.
->
-> - Letra D: Errada; capacidade contributiva trata da graduação dos impostos.
->
 > 💡 Quem cria, isenta.
->
-
-> **Como já foi cobrado — CEBRASPE / 2024**
->
-> O tempo constitucional não admite exceções ao princípio da proibição de concessão de isenções heterônomas.
->
-> **Gabarito:** Errado
->
-> **Resolução**
->
-> ⚖️ **Art. 151** ▸ **III** · CF
->
-> 📌 A ==vedação à isenção heterônoma== ==admite exceções== na própria CF, como o ISS na exportação de serviços, e não ~~não admite exceções~~.
->
-> 🔑 isenções heterônomas · exceções · exportação de serviços
->
-> 💡 Regra: quem tributa isenta. Exceção: ISS na exportação.
 >
 
 > **Pegadinha provável:** Exceção: tratado internacional e isenção heterônoma prevista na própria CF.
@@ -1026,7 +768,27 @@ III - reservada a lei complementar; (Incluído pela Emenda Constitucional nº 32
 
 IV - já disciplinada em projeto de lei aprovado pelo Congresso Nacional e pendente de sanção ou veto do Presidente da República. (Incluído pela Emenda Constitucional nº 32, de 2001)
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+§ 2º Medida provisória que implique instituição ou majoração de impostos, exceto os previstos nos arts. 153, I, II, IV, V, e 154, II, só produzirá efeitos no exercício financeiro seguinte se houver sido convertida em lei até o último dia daquele em que foi editada. (Incluído pela Emenda Constitucional nº 32, de 2001)
+
+§ 3º As medidas provisórias, ressalvado o disposto nos §§ 11 e 12 perderão eficácia, desde a edição, se não forem convertidas em lei no prazo de sessenta dias, prorrogável, nos termos do § 7º, uma vez por igual período, devendo o Congresso Nacional disciplinar, por decreto legislativo, as relações jurídicas delas decorrentes. (Incluído pela Emenda Constitucional nº 32, de 2001)
+
+§ 4º O prazo a que se refere o § 3º contar-se-á da publicação da medida provisória, suspendendo-se durante os períodos de recesso do Congresso Nacional. (Incluído pela Emenda Constitucional nº 32, de 2001)
+
+§ 5º A deliberação de cada uma das Casas do Congresso Nacional sobre o mérito das medidas provisórias dependerá de juízo prévio sobre o atendimento de seus pressupostos constitucionais. (Incluído pela Emenda Constitucional nº 32, de 2001)
+
+§ 6º Se a medida provisória não for apreciada em até quarenta e cinco dias contados de sua publicação, entrará em regime de urgência, subseqüentemente, em cada uma das Casas do Congresso Nacional, ficando sobrestadas, até que se ultime a votação, todas as demais deliberações legislativas da Casa em que estiver tramitando. (Incluído pela Emenda Constitucional nº 32, de 2001)
+
+§ 7º Prorrogar-se-á uma única vez por igual período a vigência de medida provisória que, no prazo de sessenta dias, contado de sua publicação, não tiver a sua votação encerrada nas duas Casas do Congresso Nacional. (Incluído pela Emenda Constitucional nº 32, de 2001)
+
+§ 8º As medidas provisórias terão sua votação iniciada na Câmara dos Deputados. (Incluído pela Emenda Constitucional nº 32, de 2001)
+
+§ 9º Caberá à comissão mista de Deputados e Senadores examinar as medidas provisórias e sobre elas emitir parecer, antes de serem apreciadas, em sessão separada, pelo plenário de cada uma das Casas do Congresso Nacional. (Incluído pela Emenda Constitucional nº 32, de 2001)
+
+§ 10. É vedada a reedição, na mesma sessão legislativa, de medida provisória que tenha sido rejeitada ou que tenha perdido sua eficácia por decurso de prazo. (Incluído pela Emenda Constitucional nº 32, de 2001)
+
+§ 11. Não editado o decreto legislativo a que se refere o § 3º até sessenta dias após a rejeição ou perda de eficácia de medida provisória, as relações jurídicas constituídas e decorrentes de atos praticados durante sua vigência conservar-se-ão por ela regidas. (Incluído pela Emenda Constitucional nº 32, de 2001)
+
+§ 12. Aprovado projeto de lei de conversão alterando o texto original da medida provisória, esta manter-se-á integralmente em vigor até que seja sancionado ou vetado o projeto. (Incluído pela Emenda Constitucional nº 32, de 2001)
 
 
 > **Como já foi cobrado — CEBRASPE / 2023**
@@ -1044,23 +806,6 @@ IV - já disciplinada em projeto de lei aprovado pelo Congresso Nacional e pende
 > 🔑 produtos industrializados · exercício financeiro seguinte · convertido em lei · IPI
 >
 > 💡 IPI: 90 dias, sem esperar o ano.
->
-
-> **Como já foi cobrado — CEBRASPE / 2023**
->
-> É vedado à União, aos estados, ao Distrito Federal e aos municípios exigir ou aumentar tributo sem lei que o estabeleça, o que representa a expressão do princípio da estrita legalidade; entretanto, a própria Constituição Federal de 1988 ressalva esse entendimento, ao dispor que o Poder Executivo poderá editar medidas provisórias em matéria tributária.
->
-> **Gabarito:** Certo
->
-> **Resolução**
->
-> ⚖️ **Art. 62** ▸ **§ 2º** · CF
->
-> 📌 A ==legalidade== tributária tem ressalva: a CF admite ==medida provisória== que institua ou majore impostos.
->
-> 🔑 estrita legalidade · medidas provisórias · lei que o estabeleça · Poder Executivo
->
-> 💡 MP pode, mas só vale no ano seguinte se convertida.
 >
 
 **Art. 152 · CF**
@@ -1083,25 +828,6 @@ IV - já disciplinada em projeto de lei aprovado pelo Congresso Nacional e pende
 > 🔑 alíquota diferenciada · ISS · procedência · município vizinho
 >
 > 💡 Procedência ou destino não distinguem.
->
-
-> **Como já foi cobrado — CEBRASPE / 2023**
->
-> O dever de instituir imposto uniforme em todo o Brasil alcança não só a União, mas também os municípios, que são proibidos de estabelecer diferença tributária entre serviços, de qualquer natureza, em razão de sua procedência ou destino.
->
-> **Gabarito:** Certo
->
-> **Resolução**
->
-> ⚖️ **Art. 152** · CF
->
-> 📌 A ==uniformidade geográfica== obriga a ==União==, e a CF veda também a Estados, DF e ==Municípios== diferença tributária por ==procedência ou destino==.
->
-> 🔑 imposto uniforme · União · procedência ou destino · municípios
->
-> ⚠️ O item junta duas vedações em uma só frase: a segunda parte reproduz a vedação que alcança os municípios. Gabarito conforme o TEC.
->
-> 💡 Uniforme: União; sem discriminar procedência: todos.
 >
 
 **Art. 170 · CF**
@@ -1170,27 +896,8 @@ e) criação e extinção de Ministérios e órgãos da administração pública
 
 f) militares das Forças Armadas, seu regime jurídico, provimento de cargos, promoções, estabilidade, remuneração, reforma e transferência para a reserva. (Incluída pela Emenda Constitucional nº 18, de 1998)
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+§ 2º A iniciativa popular pode ser exercida pela apresentação à Câmara dos Deputados de projeto de lei subscrito por, no mínimo, um por cento do eleitorado nacional, distribuído pelo menos por cinco Estados, com não menos de três décimos por cento dos eleitores de cada um deles.
 
-
-> **Como já foi cobrado — CEBRASPE / 2024**
->
-> Na parte em que promove o aumento das alíquotas de ISS, a lei aprovada pela câmara de vereadores não incorre em vício de iniciativa, em razão da matéria.
->
-> **Gabarito:** Certo
->
-> **Resolução**
->
-> ⚖️ **Art. 61** ▸ **§ 1º** ▸ **II** ▸ **"b"** · CF
->
-> 📌 ==Lei tributária== admite ==iniciativa concorrente==, inclusive da Câmara de Vereadores; não há reserva ao Executivo.
->
-> 🔑 vício de iniciativa · alíquotas de ISS · câmara de vereadores · iniciativa concorrente
->
-> ⚠️ Confirmado pelo STF (Tema 682, ARE 743.480): não há reserva de iniciativa para leis tributárias.
->
-> 💡 Tributo: qualquer parlamentar pode propor.
->
 
 **Art. 145 · CF**
 
@@ -1210,47 +917,6 @@ III - contribuição de melhoria, decorrente de obras públicas.
 
 § 4º As alterações na legislação tributária buscarão atenuar efeitos regressivos. (Incluído pela Emenda Constitucional nº 132, de 2023)
 
-
-> **Como já foi cobrado — CEBRASPE / 2026**
->
-> No que se refere aos princípios do benefício e da capacidade de pagamento, assinale a opção correta.
->
-> - A) O princípio da capacidade de pagamento aplica-se exclusivamente às taxas, enquanto o princípio do benefício restringe-se aos impostos.
->
-> - B) O princípio do benefício pressupõe que o contribuinte suporte o custo dos bens e serviços públicos na proporção dos benefícios desses serviços por ele auferidos.
->
-> - C) Conforme o princípio do benefício, os tributos devem ser distribuídos conforme a capacidade econômica dos contribuintes, de modo a reduzir as desigualdades sociais.
->
-> - D) O princípio da capacidade de pagamento recomenda que todos os contribuintes paguem o mesmo valor de tributos, independentemente de sua renda.
->
-> - E) Os princípios do benefício e da capacidade de pagamento são equivalentes, diferenciando-se apenas quanto à forma de arrecadação dos tributos.
->
-> **Gabarito:** B
->
-> **Resolução**
->
-> ⚖️ **Art. 145** ▸ **§ 1º** · CF
->
-> 📌 No ==princípio do benefício==, cada um paga conforme o benefício recebido do serviço público, e não ~~conforme capacidade econômica~~.
->
-> 🔑 princípio do benefício · capacidade de pagamento · bens e serviços públicos · benefícios
->
-> 🪤 Confundir benefício com capacidade de pagamento é erro comum.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; os dois princípios não se separam dessa forma entre taxas e impostos.
->
-> - Letra C: Errada; distribuir conforme capacidade econômica é a capacidade de pagamento, e não o benefício.
->
-> - Letra D: Errada; a capacidade de pagamento considera a riqueza de cada contribuinte.
->
-> - Letra E: Errada; os princípios são distintos nos fundamentos, e não apenas na forma de arrecadação.
->
-> 💡 Benefício: quem usa, paga.
->
-
-> **Pegadinha provável:** Confundir benefício com capacidade de pagamento é erro comum.
 
 **Art. 155 · CF**
 
@@ -1278,41 +944,126 @@ b) se o de cujus possuía bens, era residente ou domiciliado ou teve o seu inven
 
 IV - terá suas alíquotas máximas fixadas pelo Senado Federal;
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+V - não incidirá sobre as doações destinadas, no âmbito do Poder Executivo da União, a projetos socioambientais ou destinados a mitigar os efeitos das mudanças climáticas e às instituições federais de ensino. (Incluído pela Emenda Constituicional nº 126, de 2022)
 
+VI - será progressivo em razão do valor do quinhão, do legado ou da doação; (Incluído pela Emenda Constitucional nº 132, de 2023)
 
-> **Como já foi cobrado — CEBRASPE / 2024**
->
-> No que se refere à tributação sobre as operações de exportação, o Brasil segue as regras do comércio internacional e adota, com relação à tributação sobre o consumo, o princípio
->
-> - A) da origem, cuja finalidade é desonerar as exportações e onerar as importações.
->
-> - B) do destino, cuja finalidade é desonerar as exportações e onerar as importações.
->
-> - C) do destino, cuja finalidade é desonerar as importações e onerar as exportações.
->
-> - D) da origem, cuja finalidade é desonerar as importações e onerar as exportações.
->
-> **Gabarito:** B
->
-> **Resolução**
->
-> ⚖️ **Art. 155** ▸ **§ 2º** ▸ **X** ▸ **a** · CF
->
-> 📌 Na tributação do consumo adota-se o princípio do ==destino==, que desonera exportações e ==onera importações==, e não ~~origem~~.
->
-> 🔑 princípio do destino · exportação · tributação sobre o consumo · importações
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; o princípio da origem não desonera exportação e onera importação.
->
-> - Letra C: Errada; o destino desonera as exportações e onera as importações, e não o inverso.
->
-> - Letra D: Errada; o princípio da origem e a finalidade descrita estão trocados.
->
-> 💡 Destino: exporta sem imposto, importa com imposto.
->
+VII - não incidirá sobre as transmissões e as doações para as instituições sem fins lucrativos com finalidade de relevância pública e social, inclusive as organizações assistenciais e beneficentes de entidades religiosas e institutos científicos e tecnológicos, e por elas realizadas na consecução dos seus objetivos sociais, observadas as condições estabelecidas em lei complementar. (Incluído pela Emenda Constitucional nº 132, de 2023)
+
+§ 2º O imposto previsto no inciso II atenderá ao seguinte:
+
+§ 2º O imposto previsto no inciso II atenderá ao seguinte: (Redação dada pela Emenda Constitucional nº 3, de 1993) (Vide Emenda Constitucional nº 132, de 2023) Vigência
+
+I - será não-cumulativo, compensando-se o que for devido em cada operação relativa à circulação de mercadorias ou prestação de serviços com o montante cobrado nas anteriores pelo mesmo ou outro Estado ou pelo Distrito Federal;
+
+II - a isenção ou não-incidência, salvo determinação em contrário da legislação:
+
+a) não implicará crédito para compensação com o montante devido nas operações ou prestações seguintes;
+
+b) acarretará a anulação do crédito relativo às operações anteriores;
+
+III - poderá ser seletivo, em função da essencialidade das mercadorias e dos serviços;
+
+IV - resolução do Senado Federal, de iniciativa do Presidente da República ou de um terço dos Senadores, aprovada pela maioria absoluta de seus membros, estabelecerá as alíquotas aplicáveis às operações e prestações, interestaduais e de exportação;
+
+V - é facultado ao Senado Federal:
+
+a) estabelecer alíquotas mínimas nas operações internas, mediante resolução de iniciativa de um terço e aprovada pela maioria absoluta de seus membros;
+
+b) fixar alíquotas máximas nas mesmas operações para resolver conflito específico que envolva interesse de Estados, mediante resolução de iniciativa da maioria absoluta e aprovada por dois terços de seus membros;
+
+VI - salvo deliberação em contrário dos Estados e do Distrito Federal, nos termos do disposto no inciso XII, "g", as alíquotas internas, nas operações relativas à circulação de mercadorias e nas prestações de serviços, não poderão ser inferiores às previstas para as operações interestaduais;
+
+VII - nas operações e prestações que destinem bens e serviços a consumidor final, contribuinte ou não do imposto, localizado em outro Estado, adotar-se-á a alíquota interestadual e caberá ao Estado de localização do destinatário o imposto correspondente à diferença entre a alíquota interna do Estado destinatário e a alíquota interestadual; (Redação dada pela Emenda Constitucional nº 87, de 2015) (Produção de efeito)
+
+a) (revogada); (Redação dada pela Emenda Constitucional nº 87, de 2015)
+
+b) (revogada); (Redação dada pela Emenda Constitucional nº 87, de 2015)
+
+VIII - a responsabilidade pelo recolhimento do imposto correspondente à diferença entre a alíquota interna e a interestadual de que trata o inciso VII será atribuída: (Redação dada pela Emenda Constitucional nº 87, de 2015) (Produção de efeito)
+
+a) ao destinatário, quando este for contribuinte do imposto; (Incluído pela Emenda Constitucional nº 87, de 2015)
+
+b) ao remetente, quando o destinatário não for contribuinte do imposto; (Incluído pela Emenda Constitucional nº 87, de 2015)
+
+IX - incidirá também:
+
+a) sobre a entrada de bem ou mercadoria importados do exterior por pessoa física ou jurídica, ainda que não seja contribuinte habitual do imposto, qualquer que seja a sua finalidade, assim como sobre o serviço prestado no exterior, cabendo o imposto ao Estado onde estiver situado o domicílio ou o estabelecimento do destinatário da mercadoria, bem ou serviço; (Redação dada pela Emenda Constitucional nº 33, de 2001)
+
+b) sobre o valor total da operação, quando mercadorias forem fornecidas com serviços não compreendidos na competência tributária dos Municípios;
+
+X - não incidirá:
+
+a) sobre operações que destinem mercadorias para o exterior, nem sobre serviços prestados a destinatários no exterior, assegurada a manutenção e o aproveitamento do montante do imposto cobrado nas operações e prestações anteriores; (Redação dada pela Emenda Constitucional nº 42, de 19.12.2003)
+
+b) sobre operações que destinem a outros Estados petróleo, inclusive lubrificantes, combustíveis líquidos e gasosos dele derivados, e energia elétrica;
+
+c) sobre o ouro, nas hipóteses definidas no art. 153, § 5º;
+
+d) nas prestações de serviço de comunicação nas modalidades de radiodifusão sonora e de sons e imagens de recepção livre e gratuita; (Incluído pela Emenda Constitucional nº 42, de 19.12.2003)
+
+XI - não compreenderá, em sua base de cálculo, o montante do imposto sobre produtos industrializados, quando a operação, realizada entre contribuintes e relativa a produto destinado à industrialização ou à comercialização, configure fato gerador dos dois impostos;
+
+XII - cabe à lei complementar:
+
+a) definir seus contribuintes;
+
+b) dispor sobre substituição tributária;
+
+c) disciplinar o regime de compensação do imposto;
+
+d) fixar, para efeito de sua cobrança e definição do estabelecimento responsável, o local das operações relativas à circulação de mercadorias e das prestações de serviços;
+
+e) excluir da incidência do imposto, nas exportações para o exterior, serviços e outros produtos além dos mencionados no inciso X, "a"
+
+f) prever casos de manutenção de crédito, relativamente à remessa para outro Estado e exportação para o exterior, de serviços e de mercadorias;
+
+g) regular a forma como, mediante deliberação dos Estados e do Distrito Federal, isenções, incentivos e benefícios fiscais serão concedidos e revogados.
+
+h) definir os combustíveis e lubrificantes sobre os quais o imposto incidirá uma única vez, qualquer que seja a sua finalidade, hipótese em que não se aplicará o disposto no inciso X, b ; (Incluída pela Emenda Constitucional nº 33, de 2001) (Vide Emenda Constitucional nº 33, de 2001)
+
+i) fixar a base de cálculo, de modo que o montante do imposto a integre, também na importação do exterior de bem, mercadoria ou serviço. (Incluída pela Emenda Constitucional nº 33, de 2001)
+
+§ 3º À exceção dos impostos de que tratam o inciso II do caput deste artigo e os arts. 153, I e II, e 156-A, nenhum outro imposto poderá incidir sobre operações relativas a energia elétrica e serviços de telecomunicações e, à exceção destes e do previsto no art. 153, VIII, nenhum outro imposto poderá incidir sobre operações relativas a derivados de petróleo, combustíveis e minerais do País. (Redação dada pela Emenda Constitucional nº 132, de 2023)
+
+§ 4º Na hipótese do inciso XII, h, observar-se-á o seguinte:
+
+§ 4º Na hipótese do inciso XII, h , observar-se-á o seguinte: (Incluído pela Emenda Constitucional nº 33, de 2001) (Vide Emenda Constitucional nº 132, de 2023) Vigência
+
+I - nas operações com os lubrificantes e combustíveis derivados de petróleo, o imposto caberá ao Estado onde ocorrer o consumo; (Incluído pela Emenda Constitucional nº 33, de 2001)
+
+II - nas operações interestaduais, entre contribuintes, com gás natural e seus derivados, e lubrificantes e combustíveis não incluídos no inciso I deste parágrafo, o imposto será repartido entre os Estados de origem e de destino, mantendo-se a mesma proporcionalidade que ocorre nas operações com as demais mercadorias; (Incluído pela Emenda Constitucional nº 33, de 2001)
+
+III - nas operações interestaduais com gás natural e seus derivados, e lubrificantes e combustíveis não incluídos no inciso I deste parágrafo, destinadas a não contribuinte, o imposto caberá ao Estado de origem; (Incluído pela Emenda Constitucional nº 33, de 2001)
+
+IV - as alíquotas do imposto serão definidas mediante deliberação dos Estados e Distrito Federal, nos termos do § 2º, XII, g , observando-se o seguinte: (Incluído pela Emenda Constitucional nº 33, de 2001)
+
+a) serão uniformes em todo o território nacional, podendo ser diferenciadas por produto; (Incluído pela Emenda Constitucional nº 33, de 2001)
+
+b) poderão ser específicas, por unidade de medida adotada, ou ad valorem , incidindo sobre o valor da operação ou sobre o preço que o produto ou seu similar alcançaria em uma venda em condições de livre concorrência; (Incluído pela Emenda Constitucional nº 33, de 2001)
+
+c) poderão ser reduzidas e restabelecidas, não se lhes aplicando o disposto no art. 150, III, b . (Incluído pela Emenda Constitucional nº 33, de 2001)
+
+§ 5º As regras necessárias à aplicação do disposto no § 4º, inclusive as relativas à apuração e à destinação do imposto, serão estabelecidas mediante deliberação dos Estados e do Distrito Federal, nos termos do § 2º, XII, g . (Incluído pela Emenda Constitucional nº 33, de 2001) (Vide Emenda Constitucional nº 132, de 2023) Vigência
+
+§ 6º O imposto previsto no inciso III: (Incluído pela Emenda Constitucional nº 42, de 19.12.2003)
+
+I - terá alíquotas mínimas fixadas pelo Senado Federal; (Incluído pela Emenda Constitucional nº 42, de 19.12.2003)
+
+II - poderá ter alíquotas diferenciadas em função do tipo, do valor, da utilização e do impacto ambiental; (Redação dada pela Emenda Constitucional nº 132, de 2023)
+
+III - incidirá sobre a propriedade de veículos automotores terrestres, aquáticos e aéreos, excetuados: (Incluído pela Emenda Constitucional nº 132, de 2023)
+
+a) aeronaves agrícolas e de operador certificado para prestar serviços aéreos a terceiros; (Incluído pela Emenda Constitucional nº 132, de 2023)
+
+b) embarcações de pessoa jurídica que detenha outorga para prestar serviços de transporte aquaviário ou de pessoa física ou jurídica que pratique pesca industrial, artesanal, científica ou de subsistência; (Incluído pela Emenda Constitucional nº 132, de 2023)
+
+c) plataformas suscetíveis de se locomoverem na água por meios próprios, inclusive aquelas cuja finalidade principal seja a exploração de atividades econômicas em águas territoriais e na zona econômica exclusiva e embarcações que tenham essa mesma finalidade principal; (Incluído pela Emenda Constitucional nº 132, de 2023)
+
+d) tratores e máquinas agrícolas. (Incluído pela Emenda Constitucional nº 132, de 2023)
+
+e) veículos terrestres de passageiros, caminhonetes e mistos com 20 (vinte) anos ou mais de fabricação, excetuados os micro-ônibus, ônibus, reboques e semirreboques. (Incluído pela Emenda Constitucional nº 137, de 2025)
+
 
 **Palavras-chave:** anterioridade · anterioridade nonagesimal · anterioridade anual · isenções heterônomas · noventa dias · mesmo exercício financeiro · tributos · legalidade
 
@@ -1411,36 +1162,7 @@ III - ==contribuição de melhoria==, decorrente de obras públicas.
 >
 > 🪤 Imunidade recíproca alcança impostos, não taxas nem contribuições; a vedação ao confisco alcança multas.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; a imunidade recíproca alcança impostos, e não taxas ou contribuições.
->
-> - Letra C: Errada; o STF aplica a vedação ao confisco também às multas tributárias.
->
-> - Letra D: Errada; há exceções à anterioridade anual, e as contribuições sociais respeitam noventa dias.
->
-> - Letra E: Errada; segundo o STF, alterar prazo de recolhimento não se sujeita à anterioridade.
->
 > 💡 Imunidade recíproca: só impostos.
->
-
-> **Como já foi cobrado — CEBRASPE / 2026**
->
-> Tributos diretos tendem a ser regressivos por incidirem de forma proporcionalmente maior sobre rendas menores.
->
-> **Gabarito:** Errado
->
-> **Resolução**
->
-> ⚖️ **Art. 145** ▸ **§ 4º** · CF
->
-> 📌 Os ==tributos indiretos== (consumo) é que tendem à ==regressividade==; os ~~diretos~~ tendem à progressividade.
->
-> 🔑 Tributos diretos · regressivos · rendas menores
->
-> ⚠️ Gabarito conferido: a distinção entre tributos diretos e indiretos é doutrina consolidada; a regressividade é típica da tributação do consumo.
->
-> 💡 Consumo pesa mais em quem ganha menos.
 >
 
 > **Pegadinha provável:** Imunidade recíproca alcança impostos, não taxas nem contribuições; a vedação ao confisco alcança multas.
@@ -1459,7 +1181,21 @@ III - ==contribuição de melhoria==, decorrente de obras públicas.
 
 § 2º As ==contribuições sociais== e de intervenção no domínio econômico de que trata o caput deste artigo: (Incluído pela Emenda Constitucional nº 33, de 2001)
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+I - não incidirão sobre as receitas decorrentes de exportação; (Incluído pela Emenda Constitucional nº 33, de 2001)
+
+II - incidirão também sobre a importação de produtos estrangeiros ou serviços; (Redação dada pela Emenda Constitucional nº 42, de 19.12.2003)
+
+III - poderão ter alíquotas: (Incluído pela Emenda Constitucional nº 33, de 2001)
+
+a) ad valorem , tendo por base o faturamento, a receita bruta ou o valor da operação e, no caso de importação, o valor aduaneiro; (Incluído pela Emenda Constitucional nº 33, de 2001)
+
+b) específica, tendo por base a unidade de medida adotada. (Incluído pela Emenda Constitucional nº 33, de 2001)
+
+§ 3º A pessoa natural destinatária das operações de importação poderá ser equiparada a pessoa jurídica, na forma da lei. (Incluído pela Emenda Constitucional nº 33, de 2001)
+
+§ 4º A lei definirá as hipóteses em que as contribuições incidirão uma única vez. (Incluído pela Emenda Constitucional nº 33, de 2001)
+
+§ 5º A União instituirá contribuição de intervenção no domínio econômico relativa a agentes econômicos de grande porte que prestem serviços digitais, destinada a prevenir e reduzir riscos decorrentes da exploração econômica da atenção, da intermediação ou dos dados de usuários no mercado brasileiro, observado o disposto no § 2º deste artigo e aplicando-se o disposto no inciso I do § 4º do art. 177 desta Constituição. (Incluído pela Emenda Constitucional nº 143, de 2026)
 
 
 > **Como já foi cobrado — CEBRASPE / 2025**
@@ -1477,21 +1213,6 @@ III - ==contribuição de melhoria==, decorrente de obras públicas.
 > 🔑 competência comum · contribuições sociais · categorias profissionais
 >
 > 💡 Contribuição: da União; só o regime próprio é dos demais.
->
-
-> **Como já foi cobrado — CEBRASPE / 2025**
->
-> Servidores, ainda que aposentados, deverão pagar contribuições para o custeio do RPPS, cujas alíquotas poderão ser progressivas de acordo com o valor da base de contribuição ou dos proventos de aposentadoria.
->
-> **Gabarito:** Certo
->
-> **Resolução**
->
-> ⚖️ **Art. 149** ▸ **§ 1º** · CF
->
-> 📌 O ==aposentado== do regime próprio contribui, e as alíquotas ==podem ser progressivas== conforme a base de contribuição ou os proventos.
->
-> 🔑 aposentados · RPPS · progressivas · proventos de aposentadoria
 >
 
 **Art. 3 · CTN**
@@ -1515,27 +1236,6 @@ III - ==contribuição de melhoria==, decorrente de obras públicas.
 >
 > 💡 Definição literal do conceito.
 >
-
-> **Como já foi cobrado — CEBRASPE / 2026**
->
-> As multas cobradas pelo poder público não compõem a carga tributária nacional, uma vez que representam uma punição pelo não cumprimento de determinada obrigação.
->
-> **Gabarito:** Certo
->
-> **Resolução**
->
-> ⚖️ **Art. 3º** · CTN
->
-> 📌 Multas são sanção de ato ilícito e ==não integram a carga tributária==, embora sejam receita pública.
->
-> 🔑 multas · carga tributária · punição
->
-> 🪤 Incluir a multa no conceito de tributo.
->
-> 💡 Sem tributo, sem carga tributária.
->
-
-> **Pegadinha provável:** Incluir a multa no conceito de tributo.
 
 **Art. 4 · CTN**
 
@@ -1563,21 +1263,6 @@ II - a destinação legal do produto da sua arrecadação.
 > 💡 Fato gerador define; destino e nome, não.
 >
 
-> **Como já foi cobrado — CEBRASPE / 2024**
->
-> O fato gerador da obrigação tributária é irrelevante para fins de qualificação da espécie tributária.
->
-> **Gabarito:** Errado
->
-> **Resolução**
->
-> ⚖️ **Art. 4º** · CTN
->
-> 📌 O ==fato gerador== é que define a ==natureza jurídica== do tributo, e não é ~~irrelevante~~.
->
-> 🔑 fato gerador · qualificação da espécie tributária · irrelevante
->
-
 **Art. 195 · CF**
 
 **Art. 195.** A seguridade social será financiada por toda a sociedade, de forma direta e indireta, nos termos da lei, mediante recursos provenientes dos orçamentos da União, dos Estados, do Distrito Federal e dos Municípios, e das seguintes ==contribuições sociais==: (Vide Emenda Constitucional nº 20, de 1998)
@@ -1600,7 +1285,55 @@ IV - do importador de bens ou serviços do exterior, ou de quem a lei a ele equi
 
 V - sobre bens e serviços, nos termos de lei complementar. (Incluído pela Emenda Constitucional nº 132, de 2023) (Vide Lei Complementar nº 214, de 2026)
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+§ 1º As receitas dos Estados, do Distrito Federal e dos Municípios destinadas à seguridade social constarão dos respectivos orçamentos, não integrando o orçamento da União.
+
+§ 2º A proposta de orçamento da seguridade social será elaborada de forma integrada pelos órgãos responsáveis pela saúde, previdência social e assistência social, tendo em vista as metas e prioridades estabelecidas na lei de diretrizes orçamentárias, assegurada a cada área a gestão de seus recursos.
+
+§ 3º A pessoa jurídica em débito com o sistema da seguridade social, como estabelecido em lei, não poderá contratar com o Poder Público nem dele receber benefícios ou incentivos fiscais ou creditícios. (Vide Medida Provisória nº 526, de 2011) (Vide Lei nº 12.453, de 2011) (Vide Emenda constitucional nº 106, de 2020)
+
+§ 4º A lei poderá instituir outras fontes destinadas a garantir a manutenção ou expansão da seguridade social, obedecido o disposto no art. 154, I.
+
+§ 5º Nenhum benefício ou serviço da seguridade social poderá ser criado, majorado ou estendido sem a correspondente fonte de custeio total.
+
+§ 6º As ==contribuições sociais== de que trata este artigo só poderão ser exigidas após decorridos noventa dias da data da publicação da lei que as houver instituído ou modificado, não se lhes aplicando o disposto no art. 150, III, "b".
+
+§ 7º São isentas de contribuição para a seguridade social as entidades beneficentes de assistência social que atendam às exigências estabelecidas em lei.
+
+§ 8º O produtor, o parceiro, o meeiro e o arrendatário rurais e o pescador artesanal, bem como os respectivos cônjuges, que exerçam suas atividades em regime de economia familiar, sem empregados permanentes, contribuirão para a seguridade social mediante a aplicação de uma alíquota sobre o resultado da comercialização da produção e farão jus aos benefícios nos termos da lei. (Redação dada pela Emenda Constitucional nº 20, de 1998)
+
+§ 9º As ==contribuições sociais== previstas no inciso I do caput deste artigo poderão ter alíquotas diferenciadas em razão da atividade econômica, da utilização intensiva de mão de obra, do porte da empresa ou da condição estrutural do mercado de trabalho, sendo também autorizada a adoção de bases de cálculo diferenciadas apenas no caso das alíneas "b" e "c" do inciso I do caput. (Redação dada pela Emenda Constitucional nº 103, de 2019)
+
+§ 10. A lei definirá os critérios de transferência de recursos para o sistema único de saúde e ações de assistência social da União para os Estados, o Distrito Federal e os Municípios, e dos Estados para os Municípios, observada a respectiva contrapartida de recursos. (Incluído pela Emenda Constitucional nº 20, de 1998)
+
+§ 11. São vedados a moratória e o parcelamento em prazo superior a 60 (sessenta) meses e, na forma de lei complementar, a remissão e a anistia das ==contribuições sociais== de que tratam a alínea "a" do inciso I e o inciso II do caput. (Redação dada pela Emenda Constitucional nº 103, de 2019)
+
+§ 12. A lei definirá os setores de atividade econômica para os quais as contribuições incidentes na forma dos incisos I, b; e IV do capu t, serão não-cumulativas. (Incluído pela Emenda Constitucional nº 42, de 19.12.2003) (Vide Emenda Constitucional nº 132, de 2023) Vigência
+
+§ 13. (Revogado). (Redação dada pela Emenda Constitucional nº 103, de 2019)
+
+§ 14. O segurado somente terá reconhecida como tempo de contribuição ao Regime Geral de Previdência Social a competência cuja contribuição seja igual ou superior à contribuição mínima mensal exigida para sua categoria, assegurado o agrupamento de contribuições. (Incluído pela Emenda Constitucional nº 103, de 2019)
+
+§ 15. A contribuição prevista no inciso V do caput poderá ter sua alíquota fixada em lei ordinária. (Incluído pela Emenda Constitucional nº 132, de 2023)
+
+§ 16. Aplica-se à contribuição prevista no inciso V do caput o disposto no art. 156-A, § 1º, I a VI, VIII, X a XIII, § 3º, § 5º, II a VI e IX, e §§ 6º a 11 e 13. (Incluído pela Emenda Constitucional nº 132, de 2023)
+
+§ 17. A contribuição prevista no inciso V do caput não integrará sua própria base de cálculo nem a dos tributos previstos nos arts. 153, VIII, 156-A e 195, I, "b", e IV, e da contribuição para o Programa de Integração Social de que trata o art. 239. (Incluído pela Emenda Constitucional nº 132, de 2023)
+
+§ 18. Lei estabelecerá as hipóteses de devolução da contribuição prevista no inciso V do caput a pessoas físicas, inclusive em relação a limites e beneficiários, com o objetivo de reduzir as desigualdades de renda. (Incluído pela Emenda Constitucional nº 132, de 2023)
+
+§ 19. A devolução de que trata o § 18 não será computada na receita corrente líquida da União para os fins do disposto nos arts. 100, § 15, 166, §§ 9º, 12 e 17, e 198, § 2º. (Incluído pela Emenda Constitucional nº 132, de 2023)
+
+§ 20. Fica autorizada a dedução de rendas e despesas específicas para fins de cômputo de renda mínima elegível para a concessão do benefício de que trata o inciso V do caput do art. 203 desta Constituição, exclusivamente na forma da lei. (Incluído pela Emenda Constitucional nº 143, de 2026)
+
+§ 21. A concessão de benefícios assistenciais e previdenciários observará a data do requerimento administrativo para fins do início da percepção financeira. (Incluído pela Emenda Constitucional nº 143, de 2026)
+
+§ 22. As avaliações periciais, médicas ou biopsicossociais realizadas em juízo adotarão os mesmos instrumentos, parâmetros técnicos e critérios de quesitação exigidos para a via administrativa em âmbito nacional, na forma da lei. (Incluído pela Emenda Constitucional nº 143, de 2026)
+
+§ 23. A decisão judicial que afastar as conclusões de laudo ou parecer técnico da administração pública deverá ser fundamentada de forma expressa e específica, com a indicação pormenorizada das razões técnicas ou científicas que justifiquem a divergência. (Incluído pela Emenda Constitucional nº 143, de 2026)
+
+§ 24. No âmbito judicial, a apresentação de documento ou fato determinante para a decisão sobre o deferimento de benefício e não submetido à análise administrativa ensejará suspensão processual imediata para reanálise administrativa, em até 60 (sessenta) dias. (Incluído pela Emenda Constitucional nº 143, de 2026)
+
+§ 25. A expedição de requisições de pequeno valor ou precatórios observará o disposto nos §§ 20 a 24 deste artigo. (Incluído pela Emenda Constitucional nº 143, de 2026)
 
 
 > **Como já foi cobrado — CEBRASPE / 2026**
@@ -1618,61 +1351,12 @@ V - sobre bens e serviços, nos termos de lei complementar. (Incluído pela Emen
 > 🔑 contribuições sociais · financiar a educação · seguridade social
 >
 
-> **Como já foi cobrado — CEBRASPE / 2026**
->
-> O princípio da anterioridade nonagesimal aplica-se integralmente à instituição ou majoração da CSLL, porém esta contribuição não se sujeita à anterioridade anual (exercício financeiro), podendo ser cobrada após 90 dias da publicação da lei que a instituiu ou aumentou.
->
-> **Gabarito:** Certo
->
-> **Resolução**
->
-> ⚖️ **Art. 195** ▸ **§ 6º** · CF
->
-> 📌 A ==CSLL== só respeita a ==noventena==: não se sujeita à anterioridade anual.
->
-> 🔑 CSLL · anterioridade nonagesimal · anterioridade anual
->
-> 💡 Contribuição social: 90 dias, sem esperar o ano.
->
-
 **Art. 77 · CTN**
 
 **Art. 77.** As ==taxas== cobradas pela União, pelos Estados, pelo Distrito Federal ou pelos Municípios, no âmbito de suas respectivas atribuições, têm como ==fato gerador== o exercício regular do ==poder de polícia==, ou a utilização, efetiva ou potencial, de serviço público específico e divisível, prestado ao contribuinte ou posto à sua disposição.
 
 Parágrafo único. A ==taxa== não pode ter base de cálculo ou ==fato gerador== idênticos aos que correspondam a impôsto nem ser calculada em função do capital das emprêsas. (Vide Ato Complementar nº 34, de 1967)
 
-
-> **Como já foi cobrado — CEBRASPE / 2024**
->
-> É legalmente admissível que estado da Federação crie uma taxa cuja base de cálculo seja o capital das empresas.
->
-> **Gabarito:** Errado
->
-> **Resolução**
->
-> ⚖️ **Art. 77** ▸ **parágrafo único** · CTN
->
-> 📌 A ==taxa== não pode ter base de cálculo própria de imposto nem ser calculada em função do ~~capital das empresas~~.
->
-> 🔑 taxa · base de cálculo · capital das empresas
->
-
-> **Como já foi cobrado — CEBRASPE / 2024**
->
-> Se o município criar uma taxa cujo fato gerador seja o mesmo de um imposto, essa exação será um imposto ilegal.
->
-> **Gabarito:** Errado
->
-> **Resolução**
->
-> ⚖️ **Art. 77** ▸ **parágrafo único** · CTN
->
-> 📌 Taxa com ==fato gerador de imposto== não vira imposto: é ==taxa inconstitucional==, e não ~~imposto ilegal~~.
->
-> 🔑 taxa · fato gerador · imposto ilegal
->
-> 💡 Taxa disfarçada é taxa inconstitucional.
->
 
 **Art. 148 · CF**
 
@@ -1685,80 +1369,359 @@ II - no caso de investimento público de caráter urgente e de relevante interes
 Parágrafo único. A aplicação dos recursos provenientes de empréstimo compulsório será vinculada à despesa que fundamentou sua instituição.
 
 
-> **Como já foi cobrado — CEBRASPE / 2023**
->
-> Uma das hipóteses de admissibilidade da instituição de empréstimos compulsórios é a ocorrência de conflito interno armado, como guerra civil.
->
-> **Gabarito:** Errado
->
-> **Resolução**
->
-> ⚖️ **Art. 148** ▸ **I** · CF
->
-> 📌 O ==empréstimo compulsório== só cabe em ==guerra externa== (ou iminência) e calamidade pública; ~~conflito interno armado~~ não consta do rol.
->
-> 🔑 empréstimos compulsórios · guerra externa · calamidade pública · guerra civil
->
-> 💡 Guerra externa, sim; guerra civil, não.
->
-
-> **Como já foi cobrado — CEBRASPE / 2023**
->
-> A União pode instituir empréstimo compulsório, mediante lei complementar, para atender a despesas extraordinárias decorrentes de calamidade pública, de guerra externa ou de sua iminência.
->
-> **Gabarito:** Certo
->
-> **Resolução**
->
-> ⚖️ **Art. 148** ▸ **I** · CF
->
-> 📌 O ==empréstimo compulsório== é da União, por ==lei complementar==, para calamidade pública ou guerra externa (ou sua iminência).
->
-> 🔑 empréstimo compulsório · lei complementar · calamidade pública · guerra externa
->
-> 💡 Compulsório: União, LC, urgência.
->
-
 **Art. 16 · CTN**
 
 **Art. 16.** Imposto é o ==tributo== cuja obrigação tem por ==fato gerador== uma situação independente de qualquer atividade estatal específica, relativa ao contribuinte.
 
 
-> **Como já foi cobrado — CEBRASPE / 2025**
->
-> Julgue o item seguinte, no que se refere a conceito e espécie de tributos, repartição das receitas tributárias e normas tributárias. O tributo é uma obrigação pecuniária imposta por lei, sem natureza de sanção, enquanto o imposto é uma espécie tributária não vinculada, cuja cobrança independe de qualquer contraprestação direta ao contribuinte.
->
-> **Gabarito:** Certo
->
-> **Resolução**
->
-> ⚖️ **Art. 3º** · **Art. 16** · CTN
->
-> 📌 Tributo é prestação ==pecuniária== por lei, sem ser sanção; imposto é tributo ==não vinculado== a contraprestação estatal.
->
-> 🔑 tributo · obrigação pecuniária · imposto · contraprestação direta
->
-> 🪤 O imposto independe de contraprestação direta ao contribuinte, ao contrário da taxa.
->
+**Art. 81 · CTN**
 
-> **Como já foi cobrado — CEBRASPE / 2024**
->
-> Imposto é uma espécie de tributo que tem como fato gerador uma atuação estatal específica, diretamente referida ao contribuinte.
->
-> **Gabarito:** Errado
->
-> **Resolução**
->
-> ⚖️ **Art. 16** · CTN
->
-> 📌 ==Imposto== tem fato gerador ==independente de atuação estatal== específica; a atuação direcionada ao contribuinte é a ~~taxa~~.
->
-> 🔑 Imposto · atuação estatal específica · fato gerador
->
-> 💡 Imposto: situação do contribuinte; taxa: atuação do Estado.
->
+**Art. 81.** A ==contribuição de melhoria== cobrada pela União, pelos Estados, pelo Distrito Federal ou pelos Municípios, no âmbito de suas respectivas atribuições, é instituída para fazer face ao custo de obras públicas de que decorra valorização imobiliária, tendo como limite total a despesa realizada e como limite individual o acréscimo de valor que da obra resultar para cada imóvel beneficiado.
 
-> **Pegadinha provável:** O imposto independe de contraprestação direta ao contribuinte, ao contrário da taxa.
+
+**Art. 5 · CTN**
+
+**Art. 5º** Os tributos são impostos, ==taxas== e contribuições de melhoria.
+
+
+**Art. 2 · CTN**
+
+**Art. 2º** O sistema tributário nacional é regido pelo disposto na Emenda Constitucional n. 18, de 1º de dezembro de 1965, em leis complementares, em resoluções do Senado Federal e, nos limites das respectivas competências, em leis federais, nas Constituições e em leis estaduais, e em leis municipais.
+
+
+**Art. 15 · CTN**
+
+**Art. 15.** Somente a União, nos seguintes casos excepcionais, pode instituir empréstimos compulsórios:
+
+I - guerra externa, ou sua iminência;
+
+II - calamidade pública que exija auxílio federal impossível de atender com os recursos orçamentários disponíveis;
+
+III - conjuntura que exija a absorção temporária de poder aquisitivo.
+
+Parágrafo único. A lei fixará obrigatoriamente o prazo do empréstimo e as condições de seu resgate, observando, no que for aplicável, o disposto nesta lei.
+
+
+**Art. 20 · CF**
+
+**Art. 20.** São bens da União:
+
+I - os que atualmente lhe pertencem e os que lhe vierem a ser atribuídos;
+
+II - as terras devolutas indispensáveis à defesa das fronteiras, das fortificações e construções militares, das vias federais de comunicação e à preservação ambiental, definidas em lei;
+
+III - os lagos, rios e quaisquer correntes de água em terrenos de seu domínio, ou que banhem mais de um Estado, sirvam de limites com outros países, ou se estendam a território estrangeiro ou dele provenham, bem como os terrenos marginais e as praias fluviais;
+
+IV - as ilhas fluviais e lacustres nas zonas limítrofes com outros países; as praias marítimas; as ilhas oceânicas e as costeiras, excluídas, destas, as que contenham a sede de Municípios, exceto aquelas áreas afetadas ao serviço público e a unidade ambiental federal, e as referidas no art. 26, II; (Redação dada pela Emenda Constitucional nº 46, de 2005)
+
+V - os recursos naturais da plataforma continental e da zona econômica exclusiva;
+
+VI - o mar territorial;
+
+VII - os terrenos de marinha e seus acrescidos;
+
+VIII - os potenciais de energia hidráulica;
+
+IX - os recursos minerais, inclusive os do subsolo;
+
+X - as cavidades naturais subterrâneas e os sítios arqueológicos e pré-históricos;
+
+XI - as terras tradicionalmente ocupadas pelos índios.
+
+§ 1º É assegurada, nos termos da lei, à União, aos Estados, ao Distrito Federal e aos Municípios a participação no resultado da exploração de petróleo ou gás natural, de recursos hídricos para fins de geração de energia elétrica e de outros recursos minerais no respectivo território, plataforma continental, mar territorial ou zona econômica exclusiva, ou compensação financeira por essa exploração. (Redação dada pela Emenda Constitucional nº 102, de 2019) (Produção de efeito)
+
+§ 2º A faixa de até cento e cinqüenta quilômetros de largura, ao longo das fronteiras terrestres, designada como faixa de fronteira, é considerada fundamental para defesa do território nacional, e sua ocupação e utilização serão reguladas em lei.
+
+
+**Art. 5 · CF**
+
+**Art. 5º** Todos são iguais perante a lei, sem distinção de qualquer natureza, garantindo-se aos brasileiros e aos estrangeiros residentes no País a inviolabilidade do direito à vida, à liberdade, à igualdade, à segurança e à propriedade, nos termos seguintes:
+
+I - homens e mulheres são iguais em direitos e obrigações, nos termos desta Constituição;
+
+II - ninguém será obrigado a fazer ou deixar de fazer alguma coisa senão em virtude de lei;
+
+III - ninguém será submetido a tortura nem a tratamento desumano ou degradante;
+
+IV - é livre a manifestação do pensamento, sendo vedado o anonimato;
+
+V - é assegurado o direito de resposta, proporcional ao agravo, além da indenização por dano material, moral ou à imagem;
+
+VI - é inviolável a liberdade de consciência e de crença, sendo assegurado o livre exercício dos cultos religiosos e garantida, na forma da lei, a proteção aos locais de culto e a suas liturgias;
+
+VII - é assegurada, nos termos da lei, a prestação de assistência religiosa nas entidades civis e militares de internação coletiva;
+
+VIII - ninguém será privado de direitos por motivo de crença religiosa ou de convicção filosófica ou política, salvo se as invocar para eximir-se de obrigação legal a todos imposta e recusar-se a cumprir prestação alternativa, fixada em lei;
+
+IX - é livre a expressão da atividade intelectual, artística, científica e de comunicação, independentemente de censura ou licença;
+
+X - são invioláveis a intimidade, a vida privada, a honra e a imagem das pessoas, assegurado o direito a indenização pelo dano material ou moral decorrente de sua violação;
+
+XI - a casa é asilo inviolável do indivíduo, ninguém nela podendo penetrar sem consentimento do morador, salvo em caso de flagrante delito ou desastre, ou para prestar socorro, ou, durante o dia, por determinação judicial; (Vide Lei nº 13.105, de 2015) (Vigência)
+
+XII - é inviolável o sigilo da correspondência e das comunicações telegráficas, de dados e das comunicações telefônicas, salvo, no último caso, por ordem judicial, nas hipóteses e na forma que a lei estabelecer para fins de investigação criminal ou instrução processual penal; (Vide Lei nº 9.296, de 1996)
+
+XIII - é livre o exercício de qualquer trabalho, ofício ou profissão, atendidas as qualificações profissionais que a lei estabelecer;
+
+XIV - é assegurado a todos o acesso à informação e resguardado o sigilo da fonte, quando necessário ao exercício profissional;
+
+XV - é livre a locomoção no território nacional em tempo de paz, podendo qualquer pessoa, nos termos da lei, nele entrar, permanecer ou dele sair com seus bens;
+
+XVI - todos podem reunir-se pacificamente, sem armas, em locais abertos ao público, independentemente de autorização, desde que não frustrem outra reunião anteriormente convocada para o mesmo local, sendo apenas exigido prévio aviso à autoridade competente;
+
+XVII - é plena a liberdade de associação para fins lícitos, vedada a de caráter paramilitar;
+
+XVIII - a criação de associações e, na forma da lei, a de cooperativas independem de autorização, sendo vedada a interferência estatal em seu funcionamento;
+
+XIX - as associações só poderão ser compulsoriamente dissolvidas ou ter suas atividades suspensas por decisão judicial, exigindo-se, no primeiro caso, o trânsito em julgado;
+
+XX - ninguém poderá ser compelido a associar-se ou a permanecer associado;
+
+XXI - as entidades associativas, quando expressamente autorizadas, têm legitimidade para representar seus filiados judicial ou extrajudicialmente;
+
+XXII - é garantido o direito de propriedade;
+
+XXIII - a propriedade atenderá a sua função social;
+
+XXIV - a lei estabelecerá o procedimento para desapropriação por necessidade ou utilidade pública, ou por interesse social, mediante justa e prévia indenização em dinheiro, ressalvados os casos previstos nesta Constituição;
+
+XXV - no caso de iminente perigo público, a autoridade competente poderá usar de propriedade particular, assegurada ao proprietário indenização ulterior, se houver dano;
+
+XXVI - a pequena propriedade rural, assim definida em lei, desde que trabalhada pela família, não será objeto de penhora para pagamento de débitos decorrentes de sua atividade produtiva, dispondo a lei sobre os meios de financiar o seu desenvolvimento;
+
+XXVII - aos autores pertence o direito exclusivo de utilização, publicação ou reprodução de suas obras, transmissível aos herdeiros pelo tempo que a lei fixar;
+
+XXVIII - são assegurados, nos termos da lei:
+
+a) a proteção às participações individuais em obras coletivas e à reprodução da imagem e voz humanas, inclusive nas atividades desportivas;
+
+b) o direito de fiscalização do aproveitamento econômico das obras que criarem ou de que participarem aos criadores, aos intérpretes e às respectivas representações sindicais e associativas;
+
+XXIX - a lei assegurará aos autores de inventos industriais privilégio temporário para sua utilização, bem como proteção às criações industriais, à propriedade das marcas, aos nomes de empresas e a outros signos distintivos, tendo em vista o interesse social e o desenvolvimento tecnológico e econômico do País;
+
+XXX - é garantido o direito de herança;
+
+XXXI - a sucessão de bens de estrangeiros situados no País será regulada pela lei brasileira em benefício do cônjuge ou dos filhos brasileiros, sempre que não lhes seja mais favorável a lei pessoal do "de cujus";
+
+XXXII - o Estado promoverá, na forma da lei, a defesa do consumidor;
+
+XXXIII - todos têm direito a receber dos órgãos públicos informações de seu interesse particular, ou de interesse coletivo ou geral, que serão prestadas no prazo da lei, sob pena de responsabilidade, ressalvadas aquelas cujo sigilo seja imprescindível à segurança da sociedade e do Estado; (Regulamento) (Vide Lei nº 12.527, de 2011)
+
+XXXIV - são a todos assegurados, independentemente do pagamento de ==taxas==:
+
+a) o direito de petição aos Poderes Públicos em defesa de direitos ou contra ilegalidade ou abuso de poder;
+
+b) a obtenção de certidões em repartições públicas, para defesa de direitos e esclarecimento de situações de interesse pessoal;
+
+XXXV - a lei não excluirá da apreciação do Poder Judiciário lesão ou ameaça a direito;
+
+XXXVI - a lei não prejudicará o direito adquirido, o ato jurídico perfeito e a coisa julgada;
+
+XXXVII - não haverá juízo ou tribunal de exceção;
+
+XXXVIII - é reconhecida a instituição do júri, com a organização que lhe der a lei, assegurados:
+
+a) a plenitude de defesa;
+
+b) o sigilo das votações;
+
+c) a soberania dos veredictos;
+
+d) a competência para o julgamento dos crimes dolosos contra a vida;
+
+XXXIX - não há crime sem lei anterior que o defina, nem pena sem prévia cominação legal;
+
+XL - a lei penal não retroagirá, salvo para beneficiar o réu;
+
+XLI - a lei punirá qualquer discriminação atentatória dos direitos e liberdades fundamentais;
+
+XLII - a prática do racismo constitui crime inafiançável e imprescritível, sujeito à pena de reclusão, nos termos da lei;
+
+XLIII - a lei considerará crimes inafiançáveis e insuscetíveis de graça ou anistia a prática da tortura , o tráfico ilícito de entorpecentes e drogas afins, o terrorismo e os definidos como crimes hediondos, por eles respondendo os mandantes, os executores e os que, podendo evitá-los, se omitirem; (Regulamento)
+
+XLIV - constitui crime inafiançável e imprescritível a ação de grupos armados, civis ou militares, contra a ordem constitucional e o Estado Democrático;
+
+XLV - nenhuma pena passará da pessoa do condenado, podendo a obrigação de reparar o dano e a decretação do perdimento de bens ser, nos termos da lei, estendidas aos sucessores e contra eles executadas, até o limite do valor do patrimônio transferido;
+
+XLVI - a lei regulará a individualização da pena e adotará, entre outras, as seguintes:
+
+a) privação ou restrição da liberdade;
+
+b) perda de bens;
+
+c) multa;
+
+d) prestação social alternativa;
+
+e) suspensão ou interdição de direitos;
+
+XLVI-A - a lei definirá as atividades ilícitas próprias de organizações criminosas de alta periculosidade ou lesividade, tais como comando ou facção criminosos, organização paramilitar e milícia privada, e disciplinará sanções mais gravosas e regime legal especial aplicáveis aos seus integrantes e líderes, proporcionais às posições hierárquicas que ocupem, bem como aos autores de crimes de alta lesividade, cometidos mediante emprego de violência ou grave ameaça à pessoa, em especial contra a vida e a dignidade sexual de mulheres, crianças e adolescentes, no que couber, devendo dispor sobre: (Incluído pela Emenda Constitucional nº 142, de 2026)
+
+a) a obrigatoriedade de prisão provisória ou definitiva em estabelecimento penal estadual ou federal de segurança máxima ou de natureza especial e, se necessário, em regime disciplinar diferenciado; (Incluída pela Emenda Constitucional nº 142, de 2026)
+
+b) a restrição ou vedação de concessão de progressão de regime e de liberdade provisória, com ou sem fiança, inclusive em audiência de custódia, e de realização de acordo de não persecução penal, quando cabível, em razão da ocorrência de reiteração delitiva e do perigo de manutenção de sua liberdade; (Incluída pela Emenda Constitucional nº 142, de 2026)
+
+c) a restrição ou vedação de conversão da pena privativa de liberdade em penas restritivas de direito, de concessão de suspensão condicional da pena e de livramento condicional, quando for o caso, de remição da pena e de concessão de saída temporária; (Incluída pela Emenda Constitucional nº 142, de 2026)
+
+d) a imposição de medidas cautelares de natureza patrimonial; (Incluída pela Emenda Constitucional nº 142, de 2026)
+
+e) a expropriação de todo e qualquer bem, direito ou valor de conteúdo econômico envolvido com as atividades criminosas, sem indenização, com destinação a fundo especial com finalidade específica; (Incluída pela Emenda Constitucional nº 142, de 2026)
+
+f) a responsabilização civil, penal e administrativa de pessoa jurídica envolvida, sem prejuízo da responsabilidade individual de seus dirigentes; (Incluída pela Emenda Constitucional nº 142, de 2026)
+
+g) os meios, as ações e os programas para a proteção e compensação ao noticiante de atos ilícitos e aos seus familiares; (Incluída pela Emenda Constitucional nº 142, de 2026)
+
+XLVII - não haverá penas:
+
+a) de morte, salvo em caso de guerra declarada, nos termos do art. 84, XIX;
+
+b) de caráter perpétuo;
+
+c) de trabalhos forçados;
+
+d) de banimento;
+
+e) cruéis;
+
+XLVIII - a pena será cumprida em estabelecimentos distintos, de acordo com a natureza do delito, a idade e o sexo do apenado;
+
+XLIX - é assegurado aos presos o respeito à integridade física e moral;
+
+L - às presidiárias serão asseguradas condições para que possam permanecer com seus filhos durante o período de amamentação;
+
+LI - nenhum brasileiro será extraditado, salvo o naturalizado, em caso de crime comum, praticado antes da naturalização, ou de comprovado envolvimento em tráfico ilícito de entorpecentes e drogas afins, na forma da lei;
+
+LII - não será concedida extradição de estrangeiro por crime político ou de opinião;
+
+LIII - ninguém será processado nem sentenciado senão pela autoridade competente;
+
+LIV - ninguém será privado da liberdade ou de seus bens sem o devido processo legal;
+
+LV - aos litigantes, em processo judicial ou administrativo, e aos acusados em geral são assegurados o contraditório e ampla defesa, com os meios e recursos a ela inerentes;
+
+LVI - são inadmissíveis, no processo, as provas obtidas por meios ilícitos;
+
+LVII - ninguém será considerado culpado até o trânsito em julgado de sentença penal condenatória;
+
+LVIII - o civilmente identificado não será submetido a identificação criminal, salvo nas hipóteses previstas em lei; (Regulamento)
+
+LIX - será admitida ação privada nos crimes de ação pública, se esta não for intentada no prazo legal;
+
+LX - a lei só poderá restringir a publicidade dos atos processuais quando a defesa da intimidade ou o interesse social o exigirem;
+
+LXI - ninguém será preso senão em flagrante delito ou por ordem escrita e fundamentada de autoridade judiciária competente, salvo nos casos de transgressão militar ou crime propriamente militar, definidos em lei;
+
+LXII - a prisão de qualquer pessoa e o local onde se encontre serão comunicados imediatamente ao juiz competente e à família do preso ou à pessoa por ele indicada;
+
+LXIII - o preso será informado de seus direitos, entre os quais o de permanecer calado, sendo-lhe assegurada a assistência da família e de advogado;
+
+LXIV - o preso tem direito à identificação dos responsáveis por sua prisão ou por seu interrogatório policial;
+
+LXV - a prisão ilegal será imediatamente relaxada pela autoridade judiciária;
+
+LXVI - ninguém será levado à prisão ou nela mantido, quando a lei admitir a liberdade provisória, com ou sem fiança;
+
+LXVII - não haverá prisão civil por dívida, salvo a do responsável pelo inadimplemento voluntário e inescusável de obrigação alimentícia e a do depositário infiel;
+
+LXVIII - conceder-se-á "habeas-corpus" sempre que alguém sofrer ou se achar ameaçado de sofrer violência ou coação em sua liberdade de locomoção, por ilegalidade ou abuso de poder;
+
+LXIX - conceder-se-á mandado de segurança para proteger direito líquido e certo, não amparado por "habeas-corpus" ou "habeas-data", quando o responsável pela ilegalidade ou abuso de poder for autoridade pública ou agente de pessoa jurídica no exercício de atribuições do Poder Público;
+
+LXX - o mandado de segurança coletivo pode ser impetrado por:
+
+a) partido político com representação no Congresso Nacional;
+
+b) organização sindical, entidade de classe ou associação legalmente constituída e em funcionamento há pelo menos um ano, em defesa dos interesses de seus membros ou associados;
+
+LXXI - conceder-se-á mandado de injunção sempre que a falta de norma regulamentadora torne inviável o exercício dos direitos e liberdades constitucionais e das prerrogativas inerentes à nacionalidade, à soberania e à cidadania;
+
+LXXII - conceder-se-á "habeas-data":
+
+a) para assegurar o conhecimento de informações relativas à pessoa do impetrante, constantes de registros ou bancos de dados de entidades governamentais ou de caráter público;
+
+b) para a retificação de dados, quando não se prefira fazê-lo por processo sigiloso, judicial ou administrativo;
+
+LXXIII - qualquer cidadão é parte legítima para propor ação popular que vise a anular ato lesivo ao patrimônio público ou de entidade de que o Estado participe, à moralidade administrativa, ao meio ambiente e ao patrimônio histórico e cultural, ficando o autor, salvo comprovada má-fé, isento de custas judiciais e do ônus da sucumbência;
+
+LXXIV - o Estado prestará assistência jurídica integral e gratuita aos que comprovarem insuficiência de recursos;
+
+LXXV - o Estado indenizará o condenado por erro judiciário, assim como o que ficar preso além do tempo fixado na sentença;
+
+LXXVI - são gratuitos para os reconhecidamente pobres, na forma da lei: (Vide Lei nº 7.844, de 1989)
+
+a) o registro civil de nascimento;
+
+b) a certidão de óbito;
+
+LXXVII - são gratuitas as ações de "habeas-corpus" e "habeas-data", e, na forma da lei, os atos necessários ao exercício da cidadania. (Regulamento)
+
+LXXVIII - a todos, no âmbito judicial e administrativo, são assegurados a razoável duração do processo e os meios que garantam a celeridade de sua tramitação. (Incluído pela Emenda Constitucional nº 45, de 2004) (Vide ADIN 3392)
+
+LXXIX - é assegurado, nos termos da lei, o direito à proteção dos dados pessoais, inclusive nos meios digitais. (Incluído pela Emenda Constitucional nº 115, de 2022)
+
+LXXX - é assegurada às vítimas de infração penal a tutela judicial efetiva, compreendendo direitos à proteção, à informação, à assistência, ao acesso à justiça e à participação no processo penal, especialmente às mulheres, na forma da lei; (Incluído pela Emenda Constitucional nº 142, de 2026)
+
+LXXXI - a pena será imposta e executada com o rigor necessário para a prestação de justiça à vítima, a reparação do dano causado e a proteção da sociedade, com vistas à prevenção de novo ilícito. (Incluído pela Emenda Constitucional nº 142, de 2026)
+
+§ 1º As normas definidoras dos direitos e garantias fundamentais têm aplicação imediata.
+
+§ 2º Os direitos e garantias expressos nesta Constituição não excluem outros decorrentes do regime e dos princípios por ela adotados, ou dos tratados internacionais em que a República Federativa do Brasil seja parte.
+
+§ 3º Os tratados e convenções internacionais sobre direitos humanos que forem aprovados, em cada Casa do Congresso Nacional, em dois turnos, por três quintos dos votos dos respectivos membros, serão equivalentes às emendas constitucionais. (Incluído pela Emenda Constitucional nº 45, de 2004) (Vide ADIN 3392) (Vide Atos decorrentes do disposto no § 3º do art. 5º da Constituição)
+
+§ 4º O Brasil se submete à jurisdição de Tribunal Penal Internacional a cuja criação tenha manifestado adesão. (Incluído pela Emenda Constitucional nº 45, de 2004)
+
+
+**Art. 78 · CTN**
+
+**Art. 78.** Considera-se ==poder de polícia== atividade da administração pública que, limitando ou disciplinando direito, interêsse ou liberdade, regula a prática de ato ou abstenção de fato, em razão de intêresse público concernente à segurança, à higiene, à ordem, aos costumes, à disciplina da produção e do mercado, ao exercício de atividades econômicas dependentes de concessão ou autorização do Poder Público, à tranqüilidade pública ou ao respeito à propriedade e aos direitos individuais ou coletivos. (Redação dada pelo Ato Complementar nº 31, de 1966)
+
+Parágrafo único. Considera-se regular o exercício do ==poder de polícia== quando desempenhado pelo órgão competente nos limites da lei aplicável, com observância do processo legal e, tratando-se de atividade que a lei tenha como discricionária, sem abuso ou desvio de poder.
+
+
+**Art. 82 · CTN**
+
+**Art. 82.** A lei relativa à ==contribuição de melhoria== observará os seguintes requisitos mínimos:
+
+I - publicação prévia dos seguintes elementos:
+
+a) memorial descritivo do projeto;
+
+b) orçamento do custo da obra;
+
+c) determinação da parcela do custo da obra a ser financiada pela contribuição;
+
+d) delimitação da zona beneficiada;
+
+e) determinação do fator de absorção do benefício da valorização para tôda a zona ou para cada uma das áreas diferenciadas, nela contidas;
+
+II - fixação de prazo não inferior a 30 (trinta) dias, para impugnação pelos interessados, de qualquer dos elementos referidos no inciso anterior;
+
+III - regulamentação do processo administrativo de instrução e julgamento da impugnação a que se refere o inciso anterior, sem prejuízo da sua apreciação judicial.
+
+§ 1º A contribuição relativa a cada imóvel será determinada pelo rateio da parcela do custo da obra a que se refere a alínea c, do inciso I, pelos imóveis situados na zona beneficiada em função dos respectivos fatôres individuais de valorização.
+
+§ 2º Por ocasião do respectivo lançamento, cada contribuinte deverá ser notificado do montante da contribuição, da forma e dos prazos de seu pagamento e dos elementos que integraram o respectivo cálculo. (Incluído pela Lei Complementar nº 227, de 2026)
+
+
+**Art. 1 · CTN**
+
+**Art. 1º** Esta Lei regula, com fundamento na Emenda Constitucional n. 18, de 1º de dezembro de 1965, o sistema tributário nacional e estabelece, com fundamento no art. 5º, inciso XV, alínea b, da Constituição Federal as normas gerais de direito tributário aplicáveis à União, aos Estados, ao Distrito Federal e aos Municípios, sem prejuízo da respectiva legislação complementar, supletiva ou regulamentar.
+
+
+**Art. 17 · CTN**
+
+**Art. 17.** Os impostos componentes do sistema tributário nacional são exclusivamente os que constam dêste Título, com as competências e limitações nele previstas.
+
+
+**Art. 18 · CTN**
+
+**Art. 18.** Compete:
+
+I - à União, instituir, nos Territórios Federais, os impostos atribuídos aos Estados e, se aqueles não forem divididos em Municípios, cumulativamente, os atribuídos a êstes;
+
+II - ao Distrito Federal e aos Estados não divididos em Municípios, instituir, cumulativamente, os impostos atribuídos aos Estados e aos Municípios.
+
 
 **Palavras-chave:** taxa · fato gerador · contribuição de melhoria · poder de polícia · taxas · contribuições sociais · tributo · capacidade contributiva
 
@@ -1851,7 +1814,33 @@ IV - terá reduzido seu impacto sobre a aquisição de bens de capital pelo cont
 
 § 4º O imposto previsto no inciso VI do capu t: (Redação dada pela Emenda Constitucional nº 42, de 19.12.2003)
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+I - será progressivo e terá suas alíquotas fixadas de forma a desestimular a manutenção de propriedades improdutivas; (Incluído pela Emenda Constitucional nº 42, de 19.12.2003)
+
+II - não incidirá sobre pequenas glebas rurais, definidas em lei, quando as explore o proprietário que não possua outro imóvel; (Incluído pela Emenda Constitucional nº 42, de 19.12.2003)
+
+III - será fiscalizado e cobrado pelos Municípios que assim optarem, na forma da lei, desde que não implique redução do imposto ou qualquer outra forma de renúncia fiscal. (Incluído pela Emenda Constitucional nº 42, de 19.12.2003) (Regulamento)
+
+§ 5º O ouro, quando definido em lei como ativo financeiro ou instrumento cambial, sujeita-se exclusivamente à incidência do imposto de que trata o inciso V do "caput" deste artigo, devido na operação de origem; a alíquota mínima será de um por cento, assegurada a transferência do montante da arrecadação nos seguintes termos: (Vide Emenda Constitucional nº 3, de 1993)
+
+I - trinta por cento para o Estado, o Distrito Federal ou o Território, conforme a origem;
+
+II - setenta por cento para o Município de origem.
+
+§ 6º O imposto previsto no inciso VIII do caput deste artigo: (Incluído pela Emenda Constitucional nº 132, de 2023)
+
+I - não incidirá sobre as exportações nem sobre as operações com energia elétrica e com telecomunicações; (Incluído pela Emenda Constitucional nº 132, de 2023)
+
+II - incidirá uma única vez sobre o bem ou serviço; (Incluído pela Emenda Constitucional nº 132, de 2023)
+
+III - não integrará sua própria base de cálculo; (Incluído pela Emenda Constitucional nº 132, de 2023)
+
+IV - integrará a base de cálculo dos tributos previstos nos arts. 155, II, 156, III, 156-A e 195, V; (Incluído pela Emenda Constitucional nº 132, de 2023)
+
+V - poderá ter o mesmo fato gerador e base de cálculo de outros tributos; (Incluído pela Emenda Constitucional nº 132, de 2023)
+
+VI - terá suas alíquotas fixadas em lei ordinária, podendo ser específicas, por unidade de medida adotada, ou ad valorem ; (Incluído pela Emenda Constitucional nº 132, de 2023)
+
+VII - na extração, o imposto será cobrado independentemente da destinação, caso em que a alíquota máxima corresponderá a 1% (um por cento) do valor de mercado do produto. (Incluído pela Emenda Constitucional nº 132, de 2023)
 
 
 > **Como já foi cobrado — CEBRASPE / 2026**
@@ -1869,23 +1858,6 @@ IV - terá reduzido seu impacto sobre a aquisição de bens de capital pelo cont
 > 🔑 imposto sobre propriedade territorial rural · tributo municipal · Distrito Federal
 >
 > 💡 Município cobra o ITR, mas quem institui é a União.
->
-
-> **Como já foi cobrado — CEBRASPE / 2026**
->
-> A regressividade do imposto sobre a propriedade territorial rural (ITR) tem como base o grau de utilização da terra.
->
-> **Gabarito:** Errado
->
-> **Resolução**
->
-> ⚖️ **Art. 153** ▸ **§ 4º** ▸ **I** · CF
->
-> 📌 O ==ITR== é ==progressivo== e extrafiscal: a alíquota sobe quando o grau de utilização da terra cai, e não é ~~regressivo~~.
->
-> 🔑 ITR · grau de utilização da terra · regressividade
->
-> 💡 Terra improdutiva paga mais.
 >
 
 **Art. 154 · CF**
@@ -1916,25 +1888,6 @@ II - na iminência ou no caso de guerra externa, ==impostos extraordinários==, 
 > 💡 Residual: LC, não cumulativo, sem fato gerador e base próprios.
 >
 
-> **Como já foi cobrado — CEBRASPE / 2026**
->
-> Em relação ao Sistema Tributário Nacional, julgue o item a seguir, observando, no que couber, a jurisprudência dos tribunais superiores. A utilização de medida provisória é incompatível com o exercício, pela União, da competência tributária residual para instituição de imposto não previsto na Constituição Federal de 1988.
->
-> **Gabarito:** Certo
->
-> **Resolução**
->
-> ⚖️ **Art. 154** ▸ **I** · CF/1988
->
-> 📌 Medida provisória é ==incompatível== com a competência residual, que exige ==lei complementar==.
->
-> 🔑 medida provisória · competência residual · imposto não previsto
->
-> 🪤 Lembrar que MP pode instituir imposto e esquecer que a residual exige lei complementar.
->
-> 💡 Residual = lei complementar; MP não serve.
->
-
 > **Pegadinha provável:** Pensar que a residual admite tributo cumulativo.
 
 **Art. 177 · CF**
@@ -1959,7 +1912,27 @@ I - a garantia do fornecimento dos derivados de petróleo em todo o território 
 
 II - as condições de contratação; (Incluído pela Emenda Constitucional nº 9, de 1995)
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+III - a estrutura e atribuições do órgão regulador do monopólio da ==União==; (Incluído pela Emenda Constitucional nº 9, de 1995)
+
+§ 3º A lei disporá sobre o transporte e a utilização de materiais radioativos no território nacional. (Renumerado de § 2º para 3º pela Emenda Constitucional nº 9, de 1995)
+
+§ 4º A lei que instituir contribuição de intervenção no domínio econômico relativa às atividades de importação ou comercialização de petróleo e seus derivados, gás natural e seus derivados e álcool combustível deverá atender aos seguintes requisitos: (Incluído pela Emenda Constitucional nº 33, de 2001)
+
+I - a alíquota da contribuição poderá ser: (Incluído pela Emenda Constitucional nº 33, de 2001)
+
+a) diferenciada por produto ou uso;
+
+b) reduzida e restabelecida por ato do Poder Executivo, não se lhe aplicando o disposto no art. 150,III, b;
+
+II - os recursos arrecadados serão destinados: (Incluído pela Emenda Constitucional nº 33, de 2001)
+
+a) ao pagamento de subsídios a preços ou transporte de álcool combustível, gás natural e seus derivados e derivados de petróleo; (Incluído pela Emenda Constitucional nº 33, de 2001)
+
+b) ao financiamento de projetos ambientais relacionados com a indústria do petróleo e do gás; (Incluído pela Emenda Constitucional nº 33, de 2001)
+
+c) ao financiamento de programas de infra-estrutura de transportes. (Incluído pela Emenda Constitucional nº 33, de 2001)
+
+d) ao pagamento de subsídios a tarifas de transporte público coletivo de passageiros. (Incluído pela Emenda Constitucional nº 132, de 2023)
 
 
 > **Como já foi cobrado — CEBRASPE / 2026**
@@ -1975,23 +1948,6 @@ II - as condições de contratação; (Incluído pela Emenda Constitucional nº 
 > 📌 A ==CIDE-combustíveis== é da ==União== e admite alíquotas diferenciadas por produto ou uso.
 >
 > 🔑 exclusivamente à União · contribuição de intervenção no domínio econômico · alíquotas diferenciadas por produto
->
-
-> **Como já foi cobrado — CEBRASPE / 2023**
->
-> As deduções sobre o valor pago da contribuição de intervenção no domínio econômico sobre importação e comercialização de petróleo e seus derivados (CIDE-combustíveis) devem ser feitas por espécie de produto importado.
->
-> **Gabarito:** Errado
->
-> **Resolução**
->
-> ⚖️ **Art. 177** ▸ **§ 4º** ▸ **I** ▸ **"a"** · CF
->
-> 📌 A ==CIDE-combustíveis== tem alíquota ==diferenciada por produto ou uso==; não se exige dedução ~~por espécie de produto~~ importado.
->
-> 🔑 CIDE-combustíveis · deduções · espécie de produto · petróleo e seus derivados
->
-> ⚠️ Confirmado pela Lei 10.336/2001: a dedução da Cide-combustíveis é pelo valor global das importações do mês, sem segregar por espécie de produto.
 >
 
 **Art. 5 · CF**
@@ -2018,7 +1974,219 @@ IX - é livre a expressão da atividade intelectual, artística, científica e d
 
 X - são invioláveis a intimidade, a vida privada, a honra e a imagem das pessoas, assegurado o direito a indenização pelo dano material ou moral decorrente de sua violação;
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+XI - a casa é asilo inviolável do indivíduo, ninguém nela podendo penetrar sem consentimento do morador, salvo em caso de flagrante delito ou desastre, ou para prestar socorro, ou, durante o dia, por determinação judicial; (Vide Lei nº 13.105, de 2015) (Vigência)
+
+XII - é inviolável o sigilo da correspondência e das comunicações telegráficas, de dados e das comunicações telefônicas, salvo, no último caso, por ordem judicial, nas hipóteses e na forma que a lei estabelecer para fins de investigação criminal ou instrução processual penal; (Vide Lei nº 9.296, de 1996)
+
+XIII - é livre o exercício de qualquer trabalho, ofício ou profissão, atendidas as qualificações profissionais que a lei estabelecer;
+
+XIV - é assegurado a todos o acesso à informação e resguardado o sigilo da fonte, quando necessário ao exercício profissional;
+
+XV - é livre a locomoção no território nacional em tempo de paz, podendo qualquer pessoa, nos termos da lei, nele entrar, permanecer ou dele sair com seus bens;
+
+XVI - todos podem reunir-se pacificamente, sem armas, em locais abertos ao público, independentemente de autorização, desde que não frustrem outra reunião anteriormente convocada para o mesmo local, sendo apenas exigido prévio aviso à autoridade competente;
+
+XVII - é plena a liberdade de associação para fins lícitos, vedada a de caráter paramilitar;
+
+XVIII - a criação de associações e, na forma da lei, a de cooperativas independem de autorização, sendo vedada a interferência estatal em seu funcionamento;
+
+XIX - as associações só poderão ser compulsoriamente dissolvidas ou ter suas atividades suspensas por decisão judicial, exigindo-se, no primeiro caso, o trânsito em julgado;
+
+XX - ninguém poderá ser compelido a associar-se ou a permanecer associado;
+
+XXI - as entidades associativas, quando expressamente autorizadas, têm legitimidade para representar seus filiados judicial ou extrajudicialmente;
+
+XXII - é garantido o direito de propriedade;
+
+XXIII - a propriedade atenderá a sua função social;
+
+XXIV - a lei estabelecerá o procedimento para desapropriação por necessidade ou utilidade pública, ou por interesse social, mediante justa e prévia indenização em dinheiro, ressalvados os casos previstos nesta Constituição;
+
+XXV - no caso de iminente perigo público, a autoridade competente poderá usar de propriedade particular, assegurada ao proprietário indenização ulterior, se houver dano;
+
+XXVI - a pequena propriedade rural, assim definida em lei, desde que trabalhada pela família, não será objeto de penhora para pagamento de débitos decorrentes de sua atividade produtiva, dispondo a lei sobre os meios de financiar o seu desenvolvimento;
+
+XXVII - aos autores pertence o direito exclusivo de utilização, publicação ou reprodução de suas obras, transmissível aos herdeiros pelo tempo que a lei fixar;
+
+XXVIII - são assegurados, nos termos da lei:
+
+a) a proteção às participações individuais em obras coletivas e à reprodução da imagem e voz humanas, inclusive nas atividades desportivas;
+
+b) o direito de fiscalização do aproveitamento econômico das obras que criarem ou de que participarem aos criadores, aos intérpretes e às respectivas representações sindicais e associativas;
+
+XXIX - a lei assegurará aos autores de inventos industriais privilégio temporário para sua utilização, bem como proteção às criações industriais, à propriedade das marcas, aos nomes de empresas e a outros signos distintivos, tendo em vista o interesse social e o desenvolvimento tecnológico e econômico do País;
+
+XXX - é garantido o direito de herança;
+
+XXXI - a sucessão de bens de estrangeiros situados no País será regulada pela lei brasileira em benefício do cônjuge ou dos filhos brasileiros, sempre que não lhes seja mais favorável a lei pessoal do "de cujus";
+
+XXXII - o Estado promoverá, na forma da lei, a defesa do consumidor;
+
+XXXIII - todos têm direito a receber dos órgãos públicos informações de seu interesse particular, ou de interesse coletivo ou geral, que serão prestadas no prazo da lei, sob pena de responsabilidade, ressalvadas aquelas cujo sigilo seja imprescindível à segurança da sociedade e do Estado; (Regulamento) (Vide Lei nº 12.527, de 2011)
+
+XXXIV - são a todos assegurados, independentemente do pagamento de taxas:
+
+a) o direito de petição aos Poderes Públicos em defesa de direitos ou contra ilegalidade ou abuso de poder;
+
+b) a obtenção de certidões em repartições públicas, para defesa de direitos e esclarecimento de situações de interesse pessoal;
+
+XXXV - a lei não excluirá da apreciação do Poder Judiciário lesão ou ameaça a direito;
+
+XXXVI - a lei não prejudicará o direito adquirido, o ato jurídico perfeito e a coisa julgada;
+
+XXXVII - não haverá juízo ou tribunal de exceção;
+
+XXXVIII - é reconhecida a instituição do júri, com a organização que lhe der a lei, assegurados:
+
+a) a plenitude de defesa;
+
+b) o sigilo das votações;
+
+c) a soberania dos veredictos;
+
+d) a competência para o julgamento dos crimes dolosos contra a vida;
+
+XXXIX - não há crime sem lei anterior que o defina, nem pena sem prévia cominação legal;
+
+XL - a lei penal não retroagirá, salvo para beneficiar o réu;
+
+XLI - a lei punirá qualquer discriminação atentatória dos direitos e liberdades fundamentais;
+
+XLII - a prática do racismo constitui crime inafiançável e imprescritível, sujeito à pena de reclusão, nos termos da lei;
+
+XLIII - a lei considerará crimes inafiançáveis e insuscetíveis de graça ou anistia a prática da tortura , o tráfico ilícito de entorpecentes e drogas afins, o terrorismo e os definidos como crimes hediondos, por eles respondendo os mandantes, os executores e os que, podendo evitá-los, se omitirem; (Regulamento)
+
+XLIV - constitui crime inafiançável e imprescritível a ação de grupos armados, civis ou militares, contra a ordem constitucional e o Estado Democrático;
+
+XLV - nenhuma pena passará da pessoa do condenado, podendo a obrigação de reparar o dano e a decretação do perdimento de bens ser, nos termos da lei, estendidas aos sucessores e contra eles executadas, até o limite do valor do patrimônio transferido;
+
+XLVI - a lei regulará a individualização da pena e adotará, entre outras, as seguintes:
+
+a) privação ou restrição da liberdade;
+
+b) perda de bens;
+
+c) multa;
+
+d) prestação social alternativa;
+
+e) suspensão ou interdição de direitos;
+
+XLVI-A - a lei definirá as atividades ilícitas próprias de organizações criminosas de alta periculosidade ou lesividade, tais como comando ou facção criminosos, organização paramilitar e milícia privada, e disciplinará sanções mais gravosas e regime legal especial aplicáveis aos seus integrantes e líderes, proporcionais às posições hierárquicas que ocupem, bem como aos autores de crimes de alta lesividade, cometidos mediante emprego de violência ou grave ameaça à pessoa, em especial contra a vida e a dignidade sexual de mulheres, crianças e adolescentes, no que couber, devendo dispor sobre: (Incluído pela Emenda Constitucional nº 142, de 2026)
+
+a) a obrigatoriedade de prisão provisória ou definitiva em estabelecimento penal estadual ou federal de segurança máxima ou de natureza especial e, se necessário, em regime disciplinar diferenciado; (Incluída pela Emenda Constitucional nº 142, de 2026)
+
+b) a restrição ou vedação de concessão de progressão de regime e de liberdade provisória, com ou sem fiança, inclusive em audiência de custódia, e de realização de acordo de não persecução penal, quando cabível, em razão da ocorrência de reiteração delitiva e do perigo de manutenção de sua liberdade; (Incluída pela Emenda Constitucional nº 142, de 2026)
+
+c) a restrição ou vedação de conversão da pena privativa de liberdade em penas restritivas de direito, de concessão de suspensão condicional da pena e de livramento condicional, quando for o caso, de remição da pena e de concessão de saída temporária; (Incluída pela Emenda Constitucional nº 142, de 2026)
+
+d) a imposição de medidas cautelares de natureza patrimonial; (Incluída pela Emenda Constitucional nº 142, de 2026)
+
+e) a expropriação de todo e qualquer bem, direito ou valor de conteúdo econômico envolvido com as atividades criminosas, sem indenização, com destinação a fundo especial com finalidade específica; (Incluída pela Emenda Constitucional nº 142, de 2026)
+
+f) a responsabilização civil, penal e administrativa de pessoa jurídica envolvida, sem prejuízo da responsabilidade individual de seus dirigentes; (Incluída pela Emenda Constitucional nº 142, de 2026)
+
+g) os meios, as ações e os programas para a proteção e compensação ao noticiante de atos ilícitos e aos seus familiares; (Incluída pela Emenda Constitucional nº 142, de 2026)
+
+XLVII - não haverá penas:
+
+a) de morte, salvo em caso de guerra declarada, nos termos do art. 84, XIX;
+
+b) de caráter perpétuo;
+
+c) de trabalhos forçados;
+
+d) de banimento;
+
+e) cruéis;
+
+XLVIII - a pena será cumprida em estabelecimentos distintos, de acordo com a natureza do delito, a idade e o sexo do apenado;
+
+XLIX - é assegurado aos presos o respeito à integridade física e moral;
+
+L - às presidiárias serão asseguradas condições para que possam permanecer com seus filhos durante o período de amamentação;
+
+LI - nenhum brasileiro será extraditado, salvo o naturalizado, em caso de crime comum, praticado antes da naturalização, ou de comprovado envolvimento em tráfico ilícito de entorpecentes e drogas afins, na forma da lei;
+
+LII - não será concedida extradição de estrangeiro por crime político ou de opinião;
+
+LIII - ninguém será processado nem sentenciado senão pela autoridade competente;
+
+LIV - ninguém será privado da liberdade ou de seus bens sem o devido processo legal;
+
+LV - aos litigantes, em processo judicial ou administrativo, e aos acusados em geral são assegurados o contraditório e ampla defesa, com os meios e recursos a ela inerentes;
+
+LVI - são inadmissíveis, no processo, as provas obtidas por meios ilícitos;
+
+LVII - ninguém será considerado culpado até o trânsito em julgado de sentença penal condenatória;
+
+LVIII - o civilmente identificado não será submetido a identificação criminal, salvo nas hipóteses previstas em lei; (Regulamento)
+
+LIX - será admitida ação privada nos crimes de ação pública, se esta não for intentada no prazo legal;
+
+LX - a lei só poderá restringir a publicidade dos atos processuais quando a defesa da intimidade ou o interesse social o exigirem;
+
+LXI - ninguém será preso senão em flagrante delito ou por ordem escrita e fundamentada de autoridade judiciária competente, salvo nos casos de transgressão militar ou crime propriamente militar, definidos em lei;
+
+LXII - a prisão de qualquer pessoa e o local onde se encontre serão comunicados imediatamente ao juiz competente e à família do preso ou à pessoa por ele indicada;
+
+LXIII - o preso será informado de seus direitos, entre os quais o de permanecer calado, sendo-lhe assegurada a assistência da família e de advogado;
+
+LXIV - o preso tem direito à identificação dos responsáveis por sua prisão ou por seu interrogatório policial;
+
+LXV - a prisão ilegal será imediatamente relaxada pela autoridade judiciária;
+
+LXVI - ninguém será levado à prisão ou nela mantido, quando a lei admitir a liberdade provisória, com ou sem fiança;
+
+LXVII - não haverá prisão civil por dívida, salvo a do responsável pelo inadimplemento voluntário e inescusável de obrigação alimentícia e a do depositário infiel;
+
+LXVIII - conceder-se-á "habeas-corpus" sempre que alguém sofrer ou se achar ameaçado de sofrer violência ou coação em sua liberdade de locomoção, por ilegalidade ou abuso de poder;
+
+LXIX - conceder-se-á mandado de segurança para proteger direito líquido e certo, não amparado por "habeas-corpus" ou "habeas-data", quando o responsável pela ilegalidade ou abuso de poder for autoridade pública ou agente de pessoa jurídica no exercício de atribuições do Poder Público;
+
+LXX - o mandado de segurança coletivo pode ser impetrado por:
+
+a) partido político com representação no Congresso Nacional;
+
+b) organização sindical, entidade de classe ou associação legalmente constituída e em funcionamento há pelo menos um ano, em defesa dos interesses de seus membros ou associados;
+
+LXXI - conceder-se-á mandado de injunção sempre que a falta de norma regulamentadora torne inviável o exercício dos direitos e liberdades constitucionais e das prerrogativas inerentes à nacionalidade, à soberania e à cidadania;
+
+LXXII - conceder-se-á "habeas-data":
+
+a) para assegurar o conhecimento de informações relativas à pessoa do impetrante, constantes de registros ou bancos de dados de entidades governamentais ou de caráter público;
+
+b) para a retificação de dados, quando não se prefira fazê-lo por processo sigiloso, judicial ou administrativo;
+
+LXXIII - qualquer cidadão é parte legítima para propor ação popular que vise a anular ato lesivo ao patrimônio público ou de entidade de que o Estado participe, à moralidade administrativa, ao meio ambiente e ao patrimônio histórico e cultural, ficando o autor, salvo comprovada má-fé, isento de custas judiciais e do ônus da sucumbência;
+
+LXXIV - o Estado prestará assistência jurídica integral e gratuita aos que comprovarem insuficiência de recursos;
+
+LXXV - o Estado indenizará o condenado por erro judiciário, assim como o que ficar preso além do tempo fixado na sentença;
+
+LXXVI - são gratuitos para os reconhecidamente pobres, na forma da lei: (Vide Lei nº 7.844, de 1989)
+
+a) o registro civil de nascimento;
+
+b) a certidão de óbito;
+
+LXXVII - são gratuitas as ações de "habeas-corpus" e "habeas-data", e, na forma da lei, os atos necessários ao exercício da cidadania. (Regulamento)
+
+LXXVIII - a todos, no âmbito judicial e administrativo, são assegurados a razoável duração do processo e os meios que garantam a celeridade de sua tramitação. (Incluído pela Emenda Constitucional nº 45, de 2004) (Vide ADIN 3392)
+
+LXXIX - é assegurado, nos termos da lei, o direito à proteção dos dados pessoais, inclusive nos meios digitais. (Incluído pela Emenda Constitucional nº 115, de 2022)
+
+LXXX - é assegurada às vítimas de infração penal a tutela judicial efetiva, compreendendo direitos à proteção, à informação, à assistência, ao acesso à justiça e à participação no processo penal, especialmente às mulheres, na forma da lei; (Incluído pela Emenda Constitucional nº 142, de 2026)
+
+LXXXI - a pena será imposta e executada com o rigor necessário para a prestação de justiça à vítima, a reparação do dano causado e a proteção da sociedade, com vistas à prevenção de novo ilícito. (Incluído pela Emenda Constitucional nº 142, de 2026)
+
+§ 1º As normas definidoras dos direitos e garantias fundamentais têm aplicação imediata.
+
+§ 2º Os direitos e garantias expressos nesta Constituição não excluem outros decorrentes do regime e dos princípios por ela adotados, ou dos tratados internacionais em que a República Federativa do Brasil seja parte.
+
+§ 3º Os tratados e convenções internacionais sobre direitos humanos que forem aprovados, em cada Casa do Congresso Nacional, em dois turnos, por três quintos dos votos dos respectivos membros, serão equivalentes às emendas constitucionais. (Incluído pela Emenda Constitucional nº 45, de 2004) (Vide ADIN 3392) (Vide Atos decorrentes do disposto no § 3º do art. 5º da Constituição)
+
+§ 4º O Brasil se submete à jurisdição de Tribunal Penal Internacional a cuja criação tenha manifestado adesão. (Incluído pela Emenda Constitucional nº 45, de 2004)
 
 
 > **Como já foi cobrado — CEBRASPE / 2002**
@@ -2064,7 +2232,125 @@ b) se o de cujus possuía bens, era residente ou domiciliado ou teve o seu inven
 
 IV - terá suas alíquotas máximas fixadas pelo Senado Federal;
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+V - não incidirá sobre as doações destinadas, no âmbito do Poder Executivo da ==União==, a projetos socioambientais ou destinados a mitigar os efeitos das mudanças climáticas e às instituições federais de ensino. (Incluído pela Emenda Constituicional nº 126, de 2022)
+
+VI - será progressivo em razão do valor do quinhão, do legado ou da doação; (Incluído pela Emenda Constitucional nº 132, de 2023)
+
+VII - não incidirá sobre as transmissões e as doações para as instituições sem fins lucrativos com finalidade de relevância pública e social, inclusive as organizações assistenciais e beneficentes de entidades religiosas e institutos científicos e tecnológicos, e por elas realizadas na consecução dos seus objetivos sociais, observadas as condições estabelecidas em ==lei complementar==. (Incluído pela Emenda Constitucional nº 132, de 2023)
+
+§ 2º O imposto previsto no inciso II atenderá ao seguinte:
+
+§ 2º O imposto previsto no inciso II atenderá ao seguinte: (Redação dada pela Emenda Constitucional nº 3, de 1993) (Vide Emenda Constitucional nº 132, de 2023) Vigência
+
+I - será não-cumulativo, compensando-se o que for devido em cada operação relativa à circulação de mercadorias ou prestação de serviços com o montante cobrado nas anteriores pelo mesmo ou outro Estado ou pelo Distrito Federal;
+
+II - a isenção ou não-incidência, salvo determinação em contrário da legislação:
+
+a) não implicará crédito para compensação com o montante devido nas operações ou prestações seguintes;
+
+b) acarretará a anulação do crédito relativo às operações anteriores;
+
+III - poderá ser seletivo, em função da essencialidade das mercadorias e dos serviços;
+
+IV - resolução do Senado Federal, de iniciativa do Presidente da República ou de um terço dos Senadores, aprovada pela maioria absoluta de seus membros, estabelecerá as alíquotas aplicáveis às operações e prestações, interestaduais e de exportação;
+
+V - é facultado ao Senado Federal:
+
+a) estabelecer alíquotas mínimas nas operações internas, mediante resolução de iniciativa de um terço e aprovada pela maioria absoluta de seus membros;
+
+b) fixar alíquotas máximas nas mesmas operações para resolver conflito específico que envolva interesse de Estados, mediante resolução de iniciativa da maioria absoluta e aprovada por dois terços de seus membros;
+
+VI - salvo deliberação em contrário dos Estados e do Distrito Federal, nos termos do disposto no inciso XII, "g", as alíquotas internas, nas operações relativas à circulação de mercadorias e nas prestações de serviços, não poderão ser inferiores às previstas para as operações interestaduais;
+
+VII - nas operações e prestações que destinem bens e serviços a consumidor final, contribuinte ou não do imposto, localizado em outro Estado, adotar-se-á a alíquota interestadual e caberá ao Estado de localização do destinatário o imposto correspondente à diferença entre a alíquota interna do Estado destinatário e a alíquota interestadual; (Redação dada pela Emenda Constitucional nº 87, de 2015) (Produção de efeito)
+
+a) (revogada); (Redação dada pela Emenda Constitucional nº 87, de 2015)
+
+b) (revogada); (Redação dada pela Emenda Constitucional nº 87, de 2015)
+
+VIII - a responsabilidade pelo recolhimento do imposto correspondente à diferença entre a alíquota interna e a interestadual de que trata o inciso VII será atribuída: (Redação dada pela Emenda Constitucional nº 87, de 2015) (Produção de efeito)
+
+a) ao destinatário, quando este for contribuinte do imposto; (Incluído pela Emenda Constitucional nº 87, de 2015)
+
+b) ao remetente, quando o destinatário não for contribuinte do imposto; (Incluído pela Emenda Constitucional nº 87, de 2015)
+
+IX - incidirá também:
+
+a) sobre a entrada de bem ou mercadoria importados do exterior por pessoa física ou jurídica, ainda que não seja contribuinte habitual do imposto, qualquer que seja a sua finalidade, assim como sobre o serviço prestado no exterior, cabendo o imposto ao Estado onde estiver situado o domicílio ou o estabelecimento do destinatário da mercadoria, bem ou serviço; (Redação dada pela Emenda Constitucional nº 33, de 2001)
+
+b) sobre o valor total da operação, quando mercadorias forem fornecidas com serviços não compreendidos na competência tributária dos Municípios;
+
+X - não incidirá:
+
+a) sobre operações que destinem mercadorias para o exterior, nem sobre serviços prestados a destinatários no exterior, assegurada a manutenção e o aproveitamento do montante do imposto cobrado nas operações e prestações anteriores; (Redação dada pela Emenda Constitucional nº 42, de 19.12.2003)
+
+b) sobre operações que destinem a outros Estados petróleo, inclusive lubrificantes, combustíveis líquidos e gasosos dele derivados, e energia elétrica;
+
+c) sobre o ouro, nas hipóteses definidas no art. 153, § 5º;
+
+d) nas prestações de serviço de comunicação nas modalidades de radiodifusão sonora e de sons e imagens de recepção livre e gratuita; (Incluído pela Emenda Constitucional nº 42, de 19.12.2003)
+
+XI - não compreenderá, em sua base de cálculo, o montante do imposto sobre produtos industrializados, quando a operação, realizada entre contribuintes e relativa a produto destinado à industrialização ou à comercialização, configure fato gerador dos dois impostos;
+
+XII - cabe à ==lei complementar==:
+
+a) definir seus contribuintes;
+
+b) dispor sobre substituição tributária;
+
+c) disciplinar o regime de compensação do imposto;
+
+d) fixar, para efeito de sua cobrança e definição do estabelecimento responsável, o local das operações relativas à circulação de mercadorias e das prestações de serviços;
+
+e) excluir da incidência do imposto, nas exportações para o exterior, serviços e outros produtos além dos mencionados no inciso X, "a"
+
+f) prever casos de manutenção de crédito, relativamente à remessa para outro Estado e exportação para o exterior, de serviços e de mercadorias;
+
+g) regular a forma como, mediante deliberação dos Estados e do Distrito Federal, isenções, incentivos e benefícios fiscais serão concedidos e revogados.
+
+h) definir os combustíveis e lubrificantes sobre os quais o imposto incidirá uma única vez, qualquer que seja a sua finalidade, hipótese em que não se aplicará o disposto no inciso X, b ; (Incluída pela Emenda Constitucional nº 33, de 2001) (Vide Emenda Constitucional nº 33, de 2001)
+
+i) fixar a base de cálculo, de modo que o montante do imposto a integre, também na importação do exterior de bem, mercadoria ou serviço. (Incluída pela Emenda Constitucional nº 33, de 2001)
+
+§ 3º À exceção dos impostos de que tratam o inciso II do caput deste artigo e os arts. 153, I e II, e 156-A, nenhum outro imposto poderá incidir sobre operações relativas a energia elétrica e serviços de telecomunicações e, à exceção destes e do previsto no art. 153, VIII, nenhum outro imposto poderá incidir sobre operações relativas a derivados de petróleo, combustíveis e minerais do País. (Redação dada pela Emenda Constitucional nº 132, de 2023)
+
+§ 4º Na hipótese do inciso XII, h, observar-se-á o seguinte:
+
+§ 4º Na hipótese do inciso XII, h , observar-se-á o seguinte: (Incluído pela Emenda Constitucional nº 33, de 2001) (Vide Emenda Constitucional nº 132, de 2023) Vigência
+
+I - nas operações com os lubrificantes e combustíveis derivados de petróleo, o imposto caberá ao Estado onde ocorrer o consumo; (Incluído pela Emenda Constitucional nº 33, de 2001)
+
+II - nas operações interestaduais, entre contribuintes, com gás natural e seus derivados, e lubrificantes e combustíveis não incluídos no inciso I deste parágrafo, o imposto será repartido entre os Estados de origem e de destino, mantendo-se a mesma proporcionalidade que ocorre nas operações com as demais mercadorias; (Incluído pela Emenda Constitucional nº 33, de 2001)
+
+III - nas operações interestaduais com gás natural e seus derivados, e lubrificantes e combustíveis não incluídos no inciso I deste parágrafo, destinadas a não contribuinte, o imposto caberá ao Estado de origem; (Incluído pela Emenda Constitucional nº 33, de 2001)
+
+IV - as alíquotas do imposto serão definidas mediante deliberação dos Estados e Distrito Federal, nos termos do § 2º, XII, g , observando-se o seguinte: (Incluído pela Emenda Constitucional nº 33, de 2001)
+
+a) serão uniformes em todo o território nacional, podendo ser diferenciadas por produto; (Incluído pela Emenda Constitucional nº 33, de 2001)
+
+b) poderão ser específicas, por unidade de medida adotada, ou ad valorem , incidindo sobre o valor da operação ou sobre o preço que o produto ou seu similar alcançaria em uma venda em condições de livre concorrência; (Incluído pela Emenda Constitucional nº 33, de 2001)
+
+c) poderão ser reduzidas e restabelecidas, não se lhes aplicando o disposto no art. 150, III, b . (Incluído pela Emenda Constitucional nº 33, de 2001)
+
+§ 5º As regras necessárias à aplicação do disposto no § 4º, inclusive as relativas à apuração e à destinação do imposto, serão estabelecidas mediante deliberação dos Estados e do Distrito Federal, nos termos do § 2º, XII, g . (Incluído pela Emenda Constitucional nº 33, de 2001) (Vide Emenda Constitucional nº 132, de 2023) Vigência
+
+§ 6º O imposto previsto no inciso III: (Incluído pela Emenda Constitucional nº 42, de 19.12.2003)
+
+I - terá alíquotas mínimas fixadas pelo Senado Federal; (Incluído pela Emenda Constitucional nº 42, de 19.12.2003)
+
+II - poderá ter alíquotas diferenciadas em função do tipo, do valor, da utilização e do impacto ambiental; (Redação dada pela Emenda Constitucional nº 132, de 2023)
+
+III - incidirá sobre a propriedade de veículos automotores terrestres, aquáticos e aéreos, excetuados: (Incluído pela Emenda Constitucional nº 132, de 2023)
+
+a) aeronaves agrícolas e de operador certificado para prestar serviços aéreos a terceiros; (Incluído pela Emenda Constitucional nº 132, de 2023)
+
+b) embarcações de pessoa jurídica que detenha outorga para prestar serviços de transporte aquaviário ou de pessoa física ou jurídica que pratique pesca industrial, artesanal, científica ou de subsistência; (Incluído pela Emenda Constitucional nº 132, de 2023)
+
+c) plataformas suscetíveis de se locomoverem na água por meios próprios, inclusive aquelas cuja finalidade principal seja a exploração de atividades econômicas em águas territoriais e na zona econômica exclusiva e embarcações que tenham essa mesma finalidade principal; (Incluído pela Emenda Constitucional nº 132, de 2023)
+
+d) tratores e máquinas agrícolas. (Incluído pela Emenda Constitucional nº 132, de 2023)
+
+e) veículos terrestres de passageiros, caminhonetes e mistos com 20 (vinte) anos ou mais de fabricação, excetuados os micro-ônibus, ônibus, reboques e semirreboques. (Incluído pela Emenda Constitucional nº 137, de 2025)
 
 
 > **Como já foi cobrado — CEBRASPE / 2025**
@@ -2088,23 +2374,6 @@ IV - terá suas alíquotas máximas fixadas pelo Senado Federal;
 
 **Art. 76.** Na iminência ou no caso de guerra externa, a ==União== pode instituir, temporariamente, ==impostos extraordinários== compreendidos ou não entre os referidos nesta Lei, suprimidos, gradativamente, no prazo máximo de cinco anos, contados da celebração da paz.
 
-
-> **Como já foi cobrado (questão inédita)**
->
-> Segundo o CTN, os impostos extraordinários de guerra devem ser suprimidos gradativamente no prazo máximo de cinco anos, contados da celebração da paz.
->
-> **Gabarito:** Certo
->
-> **Resolução**
->
-> ⚖️ **Art. 76** · CTN
->
-> 📌 Supressão gradativa em ==cinco anos==, contados da celebração da paz.
->
-> 🔑 impostos extraordinários · gradativamente · cinco anos · celebração da paz
->
-> 💡 Paz + 5 anos, no máximo.
->
 
 **Palavras-chave:** competência residual · impostos extraordinários · imposto sobre propriedade territorial rural · não cumulativo · união · cide-combustíveis · lei complementar · icms
 
@@ -2192,7 +2461,125 @@ b) se o de cujus possuía bens, era residente ou domiciliado ou teve o seu inven
 
 IV - terá suas alíquotas máximas fixadas pelo ==Senado Federal==;
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+V - não incidirá sobre as doações destinadas, no âmbito do Poder Executivo da União, a projetos socioambientais ou destinados a mitigar os efeitos das mudanças climáticas e às instituições federais de ensino. (Incluído pela Emenda Constituicional nº 126, de 2022)
+
+VI - será progressivo em razão do valor do quinhão, do legado ou da ==doação==; (Incluído pela Emenda Constitucional nº 132, de 2023)
+
+VII - não incidirá sobre as transmissões e as doações para as instituições sem fins lucrativos com finalidade de relevância pública e social, inclusive as organizações assistenciais e beneficentes de entidades religiosas e institutos científicos e tecnológicos, e por elas realizadas na consecução dos seus objetivos sociais, observadas as condições estabelecidas em lei complementar. (Incluído pela Emenda Constitucional nº 132, de 2023)
+
+§ 2º O imposto previsto no inciso II atenderá ao seguinte:
+
+§ 2º O imposto previsto no inciso II atenderá ao seguinte: (Redação dada pela Emenda Constitucional nº 3, de 1993) (Vide Emenda Constitucional nº 132, de 2023) Vigência
+
+I - será não-cumulativo, compensando-se o que for devido em cada operação relativa à circulação de mercadorias ou prestação de serviços com o montante cobrado nas anteriores pelo mesmo ou outro Estado ou pelo Distrito Federal;
+
+II - a isenção ou não-incidência, salvo determinação em contrário da legislação:
+
+a) não implicará crédito para compensação com o montante devido nas operações ou prestações seguintes;
+
+b) acarretará a anulação do crédito relativo às ==operações anteriores==;
+
+III - poderá ser seletivo, em função da essencialidade das mercadorias e dos serviços;
+
+IV - resolução do ==Senado Federal==, de iniciativa do Presidente da República ou de um terço dos Senadores, aprovada pela maioria absoluta de seus membros, estabelecerá as alíquotas aplicáveis às operações e prestações, interestaduais e de exportação;
+
+V - é facultado ao ==Senado Federal==:
+
+a) estabelecer alíquotas mínimas nas operações internas, mediante resolução de iniciativa de um terço e aprovada pela maioria absoluta de seus membros;
+
+b) fixar alíquotas máximas nas mesmas operações para resolver conflito específico que envolva interesse de Estados, mediante resolução de iniciativa da maioria absoluta e aprovada por dois terços de seus membros;
+
+VI - salvo deliberação em contrário dos Estados e do Distrito Federal, nos termos do disposto no inciso XII, "g", as alíquotas internas, nas operações relativas à circulação de mercadorias e nas prestações de serviços, não poderão ser inferiores às previstas para as operações interestaduais;
+
+VII - nas operações e prestações que destinem bens e serviços a consumidor final, contribuinte ou não do imposto, localizado em outro Estado, adotar-se-á a alíquota interestadual e caberá ao Estado de localização do destinatário o imposto correspondente à diferença entre a alíquota interna do Estado destinatário e a alíquota interestadual; (Redação dada pela Emenda Constitucional nº 87, de 2015) (Produção de efeito)
+
+a) (revogada); (Redação dada pela Emenda Constitucional nº 87, de 2015)
+
+b) (revogada); (Redação dada pela Emenda Constitucional nº 87, de 2015)
+
+VIII - a responsabilidade pelo recolhimento do imposto correspondente à diferença entre a alíquota interna e a interestadual de que trata o inciso VII será atribuída: (Redação dada pela Emenda Constitucional nº 87, de 2015) (Produção de efeito)
+
+a) ao destinatário, quando este for contribuinte do imposto; (Incluído pela Emenda Constitucional nº 87, de 2015)
+
+b) ao remetente, quando o destinatário não for contribuinte do imposto; (Incluído pela Emenda Constitucional nº 87, de 2015)
+
+IX - incidirá também:
+
+a) sobre a entrada de bem ou mercadoria importados do exterior por pessoa física ou jurídica, ainda que não seja contribuinte habitual do imposto, qualquer que seja a sua finalidade, assim como sobre o serviço prestado no exterior, cabendo o imposto ao Estado onde estiver situado o domicílio ou o estabelecimento do destinatário da mercadoria, bem ou serviço; (Redação dada pela Emenda Constitucional nº 33, de 2001)
+
+b) sobre o valor total da operação, quando mercadorias forem fornecidas com serviços não compreendidos na competência tributária dos Municípios;
+
+X - não incidirá:
+
+a) sobre operações que destinem mercadorias para o exterior, nem sobre serviços prestados a destinatários no exterior, assegurada a manutenção e o aproveitamento do montante do imposto cobrado nas operações e prestações anteriores; (Redação dada pela Emenda Constitucional nº 42, de 19.12.2003)
+
+b) sobre operações que destinem a outros Estados petróleo, inclusive lubrificantes, combustíveis líquidos e gasosos dele derivados, e energia elétrica;
+
+c) sobre o ouro, nas hipóteses definidas no art. 153, § 5º;
+
+d) nas prestações de serviço de comunicação nas modalidades de radiodifusão sonora e de sons e imagens de recepção livre e gratuita; (Incluído pela Emenda Constitucional nº 42, de 19.12.2003)
+
+XI - não compreenderá, em sua base de cálculo, o montante do imposto sobre produtos industrializados, quando a operação, realizada entre contribuintes e relativa a produto destinado à industrialização ou à comercialização, configure fato gerador dos dois impostos;
+
+XII - cabe à lei complementar:
+
+a) definir seus contribuintes;
+
+b) dispor sobre substituição tributária;
+
+c) disciplinar o regime de compensação do imposto;
+
+d) fixar, para efeito de sua cobrança e definição do estabelecimento responsável, o local das operações relativas à circulação de mercadorias e das prestações de serviços;
+
+e) excluir da incidência do imposto, nas exportações para o exterior, serviços e outros produtos além dos mencionados no inciso X, "a"
+
+f) prever casos de manutenção de crédito, relativamente à remessa para outro Estado e exportação para o exterior, de serviços e de mercadorias;
+
+g) regular a forma como, mediante deliberação dos Estados e do Distrito Federal, isenções, incentivos e benefícios fiscais serão concedidos e revogados.
+
+h) definir os combustíveis e lubrificantes sobre os quais o imposto incidirá uma única vez, qualquer que seja a sua finalidade, hipótese em que não se aplicará o disposto no inciso X, b ; (Incluída pela Emenda Constitucional nº 33, de 2001) (Vide Emenda Constitucional nº 33, de 2001)
+
+i) fixar a base de cálculo, de modo que o montante do imposto a integre, também na importação do exterior de bem, mercadoria ou serviço. (Incluída pela Emenda Constitucional nº 33, de 2001)
+
+§ 3º À exceção dos impostos de que tratam o inciso II do caput deste artigo e os arts. 153, I e II, e 156-A, nenhum outro imposto poderá incidir sobre operações relativas a energia elétrica e serviços de telecomunicações e, à exceção destes e do previsto no art. 153, VIII, nenhum outro imposto poderá incidir sobre operações relativas a derivados de petróleo, combustíveis e minerais do País. (Redação dada pela Emenda Constitucional nº 132, de 2023)
+
+§ 4º Na hipótese do inciso XII, h, observar-se-á o seguinte:
+
+§ 4º Na hipótese do inciso XII, h , observar-se-á o seguinte: (Incluído pela Emenda Constitucional nº 33, de 2001) (Vide Emenda Constitucional nº 132, de 2023) Vigência
+
+I - nas operações com os lubrificantes e combustíveis derivados de petróleo, o imposto caberá ao Estado onde ocorrer o consumo; (Incluído pela Emenda Constitucional nº 33, de 2001)
+
+II - nas operações interestaduais, entre contribuintes, com gás natural e seus derivados, e lubrificantes e combustíveis não incluídos no inciso I deste parágrafo, o imposto será repartido entre os Estados de origem e de destino, mantendo-se a mesma proporcionalidade que ocorre nas operações com as demais mercadorias; (Incluído pela Emenda Constitucional nº 33, de 2001)
+
+III - nas operações interestaduais com gás natural e seus derivados, e lubrificantes e combustíveis não incluídos no inciso I deste parágrafo, destinadas a não contribuinte, o imposto caberá ao Estado de origem; (Incluído pela Emenda Constitucional nº 33, de 2001)
+
+IV - as alíquotas do imposto serão definidas mediante deliberação dos Estados e Distrito Federal, nos termos do § 2º, XII, g , observando-se o seguinte: (Incluído pela Emenda Constitucional nº 33, de 2001)
+
+a) serão uniformes em todo o território nacional, podendo ser diferenciadas por produto; (Incluído pela Emenda Constitucional nº 33, de 2001)
+
+b) poderão ser específicas, por unidade de medida adotada, ou ad valorem , incidindo sobre o valor da operação ou sobre o preço que o produto ou seu similar alcançaria em uma venda em condições de livre concorrência; (Incluído pela Emenda Constitucional nº 33, de 2001)
+
+c) poderão ser reduzidas e restabelecidas, não se lhes aplicando o disposto no art. 150, III, b . (Incluído pela Emenda Constitucional nº 33, de 2001)
+
+§ 5º As regras necessárias à aplicação do disposto no § 4º, inclusive as relativas à apuração e à destinação do imposto, serão estabelecidas mediante deliberação dos Estados e do Distrito Federal, nos termos do § 2º, XII, g . (Incluído pela Emenda Constitucional nº 33, de 2001) (Vide Emenda Constitucional nº 132, de 2023) Vigência
+
+§ 6º O imposto previsto no inciso III: (Incluído pela Emenda Constitucional nº 42, de 19.12.2003)
+
+I - terá alíquotas mínimas fixadas pelo ==Senado Federal==; (Incluído pela Emenda Constitucional nº 42, de 19.12.2003)
+
+II - poderá ter alíquotas diferenciadas em função do tipo, do valor, da utilização e do impacto ambiental; (Redação dada pela Emenda Constitucional nº 132, de 2023)
+
+III - incidirá sobre a propriedade de veículos automotores terrestres, aquáticos e aéreos, excetuados: (Incluído pela Emenda Constitucional nº 132, de 2023)
+
+a) aeronaves agrícolas e de operador certificado para prestar serviços aéreos a terceiros; (Incluído pela Emenda Constitucional nº 132, de 2023)
+
+b) embarcações de pessoa jurídica que detenha outorga para prestar serviços de transporte aquaviário ou de pessoa física ou jurídica que pratique pesca industrial, artesanal, científica ou de subsistência; (Incluído pela Emenda Constitucional nº 132, de 2023)
+
+c) plataformas suscetíveis de se locomoverem na água por meios próprios, inclusive aquelas cuja finalidade principal seja a exploração de atividades econômicas em águas territoriais e na zona econômica exclusiva e embarcações que tenham essa mesma finalidade principal; (Incluído pela Emenda Constitucional nº 132, de 2023)
+
+d) tratores e máquinas agrícolas. (Incluído pela Emenda Constitucional nº 132, de 2023)
+
+e) veículos terrestres de passageiros, caminhonetes e mistos com 20 (vinte) anos ou mais de fabricação, excetuados os micro-ônibus, ônibus, reboques e semirreboques. (Incluído pela Emenda Constitucional nº 137, de 2025)
 
 
 > **Como já foi cobrado — CEBRASPE / 2026**
@@ -2212,45 +2599,6 @@ IV - terá suas alíquotas máximas fixadas pelo ==Senado Federal==;
 > 💡 Comunicação e transporte intermunicipal: ICMS.
 >
 
-> **Como já foi cobrado — CEBRASPE / 2026**
->
-> Assinale a opção correta em relação ao IPVA, considerando as alterações implementadas pela Emenda Constitucional (EC) n.º 132/2023.
->
-> - A) O imposto incide sobre tratores e máquinas agrícolas.
->
-> - B) O imposto incide sobre embarcações utilizadas para pesca industrial.
->
-> - C) O imposto incide sobre embarcações de pessoa jurídica que detenha outorga para prestar serviço de transporte aquaviário.
->
-> - D) O impacto ambiental do veículo é irrelevante para a fixação da alíquota do IPVA.
->
-> - E) O imposto não incide sobre a propriedade de aeronaves agrícolas.
->
-> **Gabarito:** E
->
-> **Resolução**
->
-> ⚖️ **Art. 155** ▸ **§ 6º** ▸ **III** · CF/1988
->
-> 📌 IPVA ==não incide== sobre aeronaves agrícolas, e não ~~sobre embarcações de pesca industrial~~, tratores ou máquinas agrícolas.
->
-> 🔑 aeronaves agrícolas · IPVA · embarcações · tratores e máquinas agrícolas
->
-> 🪤 A EC 132 ampliou a incidência a aeronaves e embarcações, mas manteve exceções, e elas não incidem.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; tratores e máquinas agrícolas ficam fora da incidência do IPVA.
->
-> - Letra B: Errada; embarcações de pesca industrial ficam fora da incidência do IPVA.
->
-> - Letra C: Errada; embarcações de pessoa jurídica com outorga de transporte aquaviário ficam fora da incidência.
->
-> - Letra D: Errada; o impacto ambiental passou a poder diferenciar as alíquotas.
->
-
-> **Pegadinha provável:** A EC 132 ampliou a incidência a aeronaves e embarcações, mas manteve exceções, e elas não incidem.
-
 **Art. 20 · LC 87**
 
 **Art. 20.** Para a compensação a que se refere o artigo anterior, é assegurado ao sujeito passivo o direito de creditar-se do imposto anteriormente cobrado em operações de que tenha resultado a entrada de mercadoria, real ou simbólica, no estabelecimento, inclusive a destinada ao seu uso ou consumo ou ao ativo permanente, ou o recebimento de serviços de transporte interestadual e intermunicipal ou de comunicação.
@@ -2267,7 +2615,27 @@ II - para comercialização ou prestação de serviço, quando a saída ou a pre
 
 § 4º Deliberação dos Estados, na forma do art. 28, poderá dispor que não se aplique, no todo ou em parte, a vedação prevista no parágrafo anterior.
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+§ 5o Para efeito do disposto no caput deste artigo, relativamente aos créditos decorrentes de entrada de mercadorias no estabelecimento destinadas ao ativo permanente, deverá ser observado: (Redação dada pela LCP nº 102, de 11.7.2000) (Vide Lei Complementar nº 102, de 2000) (Vide Lei Complementar nº 102, de 2000)
+
+I – a apropriação será feita à razão de um quarenta e oito avos por mês, devendo a primeira fração ser apropriada no mês em que ocorrer a entrada no estabelecimento; (Inciso Incluído pela LCP nº 102, de 11.7.2000)
+
+II – em cada período de apuração do imposto, não será admitido o creditamento de que trata o inciso I, em relação à proporção das operações de saídas ou prestações isentas ou não tributadas sobre o total das operações de saídas ou prestações efetuadas no mesmo período; (Inciso Incluído pela LCP nº 102, de 11.7.2000)
+
+III – para aplicação do disposto nos incisos I e II deste parágrafo, o montante do crédito a ser apropriado será obtido multiplicando-se o valor total do respectivo crédito pelo fator igual a 1/48 (um quarenta e oito avos) da relação entre o valor das operações de saídas e prestações tributadas e o total das operações de saídas e prestações do período, equiparando-se às tributadas, para fins deste inciso, as saídas e prestações com destino ao exterior ou as saídas de papel destinado à impressão de livros, jornais e periódicos; (Redação dada pela Lei Complementar nº 120, de 2005)
+
+IV – o quociente de um quarenta e oito avos será proporcionalmente aumentado ou diminuído, pro rata die, caso o período de apuração seja superior ou inferior a um mês; (Inciso Incluído pela LCP nº 102, de 11.7.2000)
+
+V – na hipótese de alienação dos bens do ativo permanente, antes de decorrido o prazo de quatro anos contado da data de sua aquisição, não será admitido, a partir da data da alienação, o creditamento de que trata este parágrafo em relação à fração que corresponderia ao restante do quadriênio; (Inciso Incluído pela LCP nº 102, de 11.7.2000)
+
+VI – serão objeto de outro lançamento, além do lançamento em conjunto com os demais créditos, para efeito da compensação prevista neste artigo e no art. 19, em livro próprio ou de outra forma que a legislação determinar, para aplicação do disposto nos incisos I a V deste parágrafo; e (Inciso Incluído pela LCP nº 102, de 11.7.2000)
+
+VII – ao final do quadragésimo oitavo mês contado da data da entrada do bem no estabelecimento, o saldo remanescente do crédito será cancelado. (Inciso Incluído pela LCP nº 102, de 11.7.2000)
+
+§ 6º Operações tributadas, posteriores a saídas de que trata o § 3º, dão ao estabelecimento que as praticar direito a creditar- se do imposto cobrado nas ==operações anteriores== às isentas ou não tributadas sempre que a saída isenta ou não tributada seja relativa a:
+
+I - produtos agropecuários;
+
+II - quando autorizado em lei estadual, outras mercadorias.
 
 
 > **Como já foi cobrado — CEBRASPE / 2025**
@@ -2298,32 +2666,7 @@ II - para comercialização ou prestação de serviço, quando a saída ou a pre
 >
 > 🪤 As alternativas que mudam o prazo para 24 ou 96 meses ou liberam a apropriação ignoram a fração fixa de 1/48.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; a apropriação não é livre, pois ocorre em frações mensais fixas de 1/48.
->
-> - Letra B: Errada; o prazo é de 48 meses, e bem novo não o reduz a 24.
->
-> - Letra C: Errada; a fração mensal não depende de o ativo ser produtivo desde o primeiro mês.
->
-> - Letra D: Errada; R$ 4.500 por 96 meses não corresponde a 1/48, e o não uso inicial não amplia o prazo.
->
 > 💡 432.000 ÷ 48 = 9.000.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Acerca de auditoria para identificação de apropriação indevida de crédito do icms, julgue o item a seguir. Salvo prova em contrário, presumem-se alheios à atividade do estabelecimento os veículos de transporte pessoal, de modo que o crédito de ICMS a eles relativo é, em regra, indevido.
->
-> **Gabarito:** Certo
->
-> **Resolução**
->
-> ⚖️ **Art. 20** · LC 87/1996
->
-> 📌 Veículos de ==transporte pessoal== presumem-se ==alheios== à atividade do estabelecimento, salvo prova em contrário.
->
-> 🔑 transporte pessoal · alheios à atividade · prova em contrário · crédito de ICMS
 >
 
 > **Pegadinha provável:** As alternativas que mudam o prazo para 24 ou 96 meses ou liberam a apropriação ignoram a fração fixa de 1/48.
@@ -2352,23 +2695,6 @@ II - se o montante dos débitos do período superar o dos créditos, a diferenç
 > 🔑 vencidas · período de apuração · compensação · pagamento em dinheiro
 >
 > 💡 Vence no fim do período.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Acerca de verificação de registro do débito fiscal nos livros fiscais definidos na legislação tributária, julgue o item a seguir. Nos termos da LC n.º 87/1996, a legislação tributária estadual disporá sobre o período de apuração do imposto, e as obrigações consideram-se vencidas na data em que termina esse período de apuração.
->
-> **Gabarito:** Certo
->
-> **Resolução**
->
-> ⚖️ **Art. 24** ▸ **I** e **II** · LC 87/1996
->
-> 📌 A lei estadual dispõe sobre o ==período de apuração== do imposto, e as obrigações vencem na data em que termina esse período.
->
-> 🔑 período de apuração · legislação tributária estadual · obrigações · vencidas
->
-> 💡 Termina o período, vence a obrigação.
 >
 
 **Art. 26 · LC 87**
@@ -2403,23 +2729,6 @@ III - que, em função do porte ou da atividade do estabelecimento, o imposto se
 > 💡 Estimativa não elimina escrituração.
 >
 
-> **Como já foi cobrado (questão inédita)**
->
-> Acerca de verificação de registro do débito fiscal nos livros fiscais definidos na legislação tributária, julgue o item a seguir. Na hipótese de pagamento do imposto por estimativa, em função do porte ou da atividade do estabelecimento, a LC n.º 87/1996 dispensa o sujeito passivo do cumprimento de obrigações acessórias, uma vez que a escrituração regular deixa de ser exigida.
->
-> **Gabarito:** Errado
->
-> **Resolução**
->
-> ⚖️ **Art. 26** ▸ **III** · LC 87/1996
->
-> 📌 Na estimativa, o contribuinte ==continua== sujeito a obrigações acessórias e à escrituração regular, e não ~~dispensado~~ delas.
->
-> 🔑 pagamento do imposto por estimativa · obrigações acessórias · escrituração regular · porte ou da atividade
->
-> 💡 Estimativa muda o pagamento, não a escrituração.
->
-
 **Art. 4 · LC 87**
 
 **Art. 4º** Contribuinte é qualquer pessoa, física ou jurídica, que realize, com habitualidade ou em volume que caracterize intuito comercial, operações de circulação de mercadoria ou prestações de serviços de transporte interestadual e intermunicipal e de comunicação, ainda que as operações e as prestações se iniciem no exterior.
@@ -2438,7 +2747,9 @@ IV – adquira lubrificantes e combustíveis líquidos e gasosos derivados de pe
 
 § 2º É ainda contribuinte do imposto nas operações ou prestações que destinem mercadorias, bens e serviços a consumidor final domiciliado ou estabelecido em outro Estado, em relação à diferença entre a alíquota interna do Estado de destino e a alíquota interestadual: (Incluído pela Lei Complementar nº 190, de 2022) (Produção de efeitos)
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+I - o destinatário da mercadoria, bem ou serviço, na hipótese de contribuinte do imposto; (Incluído pela Lei Complementar nº 190, de 2022) (Produção de efeitos)
+
+II - o remetente da mercadoria ou bem ou o prestador de serviço, na hipótese de o destinatário não ser contribuinte do imposto. (Incluído pela Lei Complementar nº 190, de 2022) (Produção de efeitos)
 
 
 > **Como já foi cobrado — CEBRASPE / 2024**
@@ -2455,49 +2766,6 @@ IV – adquira lubrificantes e combustíveis líquidos e gasosos derivados de pe
 >
 > 🔑 Contribuinte do ICMS · habitualidade · intuito comercial · exterior do país
 >
-
-> **Como já foi cobrado — CEBRASPE / 2024**
->
-> Julgue os itens seguintes, a respeito da Lei Kandir (Lei Complementar n.º 87/1996), que dispõe acerca do imposto sobre a circulação de mercadorias e serviços (ICMS) I O ICMS não incide sobre operações relativas a livros, jornais e periódicos. II Somente é considerado contribuinte de ICMS a pessoa física ou jurídica que realize atividade comercial com habitualidade. III No caso de importação de mercadoria realizada por empresa que possua mais de um estabelecimento, o local da operação, para fins de cobrança do ICMS, será o estado em que estiver situado o estabelecimento no qual ocorreu a entrada física da mercadoria. Assinale a opção correta.
->
-> - A) Apenas o item I está certo.
->
-> - B) Apenas o item II está certo.
->
-> - C) Apenas os itens I e III estão certos.
->
-> - D) Apenas os itens II e III estão certos.
->
-> - E) Todos os itens estão certos.
->
-> **Gabarito:** C
->
-> **Resolução**
->
-> ⚖️ **Art. 3º** ▸ **I** · **Art. 4º** · **Art. 11** ▸ **I** · LC 87/1996
->
-> 📌 Itens I e III certos: ICMS não incide sobre livros, jornais e periódicos, e na importação o local é onde ocorre a ==entrada física==; contribuinte não exige ~~só habitualidade~~.
->
-> 🔑 livros, jornais e periódicos · habitualidade · importação de mercadoria · entrada física
->
-> ⚠️ A literalidade da lei complementar adota a entrada física, mas a jurisprudência do STF privilegia o destinatário jurídico; seguir o gabarito do arquivo.
->
-> 🪤 O item II soa correto, mas esquece o volume que caracteriza intuito comercial e o importador sem habitualidade.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; o item III também está certo.
->
-> - Letra B: Errada; o item II é falso, pois contribuinte também é quem opera em volume com intuito comercial e o importador.
->
-> - Letra D: Errada; o item II é falso, ainda que o III seja certo.
->
-> - Letra E: Errada; o item II é falso, pois a habitualidade não é requisito exclusivo.
->
-> 💡 I e III certos; II só com habitualidade é falso.
->
-
-> **Pegadinha provável:** O item II soa correto, mas esquece o volume que caracteriza intuito comercial e o importador sem habitualidade.
 
 **Art. 3 · LC 87**
 
@@ -2521,42 +2789,14 @@ VIII - operações de arrendamento mercantil, não compreendida a venda do bem a
 
 IX - operações de qualquer natureza de que decorra a transferência de bens móveis salvados de sinistro para companhias seguradoras; e (Redação dada pela Lei Complementar nº 194, de 2022)
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+X - serviços de transmissão e distribuição e encargos setoriais vinculados às operações com energia elétrica. (Incluído pela Lei Complementar nº 194, de 2022)
 
+Parágrafo único. Equipara-se às operações de que trata o inciso II a saída de mercadoria realizada com o fim específico de exportação para o exterior, destinada a:
 
-> **Como já foi cobrado (questão inédita)**
->
-> Não incide o imposto sobre operações de arrendamento mercantil, inclusive sobre a venda do bem arrendado ao arrendatário, por se tratar de operação de natureza financeira.
->
-> **Gabarito:** Errado
->
-> **Resolução**
->
-> ⚖️ **Art. 3º** · LC 87/1996
->
-> 📌 O ICMS não incide sobre arrendamento mercantil, mas ==incide sobre a venda do bem arrendado== ao arrendatário; não é ~~operação financeira~~ isenta.
->
-> 🔑 arrendamento mercantil · venda do bem arrendado · arrendatário · natureza financeira
->
-> 💡 Arrendamento fica fora; a venda final ao arrendatário entra.
->
+I - empresa comercial exportadora, inclusive tradings ou outro estabelecimento da mesma empresa;
 
-> **Como já foi cobrado (questão inédita)**
->
-> Nas operações interestaduais com energia elétrica e petróleo, inclusive lubrificantes e combustíveis líquidos e gasosos dele derivados, o imposto não incide quando as mercadorias forem destinadas ao consumo final, incidindo apenas quando destinadas à industrialização ou à comercialização.
->
-> **Gabarito:** Errado
->
-> **Resolução**
->
-> ⚖️ **Art. 3º** · LC 87/1996
->
-> 📌 Em operações interestaduais com energia elétrica e petróleo, o ICMS ==não incide== quando destinados à ==industrialização ou comercialização==, e não ~~ao consumo final~~.
->
-> 🔑 energia elétrica e petróleo · consumo final · industrialização · comercialização
->
-> ⚠️ Conferir o regime vigente de tributação no destino para energia e combustíveis.
->
+II - armazém alfandegado ou entreposto aduaneiro.
+
 
 **Art. 2 · LC 24**
 
@@ -2592,64 +2832,6 @@ representantes presentes.
 
 nela adotada será publicada no Diário Oficial da União.
 
-
-> **Como já foi cobrado — CEBRASPE / 2024**
->
-> A respeito dos convênios formalizados no âmbito do Conselho Nacional de Política Fazendária (CONFAZ) e da concessão de benefícios fiscais de ICMS, assinale a opção correta à luz da jurisprudência do STF.
->
-> - A) A antecipação do ICMS com substituição tributária prescinde de lei estadual em sentido estrito, podendo ser veiculada por meio de convênio, desde que esteja de acordo com a lei complementar federal.
->
-> - B) Para a revogação dos benefícios de ICMS no âmbito do CONFAZ, não se exige unanimidade de votos dos estados representados.
->
-> - C) A formalização de convênio no âmbito do CONFAZ é impositiva para os estados aderentes e constitui condição suficiente para que benefício fiscal de ICMS passe a valer no âmbito desses entes federados.
->
-> - D) Enquanto não editada lei complementar federal que estabeleça normas gerais do ICMS, é possível a atuação supletiva dos estados por meio de convênio no âmbito do CONFAZ.
->
-> - E) Previsão legal que exija unanimidade entre os entes federados representados no CONFAZ para a celebração de convênio concessivo de benefício fiscal conflita com os princípios federativo e democrático.
->
-> **Gabarito:** B
->
-> **Resolução**
->
-> ⚖️ **Art. 2** ▸ **§ 2º** · LC 24/1975
->
-> 📌 Revogação de benefício de ICMS no CONFAZ ==não exige unanimidade==, bastando maioria qualificada, e não ~~unanimidade~~ como na concessão.
->
-> 🔑 revogação · unanimidade · CONFAZ · benefícios de ICMS
->
-> 🪤 Unanimidade vale para conceder o benefício; para revogar basta maioria qualificada.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; a antecipação com substituição tributária exige lei estadual em sentido estrito, e convênio não a substitui.
->
-> - Letra C: Errada; o convênio não basta, pois depende de internalização pelo estado para valer.
->
-> - Letra D: Errada; a lei complementar federal de normas gerais do ICMS já existe, afastando atuação supletiva por convênio.
->
-> - Letra E: Errada; a exigência de unanimidade para concessão consta da lei complementar e não foi tida por conflitante com os princípios federativo e democrático.
->
-> 💡 Conceder: unânime. Revogar: quatro quintos.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> A concessão de benefícios fiscais por convênio do ICMS depende de aprovação de quatro quintos dos representantes dos Estados presentes à reunião, exigindo-se decisão unânime apenas para a revogação total ou parcial.
->
-> **Gabarito:** Errado
->
-> **Resolução**
->
-> ⚖️ **Art. 2º** ▸ **§ 2º** · LC 24/1975
->
-> 📌 Benefício fiscal exige decisão ==unânime== dos Estados presentes e a revogação exige ==quatro quintos==; ~~os quóruns estão invertidos~~ no item.
->
-> 🔑 quatro quintos · decisão unânime · revogação total ou parcial
->
-> 💡 Conceder: todos; revogar: 4/5.
->
-
-> **Pegadinha provável:** Unanimidade vale para conceder o benefício; para revogar basta maioria qualificada.
 
 **Art. 3 · LC 160**
 
@@ -2713,40 +2895,763 @@ publicação, registro e depósito, nos termos deste artigo, foram atendidas é
 
 autorizada a concedê-los e a prorrogá-los, nos termos do ato vigente na data de
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+publicação do respectivo convênio, não podendo seu prazo de fruição
+
+ultrapassar:
+
+I - 31 de dezembro
+
+do décimo quinto ano posterior à produção de efeitos do respectivo convênio,
+
+quanto àqueles destinados ao fomento das atividades agropecuária e industrial,
+
+inclusive agroindustrial, e ao investimento em infraestrutura rodoviária,
+
+aquaviária, ferroviária, portuária, aeroportuária e de transporte urbano;
+
+I – 31 de
+
+dezembro do décimo quinto ano posterior à produção de efeitos do respectivo
+
+convênio, quanto àqueles destinados ao fomento das atividades agropecuária e
+
+industrial, inclusive agroindustrial, e ao investimento em infraestrutura
+
+rodoviária, aquaviária, ferroviária, portuária, aeroportuária e de transporte
+
+urbano, bem como quanto àqueles destinados a templos de qualquer culto e a
+
+entidades beneficentes de assistência social;
+
+(Redação dada pela Lei Complementar nº 170, de 2019)
+
+II - 31 de
+
+dezembro do oitavo ano posterior à produção de efeitos do respectivo convênio,
+
+quanto àqueles destinados à manutenção ou ao incremento das atividades portuária
+
+e aeroportuária vinculadas ao comércio internacional, incluída a operação
+
+subsequente à da importação, praticada pelo contribuinte importador;
+
+II - 31 de dezembro do décimo quinto ano posterior à
+
+produção de efeitos do respectivo convênio, quanto àqueles destinados à
+
+manutenção ou ao incremento das atividades portuária e aeroportuária vinculadas
+
+ao comércio internacional, incluída a operação subsequente à da importação,
+
+praticada pelo contribuinte importador;
+
+(Redação dada pela Lei Complementar nº 186, de 2021)
+
+III - 31 de
+
+dezembro do quinto ano posterior à produção de efeitos do respectivo convênio,
+
+quanto àqueles destinados à manutenção ou ao incremento das atividades
+
+comerciais, desde que o beneficiário seja o real remetente da mercadoria;
+
+III - 31 de dezembro do décimo quinto ano posterior à
+
+produção de efeitos do respectivo convênio, quanto àqueles destinados à
+
+manutenção ou ao incremento das atividades comerciais, desde que o beneficiário
+
+seja o real remetente da mercadoria;
+
+(Redação dada pela Lei Complementar nº 186, de 2021)
+
+IV - 31 de
+
+dezembro do terceiro ano posterior à produção de efeitos do respectivo convênio,
+
+quanto àqueles destinados às operações e prestações interestaduais com produtos
+
+agropecuários e extrativos vegetais in natura;
+
+IV - 31 de dezembro do décimo quinto ano posterior à
+
+produção de efeitos do respectivo convênio, quanto àqueles destinados às
+
+operações e às prestações interestaduais com produtos agropecuários e extrativos
+
+vegetais in natura;
+
+(Redação dada pela Lei Complementar nº 186, de 2021)
+
+V - 31 de dezembro
+
+do primeiro ano posterior à produção de efeitos do respectivo convênio, quanto
+
+aos demais.
+
+§ 2º-A. A partir de 1º de janeiro do décimo segundo ano
+
+posterior à produção de efeitos do respectivo convênio, a concessão e a
+
+prorrogação de que trata o § 2º deste artigo deverão observar a redução em 20%
+
+(vinte por cento) ao ano com relação ao direito de fruição das isenções, dos
+
+incentivos e dos benefícios fiscais ou financeiros-fiscais vinculados ao ==ICMS==
+
+destinados à manutenção ou ao incremento das atividades comerciais, às
+
+prestações interestaduais com produtos agropecuários e extrativos vegetais in
+
+natura e à manutenção ou ao incremento das atividades portuária e
+
+aeroportuária vinculadas ao comércio internacional.
+
+(Incluído pela Lei Complementar nº 186, de 2021)
+
+§ 3º Os atos concessivos cujas exigências de publicação,
+
+de registro e de depósito, nos termos deste artigo, foram atendidas permanecerão
+
+vigentes e produzindo efeitos como normas regulamentadoras nas respectivas
+
+unidades federadas concedentes das isenções, dos incentivos e dos benefícios
+
+fiscais ou financeiro-fiscais vinculados ao ==ICMS==, nos termos dos §§ 2º e 2º-A
+
+deste artigo.
+
+(Redação dada pela Lei Complementar nº 186, de 2021)
+
+§ 4o
+
+A unidade federada concedente poderá revogar ou modificar o ato concessivo ou
+
+reduzir o seu alcance ou o montante das isenções, dos incentivos e dos
+
+benefícios fiscais ou financeiro-fiscais antes do termo final de fruição.
+
+§ 5o
+
+O disposto no § 4o deste artigo não poderá resultar em
+
+isenções, incentivos ou benefícios fiscais ou financeiro-fiscais em valor
+
+superior ao que o contribuinte podia usufruir antes da modificação do ato
+
+concessivo.
+
+§ 6o
+
+As unidades federadas deverão prestar informações sobre as isenções, os
+
+incentivos e os benefícios fiscais ou financeiro-fiscais vinculados ao ==ICMS== e
+
+mantê-las atualizadas no Portal Nacional da Transparência Tributária a que se
+
+refere o inciso II do caput deste artigo.
+
+§ 7o
+
+As unidades federadas poderão estender a concessão das isenções, dos incentivos
+
+e dos benefícios fiscais ou financeiro-fiscais referidos no § 2o
+
+deste artigo a outros contribuintes estabelecidos em seu território, sob as
+
+mesmas condições e nos prazos-limites de fruição.
+
+§ 8º As unidades federadas poderão aderir às isenções,
+
+aos incentivos e aos benefícios fiscais ou financeiro-fiscais concedidos ou
+
+prorrogados por outra unidade federada da mesma região na forma dos §§ 2º e 2º-A
+
+deste artigo, enquanto vigentes.
+
+(Redação dada pela Lei Complementar nº 186, de 2021)
 
 
-> **Como já foi cobrado (questão inédita)**
->
-> As unidades federadas poderão aderir a benefícios fiscais de ICMS concedidos ou prorrogados por outra unidade federada de qualquer região do País, enquanto vigentes.
->
-> **Gabarito:** Errado
->
-> **Resolução**
->
-> ⚖️ **Art. 3** · LC 160/2017
->
-> 📌 A adesão a benefícios de outra unidade federada só vale para a ==mesma região==, e não de ~~qualquer região do País~~.
->
-> 🔑 aderir · outra unidade federada · qualquer região · enquanto vigentes
->
-> 💡 Adesão: só vizinhos de região.
->
+**Art. 23 · LC 87**
 
-> **Como já foi cobrado (questão inédita)**
->
-> A unidade federada que não tenha atendido às exigências de publicação, registro e depósito relativas a atos concessivos de benefícios fiscais de ICMS não é alcançada pela convalidação, devendo revogar os respectivos atos concessivos.
->
-> **Gabarito:** Certo
->
-> **Resolução**
->
-> ⚖️ **Art. 3** · LC 160/2017
->
-> 📌 Quem não cumpriu publicação, registro e depósito ==não é alcançado== pela convalidação e deve revogar os atos concessivos.
->
-> 🔑 publicação, registro e depósito · convalidação · atos concessivos · benefícios fiscais
->
+**Art. 23.** O direito de crédito, para efeito de compensação com débito do imposto, reconhecido ao estabelecimento que tenha recebido as mercadorias ou para o qual tenham sido prestados os serviços, está condicionado à idoneidade da documentação e, se for o caso, à ==escrituração== nos prazos e condições estabelecidos na legislação.
+
+Parágrafo único. O direito de utilizar o crédito extingue-se depois de decorridos cinco anos contados da data de emissão do documento.
+
+
+**Art. 25 · LC 87**
+
+**Art. 25.** Para efeito de aplicação do disposto no art. 24, os débitos e créditos devem ser apurados em cada estabelecimento, compensando-se os saldos credores e devedores entre os estabelecimentos do mesmo sujeito passivo localizados no Estado. (Redação dada pela LCP nº 102, de 11.7.2000)
+
+§ 1º Saldos credores acumulados a partir da data de publicação desta Lei Complementar por estabelecimentos que realizem operações e prestações de que tratam o inciso II do art. 3º e seu parágrafo único podem ser, na proporção que estas saídas representem do total das saídas realizadas pelo estabelecimento:
+
+I - imputados pelo sujeito passivo a qualquer estabelecimento seu no Estado;
+
+II - havendo saldo remanescente, transferidos pelo sujeito passivo a outros contribuintes do mesmo Estado, mediante a emissão pela autoridade competente de documento que reconheça o crédito.
+
+§ 2º Lei estadual poderá, nos demais casos de saldos credores acumulados a partir da vigência desta Lei Complementar, permitir que:
+
+I - sejam imputados pelo sujeito passivo a qualquer estabelecimento seu no Estado;
+
+II - sejam transferidos, nas condições que definir, a outros contribuintes do mesmo Estado.
+
+
+**Art. 4 · LC 24**
+
+**Art. 4º** - Dentro do
+
+prazo de 15 (quinze) dias contados da publicação dos convênios no Diário Oficial da
+
+União, e independentemente de qualquer outra comunicação, o Poder Executivo de cada
+
+Unidade da Federação publicará decreto ratificando ou não os convênios celebrados,
+
+considerando-se ratificação tácita dos convênios a falta de manifestação no prazo
+
+assinalado neste artigo.
+
+(Vide Lei Complementar
+
+nº 214, de 2025)
+
+Produção de efeitos
+
+§ 1º - O disposto
+
+neste artigo aplica-se também às Unidades da Federação cujos representantes não
+
+tenham comparecido à reunião em que hajam sido celebrados os convênios.
+
+§ 2º -
+
+Considerar-se-á rejeitado o convênio que não for expressa ou tacitamente ratificado
+
+pelo Poder Executivo de todas as Unidades da Federação ou, nos casos de revogação a
+
+que se refere o art. 2º, § 2º, desta Lei, pelo Poder Executivo de, no mínimo, quatro
+
+quintos das Unidades da Federação.
+
+
+**Art. 2 · LC 87**
+
+**Art. 2º** O imposto incide sobre:
+
+I - operações relativas à circulação de mercadorias, inclusive o fornecimento de alimentação e bebidas em bares, restaurantes e estabelecimentos similares;
+
+II - prestações de serviços de transporte interestadual e intermunicipal, por qualquer via, de pessoas, bens, mercadorias ou valores;III - prestações onerosas de serviços de comunicação, por qualquer meio, inclusive a geração, a emissão, a recepção, a transmissão, a retransmissão, a repetição e a ampliação de comunicação de qualquer natureza;
+
+IV - fornecimento de mercadorias com prestação de serviços não compreendidos na competência tributária dos Municípios;
+
+V - fornecimento de mercadorias com prestação de serviços sujeitos ao imposto sobre serviços, de competência dos Municípios, quando a lei complementar aplicável expressamente o sujeitar à incidência do imposto estadual.
+
+§ 1º O imposto incide também:
+
+I – sobre a entrada de mercadoria ou bem importados do exterior, por pessoa física ou jurídica, ainda que não seja contribuinte habitual do imposto, qualquer que seja a sua finalidade; (Redação dada pela Lcp 114, de 16.12.2002)
+
+II - sobre o serviço prestado no exterior ou cuja prestação se tenha iniciado no exterior;
+
+III - sobre a entrada, no território do Estado destinatário, de petróleo, inclusive lubrificantes e combustíveis líquidos e gasosos dele derivados, e de energia elétrica, quando não destinados à comercialização ou à industrialização, decorrentes de operações interestaduais, cabendo o imposto ao Estado onde estiver localizado o adquirente.
+
+§ 2º A caracterização do fato gerador independe da natureza jurídica da operação que o constitua.
+
+
+**Art. 1 · LC 160**
+
+Art. 1o
+
+Mediante convênio celebrado nos termos da Lei Complementar no
+
+24, de 7 de janeiro de 1975, os Estados e o Distrito Federal poderão
+
+deliberar sobre:
+
+(Vide Lei Complementar nº 186, de 2021)
+
+I - a remissão dos
+
+créditos tributários, constituídos ou não, decorrentes das isenções, dos
+
+incentivos e dos benefícios fiscais ou financeiro-fiscais instituídos em
+
+desacordo com o disposto na
+
+alínea “g” do inciso
+
+XII do § 2o do art. 155 da Constituição Federal por
+
+legislação estadual publicada até a data de início de produção de efeitos desta
+
+Lei Complementar;
+
+II - a
+
+reinstituição das isenções, dos incentivos e dos benefícios fiscais ou
+
+financeiro-fiscais referidos no inciso I deste artigo que ainda se encontrem em
+
+vigor.
+
+
+**Art. 1 · LC 87**
+
+**Art. 1º** Compete aos Estados e ao Distrito Federal instituir o imposto sobre operações relativas à circulação de mercadorias e sobre prestações de serviços de transporte interestadual e intermunicipal e de comunicação, ainda que as operações e as prestações se iniciem no exterior.
+
+
+**Art. 5 · LC 160**
+
+Art. 5o
+
+A remissão ou a não constituição de créditos concedidas por lei da unidade
+
+federada de origem da mercadoria, do bem ou do serviço afastam as sanções
+
+previstas no art. 8º da Lei Complementar nº 24, de 7 de
+
+janeiro de 1975, retroativamente à data original de concessão da isenção, do
+
+incentivo ou do benefício fiscal ou financeiro-fiscal, vedadas a restituição e a
+
+compensação de tributo e a apropriação de crédito extemporâneo por sujeito
+
+passivo.
+
+
+**Art. 12 · LC 87**
+
+**Art. 12.** Considera-se ocorrido o fato gerador do imposto no momento:
+
+I - da saída de mercadoria de estabelecimento de contribuinte; (Redação dada pela Lei Complementar nº 204, de 2023) VigênciaII - do fornecimento de alimentação, bebidas e outras mercadorias por qualquer estabelecimento;
+
+III - da transmissão a terceiro de mercadoria depositada em armazém geral ou em depósito fechado, no Estado do transmitente;
+
+IV - da transmissão de propriedade de mercadoria, ou de título que a represente, quando a mercadoria não tiver transitado pelo estabelecimento transmitente;
+
+V - do início da prestação de serviços de transporte interestadual e intermunicipal, de qualquer natureza;
+
+VI - do ato final do transporte iniciado no exterior;
+
+VII - das prestações onerosas de serviços de comunicação, feita por qualquer meio, inclusive a geração, a emissão, a recepção, a transmissão, a retransmissão, a repetição e a ampliação de comunicação de qualquer natureza;
+
+VIII - do fornecimento de mercadoria com prestação de serviços:
+
+a) não compreendidos na competência tributária dos Municípios;
+
+b) compreendidos na competência tributária dos Municípios e com indicação expressa de incidência do imposto de competência estadual, como definido na lei complementar aplicável;
+
+IX – do desembaraço aduaneiro de mercadorias ou bens importados do exterior; (Redação dada pela Lcp 114, de 16.12.2002)
+
+X - do recebimento, pelo destinatário, de serviço prestado no exterior;
+
+XI – da aquisição em licitação pública de mercadorias ou bens importados do exterior e apreendidos ou abandonados; (Redação dada pela Lcp 114, de 16.12.2002)
+
+XII – da entrada no território do Estado de lubrificantes e combustíveis líquidos e gasosos derivados de petróleo e energia elétrica oriundos de outro Estado, quando não destinados à comercialização ou à industrialização; (Redação dada pela LCP nº 102, de 11.7.2000)
+
+XIII - da utilização, por contribuinte, de serviço cuja prestação se tenha iniciado em outro Estado e não esteja vinculada a operação ou prestação subseqüente.
+
+XIV - do início da prestação de serviço de transporte interestadual, nas prestações não vinculadas a operação ou prestação subsequente, cujo tomador não seja contribuinte do imposto domiciliado ou estabelecido no Estado de destino; (Incluído pela Lei Complementar nº 190, de 2022) (Produção de efeitos)
+
+XV - da entrada no território do Estado de bem ou mercadoria oriundos de outro Estado adquiridos por contribuinte do imposto e destinados ao seu uso ou consumo ou à integração ao seu ativo imobilizado; (Incluído pela Lei Complementar nº 190, de 2022) (Produção de efeitos)
+
+XVI - da saída, de estabelecimento de contribuinte, de bem ou mercadoria destinados a consumidor final não contribuinte do imposto domiciliado ou estabelecido em outro Estado. (Incluído pela Lei Complementar nº 190, de 2022) (Produção de efeitos)
+
+§ 1º Na hipótese do inciso VII, quando o serviço for prestado mediante pagamento em ficha, cartão ou assemelhados, considera-se ocorrido o fato gerador do imposto quando do fornecimento desses instrumentos ao usuário.
+
+§ 2º Na hipótese do inciso IX, após o desembaraço aduaneiro, a entrega, pelo depositário, de mercadoria ou bem importados do exterior deverá ser autorizada pelo órgão responsável pelo seu desembaraço, que somente se fará mediante a exibição do comprovante de pagamento do imposto incidente no ato do despacho aduaneiro, salvo disposição em contrário.
+
+§ 3o Na hipótese de entrega de mercadoria ou bem importados do exterior antes do desembaraço aduaneiro, considera-se ocorrido o fato gerador neste momento, devendo a autoridade responsável, salvo disposição em contrário, exigir a comprovação do pagamento do imposto. (Incluído pela Lcp 114, de 16.12.2002)
+
+§ 4º Não se considera ocorrido o fato gerador do imposto na saída de mercadoria de estabelecimento para outro de mesma titularidade, mantendo-se o crédito relativo às operações e prestações anteriores em favor do contribuinte, inclusive nas hipóteses de transferências interestaduais em que os créditos serão assegurados: (Incluído pela Lei Complementar nº 204, de 2023) VigênciaI - pela unidade federada de destino, por meio de transferência de crédito, limitados aos percentuais estabelecidos nos termos do inciso IV do § 2º do art. 155 da Constituição Federal, aplicados sobre o valor atribuído à operação de transferência realizada; (Incluído pela Lei Complementar nº 204, de 2023) Vigência
+
+II - pela unidade federada de origem, em caso de diferença positiva entre os créditos pertinentes às operações e prestações anteriores e o transferido na forma do inciso I deste parágrafo. (Incluído pela Lei Complementar nº 204, de 2023) Vigência
+
+§ 5º Alternativamente ao disposto no § 4º deste artigo, por opção do contribuinte, a transferência de mercadoria para estabelecimento pertencente ao mesmo titular poderá ser equiparada a operação sujeita à ocorrência do fato gerador de imposto, hipótese em que serão observadas: (Incluído pela Lei Complementar nº 204, de 2023) Vigência
+
+I - nas operações internas, as alíquotas estabelecidas na legislação; (Incluído pela Lei Complementar nº 204, de 2023) VigênciaII - nas operações interestaduais, as alíquotas fixadas nos termos do inciso IV do § 2º do art. 155 da Constituição Federal. (Incluído pela Lei Complementar nº 204, de 2023) Vigência
+
+
+**Art. 11 · LC 87**
+
+**Art. 11.** O local da operação ou da prestação, para os efeitos da cobrança do imposto e definição do estabelecimento responsável, é:
+
+I - tratando-se de mercadoria ou bem:
+
+a) o do estabelecimento onde se encontre, no momento da ocorrência do fato gerador;
+
+b) onde se encontre, quando em situação irregular pela falta de documentação fiscal ou quando acompanhado de documentação inidônea, como dispuser a legislação tributária;
+
+c) o do estabelecimento que transfira a propriedade, ou o título que a represente, de mercadoria por ele adquirida no País e que por ele não tenha transitado;
+
+d) importado do exterior, o do estabelecimento onde ocorrer a entrada física;
+
+e) importado do exterior, o do domicílio do adquirente, quando não estabelecido;
+
+f) aquele onde seja realizada a licitação, no caso de arrematação de mercadoria ou bem importados do exterior e apreendidos ou abandonados; (Redação dada pela Lcp 114, de 16.12.2002)
+
+g) o do Estado onde estiver localizado o adquirente, inclusive consumidor final, nas operações interestaduais com energia elétrica e petróleo, lubrificantes e combustíveis dele derivados, quando não destinados à industrialização ou à comercialização;
+
+h) o do Estado de onde o ouro tenha sido extraído, quando não considerado como ativo financeiro ou instrumento cambial;
+
+i) o de desembarque do produto, na hipótese de captura de peixes, crustáceos e moluscos;
+
+II - tratando-se de prestação de serviço de transporte:
+
+a) onde tenha início a prestação;
+
+b) onde se encontre o transportador, quando em situação irregular pela falta de documentação fiscal ou quando acompanhada de documentação inidônea, como dispuser a legislação tributária;
+
+c) (revogada); (Redação dada pela Lei Complementar nº 190, de 2022) (Produção de efeitos)
+
+III - tratando-se de prestação onerosa de serviço de comunicação:
+
+a) o da prestação do serviço de radiodifusão sonora e de som e imagem, assim entendido o da geração, emissão, transmissão e retransmissão, repetição, ampliação e recepção;
+
+b) o do estabelecimento da concessionária ou da permissionária que forneça ficha, cartão, ou assemelhados com que o serviço é pago;
+
+c) o do estabelecimento destinatário do serviço, na hipótese e para os efeitos do inciso XIII do art. 12; c-1) o do estabelecimento ou domicílio do tomador do serviço, quando prestado por meio de satélite; (Alínea incluída pela LCP nº 102, de 11.7.2000)
+
+d) onde seja cobrado o serviço, nos demais casos;
+
+IV - tratando-se de serviços prestados ou iniciados no exterior, o do estabelecimento ou do domicílio do destinatário.
+
+V - tratando-se de operações ou prestações interestaduais destinadas a consumidor final, em relação à diferença entre a alíquota interna do Estado de destino e a alíquota interestadual: (Incluído pela Lei Complementar nº 190, de 2022) (Produção de efeitos)
+
+a) o do estabelecimento do destinatário, quando o destinatário ou o tomador for contribuinte do imposto; (Incluída pela Lei Complementar nº 190, de 2022) (Produção de efeitos)
+
+b) o do estabelecimento do remetente ou onde tiver início a prestação, quando o destinatário ou tomador não for contribuinte do imposto. (Incluída pela Lei Complementar nº 190, de 2022) (Produção de efeitos)
+
+§ 1º O disposto na alínea c do inciso I não se aplica às mercadorias recebidas em regime de depósito de contribuinte de Estado que não o do depositário.
+
+§ 2º Para os efeitos da alínea h do inciso I, o ouro, quando definido como ativo financeiro ou instrumento cambial, deve ter sua origem identificada.
+
+§ 3º Para efeito desta Lei Complementar, estabelecimento é o local, privado ou público, edificado ou não, próprio ou de terceiro, onde pessoas físicas ou jurídicas exerçam suas atividades em caráter temporário ou permanente, bem como onde se encontrem armazenadas mercadorias, observado, ainda, o seguinte:
+
+I - na impossibilidade de determinação do estabelecimento, considera-se como tal o local em que tenha sido efetuada a operação ou prestação, encontrada a mercadoria ou constatada a prestação;
+
+II - é autônomo cada estabelecimento do mesmo titular; (Vide ADC 49)
+
+III - considera-se também estabelecimento autônomo o veículo usado no comércio ambulante e na captura de pescado;
+
+IV - respondem pelo crédito tributário todos os estabelecimentos do mesmo titular.
+
+§ 4º (VETADO)
+
+§ 5º Quando a mercadoria for remetida para armazém geral ou para depósito fechado do próprio contribuinte, no mesmo Estado, a posterior saída considerar-se-á ocorrida no estabelecimento do depositante, salvo se para retornar ao estabelecimento remetente.
+
+§ 6o Na hipótese do inciso III do caput deste artigo, tratando-se de serviços não medidos, que envolvam localidades situadas em diferentes unidades da Federação e cujo preço seja cobrado por períodos definidos, o imposto devido será recolhido em partes iguais para as unidades da Federação onde estiverem localizados o prestador e o tomador. (Incluído pela LCP nº 102, de 11.7.2000)
+
+§ 7º Na hipótese da alínea “b” do inciso V do caput deste artigo, quando o destino final da mercadoria, bem ou serviço ocorrer em Estado diferente daquele em que estiver domiciliado ou estabelecido o adquirente ou o tomador, o imposto correspondente à diferença entre a alíquota interna e a interestadual será devido ao Estado no qual efetivamente ocorrer a entrada física da mercadoria ou bem ou o fim da prestação do serviço. (Incluído pela Lei Complementar nº 190, de 2022) (Produção de efeitos)§ 8º Na hipótese de serviço de transporte interestadual de passageiros cujo tomador não seja contribuinte do imposto: (Incluído pela Lei Complementar nº 190, de 2022) (Produção de efeitos)
+
+I - o passageiro será considerado o consumidor final do serviço, e o fato gerador considerar-se-á ocorrido no Estado referido nas alíneas “a” ou “b” do inciso II do caput deste artigo, conforme o caso, não se aplicando o disposto no inciso V do caput e no § 7º deste artigo; e (Incluído pela Lei Complementar nº 190, de 2022) (Produção de efeitos)
+
+II - o destinatário do serviço considerar-se-á localizado no Estado da ocorrência do fato gerador, e a prestação ficará sujeita à tributação pela sua alíquota interna. (Incluído pela Lei Complementar nº 190, de 2022) (Produção de efeitos)
+
+
+**Art. 156 · CF**
+
+**Art. 156.** Compete aos Municípios instituir impostos sobre:
+
+I - propriedade predial e territorial urbana;
+
+II - transmissão "inter vivos", a qualquer título, por ato oneroso, de bens imóveis, por natureza ou acessão física, e de direitos reais sobre imóveis, exceto os de garantia, bem como cessão de direitos a sua aquisição;
+
+III - serviços de qualquer natureza, não compreendidos no art. 155, II, definidos em lei complementar. (Redação dada pela Emenda Constitucional nº 3, de 1993) (Vide Emenda Constitucional nº 132, de 2023) Vigência
+
+§ 1º Sem prejuízo da progressividade no tempo a que se refere o art. 182, § 4º, inciso II, o imposto previsto no inciso I poderá:
+
+I - ser progressivo em razão do valor do imóvel; e
+
+II - ter alíquotas diferentes de acordo com a localização e o uso do imóvel;
+
+III - ter sua base de cálculo atualizada pelo Poder Executivo, conforme critérios estabelecidos em lei municipal.
+
+IV - serviços de qualquer natureza, não compreendidos no art. 155, I, b, definidos em lei complementar. (Revogado pela Emenda Constitucional nº 3, de 1993)
+
+§ 1º-A O imposto previsto no inciso I do caput deste artigo não incide sobre templos de qualquer culto, ainda que as entidades abrangidas pela imunidade de que trata a alínea "b" do inciso VI do caput do art. 150 desta Constituição sejam apenas locatárias do bem imóvel. (Incluído pela Emenda Constitucional nº 116, de 2022)
+
+§ 2º O imposto previsto no inciso II:
+
+I - não incide sobre a transmissão de bens ou direitos incorporados ao patrimônio de pessoa jurídica em realização de capital, nem sobre a transmissão de bens ou direitos decorrente de fusão, incorporação, cisão ou extinção de pessoa jurídica, salvo se, nesses casos, a atividade preponderante do adquirente for a compra e venda desses bens ou direitos, locação de bens imóveis ou arrendamento mercantil;
+
+II - compete ao Município da situação do bem.
+
+§ 3º Em relação ao imposto previsto no inciso III do caput deste artigo, cabe à lei complementar: (Redação dada pela Emenda Constitucional nº 37, de 2002) (Vide Emenda Constitucional nº 132, de 2023) Vigência
+
+I - fixar as suas alíquotas máximas e mínimas; (Redação dada pela Emenda Constitucional nº 37, de 2002)
+
+II - excluir da sua incidência exportações de serviços para o exterior. (Incluído pela Emenda Constitucional nº 3, de 1993)
+
+III - regular a forma e as condições como isenções, incentivos e benefícios fiscais serão concedidos e revogados. (Incluído pela Emenda Constitucional nº 3, de 1993)
+
+§ 4º Cabe à lei complementar: (Revogado pela Emenda Constitucional nº 3, de 1993)
+
+I - fixar as alíquotas máximas dos impostos previstos nos incisos III e IV; (Revogado pela Emenda Constitucional nº 3, de 1993)
+
+II - excluir da incidência do imposto previsto no inciso IV exportações de serviços para o exterior. (Revogado pela Emenda Constitucional nº 3, de 1993) Seção V-A (Incluído pela Emenda Constitucional nº 132, de 2023) Do Imposto de Competência Compartilhada entre Estados,Distrito Federal e Municípios
+
+
+**Art. 1 · LC 24**
+
+**Art. 1º** - As
+
+isenções do imposto sobre operações relativas à circulação de mercadorias serão
+
+concedidas ou revogadas nos termos de convênios celebrados e ratificados pelos Estados e
+
+pelo Distrito Federal, segundo esta Lei.
+
+(Vide Lei Complementar
+
+nº 214, de 2025)
+
+Produção de efeitos
+
+Parágrafo único - O
+
+disposto neste artigo também se aplica:
+
+I - à redução da
+
+base de cálculo;
+
+II - à devolução
+
+total ou parcial, direta ou indireta, condicionada ou não, do tributo, ao contribuinte, a
+
+responsável ou a terceiros;
+
+III - à concessão
+
+de créditos presumidos;
+
+IV - à quaisquer
+
+outros incentivos ou favores fiscais ou financeiro-fiscais, concedidos com base no Imposto
+
+de Circulação de Mercadorias, dos quais resulte redução ou eliminação, direta ou
+
+indireta, do respectivo ônus;
+
+V - às
+
+prorrogações e às extensões das isenções vigentes nesta data.
+
+
+**Art. 7 · LC 24**
+
+**Art. 7º** - Os
+
+convênios ratificados obrigam todas as Unidades da Federação inclusive as que,
+
+regularmente convocadas, não se tenham feito representar na reunião.
+
+(Vide Lei Complementar
+
+nº 214, de 2025)
+
+Produção de efeitos
+
+
+**Art. 8 · LC 24**
+
+**Art. 8º** - A
+
+inobservância dos dispositivos desta Lei acarretará, cumulativamente:
+
+(Vide Lei Complementar
+
+nº 214, de 2025)
+
+Produção de efeitos
+
+I - a nulidade do ato
+
+e a ineficácia do crédito fiscal atribuído ao estabelecimento recebedor da mercadoria;
+
+Il - a exigibilidade
+
+do imposto não pago ou devolvido e a ineficácia da lei ou ato que conceda remissão do
+
+débito correspondente.
+
+Parágrafo único -
+
+As sanções previstas neste artigo poder-se-ão acrescer a presunção de irregularidade
+
+das contas correspondentes ao exercício, a juízo do Tribunal de Contas da União, e a
+
+suspensão do pagamento das quotas referentes ao Fundo de Participação, ao Fundo
+
+Especial e aos impostos referidos nos
+
+itens VIII e
+
+IX do art. 21 da
+
+Constituição federal.
+
+
+**Art. 6 · LC 160**
+
+Art. 6o
+
+Ressalvado o disposto nesta Lei Complementar, a concessão ou a manutenção de
+
+isenções, incentivos e benefícios fiscais ou financeiro-fiscais em desacordo com
+
+a Lei Complementar nº 24, de 7 de janeiro de 1975,
+
+implica a sujeição da unidade federada responsável aos impedimentos previstos
+
+nos incisos I,
+
+II e III do § 3º do art. 23 da Lei
+
+Complementar nº 101, de 4 de maio de 2000, pelo prazo em que perdurar a
+
+concessão ou a manutenção das isenções, dos incentivos e dos benefícios fiscais
+
+ou financeiro-fiscais.
+
+§ 1o
+
+A aplicação do disposto no caput deste artigo é condicionada ao
+
+acolhimento, pelo Ministro de Estado da Fazenda, de representação apresentada
+
+por Governador de Estado ou do Distrito Federal.
+
+§ 2o
+
+Admitida a representação e ouvida, no prazo de 30 (trinta) dias, a unidade
+
+federada interessada, o Ministro de Estado da Fazenda, em até 90 (noventa)
+
+dias:
+
+I - determinará o
+
+arquivamento da representação, caso não seja constatada a infração;
+
+II - editará
+
+portaria declarando a existência da infração, a qual produzirá efeitos a partir
+
+de sua publicação.
+
+§ 3o
+
+Compete ao Tribunal de Contas da União verificar a aplicação, pela União, da
+
+sanção prevista no caput deste artigo.
+
+
+**Art. 19 · LC 87**
+
+**Art. 19.** O imposto é não-cumulativo, compensando-se o que for devido em cada operação relativa à circulação de mercadorias ou prestação de serviços de transporte interestadual e intermunicipal e de comunicação com o montante cobrado nas anteriores pelo mesmo ou por outro Estado.
+
+
+**Art. 21 · LC 87**
+
+**Art. 21.** O sujeito passivo deverá efetuar o estorno do imposto de que se tiver creditado sempre que o serviço tomado ou a mercadoria entrada no estabelecimento:
+
+I - for objeto de saída ou prestação de serviço não tributada ou isenta, sendo esta circunstância imprevisível na data da entrada da mercadoria ou da utilização do serviço;
+
+II - for integrada ou consumida em processo de industrialização, quando a saída do produto resultante não for tributada ou estiver isenta do imposto;
+
+III - vier a ser utilizada em fim alheio à atividade do estabelecimento;
+
+IV - vier a perecer, deteriorar-se ou extraviar-se.
+
+§ 1º Devem ser também estornados os créditos referentes a bens do ativo permanente alienados antes de decorrido o prazo de cinco anos contado da data da sua aquisição, hipótese em que o estorno será de vinte por cento por ano ou fração que faltar para completar o qüinqüênio. (Revogado pela Lcp nº 102, de 11.7.2000)
+
+§ 2o Não se estornam créditos referentes a mercadorias e serviços que venham a ser objeto de operações ou prestações destinadas ao exterior ou de operações com o papel destinado à impressão de livros, jornais e periódicos. (Redação dada pela Lei Complementar nº 120, de 2005)
+
+§ 3º O não creditamento ou o estorno a que se referem o § 3º do art. 20 e o caput deste artigo, não impedem a utilização dos mesmos créditos em operações posteriores, sujeitas ao imposto, com a mesma mercadoria.
+
+§ 4º Em qualquer período de apuração do imposto, se bens do ativo permanente forem utilizados para produção de mercadorias cuja saída resulte de operações isentas ou não tributadas ou para prestação de serviços isentos ou não tributados, haverá estorno dos créditos escriturados conforme o § 5º do art. 20. (Revogado pela Lcp nº 102, de 11.7.2000)
+
+§ 5º Em cada período, o montante do estorno previsto no parágrafo anterior será o que se obtiver multiplicando-se o respectivo crédito pelo fator igual a um sessenta avos da relação entre a soma das saídas e prestações isentas e não tributadas e o total das saídas e prestações no mesmo período. Para este efeito, as saídas e prestações com destino ao exterior equiparam-se às tributadas. (Revogado pela Lcp nº 102, de 11.7.2000)
+
+§ 6º O quociente de um sessenta avos será proporcionalmente aumentado ou diminuído, pro rata die, caso o período de apuração for superior ou inferior a um mês. (Revogado pela Lcp nº 102, de 11.7.2000)
+
+§ 7º O montante que resultar da aplicação dos §§ 4º, 5º e 6º deste artigo será lançado no livro próprio como estorno de crédito. (Revogado pela Lcp nº 102, de 11.7.2000)
+
+§ 8º Ao fim do quinto ano contado da data do lançamento a que se refere o § 5º do art. 20, o saldo remanescente do crédito será cancelado de modo a não mais ocasionar estornos. (Revogado pela Lcp nº 102, de 11.7.2000)
+
+
+**Art. 13 · LC 87**
+
+**Art. 13.** A base de cálculo do imposto é:
+
+I - na saída de mercadoria prevista nos incisos I, III e IV do art. 12, o valor da operação;
+
+II - na hipótese do inciso II do art. 12, o valor da operação, compreendendo mercadoria e serviço;
+
+III - na prestação de serviço de transporte interestadual e intermunicipal e de comunicação, o preço do serviço;
+
+IV - no fornecimento de que trata o inciso VIII do art. 12;
+
+a) o valor da operação, na hipótese da alínea a;
+
+b) o preço corrente da mercadoria fornecida ou empregada, na hipótese da alínea b;
+
+V - na hipótese do inciso IX do art. 12, a soma das seguintes parcelas:
+
+a) o valor da mercadoria ou bem constante dos documentos de importação, observado o disposto no art. 14;
+
+b) imposto de importação;
+
+c) imposto sobre produtos industrializados;
+
+d) imposto sobre operações de câmbio;
+
+e) quaisquer outros impostos, taxas, contribuições e despesas aduaneiras; (Redação dada pela Lcp 114, de 16.12.2002)
+
+VI - na hipótese do inciso X do art. 12, o valor da prestação do serviço, acrescido, se for o caso, de todos os encargos relacionados com a sua utilização;
+
+VII - no caso do inciso XI do art. 12, o valor da operação acrescido do valor dos impostos de importação e sobre produtos industrializados e de todas as despesas cobradas ou debitadas ao adquirente;
+
+VIII - na hipótese do inciso XII do art. 12, o valor da operação de que decorrer a entrada;
+
+IX - nas hipóteses dos incisos XIII e XV do caput do art. 12 desta Lei Complementar: (Redação dada pela Lei Complementar nº 190, de 2022) (Produção de efeitos)
+
+a) o valor da operação ou prestação no Estado de origem, para o cálculo do imposto devido a esse Estado; (Incluída pela Lei Complementar nº 190, de 2022) (Produção de efeitos)
+
+b) o valor da operação ou prestação no Estado de destino, para o cálculo do imposto devido a esse Estado; (Incluída pela Lei Complementar nº 190, de 2022) (Produção de efeitos)
+
+X - nas hipóteses dos incisos XIV e XVI do caput do art. 12 desta Lei Complementar, o valor da operação ou o preço do serviço, para o cálculo do imposto devido ao Estado de origem e ao de destino. (Incluído pela Lei Complementar nº 190, de 2022) (Produção de efeitos)
+
+§ 1º Integra a base de cálculo do imposto, inclusive nas hipóteses dos incisos V, IX e X do caput deste artigo: (Redação dada pela Lei Complementar nº 190, de 2022) (Produção de efeitos)
+
+I - o montante do próprio imposto, constituindo o respectivo destaque mera indicação para fins de controle;
+
+II - o valor correspondente a:
+
+a) seguros, juros e demais importâncias pagas, recebidas ou debitadas, bem como descontos concedidos sob condição;
+
+b) frete, caso o transporte seja efetuado pelo próprio remetente ou por sua conta e ordem e seja cobrado em separado.
+
+III - a partir de 1º de janeiro de 2027, o valor correspondente ao Imposto Seletivo a que se refere o inciso VIII do caput do art. 153 da Constituição Federal. (Incluído pela Lei Complementar nº 227, de 2026) 2º Não integra a base de cálculo do imposto o montante do Imposto sobre Produtos Industrializados, quando a operação, realizada entre contribuintes e relativa a produto destinado à industrialização ou à comercialização, configurar fato gerador de ambos os impostos.
+
+§ 3º No caso da alínea “b” do inciso IX e do inciso X do caput deste artigo, o imposto a pagar ao Estado de destino será o valor correspondente à diferença entre a alíquota interna do Estado de destino e a interestadual. (Redação dada pela Lei Complementar nº 190, de 2022) (Produção de efeitos)
+
+§ 4º Na saída de mercadoria para estabelecimento localizado em outro Estado, pertencente ao mesmo titular, a base de cálculo do imposto é: (Vide ADC 49) (Revogado pela Lei Complementar nº 204, de 2023) Vigência
+
+I - o valor correspondente à entrada mais recente da mercadoria; (Revogado pela Lei Complementar nº 204, de 2023) VigênciaII - o custo da mercadoria produzida, assim entendida a soma do custo da matéria-prima, material secundário, mão-de-obra e acondicionamento; (Revogado pela Lei Complementar nº 204, de 2023) Vigência
+
+III - tratando-se de mercadorias não industrializadas, o seu preço corrente no mercado atacadista do estabelecimento remetente. (Revogado pela Lei Complementar nº 204, de 2023) Vigência
+
+§ 5º Nas operações e prestações interestaduais entre estabelecimentos de contribuintes diferentes, caso haja reajuste do valor depois da remessa ou da prestação, a diferença fica sujeita ao imposto no estabelecimento do remetente ou do prestador.
+
+§ 6º Utilizar-se-á, para os efeitos do inciso IX do caput deste artigo: (Incluído pela Lei Complementar nº 190, de 2022) (Produção de efeitos)
+
+I - a alíquota prevista para a operação ou prestação interestadual, para estabelecer a base de cálculo da operação ou prestação no Estado de origem; (Incluído pela Lei Complementar nº 190, de 2022) (Produção de efeitos)
+
+II - a alíquota prevista para a operação ou prestação interna, para estabelecer a base de cálculo da operação ou prestação no Estado de destino. (Incluído pela Lei Complementar nº 190, de 2022) (Produção de efeitos)
+
+§ 7º Utilizar-se-á, para os efeitos do inciso X do caput deste artigo, a alíquota prevista para a operação ou prestação interna no Estado de destino para estabelecer a base de cálculo da operação ou prestação. (Incluído pela Lei Complementar nº 190, de 2022) (Produção de efeitos)
+
 
 **Palavras-chave:** icms · itcmd · senado federal · doação · escrituração · estimativa · ipva · operações anteriores
 
@@ -2847,34 +3752,7 @@ Os Municípios podem instituir impostos sobre a propriedade predial e territoria
 >
 > 🪤 Imunidade recíproca e bitributação soam plausíveis, mas serviço público concedido com tarifa e serviço vindo do exterior são tributados.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; o serviço público explorado por concessão, com tarifa paga pelo usuário final, sofre incidência, sem imunidade recíproca.
->
-> - Letra B: Errada; serviços de trabalhadores avulsos estão fora da incidência.
->
-> - Letra C: Errada; serviço vindo do exterior ou iniciado fora é tributado.
->
-> - Letra D: Errada; o responsável responde também por multa e acréscimos legais, sem a exceção citada.
->
 > 💡 Lista anexa manda; preponderância não importa.
->
-
-> **Como já foi cobrado — CEBRASPE / 2024**
->
-> Em relação aos tributos indiretos, julgue o item a seguir. O ISS incide sobre o serviço proveniente do exterior do Brasil ou cuja prestação se tenha iniciado no exterior do Brasil.
->
-> **Gabarito:** Certo
->
-> **Resolução**
->
-> ⚖️ **Art. 1** ▸ **§ 1º** · LC 116/2003
->
-> 📌 O ISS incide sobre serviço ==proveniente do exterior== ou iniciado fora do País, e não sobre a exportação.
->
-> 🔑 ISS · serviço proveniente do exterior · prestação
->
-> 💡 Importação de serviço: tributa. Exportação: não.
 >
 
 > **Pegadinha provável:** Imunidade recíproca e bitributação soam plausíveis, mas serviço público concedido com tarifa e serviço vindo do exterior são tributados.
@@ -2903,7 +3781,23 @@ IV - serviços de qualquer natureza, não compreendidos no art. 155, I, b, defin
 
 § 2º O imposto previsto no inciso II:
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+I - não incide sobre a transmissão de bens ou direitos incorporados ao patrimônio de pessoa jurídica em realização de capital, nem sobre a transmissão de bens ou direitos decorrente de fusão, incorporação, cisão ou extinção de pessoa jurídica, salvo se, nesses casos, a atividade preponderante do adquirente for a compra e venda desses bens ou direitos, locação de bens imóveis ou arrendamento mercantil;
+
+II - compete ao Município da situação do bem.
+
+§ 3º Em relação ao imposto previsto no inciso III do caput deste artigo, cabe à lei complementar: (Redação dada pela Emenda Constitucional nº 37, de 2002) (Vide Emenda Constitucional nº 132, de 2023) Vigência
+
+I - fixar as suas alíquotas máximas e mínimas; (Redação dada pela Emenda Constitucional nº 37, de 2002)
+
+II - excluir da sua incidência exportações de serviços para o exterior. (Incluído pela Emenda Constitucional nº 3, de 1993)
+
+III - regular a forma e as condições como isenções, incentivos e benefícios fiscais serão concedidos e revogados. (Incluído pela Emenda Constitucional nº 3, de 1993)
+
+§ 4º Cabe à lei complementar: (Revogado pela Emenda Constitucional nº 3, de 1993)
+
+I - fixar as alíquotas máximas dos impostos previstos nos incisos III e IV; (Revogado pela Emenda Constitucional nº 3, de 1993)
+
+II - excluir da incidência do imposto previsto no inciso IV exportações de serviços para o exterior. (Revogado pela Emenda Constitucional nº 3, de 1993) Seção V-A (Incluído pela Emenda Constitucional nº 132, de 2023) Do Imposto de Competência Compartilhada entre Estados,Distrito Federal e Municípios
 
 
 > **Como já foi cobrado — CEBRASPE / 2026**
@@ -2932,51 +3826,6 @@ IV - serviços de qualquer natureza, não compreendidos no art. 155, I, b, defin
 >
 > 🪤 Alíquotas por localização e uso e progressividade já existiam antes da EC 132.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; alíquotas por localização já constavam do texto.
->
-> - Letra B: Errada; alíquotas por uso já constavam do texto.
->
-> - Letra D: Errada; a imunidade religiosa não alcança o locatário sem destinação das atividades essenciais, e não é novidade da EC 132.
->
-> - Letra E: Errada; a progressividade pelo valor já constava do texto.
->
-
-> **Como já foi cobrado — CEBRASPE / 2026**
->
-> A respeito da competência tributária dos entes federativos, assinale a opção correta à luz da Constituição Federal de 1988.
->
-> - A) Competem aos estados e ao Distrito Federal a instituição e a cobrança do ITBI.
->
-> - B) Compete aos municípios instituir e cobrar o ITCMD quando os respectivos estados não o fizerem.
->
-> - C) Os estados e o Distrito Federal têm total discricionariedade para fixar as alíquotas de IPVA.
->
-> - D) O IBS é imposto de competência compartilhada entre estados, Distrito Federal e municípios.
->
-> **Gabarito:** D
->
-> **Resolução**
->
-> ⚖️ **Art. 156-A** · CF/1988
->
-> 📌 O IBS é imposto de competência ==compartilhada== entre estados, DF e municípios, e não ~~de um só ente~~.
->
-> 🔑 IBS · competência compartilhada · ITBI · ITCMD
->
-> 🪤 Competência tributária não é supletiva: município não cobra ITCMD se o estado se omitir.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; o ITBI é de competência dos municípios e do DF, não dos estados.
->
-> - Letra B: Errada; o ITCMD é estadual e distrital, e município não o exerce em substituição.
->
-> - Letra C: Errada; há limites constitucionais, como alíquotas mínimas fixadas pelo Senado, que restringem a discricionariedade.
->
-> 💡 IBS: três níveis, um só imposto.
->
 
 > **Pegadinha provável:** Alíquotas por localização e uso e progressividade já existiam antes da EC 132.
 
@@ -3000,7 +3849,69 @@ VII – da execução da limpeza, manutenção e conservação de vias e logrado
 
 VIII – da execução da decoração e jardinagem, do corte e poda de árvores, no caso dos serviços descritos no subitem 7.11 da ==lista anexa==;
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+IX – do controle e tratamento do efluente de qualquer natureza e de agentes físicos, químicos e biológicos, no caso dos serviços descritos no subitem 7.12 da ==lista anexa==;
+
+X – (VETADO)
+
+XI – (VETADO)
+
+XII - do florestamento, reflorestamento, semeadura, adubação, reparação de solo, plantio, silagem, colheita, corte, descascamento de árvores, silvicultura, exploração florestal e serviços congêneres indissociáveis da formação, manutenção e colheita de florestas para quaisquer fins e por quaisquer meios; (Redação dada pela Lei Complementar nº 157, de 2016)
+
+XIII – da execução dos serviços de escoramento, contenção de encostas e congêneres, no caso dos serviços descritos no subitem 7.17 da ==lista anexa==;
+
+XIV – da limpeza e dragagem, no caso dos serviços descritos no subitem 7.18 da ==lista anexa==;
+
+XV – onde o bem estiver guardado ou estacionado, no caso dos serviços descritos no subitem 11.01 da ==lista anexa==;
+
+XVI - dos bens, dos semoventes ou do domicílio das pessoas vigiados, segurados ou monitorados, no caso dos serviços descritos no subitem 11.02 da ==lista anexa==; (Redação dada pela Lei Complementar nº 157, de 2016)
+
+XVII – do armazenamento, depósito, carga, descarga, arrumação e guarda do bem, no caso dos serviços descritos no subitem 11.04 da ==lista anexa==;
+
+XVIII – da execução dos serviços de diversão, lazer, entretenimento e congêneres, no caso dos serviços descritos nos subitens do item 12, exceto o 12.13, da ==lista anexa==;
+
+XIX - do Município onde está sendo executado o transporte, no caso dos serviços descritos pelo item 16 da ==lista anexa==; (Redação dada pela Lei Complementar nº 157, de 2016)
+
+XX – do estabelecimento do tomador da mão-de-obra ou, na falta de estabelecimento, onde ele estiver domiciliado, no caso dos serviços descritos pelo subitem 17.05 da ==lista anexa==;
+
+XXI – da feira, exposição, congresso ou congênere a que se referir o planejamento, organização e administração, no caso dos serviços descritos pelo subitem 17.10 da ==lista anexa==;
+
+XXII – do porto, aeroporto, ferroporto, terminal rodoviário, ferroviário ou metroviário, no caso dos serviços descritos pelo item 20 da ==lista anexa==.
+
+XXIII - do domicílio do tomador dos serviços dos subitens 4.22, 4.23 e 5.09; (Incluído pela Lei Complementar nº 157, de 2016)
+
+XXIV - do domicílio do tomador do serviço no caso dos serviços prestados pelas administradoras de cartão de crédito ou débito e demais descritos no subitem 15.01; (Incluído pela Lei Complementar nº 157, de 2016)
+
+XXV - do domicílio do tomador do serviço do subitem 15.09. (Redação dada pela Lei Complementar nº 175, de 2020)
+
+§ 1o No caso dos serviços a que se refere o subitem 3.04 da ==lista anexa==, considera-se ocorrido o fato gerador e devido o imposto em cada Município em cujo território haja extensão de ferrovia, rodovia, postes, cabos, dutos e condutos de qualquer natureza, objetos de locação, sublocação, arrendamento, direito de passagem ou permissão de uso, compartilhado ou não. (Vide ADIN 3142)
+
+§ 2o No caso dos serviços a que se refere o subitem 22.01 da ==lista anexa==, considera-se ocorrido o fato gerador e devido o imposto em cada Município em cujo território haja extensão de rodovia explorada.
+
+§ 3o Considera-se ocorrido o fato gerador do imposto no local do ==estabelecimento prestador== nos serviços executados em águas marítimas, excetuados os serviços descritos no subitem 20.01.
+
+§ 4o § 4o Na hipótese de descumprimento do disposto no caput ou no § 1o, ambos do art. 8o-A desta Lei Complementar, o imposto será devido no local do estabelecimento do tomador ou intermediário do serviço ou, na falta de estabelecimento, onde ele estiver domiciliado. (Incluído pela Lei Complementar nº 157, de 2016)
+
+§ 5º Ressalvadas as exceções e especificações estabelecidas nos §§ 6º a 12 deste artigo, considera-se tomador dos serviços referidos nos incisos XXIII, XXIV e XXV do caput deste artigo o contratante do serviço e, no caso de negócio jurídico que envolva estipulação em favor de unidade da pessoa jurídica contratante, a unidade em favor da qual o serviço foi estipulado, sendo irrelevantes para caracterizá-la as denominações de sede, filial, agência, posto de atendimento, sucursal, escritório de representação ou contato ou quaisquer outras que venham a ser utilizadas. (Incluído pela Lei Complementar nº 175, de 2020)
+
+§ 6º No caso dos serviços de planos de saúde ou de medicina e congêneres, referidos nos subitens 4.22 e 4.23 da lista de serviços anexa a esta Lei Complementar, o tomador do serviço é a pessoa física beneficiária vinculada à operadora por meio de convênio ou contrato de plano de saúde individual, familiar, coletivo empresarial ou coletivo por adesão. (Incluído pela Lei Complementar nº 175, de 2020)
+
+§ 7º Nos casos em que houver dependentes vinculados ao titular do plano, será considerado apenas o domicílio do titular para fins do disposto no § 6º deste artigo. (Incluído pela Lei Complementar nº 175, de 2020)
+
+§ 8º No caso dos serviços de administração de cartão de crédito ou débito e congêneres, referidos no subitem 15.01 da lista de serviços anexa a esta Lei Complementar, prestados diretamente aos portadores de cartões de crédito ou débito e congêneres, o tomador é o primeiro titular do cartão. (Incluído pela Lei Complementar nº 175, de 2020)
+
+§ 9º O local do estabelecimento credenciado é considerado o domicílio do tomador dos demais serviços referidos no subitem 15.01 da lista de serviços anexa a esta Lei Complementar relativos às transferências realizadas por meio de cartão de crédito ou débito, ou a eles conexos, que sejam prestados ao tomador, direta ou indiretamente, por: (Incluído pela Lei Complementar nº 175, de 2020)
+
+I - bandeiras; (Incluído pela Lei Complementar nº 175, de 2020)
+
+II - credenciadoras; ou (Incluído pela Lei Complementar nº 175, de 2020)
+
+III - emissoras de cartões de crédito e débito. (Incluído pela Lei Complementar nº 175, de 2020)
+
+§ 10. No caso dos serviços de administração de carteira de valores mobiliários e dos serviços de administração e gestão de fundos e clubes de investimento, referidos no subitem 15.01 da lista de serviços anexa a esta Lei Complementar, o tomador é o cotista. (Incluído pela Lei Complementar nº 175, de 2020)
+
+§ 11. No caso dos serviços de administração de consórcios, o tomador de serviço é o consorciado. (Incluído pela Lei Complementar nº 175, de 2020)
+
+§ 12. No caso dos serviços de arrendamento mercantil, o tomador do serviço é o arrendatário, pessoa física ou a unidade beneficiária da pessoa jurídica, domiciliado no País, e, no caso de arrendatário não domiciliado no País, o tomador é o beneficiário do serviço no País. (Incluído pela Lei Complementar nº 175, de 2020)
 
 
 > **Como já foi cobrado — CEBRASPE / 2026**
@@ -3029,36 +3940,7 @@ VIII – da execução da decoração e jardinagem, do corte e poda de árvores,
 >
 > 🪤 A administradora é a prestadora do serviço, e não a tomadora.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; o grupo de consórcio não é o tomador definido pela lei.
->
-> - Letra C: Errada; o preposto da administradora não é tomador do serviço.
->
-> - Letra D: Errada; a instituição financeira credenciada não é o tomador definido pela lei.
->
-> - Letra E: Errada; a administradora presta o serviço, e não o toma.
->
 > 💡 Consórcio: o tomador é quem participa.
->
-
-> **Como já foi cobrado — CEBRASPE / 2026**
->
-> A respeito do ISS e do ICMS, julgue o item a seguir. A competência para a cobrança do ISS é do município no qual o serviço foi efetivamente prestado.
->
-> **Gabarito:** Errado
->
-> **Resolução**
->
-> ⚖️ **Art. 3º** · LC 116/2003
->
-> 📌 Em regra, o ISS é devido ao município do ==estabelecimento prestador==; o local da prestação vale só nas exceções legais, não ~~como regra geral~~.
->
-> 🔑 ISS · município · efetivamente prestado · estabelecimento prestador
->
-> ⚠️ Leis complementares recentes ampliaram exceções com destino ao tomador em certos serviços.
->
-> 💡 Regra: sede; exceção: local.
 >
 
 > **Pegadinha provável:** A administradora é a prestadora do serviço, e não a tomadora.
@@ -3095,21 +3977,6 @@ II - (VETADO)
 > 💡 Obra e reforma: material do prestador sai da base.
 >
 
-> **Como já foi cobrado (questão inédita)**
->
-> Acerca de agência de turismo, julgue o item a seguir. A base de cálculo do ISS incidente sobre os serviços de agenciamento de turismo é o preço do serviço.
->
-> **Gabarito:** Certo
->
-> **Resolução**
->
-> ⚖️ **Art. 7º** · LC 116/2003
->
-> 📌 A base de cálculo do ISS é o ==preço do serviço==, inclusive no agenciamento de turismo.
->
-> 🔑 base de cálculo · preço do serviço · agenciamento · turismo
->
-
 **Art. 149 · CF**
 
 **Art. 149.** Compete exclusivamente à União instituir contribuições sociais, de intervenção no domínio econômico e de interesse das categorias profissionais ou econômicas, como instrumento de sua atuação nas respectivas áreas, observado o disposto nos arts. 146, III, e 150, I e III, e sem prejuízo do previsto no art. 195, § 6º, relativamente às contribuições a que alude o dispositivo.
@@ -3124,7 +3991,21 @@ II - (VETADO)
 
 § 2º As contribuições sociais e de intervenção no domínio econômico de que trata o caput deste artigo: (Incluído pela Emenda Constitucional nº 33, de 2001)
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+I - não incidirão sobre as receitas decorrentes de exportação; (Incluído pela Emenda Constitucional nº 33, de 2001)
+
+II - incidirão também sobre a importação de produtos estrangeiros ou serviços; (Redação dada pela Emenda Constitucional nº 42, de 19.12.2003)
+
+III - poderão ter alíquotas: (Incluído pela Emenda Constitucional nº 33, de 2001)
+
+a) ad valorem , tendo por base o faturamento, a receita bruta ou o valor da operação e, no caso de importação, o valor aduaneiro; (Incluído pela Emenda Constitucional nº 33, de 2001)
+
+b) específica, tendo por base a unidade de medida adotada. (Incluído pela Emenda Constitucional nº 33, de 2001)
+
+§ 3º A pessoa natural destinatária das operações de importação poderá ser equiparada a pessoa jurídica, na forma da lei. (Incluído pela Emenda Constitucional nº 33, de 2001)
+
+§ 4º A lei definirá as hipóteses em que as contribuições incidirão uma única vez. (Incluído pela Emenda Constitucional nº 33, de 2001)
+
+§ 5º A União instituirá contribuição de intervenção no domínio econômico relativa a agentes econômicos de grande porte que prestem serviços digitais, destinada a prevenir e reduzir riscos decorrentes da exploração econômica da atenção, da intermediação ou dos dados de usuários no mercado brasileiro, observado o disposto no § 2º deste artigo e aplicando-se o disposto no inciso I do § 4º do art. 177 desta Constituição. (Incluído pela Emenda Constitucional nº 143, de 2026)
 
 
 > **Como já foi cobrado — CEBRASPE / 2026**
@@ -3146,63 +4027,12 @@ II - (VETADO)
 > 💡 COSIP agora também monitora.
 >
 
-> **Como já foi cobrado — CEBRASPE / 2025**
->
-> A referida EC [132/2023] ampliou as hipóteses de destinação da contribuição para o custeio do serviço de iluminação pública: além desse serviço, ela poderá custear os sistemas de monitoramento para segurança de logradouros públicos.
->
-> **Gabarito:** Certo
->
-> **Resolução**
->
-> ⚖️ **Art. 149-A** · CF
->
-> 📌 A ==COSIP== pode custear iluminação e, desde a ==EC 132/2023==, sistemas de monitoramento de logradouros.
->
-> 🔑 iluminação pública · sistemas de monitoramento · logradouros públicos
->
-> 💡 COSIP agora também monitora.
->
-
 > **Pegadinha provável:** Dizer que a COSIP só pode custear a iluminação de vias.
 
 **Art. 4 · LC 116**
 
 **Art. 4º** Considera-se ==estabelecimento prestador== o local onde o contribuinte desenvolva a atividade de prestar serviços, de modo permanente ou temporário, e que configure unidade econômica ou profissional, sendo irrelevantes para caracterizá-lo as denominações de sede, filial, agência, posto de atendimento, sucursal, escritório de representação ou contato ou quaisquer outras que venham a ser utilizadas.
 
-
-> **Como já foi cobrado (questão inédita)**
->
-> Acerca de agência de turismo, julgue o item a seguir. Para a LC 116/2003, a unidade de uma agência de turismo só configura estabelecimento prestador se for denominada filial ou sucursal, sendo irrelevante a existência de unidade econômica ou profissional no local.
->
-> **Gabarito:** Errado
->
-> **Resolução**
->
-> ⚖️ **Art. 4º** · LC 116/2003
->
-> 📌 Configura ==estabelecimento prestador== a unidade econômica ou profissional, ==sendo irrelevante a denominação== (sede, filial, sucursal), e não ~~só se chamada filial~~.
->
-> 🔑 estabelecimento prestador · filial ou sucursal · unidade econômica · agência de turismo
->
-> 💡 Conta a unidade econômica ou profissional, não o rótulo.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Acerca de agência de turismo, julgue o item a seguir. Considera-se estabelecimento prestador o local onde o contribuinte desenvolva a atividade de prestar serviços, de modo permanente ou temporário, e que configure unidade econômica ou profissional, sendo irrelevantes denominações como agência, posto de atendimento ou escritório de representação.
->
-> **Gabarito:** Certo
->
-> **Resolução**
->
-> ⚖️ **Art. 4º** · LC 116/2003
->
-> 📌 Estabelecimento prestador é onde há ==unidade econômica ou profissional==, permanente ou temporária, irrelevantes agência, posto ou escritório.
->
-> 🔑 estabelecimento prestador · posto de atendimento · escritório de representação · permanente ou temporário
->
-> 💡 Nome da unidade não vale.
->
 
 **Art. 2 · LC 116**
 
@@ -3217,64 +4047,6 @@ III – o valor intermediado no mercado de títulos e valores mobiliários, o va
 Parágrafo único. Não se enquadram no disposto no inciso I os serviços desenvolvidos no Brasil, cujo resultado aqui se verifique, ainda que o pagamento seja feito por residente no exterior.
 
 
-> **Como já foi cobrado — CEBRASPE / 2025**
->
-> Com base na Lei Complementar n.º 116/2003, julgue o item a seguir, observando, no que couber, a jurisprudência do STF. O ISS não incide sobre a locação de bens móveis, assim como não incide sobre o principal, os juros e os acréscimos moratórios relativos a operações de crédito realizadas por instituições financeiras.
->
-> **Gabarito:** Certo
->
-> **Resolução**
->
-> ⚖️ **Art. 2º** ▸ **III** · LC 116/2003
->
-> 📌 O ISS ==não incide== sobre locação de bens móveis nem sobre principal, juros e acréscimos moratórios de operações de crédito de instituições financeiras.
->
-> 🔑 locação de bens móveis · operações de crédito · instituições financeiras · ISS
->
-> 🪤 A locação de bens móveis já constou da lista, mas foi afastada pelo STF por não ser obrigação de fazer.
->
-> 💡 Locação e crédito bancário: sem ISS.
->
-
-> **Como já foi cobrado — CEBRASPE / 2023**
->
-> Em conformidade com a Lei Complementar n.º 116, o ISSQN incide
->
-> - A) sobre serviços desenvolvidos no Brasil, cujo resultado aqui se verifique, ainda que o pagamento seja feito por residente no exterior.
->
-> - B) o valor intermediado no mercado de títulos e valores mobiliários.
->
-> - C) as exportações de serviços para outros países.
->
-> - D) a prestação de serviços em relação de emprego, dos trabalhadores avulsos.
->
-> - E) a prestação de serviços em relação de emprego, dos diretores de sociedades.
->
-> **Gabarito:** A
->
-> **Resolução**
->
-> ⚖️ **Art. 2º** ▸ **Parágrafo único** · LC 116/2003
->
-> 📌 ISS incide sobre serviço desenvolvido no ==Brasil==, com resultado aqui verificado, ainda que pago do exterior, e não ~~sobre exportação~~ nem trabalhador avulso.
->
-> 🔑 resultado aqui se verifique · residente no exterior · exportações de serviços · trabalhadores avulsos
->
-> 🪤 As demais alternativas trocam as hipóteses de incidência por casos de não incidência.
->
-> ⚠️ ERROS
->
-> - Letra B: Errada; o valor intermediado no mercado de títulos e valores mobiliários está fora da incidência.
->
-> - Letra C: Errada; exportação de serviços não sofre incidência.
->
-> - Letra D: Errada; trabalhadores avulsos estão fora da incidência.
->
-> - Letra E: Errada; diretores de sociedades estão fora da incidência.
->
-
-> **Pegadinha provável:** A locação de bens móveis já constou da lista, mas foi afastada pelo STF por não ser obrigação de fazer.
-
 **Art. 6 · LC 116**
 
 **Art. 6º** Os Municípios e o Distrito Federal, mediante lei, poderão atribuir de modo expresso a responsabilidade pelo crédito tributário a terceira pessoa, vinculada ao fato gerador da respectiva obrigação, excluindo a responsabilidade do contribuinte ou atribuindo-a a este em caráter supletivo do cumprimento total ou parcial da referida obrigação, inclusive no que se refere à multa e aos acréscimos legais.
@@ -3287,48 +4059,297 @@ I – o tomador ou intermediário de serviço proveniente do exterior do País o
 
 II – a pessoa jurídica, ainda que imune ou isenta, tomadora ou intermediária dos serviços descritos nos subitens 3.05, 7.02, 7.04, 7.05, 7.09, 7.10, 7.12, 7.16, 7.17, 7.19, 11.02, 17.05 e 17.10 da ==lista anexa== a esta Lei Complementar, exceto na hipótese dos serviços do subitem 11.05, relacionados ao monitoramento e rastreamento a distância, em qualquer via ou local, de veículos, cargas, pessoas e semoventes em circulação ou movimento, realizados por meio de telefonia móvel, transmissão de satélites, rádio ou qualquer outro meio, inclusive pelas empresas de Tecnologia da Informação Veicular, independentemente de o prestador de serviços ser proprietário ou não da infraestrutura de telecomunicações que utiliza; (Redação dada pela Lei Complementar nº 183, de 2021)
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+III - a pessoa jurídica tomadora ou intermediária de serviços, ainda que imune ou isenta, na hipótese prevista no § 4o do art. 3o desta Lei Complementar. (Incluído pela Lei Complementar nº 157, de 2016)
+
+IV - as pessoas referidas nos incisos II ou III do § 9º do art. 3º desta Lei Complementar, pelo imposto devido pelas pessoas a que se refere o inciso I do mesmo parágrafo, em decorrência dos serviços prestados na forma do subitem 15.01 da lista de serviços anexa a esta Lei Complementar. (Incluído pela Lei Complementar nº 175, de 2020)
+
+§ 3º (Revogado). (Redação dada pela Lei Complementar nº 175, de 2020)
+
+§ 4o No caso dos serviços prestados pelas administradoras de cartão de crédito e débito, descritos no subitem 15.01, os terminais eletrônicos ou as máquinas das operações efetivadas deverão ser registrados no local do domicílio do tomador do serviço. (Incluído pela Lei Complementar nº 157, de 2016)
 
 
-> **Como já foi cobrado — CEBRASPE / 2025**
->
-> À luz da Lei Complementar n.º 116/2003, que dispõe sobre o ISS, bem como da jurisprudência correlata dos tribunais superiores, julgue o item a seguir. Os municípios, mediante lei, poderão atribuir de modo expresso a responsabilidade pelo crédito tributário a terceira pessoa, vinculada ao fato gerador da respectiva obrigação.
->
-> **Gabarito:** Certo
->
-> **Resolução**
->
-> ⚖️ **Art. 6º** · LC 116/2003
->
-> 📌 Município pode, por ==lei==, atribuir de modo expresso a responsabilidade pelo ISS a terceiro vinculado ao fato gerador.
->
-> 🔑 municípios · mediante lei · terceira pessoa · crédito tributário
->
-> 🪤 A atribuição exige lei expressa e vínculo do terceiro com o fato gerador; ato infralegal não basta.
->
-> 💡 Responsável do ISS: lei municipal, expressa, terceiro vinculado.
->
+**Art. 8 · LC 116**
 
-> **Como já foi cobrado — CEBRASPE / 2025**
->
-> Julgue o item que se seguem, relativos às normas tributárias gerais e ao tratamento contábil aplicável aos impostos e contribuições. Os órgãos da administração pública direta federal devem reter o ISS — um tributo de competência dos municípios e do Distrito Federal — quando contratarem serviços de vigilância, segurança ou monitoramento.
->
-> **Gabarito:** Certo
->
-> **Resolução**
->
-> ⚖️ **Art. 6º** ▸ **§ 2º** · LC 116/2003
->
-> 📌 Órgãos federais, ao tomar vigilância, segurança ou monitoramento, ==retêm== o ISS como responsáveis, ainda que imunes.
->
-> 🔑 administração pública direta federal · reter o ISS · vigilância, segurança ou monitoramento · municípios e do Distrito Federal
->
-> 🪤 A competência do ISS é municipal e distrital, mas a retenção cabe ao tomador responsável.
->
-> 💡 Vigilância contratada: tomador retém.
->
+**Art. 8º** As alíquotas máximas do Imposto Sobre Serviços de Qualquer Natureza são as seguintes:
 
-> **Pegadinha provável:** A atribuição exige lei expressa e vínculo do terceiro com o fato gerador; ato infralegal não basta.
+I – (VETADO)
+
+II – demais serviços, 5% (cinco por cento).
+
+**Art. 8o-A.** A alíquota mínima do Imposto sobre Serviços de Qualquer Natureza é de 2% (dois por cento). (Incluído pela Lei Complementar nº 157, de 2016)
+
+§ 1º No período de que trata o caput, os benefícios ou os incentivos fiscais ou financeiros relativos ao imposto serão reduzidos na mesma proporção da redução das alíquotas prevista nos incisos do caput. (Incluído pela Lei Complementar nº 214, de 2025) Produção de efeitos
+
+§ 2º Para os fins da aplicação do disposto no § 1º, os percentuais e outros parâmetros utilizados para calcular os benefícios ou incentivos fiscais ou financeiros relativos ao imposto serão reduzidos na mesma proporção da redução das alíquotas, em decorrência do disposto no caput deste artigo. (Incluído pela Lei Complementar nº 214, de 2025) Produção de efeitos
+
+§ 3º O disposto no § 2º não se aplica, caso os benefícios ou os incentivos fiscais ou financeiros relativos ao imposto já tenham sido reduzidos proporcionalmente por força da redução das alíquotas nos termos do caput deste artigo. (Incluído pela Lei Complementar nº 214, de 2025) Produção de efeitos
+
+
+**Art. 1 · LC 157**
+
+**Art. 1o**  A Lei Complementar no 116,
+
+de 31 de julho de 2003, passa a vigorar com as seguintes alterações:
+
+(Vide ADPF
+
+nº 499)
+
+(Vide ADI
+
+nº 5862)
+
+(Vide ADI
+
+nº 5835)
+
+“Art. 3o
+
+O serviço considera-se prestado, e o imposto, devido, no local do
+
+==estabelecimento prestador== ou, na falta do estabelecimento, no local do
+
+domicílio do prestador, exceto nas hipóteses previstas nos incisos I a
+
+XXV, quando o imposto será devido no local:
+
+.............................................................................................
+
+XII - do florestamento, reflorestamento, semeadura, adubação, reparação de solo,
+
+plantio, silagem, colheita, corte, descascamento de árvores,
+
+silvicultura, exploração florestal e serviços congêneres indissociáveis
+
+da formação, manutenção e colheita de florestas para quaisquer fins e
+
+por quaisquer meios;
+
+.............................................................................................
+
+XVI - dos bens,
+
+dos semoventes ou do domicílio das pessoas vigiados, segurados ou
+
+monitorados, no caso dos serviços descritos no subitem 11.02 da lista
+
+anexa;
+
+.............................................................................................
+
+XIX - do
+
+Município onde está sendo executado o transporte, no caso dos serviços
+
+descritos pelo item 16 da ==lista anexa==;
+
+.............................................................................................
+
+XXIII -
+
+do domicílio do tomador dos
+
+serviços dos subitens 4.22, 4.23 e 5.09;
+
+(Partes mantidas)
+
+XXIV - do domicílio do tomador do
+
+serviço no caso dos serviços prestados pelas administradoras de cartão de
+
+crédito ou débito e demais descritos no subitem 15.01;
+
+XXV - do domicílio do tomador dos
+
+serviços dos subitens 10.04 e 15.09.
+
+(VETADO);
+
+XXIV - (VETADO);
+
+XXV - (VETADO).
+
+.............................................................................................
+
+§ 4o
+
+§ 4o
+
+Na hipótese de descumprimento do disposto no caput ou no §
+
+1o, ambos do art. 8o-A desta Lei
+
+Complementar, o imposto será devido no local do estabelecimento do
+
+tomador ou intermediário do serviço ou, na falta de estabelecimento,
+
+onde ele estiver domiciliado.
+
+(Partes mantidas)
+
+“Art. 6o
+
+..........................................................................
+
+.............................................................................................
+
+§ 2o
+
+..............................................................................
+
+.............................................................................................
+
+III -
+
+a pessoa jurídica
+
+tomadora ou intermediária de serviços, ainda que imune ou isenta, na
+
+hipótese prevista no § 4o do art. 3o
+
+desta Lei Complementar.
+
+(Partes mantidas)
+
+§ 3o  No caso
+
+dos serviços descritos nos subitens 10.04 e 15.09, o valor do imposto é
+
+devido ao Município declarado como domicílio tributário da pessoa jurídica
+
+ou física tomadora do serviço, conforme informação prestada por este.
+
+§ 4o  No caso
+
+dos serviços prestados pelas administradoras de cartão de crédito e débito,
+
+descritos no subitem 15.01, os terminais eletrônicos ou as máquinas das
+
+operações efetivadas deverão ser registrados no local do domicílio do
+
+tomador do serviço.
+
+
+**Art. 182 · CF**
+
+**Art. 182.** A política de desenvolvimento urbano, executada pelo Poder Público municipal, conforme diretrizes gerais fixadas em lei, tem por objetivo ordenar o pleno desenvolvimento das funções sociais da cidade e garantir o bem- estar de seus habitantes. (Regulamento) (Vide Lei nº 13.311, de 11 de julho de 2016)
+
+§ 1º O plano diretor, aprovado pela Câmara Municipal, obrigatório para cidades com mais de vinte mil habitantes, é o instrumento básico da política de desenvolvimento e de expansão urbana.
+
+§ 2º A propriedade urbana cumpre sua função social quando atende às exigências fundamentais de ordenação da cidade expressas no plano diretor.
+
+§ 3º As desapropriações de imóveis urbanos serão feitas com prévia e justa indenização em dinheiro.
+
+§ 4º É facultado ao Poder Público municipal, mediante lei específica para área incluída no plano diretor, exigir, nos termos da lei federal, do proprietário do solo urbano não edificado, subutilizado ou não utilizado, que promova seu adequado aproveitamento, sob pena, sucessivamente, de:
+
+I - parcelamento ou edificação compulsórios;
+
+II - imposto sobre a propriedade predial e territorial urbana progressivo no tempo;
+
+III - desapropriação com pagamento mediante títulos da dívida pública de emissão previamente aprovada pelo Senado Federal, com prazo de resgate de até dez anos, em parcelas anuais, iguais e sucessivas, assegurados o valor real da indenização e os juros legais.
+
+
+**Art. 32 · CTN**
+
+**Art. 32.** O impôsto, de competência dos Municípios, sôbre a propriedade predial e territorial urbana tem como fato gerador a propriedade, o domínio útil ou a posse de bem imóvel por natureza ou por acessão física, como definido na lei civil, localizado na zona urbana do Município.
+
+§ 1º Para os efeitos dêste impôsto, entende-se como zona urbana a definida em lei municipal; observado o requisito mínimo da existência de melhoramentos indicados em pelo menos 2 (dois) dos incisos seguintes, construídos ou mantidos pelo Poder Público:
+
+I - meio-fio ou calçamento, com canalização de águas pluviais;
+
+II - abastecimento de água;
+
+III - sistema de esgotos sanitários;
+
+IV - rêde de iluminação pública, com ou sem posteamento para distribuição domiciliar;
+
+V - escola primária ou pôsto de saúde a uma distância máxima de 3 (três) quilômetros do imóvel considerado.
+
+§ 2º A lei municipal pode considerar urbanas as áreas urbanizáveis, ou de expansão urbana, constantes de loteamentos aprovados pelos órgãos competentes, destinados à habitação, à indústria ou ao comércio, mesmo que localizados fora das zonas definidas nos têrmos do parágrafo anterior.
+
+
+**Art. 2 · LC 157**
+
+**Art. 2o**  A Lei
+
+Complementar nº 116, de 31 de julho de 2003, passa a vigorar acrescida do
+
+seguinte art. 8o-A:
+
+(Produção de efeito)
+
+“Art. 8o-A.
+
+A alíquota mínima do Imposto sobre Serviços de Qualquer Natureza é de
+
+2% (dois por cento).
+
+§ 1o
+
+O imposto não será objeto de concessão de isenções, incentivos ou
+
+benefícios tributários ou financeiros, inclusive de redução de base de
+
+cálculo ou de crédito presumido ou outorgado, ou sob qualquer outra
+
+forma que resulte, direta ou indiretamente, em carga tributária menor
+
+que a decorrente da aplicação da alíquota mínima estabelecida no
+
+caput, exceto para os serviços a que se referem os subitens 7.02,
+
+7.05 e 16.01 da ==lista anexa== a esta Lei Complementar.
+
+§ 2o
+
+É nula a lei ou o ato do Município ou do Distrito Federal que não
+
+respeite as disposições relativas à alíquota mínima previstas neste
+
+artigo no caso de serviço prestado a tomador ou intermediário localizado
+
+em Município diverso daquele onde está localizado o prestador do
+
+serviço.
+
+§ 3o
+
+A nulidade a que se refere o § 2o deste artigo gera,
+
+para o prestador do serviço, perante o Município ou o Distrito Federal
+
+que não respeitar as disposições deste artigo, o direito à restituição
+
+do valor efetivamente pago do Imposto sobre Serviços de Qualquer
+
+Natureza calculado sob a égide da lei nula.”
+
+
+**Art. 5 · LC 116**
+
+**Art. 5º** Contribuinte é o prestador do serviço.
+
+
+**Art. 42 · CTN**
+
+**Art. 42.** Contribuinte do impôsto é qualquer das partes na operação tributada, como dispuser a lei.
+
+
+- **Art. 10 · LC 157** — (texto da norma não carregado no site) (1 questão)
+**Art. 6 · LC 157**
+
+**Art. 6o**  Os entes federados
+
+deverão, no prazo de 1 (um) ano contado da publicação desta Lei Complementar,
+
+revogar os dispositivos que contrariem o disposto no
+
+caput e no
+
+§ 1º do art. 8º-A da Lei Complementar nº 116, de 31
+
+de julho de 2003.
+
 
 **Palavras-chave:** base de cálculo · estabelecimento prestador · itbi · iptu · icms · lista anexa · denominação · preço do serviço
 
@@ -3413,23 +4434,6 @@ Parágrafo único. A observância das normas referidas neste artigo exclui a imp
 > 💡 Erro do Fisco livra da multa, não do tributo.
 >
 
-> **Como já foi cobrado (questão inédita)**
->
-> Os atos normativos expedidos pelas autoridades administrativas constituem normas complementares das leis, dos tratados e das convenções internacionais e dos decretos.
->
-> **Gabarito:** Certo
->
-> **Resolução**
->
-> ⚖️ **Art. 100** ▸ **I** · CTN
->
-> 📌 Atos normativos das ==autoridades administrativas== são normas complementares das leis, tratados, convenções internacionais e decretos.
->
-> 🔑 atos normativos · autoridades administrativas · normas complementares · decretos
->
-> 💡 Atos normativos: primeiro item da lista.
->
-
 **Art. 84 · CF**
 
 **Art. 84.** Compete privativamente ao Presidente da República:
@@ -3464,7 +4468,39 @@ XII - conceder indulto e comutar penas, com audiência, se necessário, dos órg
 
 XIII - exercer o comando supremo das Forças Armadas, nomear os Comandantes da Marinha, do Exército e da Aeronáutica, promover seus oficiais-generais e nomeá-los para os cargos que lhes são privativos; (Redação dada pela Emenda Constitucional nº 23, de 1999)
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+XIV - nomear, após aprovação pelo Senado Federal, os Ministros do Supremo Tribunal Federal e dos Tribunais Superiores, os Governadores de Territórios, o Procurador-Geral da República, o presidente e os diretores do banco central e outros servidores, quando determinado em lei;
+
+XV - nomear, observado o disposto no art. 73, os Ministros do Tribunal de Contas da União;
+
+XVI - nomear os magistrados, nos casos previstos nesta Constituição, e o Advogado-Geral da União;
+
+XVII - nomear membros do Conselho da República, nos termos do art. 89, VII;
+
+XVIII - convocar e presidir o Conselho da República e o Conselho de Defesa Nacional;
+
+XIX - declarar guerra, no caso de agressão estrangeira, autorizado pelo Congresso Nacional ou referendado por ele, quando ocorrida no intervalo das sessões legislativas, e, nas mesmas condições, decretar, total ou parcialmente, a mobilização nacional;
+
+XX - celebrar a paz, autorizado ou com o referendo do Congresso Nacional;
+
+XXI - conferir condecorações e distinções honoríficas;
+
+XXII - permitir, nos casos previstos em ==lei complementar==, que forças estrangeiras transitem pelo território nacional ou nele permaneçam temporariamente;
+
+XXIII - enviar ao Congresso Nacional o plano plurianual, o projeto de lei de diretrizes orçamentárias e as propostas de orçamento previstos nesta Constituição;
+
+XXIV - prestar, anualmente, ao Congresso Nacional, dentro de sessenta dias após a abertura da sessão legislativa, as contas referentes ao exercício anterior;
+
+XXV - prover e extinguir os cargos públicos federais, na forma da lei;
+
+XXVI - editar medidas provisórias com força de lei, nos termos do art. 62;
+
+XXVII - exercer outras atribuições previstas nesta Constituição.
+
+XXVIII - propor ao Congresso Nacional a decretação do estado de calamidade pública de âmbito nacional previsto nos arts. 167- B, 167-C, 167-D, 167-E, 167-F e 167-G desta Constituição. (Incluído pela Emenda Constitucional nº 109, de 2021)
+
+XXIX - fixar a Política Nacional de Inteligência. (Incluído pela Emenda Constitucional nº 142, de 2026)
+
+Parágrafo único. O Presidente da República poderá delegar as atribuições mencionadas nos incisos VI, XII e XXV, primeira parte, aos Ministros de Estado, ao Procurador-Geral da República ou ao Advogado-Geral da União, que observarão os limites traçados nas respectivas delegações.
 
 
 > **Como já foi cobrado (questão inédita)**
@@ -3482,25 +4518,6 @@ XIII - exercer o comando supremo das Forças Armadas, nomear os Comandantes da M
 > 🔑 decreto · extinção de funções ou cargos públicos · vagos
 >
 > 🪤 Extinção de cargo ocupado exige lei.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Compete privativamente ao Presidente da República sancionar, promulgar e fazer publicar as leis, bem como expedir decretos e regulamentos para sua fiel execução.
->
-> **Gabarito:** Certo
->
-> **Resolução**
->
-> ⚖️ **Art. 84** ▸ **IV** · CF/1988
->
-> 📌 Presidente da República sanciona, promulga e publica as leis e ==expede decretos e regulamentos== para fiel execução, atribuição ==privativa== sua.
->
-> 🔑 sancionar · promulgar · decretos · regulamentos
->
-> 🪤 Decreto regulamentar não inova a ordem jurídica; só detalha a lei para que seja bem executada.
->
-> 💡 Sanciona, promulga, publica e regulamenta: o decreto serve à lei.
 >
 
 > **Pegadinha provável:** Extinção de cargo ocupado exige lei.
@@ -3527,7 +4544,27 @@ VII - fixar idêntico subsídio para os Deputados Federais e os Senadores, obser
 
 VIII - fixar os subsídios do Presidente e do Vice-Presidente da República e dos Ministros de Estado, observado o que dispõem os arts. 37, XI, 39, § 4º, 150, II, 153, III, e 153, § 2º, I; (Redação dada pela Emenda Constitucional nº 19, de 1998)
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+IX - julgar anualmente as contas prestadas pelo Presidente da República e apreciar os relatórios sobre a execução dos planos de governo;
+
+X - fiscalizar e controlar, diretamente, ou por qualquer de suas Casas, os atos do Poder Executivo, incluídos os da administração indireta;
+
+X-A - fiscalizar e controlar a atividade de inteligência; (Incluído pela Emenda Constitucional nº 142, de 2026)
+
+XI - zelar pela preservação de sua competência legislativa em face da atribuição normativa dos outros Poderes;
+
+XII - apreciar os atos de concessão e renovação de concessão de emissoras de rádio e televisão;
+
+XIII - escolher dois terços dos membros do Tribunal de Contas da União;
+
+XIV - aprovar iniciativas do Poder Executivo referentes a atividades nucleares;
+
+XV - autorizar referendo e convocar plebiscito;
+
+XVI - autorizar, em terras indígenas, a exploração e o aproveitamento de recursos hídricos e a pesquisa e lavra de riquezas minerais;
+
+XVII - aprovar, previamente, a alienação ou concessão de terras públicas com área superior a dois mil e quinhentos hectares.
+
+XVIII - decretar o estado de calamidade pública de âmbito nacional previsto nos arts. 167-B, 167-C, 167-D, 167-E, 167-F e 167- G desta Constituição. (Incluído pela Emenda Constitucional nº 109, de 2021)
 
 
 > **Como já foi cobrado (questão inédita)**
@@ -3547,23 +4584,6 @@ VIII - fixar os subsídios do Presidente e do Vice-Presidente da República e do
 > 🪤 Item reproduz a competência do Congresso sobre as medidas excepcionais; confirme os verbos: aprovar, autorizar e suspender.
 >
 > 💡 Defesa e intervenção: aprova; sítio: autoriza.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> O Congresso Nacional fixa, por decreto legislativo, subsídios distintos para Deputados Federais e Senadores, de acordo com as atribuições de cada Casa.
->
-> **Gabarito:** Errado
->
-> **Resolução**
->
-> ⚖️ **Art. 49** ▸ **VII** · CF/1988
->
-> 📌 Subsídios de Deputados Federais e Senadores são fixados por ==decreto legislativo== em ==idêntico valor==, e não ~~distintos~~ por Casa.
->
-> 🔑 decreto legislativo · subsídios distintos · Deputados Federais · Senadores
->
-> 💡 Mesma Casa legislativa, mesmo subsídio: o valor é igual.
 >
 
 > **Pegadinha provável:** Item reproduz a competência do Congresso sobre as medidas excepcionais; confirme os verbos: aprovar, autorizar e suspender.
@@ -3592,7 +4612,219 @@ IX - é livre a expressão da atividade intelectual, artística, científica e d
 
 X - são invioláveis a intimidade, a vida privada, a honra e a imagem das pessoas, assegurado o direito a indenização pelo dano material ou moral decorrente de sua violação;
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+XI - a casa é asilo inviolável do indivíduo, ninguém nela podendo penetrar sem consentimento do morador, salvo em caso de flagrante delito ou desastre, ou para prestar socorro, ou, durante o dia, por determinação judicial; (Vide Lei nº 13.105, de 2015) (Vigência)
+
+XII - é inviolável o sigilo da correspondência e das comunicações telegráficas, de dados e das comunicações telefônicas, salvo, no último caso, por ordem judicial, nas hipóteses e na forma que a lei estabelecer para fins de investigação criminal ou instrução processual penal; (Vide Lei nº 9.296, de 1996)
+
+XIII - é livre o exercício de qualquer trabalho, ofício ou profissão, atendidas as qualificações profissionais que a lei estabelecer;
+
+XIV - é assegurado a todos o acesso à informação e resguardado o sigilo da fonte, quando necessário ao exercício profissional;
+
+XV - é livre a locomoção no território nacional em tempo de paz, podendo qualquer pessoa, nos termos da lei, nele entrar, permanecer ou dele sair com seus bens;
+
+XVI - todos podem reunir-se pacificamente, sem armas, em locais abertos ao público, independentemente de autorização, desde que não frustrem outra reunião anteriormente convocada para o mesmo local, sendo apenas exigido prévio aviso à autoridade competente;
+
+XVII - é plena a liberdade de associação para fins lícitos, vedada a de caráter paramilitar;
+
+XVIII - a criação de associações e, na forma da lei, a de cooperativas independem de autorização, sendo vedada a interferência estatal em seu funcionamento;
+
+XIX - as associações só poderão ser compulsoriamente dissolvidas ou ter suas atividades suspensas por decisão judicial, exigindo-se, no primeiro caso, o trânsito em julgado;
+
+XX - ninguém poderá ser compelido a associar-se ou a permanecer associado;
+
+XXI - as entidades associativas, quando expressamente autorizadas, têm legitimidade para representar seus filiados judicial ou extrajudicialmente;
+
+XXII - é garantido o direito de propriedade;
+
+XXIII - a propriedade atenderá a sua função social;
+
+XXIV - a lei estabelecerá o procedimento para desapropriação por necessidade ou utilidade pública, ou por interesse social, mediante justa e prévia indenização em dinheiro, ressalvados os casos previstos nesta Constituição;
+
+XXV - no caso de iminente perigo público, a autoridade competente poderá usar de propriedade particular, assegurada ao proprietário indenização ulterior, se houver dano;
+
+XXVI - a pequena propriedade rural, assim definida em lei, desde que trabalhada pela família, não será objeto de penhora para pagamento de débitos decorrentes de sua atividade produtiva, dispondo a lei sobre os meios de financiar o seu desenvolvimento;
+
+XXVII - aos autores pertence o direito exclusivo de utilização, publicação ou reprodução de suas obras, transmissível aos herdeiros pelo tempo que a lei fixar;
+
+XXVIII - são assegurados, nos termos da lei:
+
+a) a proteção às participações individuais em obras coletivas e à reprodução da imagem e voz humanas, inclusive nas atividades desportivas;
+
+b) o direito de fiscalização do aproveitamento econômico das obras que criarem ou de que participarem aos criadores, aos intérpretes e às respectivas representações sindicais e associativas;
+
+XXIX - a lei assegurará aos autores de inventos industriais privilégio temporário para sua utilização, bem como proteção às criações industriais, à propriedade das marcas, aos nomes de empresas e a outros signos distintivos, tendo em vista o interesse social e o desenvolvimento tecnológico e econômico do País;
+
+XXX - é garantido o direito de herança;
+
+XXXI - a sucessão de bens de estrangeiros situados no País será regulada pela lei brasileira em benefício do cônjuge ou dos filhos brasileiros, sempre que não lhes seja mais favorável a lei pessoal do "de cujus";
+
+XXXII - o Estado promoverá, na forma da lei, a defesa do consumidor;
+
+XXXIII - todos têm direito a receber dos órgãos públicos informações de seu interesse particular, ou de interesse coletivo ou geral, que serão prestadas no prazo da lei, sob pena de responsabilidade, ressalvadas aquelas cujo sigilo seja imprescindível à segurança da sociedade e do Estado; (Regulamento) (Vide Lei nº 12.527, de 2011)
+
+XXXIV - são a todos assegurados, independentemente do pagamento de taxas:
+
+a) o direito de petição aos Poderes Públicos em defesa de direitos ou contra ilegalidade ou abuso de poder;
+
+b) a obtenção de certidões em repartições públicas, para defesa de direitos e esclarecimento de situações de interesse pessoal;
+
+XXXV - a lei não excluirá da apreciação do Poder Judiciário lesão ou ameaça a direito;
+
+XXXVI - a lei não prejudicará o direito adquirido, o ato jurídico perfeito e a coisa julgada;
+
+XXXVII - não haverá juízo ou tribunal de exceção;
+
+XXXVIII - é reconhecida a instituição do júri, com a organização que lhe der a lei, assegurados:
+
+a) a plenitude de defesa;
+
+b) o sigilo das votações;
+
+c) a soberania dos veredictos;
+
+d) a competência para o julgamento dos crimes dolosos contra a vida;
+
+XXXIX - não há crime sem lei anterior que o defina, nem pena sem prévia cominação legal;
+
+XL - a lei penal não retroagirá, salvo para beneficiar o réu;
+
+XLI - a lei punirá qualquer discriminação atentatória dos direitos e liberdades fundamentais;
+
+XLII - a prática do racismo constitui crime inafiançável e imprescritível, sujeito à pena de reclusão, nos termos da lei;
+
+XLIII - a lei considerará crimes inafiançáveis e insuscetíveis de graça ou anistia a prática da tortura , o tráfico ilícito de entorpecentes e drogas afins, o terrorismo e os definidos como crimes hediondos, por eles respondendo os mandantes, os executores e os que, podendo evitá-los, se omitirem; (Regulamento)
+
+XLIV - constitui crime inafiançável e imprescritível a ação de grupos armados, civis ou militares, contra a ordem constitucional e o Estado Democrático;
+
+XLV - nenhuma pena passará da pessoa do condenado, podendo a obrigação de reparar o dano e a decretação do perdimento de bens ser, nos termos da lei, estendidas aos sucessores e contra eles executadas, até o limite do valor do patrimônio transferido;
+
+XLVI - a lei regulará a individualização da pena e adotará, entre outras, as seguintes:
+
+a) privação ou restrição da liberdade;
+
+b) perda de bens;
+
+c) multa;
+
+d) prestação social alternativa;
+
+e) suspensão ou interdição de direitos;
+
+XLVI-A - a lei definirá as atividades ilícitas próprias de organizações criminosas de alta periculosidade ou lesividade, tais como comando ou facção criminosos, organização paramilitar e milícia privada, e disciplinará sanções mais gravosas e regime legal especial aplicáveis aos seus integrantes e líderes, proporcionais às posições hierárquicas que ocupem, bem como aos autores de crimes de alta lesividade, cometidos mediante emprego de violência ou grave ameaça à pessoa, em especial contra a vida e a dignidade sexual de mulheres, crianças e adolescentes, no que couber, devendo dispor sobre: (Incluído pela Emenda Constitucional nº 142, de 2026)
+
+a) a obrigatoriedade de prisão provisória ou definitiva em estabelecimento penal estadual ou federal de segurança máxima ou de natureza especial e, se necessário, em regime disciplinar diferenciado; (Incluída pela Emenda Constitucional nº 142, de 2026)
+
+b) a restrição ou vedação de concessão de progressão de regime e de liberdade provisória, com ou sem fiança, inclusive em audiência de custódia, e de realização de acordo de não persecução penal, quando cabível, em razão da ocorrência de reiteração delitiva e do perigo de manutenção de sua liberdade; (Incluída pela Emenda Constitucional nº 142, de 2026)
+
+c) a restrição ou vedação de conversão da pena privativa de liberdade em penas restritivas de direito, de concessão de suspensão condicional da pena e de livramento condicional, quando for o caso, de remição da pena e de concessão de saída temporária; (Incluída pela Emenda Constitucional nº 142, de 2026)
+
+d) a imposição de medidas cautelares de natureza patrimonial; (Incluída pela Emenda Constitucional nº 142, de 2026)
+
+e) a expropriação de todo e qualquer bem, direito ou valor de conteúdo econômico envolvido com as atividades criminosas, sem indenização, com destinação a fundo especial com finalidade específica; (Incluída pela Emenda Constitucional nº 142, de 2026)
+
+f) a responsabilização civil, penal e administrativa de pessoa jurídica envolvida, sem prejuízo da responsabilidade individual de seus dirigentes; (Incluída pela Emenda Constitucional nº 142, de 2026)
+
+g) os meios, as ações e os programas para a proteção e compensação ao noticiante de atos ilícitos e aos seus familiares; (Incluída pela Emenda Constitucional nº 142, de 2026)
+
+XLVII - não haverá penas:
+
+a) de morte, salvo em caso de guerra declarada, nos termos do art. 84, XIX;
+
+b) de caráter perpétuo;
+
+c) de trabalhos forçados;
+
+d) de banimento;
+
+e) cruéis;
+
+XLVIII - a pena será cumprida em estabelecimentos distintos, de acordo com a natureza do delito, a idade e o sexo do apenado;
+
+XLIX - é assegurado aos presos o respeito à integridade física e moral;
+
+L - às presidiárias serão asseguradas condições para que possam permanecer com seus filhos durante o período de amamentação;
+
+LI - nenhum brasileiro será extraditado, salvo o naturalizado, em caso de crime comum, praticado antes da naturalização, ou de comprovado envolvimento em tráfico ilícito de entorpecentes e drogas afins, na forma da lei;
+
+LII - não será concedida extradição de estrangeiro por crime político ou de opinião;
+
+LIII - ninguém será processado nem sentenciado senão pela autoridade competente;
+
+LIV - ninguém será privado da liberdade ou de seus bens sem o devido processo legal;
+
+LV - aos litigantes, em processo judicial ou administrativo, e aos acusados em geral são assegurados o contraditório e ampla defesa, com os meios e recursos a ela inerentes;
+
+LVI - são inadmissíveis, no processo, as provas obtidas por meios ilícitos;
+
+LVII - ninguém será considerado culpado até o trânsito em julgado de sentença penal condenatória;
+
+LVIII - o civilmente identificado não será submetido a identificação criminal, salvo nas hipóteses previstas em lei; (Regulamento)
+
+LIX - será admitida ação privada nos crimes de ação pública, se esta não for intentada no prazo legal;
+
+LX - a lei só poderá restringir a publicidade dos atos processuais quando a defesa da intimidade ou o interesse social o exigirem;
+
+LXI - ninguém será preso senão em flagrante delito ou por ordem escrita e fundamentada de autoridade judiciária competente, salvo nos casos de transgressão militar ou crime propriamente militar, definidos em lei;
+
+LXII - a prisão de qualquer pessoa e o local onde se encontre serão comunicados imediatamente ao juiz competente e à família do preso ou à pessoa por ele indicada;
+
+LXIII - o preso será informado de seus direitos, entre os quais o de permanecer calado, sendo-lhe assegurada a assistência da família e de advogado;
+
+LXIV - o preso tem direito à identificação dos responsáveis por sua prisão ou por seu interrogatório policial;
+
+LXV - a prisão ilegal será imediatamente relaxada pela autoridade judiciária;
+
+LXVI - ninguém será levado à prisão ou nela mantido, quando a lei admitir a liberdade provisória, com ou sem fiança;
+
+LXVII - não haverá prisão civil por dívida, salvo a do responsável pelo inadimplemento voluntário e inescusável de obrigação alimentícia e a do depositário infiel;
+
+LXVIII - conceder-se-á "habeas-corpus" sempre que alguém sofrer ou se achar ameaçado de sofrer violência ou coação em sua liberdade de locomoção, por ilegalidade ou abuso de poder;
+
+LXIX - conceder-se-á mandado de segurança para proteger direito líquido e certo, não amparado por "habeas-corpus" ou "habeas-data", quando o responsável pela ilegalidade ou abuso de poder for autoridade pública ou agente de pessoa jurídica no exercício de atribuições do Poder Público;
+
+LXX - o mandado de segurança coletivo pode ser impetrado por:
+
+a) partido político com representação no Congresso Nacional;
+
+b) organização sindical, entidade de classe ou associação legalmente constituída e em funcionamento há pelo menos um ano, em defesa dos interesses de seus membros ou associados;
+
+LXXI - conceder-se-á mandado de injunção sempre que a falta de norma regulamentadora torne inviável o exercício dos direitos e liberdades constitucionais e das prerrogativas inerentes à nacionalidade, à soberania e à cidadania;
+
+LXXII - conceder-se-á "habeas-data":
+
+a) para assegurar o conhecimento de informações relativas à pessoa do impetrante, constantes de registros ou bancos de dados de entidades governamentais ou de caráter público;
+
+b) para a retificação de dados, quando não se prefira fazê-lo por processo sigiloso, judicial ou administrativo;
+
+LXXIII - qualquer cidadão é parte legítima para propor ação popular que vise a anular ato lesivo ao patrimônio público ou de entidade de que o Estado participe, à moralidade administrativa, ao meio ambiente e ao patrimônio histórico e cultural, ficando o autor, salvo comprovada má-fé, isento de custas judiciais e do ônus da sucumbência;
+
+LXXIV - o Estado prestará assistência jurídica integral e gratuita aos que comprovarem insuficiência de recursos;
+
+LXXV - o Estado indenizará o condenado por erro judiciário, assim como o que ficar preso além do tempo fixado na sentença;
+
+LXXVI - são gratuitos para os reconhecidamente pobres, na forma da lei: (Vide Lei nº 7.844, de 1989)
+
+a) o registro civil de nascimento;
+
+b) a certidão de óbito;
+
+LXXVII - são gratuitas as ações de "habeas-corpus" e "habeas-data", e, na forma da lei, os atos necessários ao exercício da cidadania. (Regulamento)
+
+LXXVIII - a todos, no âmbito judicial e administrativo, são assegurados a razoável duração do processo e os meios que garantam a celeridade de sua tramitação. (Incluído pela Emenda Constitucional nº 45, de 2004) (Vide ADIN 3392)
+
+LXXIX - é assegurado, nos termos da lei, o direito à proteção dos dados pessoais, inclusive nos meios digitais. (Incluído pela Emenda Constitucional nº 115, de 2022)
+
+LXXX - é assegurada às vítimas de infração penal a tutela judicial efetiva, compreendendo direitos à proteção, à informação, à assistência, ao acesso à justiça e à participação no processo penal, especialmente às mulheres, na forma da lei; (Incluído pela Emenda Constitucional nº 142, de 2026)
+
+LXXXI - a pena será imposta e executada com o rigor necessário para a prestação de justiça à vítima, a reparação do dano causado e a proteção da sociedade, com vistas à prevenção de novo ilícito. (Incluído pela Emenda Constitucional nº 142, de 2026)
+
+§ 1º As normas definidoras dos direitos e garantias fundamentais têm aplicação imediata.
+
+§ 2º Os direitos e garantias expressos nesta Constituição não excluem outros decorrentes do regime e dos princípios por ela adotados, ou dos ==tratados internacionais== em que a República Federativa do Brasil seja parte.
+
+§ 3º Os tratados e convenções internacionais sobre direitos humanos que forem aprovados, em cada Casa do Congresso Nacional, em dois turnos, por três quintos dos votos dos respectivos membros, serão equivalentes às emendas constitucionais. (Incluído pela Emenda Constitucional nº 45, de 2004) (Vide ADIN 3392) (Vide Atos decorrentes do disposto no § 3º do art. 5º da Constituição)
+
+§ 4º O Brasil se submete à jurisdição de Tribunal Penal Internacional a cuja criação tenha manifestado adesão. (Incluído pela Emenda Constitucional nº 45, de 2004)
 
 
 > **Como já foi cobrado (questão inédita)**
@@ -3611,25 +4843,6 @@ X - são invioláveis a intimidade, a vida privada, a honra e a imagem das pesso
 >
 > 💡 Direito fundamental: aplicação imediata.
 >
-
-> **Como já foi cobrado (questão inédita)**
->
-> Todos são iguais perante a lei, sem distinção de qualquer natureza, o que inclui a igualdade de homens e mulheres em direitos e obrigações, nos termos da Constituição.
->
-> **Gabarito:** Certo
->
-> **Resolução**
->
-> ⚖️ **Art. 5º** ▸ **caput e I** · CF/1988
->
-> 📌 Todos são ==iguais perante a lei==, sem distinção, e ==homens e mulheres== têm igualdade em direitos e obrigações.
->
-> 🔑 iguais perante a lei · homens e mulheres · direitos e obrigações
->
-> 🪤 A igualdade entre homens e mulheres vale nos termos da Constituição, não da lei.
->
-
-> **Pegadinha provável:** A igualdade entre homens e mulheres vale nos termos da Constituição, não da lei.
 
 **Art. 98 · CTN**
 
@@ -3655,23 +4868,6 @@ X - são invioláveis a intimidade, a vida privada, a honra e a imagem das pesso
 > 💡 Tratado prevalece, antes ou depois.
 >
 
-> **Como já foi cobrado (questão inédita)**
->
-> A legislação tributária interna posterior à celebração de um tratado internacional pode afastar suas disposições, não estando obrigada a observá-lo.
->
-> **Gabarito:** Errado
->
-> **Resolução**
->
-> ⚖️ **Art. 98** · CTN
->
-> 📌 A legislação interna posterior ==deve observar== o tratado, e não pode ~~afastar suas disposições~~.
->
-> 🔑 legislação tributária interna · tratado internacional · afastar suas disposições · observá-lo
->
-> 💡 Lei posterior não derroga tratado tributário.
->
-
 **Art. 97 · CTN**
 
 **Art. 97.** Sòmente a lei pode estabelecer:
@@ -3692,62 +4888,6 @@ VI - as hipóteses de exclusão, suspensão e extinção de créditos tributári
 
 § 2º Não constitui majoração de tributo, para os fins do disposto no inciso II dêste artigo, a atualização do valor monetário da respectiva ==base de cálculo==.
 
-
-> **Como já foi cobrado — CEBRASPE / 2024**
->
-> No que concerne à anistia tributária, assinale a opção correta à luz do disposto no CTN.
->
-> - A) A anistia tributária pode ser concedida limitadamente a contribuintes com idade avançada.
->
-> - B) A concessão da anistia tributária exige aprovação por meio de lei.
->
-> - C) A concessão da anistia tributária alcança os atos que sejam praticados com simulação pelo sujeito passivo, desde que não configurem crime.
->
-> - D) A anistia tributária pode abranger infrações cometidas antes ou após a vigência da norma que a concede.
->
-> - E) A concessão da anistia tributária alcança os atos qualificados em lei como crimes ou contravenções, desde que de natureza tributária.
->
-> **Gabarito:** B
->
-> **Resolução**
->
-> ⚖️ **Art. 97** ▸ **VI** · CTN (Lei 5.172/1966)
->
-> 📌 A concessão de anistia exige ==lei==, e não ~~ato administrativo~~.
->
-> 🔑 anistia tributária · lei · simulação · crimes ou contravenções
->
-> 🪤 Achar que a anistia alcança fraude, simulação ou crimes.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; a limitação permitida é regional ou por condições peculiares, e não por idade do contribuinte.
->
-> - Letra C: Errada; a anistia não alcança atos praticados com dolo, fraude ou simulação.
->
-> - Letra D: Errada; só alcança infrações anteriores à vigência da lei concessora.
->
-> - Letra E: Errada; atos qualificados em lei como crimes ou contravenções ficam fora da anistia, mesmo tributários.
->
-
-> **Como já foi cobrado — CEBRASPE / 2021**
->
-> Considerando as noções e os elementos fundamentais associados dos tributos no Brasil, julgue o item seguinte. Base de cálculo é o valor sobre o qual se aplica a alíquota do tributo, devendo ser definida em lei complementar para o cumprimento do princípio da legalidade, único que se aplica à base de cálculo.
->
-> **Gabarito:** Errado
->
-> **Resolução**
->
-> ⚖️ **Art. 97** ▸ **IV** · CTN
->
-> 📌 Base de cálculo exige ==lei== ordinária, e não ~~lei complementar~~, e sujeita-se a outros princípios além da legalidade.
->
-> 🔑 base de cálculo · alíquota · legalidade · lei complementar
->
-> 💡 Base de cálculo: lei; norma geral: LC.
->
-
-> **Pegadinha provável:** Achar que a anistia alcança fraude, simulação ou crimes.
 
 **Art. 59 · CF**
 
@@ -3770,78 +4910,50 @@ VII - resoluções.
 Parágrafo único. ==Lei complementar== disporá sobre a elaboração, redação, alteração e consolidação das leis.
 
 
-> **Como já foi cobrado (questão inédita)**
->
-> A lei complementar disporá sobre a elaboração, redação, alteração e consolidação das leis, e as leis complementares são aprovadas por maioria absoluta.
->
-> **Gabarito:** Certo
->
-> **Resolução**
->
-> ⚖️ **Art. 59** ▸ **parágrafo único** · CF/1988
->
-> 📌 ==Lei complementar== dispõe sobre ==elaboração== e consolidação das leis e exige maioria absoluta.
->
-> 🔑 lei complementar · elaboração · consolidação · maioria absoluta
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> O processo legislativo compreende a elaboração de emendas à Constituição, leis complementares, leis ordinárias, leis delegadas, medidas provisórias, decretos legislativos e resoluções.
->
-> **Gabarito:** Certo
->
-> **Resolução**
->
-> ⚖️ **Art. 59** · CF/1988
->
-> 📌 O processo legislativo abrange emendas, leis ==complementares==, ordinárias, delegadas, medidas provisórias, decretos legislativos e ==resoluções==.
->
-> 🔑 processo legislativo · leis delegadas · medidas provisórias · decretos legislativos
->
-> 🪤 A lista é de sete espécies; não inclui decretos do Executivo nem portarias.
->
-> 💡 Sete espécies: E-C-O-D-M-D-R.
->
-
-> **Pegadinha provável:** A lista é de sete espécies; não inclui decretos do Executivo nem portarias.
-
 **Art. 96 · CTN**
 
 **Art. 96.** A expressão "legislação tributária" compreende as leis, os tratados e as convenções internacionais, os ==decretos== e as ==normas complementares== que versem, no todo ou em parte, sôbre tributos e relações jurídicas a eles pertinentes.
 
 
-> **Como já foi cobrado (questão inédita)**
->
-> A expressão legislação tributária abrange somente as leis e os tratados internacionais que tratem integralmente de tributos, excluindo-se os decretos e as normas complementares.
->
-> **Gabarito:** Errado
->
-> **Resolução**
->
-> ⚖️ **Art. 96** · CTN
->
-> 📌 Legislação tributária abrange ==leis, tratados, convenções internacionais, decretos e normas complementares== sobre tributos e relações jurídicas a eles pertinentes; e não ~~somente leis e tratados~~.
->
-> 🔑 legislação tributária · tratados internacionais · decretos · normas complementares
->
-> 💡 Legislação tributária é gênero amplo: inclui decretos e normas complementares.
->
+**Art. 99 · CTN**
 
-> **Como já foi cobrado (questão inédita)**
->
-> A expressão legislação tributária compreende as leis, os tratados e as convenções internacionais, os decretos e as normas complementares que versem, no todo ou em parte, sobre tributos e relações jurídicas a eles pertinentes.
->
-> **Gabarito:** Certo
->
-> **Resolução**
->
-> ⚖️ **Art. 96** · CTN
->
-> 📌 A ==legislação tributária== compreende leis, tratados, decretos e ==normas complementares== sobre tributos, no todo ou em parte.
->
-> 🔑 legislação tributária · tratados · decretos · normas complementares
->
+**Art. 99.** O conteúdo e o alcance dos ==decretos== restringem-se aos das leis em função das quais sejam expedidos, determinados com observância das regras de interpretação estabelecidas nesta Lei.
+
+
+**Art. 69 · CF**
+
+**Art. 69.** As leis complementares serão aprovadas por maioria absoluta.
+
+
+**Art. 83 · CF**
+
+**Art. 83.** O Presidente e o Vice-Presidente da República não poderão, sem licença do Congresso Nacional, ausentar-se do País por período superior a quinze dias, sob pena de perda do cargo.
+
+
+**Art. 73 · CF**
+
+**Art. 73.** O Tribunal de Contas da União, integrado por nove Ministros, tem sede no Distrito Federal, quadro próprio de pessoal e jurisdição em todo o território nacional, exercendo, no que couber, as atribuições previstas no art. 96.
+
+§ 1º Os Ministros do Tribunal de Contas da União serão nomeados dentre brasileiros que satisfaçam os seguintes requisitos:
+
+I - mais de trinta e cinco e menos de setenta anos de idade; (Redação dada pela Emenda Constitucional nº 122, de 2022)
+
+II - idoneidade moral e reputação ilibada;
+
+III - notórios conhecimentos jurídicos, contábeis, econômicos e financeiros ou de administração pública;
+
+IV - mais de dez anos de exercício de função ou de efetiva atividade profissional que exija os conhecimentos mencionados no inciso anterior.
+
+§ 2º Os Ministros do Tribunal de Contas da União serão escolhidos:
+
+I - um terço pelo Presidente da República, com aprovação do Senado Federal, sendo dois alternadamente dentre auditores e membros do Ministério Público junto ao Tribunal, indicados em lista tríplice pelo Tribunal, segundo os critérios de antigüidade e merecimento;
+
+II - dois terços pelo Congresso Nacional.
+
+§ 3° Os Ministros do Tribunal de Contas da União terão as mesmas garantias, prerrogativas, impedimentos, vencimentos e vantagens dos Ministros do Superior Tribunal de Justiça, aplicando-se-lhes, quanto à aposentadoria e pensão, as normas constantes do art. 40. (Redação dada pela Emenda Constitucional nº 20, de 1998)
+
+§ 4º O auditor, quando em substituição a Ministro, terá as mesmas garantias e impedimentos do titular e, quando no exercício das demais atribuições da judicatura, as de juiz de Tribunal Regional Federal.
+
 
 **Palavras-chave:** normas complementares · decretos · legislação tributária interna · penalidades · juros de mora · tratados internacionais · base de cálculo · lei complementar
 
@@ -3917,47 +5029,6 @@ III - os ==convênios== a que se refere o inciso IV do art. 100, na data nêles 
 > 🔑 convênio · União · Distrito Federal · entra em vigor
 >
 
-> **Como já foi cobrado (questão inédita)**
->
-> Salvo disposição em contrário, os atos administrativos normativos expedidos pelas autoridades administrativas (art. 100, I, do CTN) entram em vigor:
->
-> - A) 30 dias após a data da sua publicação.
->
-> - B) no primeiro dia do exercício seguinte ao da publicação.
->
-> - C) na data da sua publicação.
->
-> - D) na data neles prevista, como ocorre com os convênios.
->
-> - E) 90 dias após a data da sua publicação.
->
-> **Gabarito:** C
->
-> **Resolução**
->
-> ⚖️ **Art. 103** ▸ **inciso I** · CTN
->
-> 📌 Os atos administrativos normativos entram em vigor ==na data da publicação==, salvo disposição em contrário.
->
-> 🔑 atos normativos · publicação · art. 100, I
->
-> 🪤 Trocar o prazo do ato pelo das decisões.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; O prazo de 30 dias é das decisões com eficácia normativa.
->
-> - Letra B: Errada; Essa regra vale para impostos sobre patrimônio ou renda, em hipóteses específicas.
->
-> - Letra D: Errada; A data prevista no ato é regra dos convênios.
->
-> - Letra E: Errada; A norma não prevê prazo de 90 dias.
->
-> 💡 Ato = publicação; decisão = 30 dias; convênio = data prevista.
->
-
-> **Pegadinha provável:** Trocar o prazo do ato pelo das decisões.
-
 **Art. 104 · CTN**
 
 **Art. 104.** Entram em vigor no primeiro dia do ==exercício seguinte== àquele em que ocorra a sua publicação os dispositivos de lei, referentes a impostos sobre o patrimônio ou a renda:
@@ -3989,42 +5060,13 @@ III - que extinguem ou reduzem isenções, salvo se a lei dispuser de maneira ma
 >
 > ⚖️ **Art. 104** ▸ **inciso III** · CTN
 >
-> 📌 A extinção ou redução de isenções vigora no exercício seguinte, ==salvo lei mais favorável== ao contribuinte.
+> 📌 A extinção ou redução de isenções vigora no exercício seguinte, ==salvo lei mais favorável== ao contribuinte (art. 178).
 >
 > 🔑 isenções · exercício seguinte · lei mais favorável · art. 178
 >
 > 🪤 Esquecer a ressalva da lei mais favorável.
 >
-> ⚠️ ERROS
->
-> - Letra B: Errada; Regra geral é o exercício seguinte, salvo lei mais favorável.
->
-> - Letra C: Errada; A norma não prevê prazo de 30 dias.
->
-> - Letra D: Errada; A norma não exige convênio.
->
-> - Letra E: Errada; A norma ressalva a lei mais favorável ao contribuinte.
->
 > 💡 Reduz isenção = exercício seguinte, salvo mais favorável.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Os dispositivos de lei que instituem ou majoram impostos sobre o patrimônio ou a renda entram em vigor no primeiro dia do exercício seguinte àquele em que ocorra sua publicação.
->
-> **Gabarito:** Certo
->
-> **Resolução**
->
-> ⚖️ **Art. 104** ▸ **I** · CTN
->
-> 📌 Impostos sobre ==patrimônio ou renda== instituídos ou majorados entram em vigor no primeiro dia do exercício seguinte ao da publicação.
->
-> 🔑 patrimônio ou a renda · instituem ou majoram · primeiro dia do exercício seguinte
->
-> ⚠️ Ver ressalvas do dispositivo quanto a impostos sobre patrimônio ou renda; conferir o texto vigente.
->
-> 💡 Patrimônio e renda: vigência em 1º de janeiro seguinte.
 >
 
 > **Pegadinha provável:** Esquecer a ressalva da lei mais favorável.
@@ -4060,34 +5102,7 @@ III - que extinguem ou reduzem isenções, salvo se a lei dispuser de maneira ma
 >
 > 🪤 Supor extraterritorialidade automática.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; Só há vigência extraterritorial nos limites reconhecidos por convênio ou lei de normas gerais.
->
-> - Letra C: Errada; A norma não prevê autorização judicial.
->
-> - Letra D: Errada; A norma não limita a Estados limítrofes nem prevê reciprocidade.
->
-> - Letra E: Errada; A extraterritorialidade depende de convênio ou lei de normas gerais, não só da lei do ente.
->
 > 💡 Fora do território = só com convênio ou lei geral.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> A legislação tributária dos Estados, do Distrito Federal e dos Municípios pode vigorar fora dos respectivos territórios, desde que os convênios de que participem ou normas gerais expedidas pela União lhes reconheçam extraterritorialidade, nos limites dessas disposições.
->
-> **Gabarito:** Certo
->
-> **Resolução**
->
-> ⚖️ **Art. 102** · CTN
->
-> 📌 A legislação de Estados, DF e Municípios só tem ==extraterritorialidade== se convênios ou normas gerais da União a reconhecerem, ==nos limites== dessas disposições.
->
-> 🔑 extraterritorialidade · convênios · normas gerais expedidas pela União · respectivos territórios
->
-> 💡 Regra: território do ente; exceção: convênio ou norma geral da União.
 >
 
 > **Pegadinha provável:** Supor extraterritorialidade automática.
@@ -4123,16 +5138,6 @@ III - que extinguem ou reduzem isenções, salvo se a lei dispuser de maneira ma
 >
 > 🪤 Afirmar que o CTN exclui as normas gerais de vigência.
 >
-> ⚠️ ERROS
->
-> - Letra B: Errada; A norma manda aplicar as normas jurídicas em geral, ressalvado o previsto no capítulo.
->
-> - Letra C: Errada; O CTN remete às normas jurídicas em geral, não a regras exclusivas de cada ente.
->
-> - Letra D: Errada; Há ressalva: o previsto no Capítulo da vigência da legislação tributária.
->
-> - Letra E: Errada; A norma remete às normas jurídicas em geral, não afasta-as.
->
 > 💡 Regra geral + ressalvas do Capítulo.
 >
 
@@ -4151,7 +5156,7 @@ III - que extinguem ou reduzem isenções, salvo se a lei dispuser de maneira ma
 - Os atos administrativos normativos entram em vigor na data da publicação, salvo disposição em contrário.
 - As decisões com eficácia normativa vigoram 30 dias após a publicação, quanto aos efeitos normativos.
 - Lei que institui ou majora imposto sobre patrimônio ou renda vigora no 1º dia do exercício seguinte ao da publicação.
-- A extinção ou redução de isenções vigora no exercício seguinte, salvo lei mais favorável ao contribuinte.
+- A extinção ou redução de isenções vigora no exercício seguinte, salvo lei mais favorável ao contribuinte (art. 178).
 
 > Macete: Regra: território do ente; exceção: convênio ou norma geral da União. Atos normativos: publicação; decisões normativas: 30 dias.
 
@@ -4228,56 +5233,7 @@ c) quando lhe comine ==penalidade== menos severa que a prevista na lei vigente a
 >
 > 🪤 Aplicar a lei vigente ao fato.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; retroage sem previsão expressa.
->
-> - Letra B: Errada; aplica-se a lei mais benéfica, não a do fato.
->
-> - Letra C: Errada; ato não definitivamente julgado, mas não há repetição automática de multa paga.
->
-> - Letra E: Errada; independe de autorização.
->
 > 💡 Penalidade menor: retroage.
->
-
-> **Como já foi cobrado — CEBRASPE / 2025**
->
-> A legislação tributária inovadora pode ser aplicada a atos pretéritos se
->
-> - A) for expressamente interpretativa, excluída a aplicação de penalidade à infração dos dispositivos interpretados.
->
-> - B) o ato for fraudulento.
->
-> - C) o ato tiver implicado no não pagamento do tributo, de acordo com a norma então vigente.
->
-> - D) defini-los como infração, excluída a aplicação de penalidade à infração dos dispositivos modificados.
->
-> - E) cominar penalidade menos branda.
->
-> **Gabarito:** A
->
-> **Resolução**
->
-> ⚖️ **Art. 106** ▸ **I** · CTN
->
-> 📌 Lei expressamente ==interpretativa== retroage, sem aplicar penalidade, e não ~~para tipificar infração~~.
->
-> 🔑 legislação tributária · expressamente interpretativa · atos pretéritos
->
-> 🪤 Achar que a lei nova pode punir atos pretéritos.
->
-> ⚠️ ERROS
->
-> - Letra B: Errada; fraude não autoriza retroação de lei inovadora.
->
-> - Letra C: Errada; não pagar tributo não autoriza retroação.
->
-> - Letra D: Errada; lei que define infração não retroage.
->
-> - Letra E: Errada; só retroage se cominar penalidade menos severa e o ato não estiver julgado.
->
-> 💡 Interpretativa: retroage sem penalizar.
 >
 
 > **Pegadinha provável:** Aplicar a lei vigente ao fato.
@@ -4302,23 +5258,6 @@ c) quando lhe comine ==penalidade== menos severa que a prevista na lei vigente a
 > 🔑 pendente · iniciada · completa · definição legal
 >
 > 💡 Pendente = em curso.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> A legislação tributária aplica-se imediatamente aos fatos geradores futuros e aos pendentes, entendendo-se por pendentes aqueles cuja ocorrência tenha tido início, mas ainda não esteja completa nos termos legalmente previstos.
->
-> **Gabarito:** Certo
->
-> **Resolução**
->
-> ⚖️ **Art. 105** · CTN
->
-> 📌 Legislação tributária aplica-se imediatamente aos fatos geradores ==futuros e pendentes==, sendo pendente o iniciado e ainda não completo.
->
-> 🔑 fatos geradores futuros · pendentes · imediatamente · ocorrência
->
-> 💡 Pendente = começou, não terminou.
 >
 
 **Palavras-chave:** não definitivamente julgado · retroatividade benigna · ato pretérito · penalidade · multa · auto de infração · definitivamente julgado · retroage
@@ -4419,54 +5358,7 @@ IV - a eqüidade.
 >
 > 🪤 A alternativa D parece plausível, mas a equidade nunca dispensa tributo devido.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; analogia não pode exigir tributo não previsto em lei.
->
-> - Letra B: Errada; a lei de infrações é interpretada de modo mais favorável ao acusado em dúvida.
->
-> - Letra D: Errada; equidade não dispensa tributo devido.
->
-> - Letra E: Errada; os princípios de direito tributário vêm antes dos de direito público.
->
 > 💡 Ordem: ATPE — analogia, princípios tributários, princípios públicos, equidade.
->
-
-> **Como já foi cobrado — CEBRASPE / 2024**
->
-> Segundo o CTN, na ausência de disposição expressa, a autoridade competente para aplicar a legislação tributária utilizará, prioritariamente,
->
-> - A) a analogia.
->
-> - B) os costumes.
->
-> - C) a equidade.
->
-> - D) os princípios gerais de direito tributário.
->
-> - E) os princípios gerais de direito público.
->
-> **Gabarito:** A
->
-> **Resolução**
->
-> ⚖️ **Art. 108** ▸ **I** · CTN
->
-> 📌 Na falta de disposição expressa, a primeira ferramenta de integração é a ==analogia==.
->
-> 🔑 ausência de disposição expressa · analogia · prioritariamente
->
-> ⚠️ ERROS
->
-> - Letra B: Errada; costumes não constam da ordem de integração.
->
-> - Letra C: Errada; a equidade é o último recurso.
->
-> - Letra D: Errada; vêm depois da analogia.
->
-> - Letra E: Errada; vêm depois dos princípios tributários.
->
-> 💡 Analogia vem primeiro.
 >
 
 > **Pegadinha provável:** A alternativa D parece plausível, mas a equidade nunca dispensa tributo devido.
@@ -4499,43 +5391,6 @@ III - dispensa do cumprimento de obrigações tributárias acessórias.
 > 💡 Benefício fiscal: interpreta-se ao pé da letra.
 >
 
-> **Como já foi cobrado — CEBRASPE / 2023**
->
-> Segundo o Código Tributário Nacional (CTN), a legislação tributária que disponha sobre outorga de isenção é interpretada
->
-> - A) pelo método histórico.
->
-> - B) literalmente.
->
-> - C) pelo método teleológico.
->
-> - D) por analogia.
->
-> - E) de forma sistemática.
->
-> **Gabarito:** B
->
-> **Resolução**
->
-> ⚖️ **Art. 111** ▸ **II** · CTN
->
-> 📌 A lei que outorga ==isenção== é interpretada ==literalmente==, e não ~~por analogia~~ ou métodos extensivos.
->
-> 🔑 isenção · literalmente · interpretada
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; o método histórico não é o exigido.
->
-> - Letra C: Errada; o teleológico não é o exigido.
->
-> - Letra D: Errada; analogia é meio de integração, não interpretação da isenção.
->
-> - Letra E: Errada; a regra é literal.
->
-> 💡 Isenção: literal.
->
-
 **Art. 112 · CTN**
 
 **Art. 112.** A lei tributária que define infrações, ou lhe comina penalidades, interpreta-se da maneira mais favorável ao acusado, em caso de dúvida quanto:
@@ -4565,45 +5420,6 @@ IV - à natureza da penalidade aplicável, ou à sua graduação.
 >
 > 💡 Dúvida em infração: a favor do acusado (in dubio pro contribuinte).
 >
-
-> **Como já foi cobrado — CEBRASPE / 2023**
->
-> Em sede de embargos à execução, o executado questionou o fundamento legal que havia embasado o lançamento do tributo e alegou haver dúvidas quanto às circunstâncias materiais do fato que havia dado origem à aplicação de uma penalidade em matéria tributária. Ao analisar o caso, o juiz competente concordou com a situação de dúvida em relação à penalidade. Nessa situação hipotética, de acordo com o CTN, caberá ao juiz
->
-> - A) interpretar a legislação tributária literalmente quanto ao tributo e à multa.
->
-> - B) interpretar a legislação tributária de modo a admitir a aplicação da equidade apenas quanto ao tributo.
->
-> - C) interpretar a legislação tributária da forma mais favorável à União, para preservar o tributo.
->
-> - D) interpretar a legislação tributária restritivamente quanto à multa, mas não quanto ao tributo.
->
-> - E) interpretar a legislação tributária da forma mais favorável ao contribuinte apenas quanto à multa.
->
-> **Gabarito:** E
->
-> **Resolução**
->
-> ⚖️ **Art. 112** · CTN
->
-> 📌 Em dúvida sobre fato e penalidade, interpreta-se da forma ==mais favorável ao acusado== quanto à ==multa==, e não ~~quanto ao tributo~~.
->
-> 🔑 dúvida · penalidade · multa · contribuinte
->
-> 🪤 O benefício da dúvida vale só para penalidade, não para o tributo.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; a dúvida sobre penalidade leva à interpretação favorável, não à literal.
->
-> - Letra B: Errada; equidade não dispensa tributo e a dúvida atinge só a penalidade.
->
-> - Letra C: Errada; a dúvida favorece o acusado, não o fisco.
->
-> - Letra D: Errada; a regra é interpretação mais favorável, não restritiva.
->
-
-> **Pegadinha provável:** O benefício da dúvida vale só para penalidade, não para o tributo.
 
 **Palavras-chave:** analogia · equidade · isenção · ausência de disposição expressa · interpretada literalmente · administração tributária · sucessivamente · literalmente
 
@@ -4680,47 +5496,6 @@ A obrigação tributária é ==principal== ou ==acessória== (art. 113 do CTN). 
 > 🔑 natureza da obrigação tributária · fatos jurídicos supervenientes · modificação
 >
 
-> **Como já foi cobrado — CEBRASPE / 2024**
->
-> A lei federal X determinou as seguintes obrigações tributárias: (i) retenção, pelo adquirente, de determinado tributo federal devido pelo vendedor de certo produto; e (ii) apresentação, pelo adquirente, de informações sobre a operação, por meio de sistema informatizado. Considerando a situação hipotética apresentada, assinale a opção correta.
->
-> - A) A primeira obrigação tem natureza de obrigação tributária acessória, porque relaciona-se com ato de mercancia, situação tipicamente eleita como fato gerador pela legislação tributária.
->
-> - B) A segunda obrigação tem natureza de obrigação acessória e, mesmo em caso de seu descumprimento, mantém tal natureza relativamente à penalidade pecuniária, uma vez que os tributos não constituem sanção por ato ilícito.
->
-> - C) Ambas as obrigações constituem obrigações tributárias principais, pois estão diretamente relacionadas com o pagamento de tributo.
->
-> - D) Ambas as obrigações constituem obrigações tributárias acessórias, uma vez que o adquirente é mero responsável tributário.
->
-> - E) A segunda obrigação tem natureza de obrigação tributária acessória, convertendo-se, caso seja descumprida, em obrigação principal no que se refere a eventual penalidade pecuniária.
->
-> **Gabarito:** E
->
-> **Resolução**
->
-> ⚖️ **Art. 113** ▸ **§§ 1º e 3º** · CTN
->
-> 📌 Retenção é obrigação principal; a informação é obrigação ==acessória==, que quanto à ==penalidade pecuniária== converte-se em principal, e não ~~mantém natureza acessória~~.
->
-> 🔑 obrigação acessória · penalidade pecuniária · obrigação principal · retenção
->
-> 🪤 Descumprida a acessória, a multa passa a ser principal.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; retenção é obrigação principal.
->
-> - Letra B: Errada; a penalidade pecuniária vira obrigação principal.
->
-> - Letra C: Errada; a informação é acessória.
->
-> - Letra D: Errada; a retenção é principal.
->
-> 💡 Multa = principal.
->
-
-> **Pegadinha provável:** Descumprida a acessória, a multa passa a ser principal.
-
 **Art. 114 · CTN**
 
 **Art. 114.** ==Fato gerador== da ==obrigação principal== é a situação definida em lei como ==necessária e suficiente== à sua ocorrência.
@@ -4752,56 +5527,7 @@ A obrigação tributária é ==principal== ou ==acessória== (art. 113 do CTN). 
 >
 > 🪤 Quem define o fato gerador da principal é a lei, não ato infralegal nem o lançamento.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; o fato gerador antecede e origina o crédito, que o lançamento apenas constitui.
->
-> - Letra B: Errada; a definição do fato gerador da principal exige lei, não ato infralegal.
->
-> - Letra C: Errada; confunde com responsabilidade tributária, pois o fato gerador da acessória é qualquer situação que, na legislação aplicável, imponha ato que não seja obrigação principal.
->
-> - Letra D: Errada; a acessória decorre da legislação tributária, em sentido amplo, e não só de lei complementar.
->
 > 💡 Principal: lei. Acessória: legislação aplicável.
->
-
-> **Como já foi cobrado — CEBRASPE / 2025**
->
-> De acordo com o Código Tributário Nacional (CTN) e com a doutrina majoritária, a hipótese de incidência tributária corresponde ao
->
-> - A) fato jurídico denominado fato gerador, o qual enseja o nascimento de um crédito tributário.
->
-> - B) ato administrativo que impõe ao contribuinte a obrigação de pagar determinado tributo previsto em lei.
->
-> - C) conjunto de situações futuras e abstratas descritas em lei cuja ocorrência enseja o nascimento de obrigação tributária.
->
-> - D) ato de lançamento do crédito tributário, momento em que este é constituído.
->
-> - E) conjunto de circunstâncias concretas que, uma vez ocorridas, geram o dever de pagar determinado tributo.
->
-> **Gabarito:** C
->
-> **Resolução**
->
-> ⚖️ **Art. 114** · CTN
->
-> 📌 ==Hipótese de incidência== é a descrição ==abstrata== em lei de situações cuja ocorrência faz nascer a obrigação, e não ~~ato de lançamento~~.
->
-> 🔑 hipótese de incidência · situações futuras e abstratas · fato gerador · lançamento
->
-> 🪤 Confundir a previsão abstrata com o fato concreto ocorrido ou com o lançamento.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; descreve o fato concreto, e este faz nascer a obrigação, pois o crédito surge só com o lançamento.
->
-> - Letra B: Errada; o lançamento é ato administrativo posterior ao fato gerador, e não a hipótese de incidência.
->
-> - Letra D: Errada; o lançamento constitui o crédito e não se confunde com a hipótese de incidência.
->
-> - Letra E: Errada; descreve o fato gerador em concreto (fato imponível), e a hipótese de incidência é abstrata.
->
-> 💡 Hipótese = abstrato; fato imponível = concreto.
 >
 
 > **Pegadinha provável:** Quem define o fato gerador da principal é a lei, não ato infralegal nem o lançamento.
@@ -4828,23 +5554,6 @@ A obrigação tributária é ==principal== ou ==acessória== (art. 113 do CTN). 
 > 💡 Acessória = fazer ou não fazer.
 >
 
-> **Como já foi cobrado (questão inédita)**
->
-> O fato gerador da obrigação acessória é a situação que, na forma da lei, impõe o pagamento de tributo ou penalidade pecuniária, sendo, portanto, sempre associado a uma obrigação de dar.
->
-> **Gabarito:** Errado
->
-> **Resolução**
->
-> ⚖️ **Art. 115** · CTN
->
-> 📌 O fato gerador da obrigação acessória é qualquer situação que impõe prática ou ==abstenção== de ato que não configure obrigação principal; ~~pagamento de tributo ou penalidade~~ é a principal.
->
-> 🔑 fato gerador da obrigação acessória · pagamento de tributo · penalidade pecuniária · obrigação de dar
->
-> 💡 Acessória = fazer ou não fazer; principal = dar.
->
-
 **Art. 167 · CF**
 
 **Art. 167.** São vedados:
@@ -4863,7 +5572,33 @@ VI - a transposição, o remanejamento ou a transferência de recursos de uma ca
 
 VII - a concessão ou utilização de créditos ilimitados;
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+VIII - a utilização, sem autorização legislativa específica, de recursos dos orçamentos fiscal e da seguridade social para suprir necessidade ou cobrir déficit de empresas, fundações e fundos, inclusive dos mencionados no art. 165, § 5º;
+
+IX - a instituição de fundos de qualquer natureza, sem prévia autorização legislativa.
+
+X - a transferência voluntária de recursos e a concessão de empréstimos, inclusive por antecipação de receita, pelos Governos Federal e Estaduais e suas instituições financeiras, para pagamento de despesas com pessoal ativo, inativo e pensionista, dos Estados, do Distrito Federal e dos Municípios. (Incluído pela Emenda Constitucional nº 19, de 1998)
+
+XI - a utilização dos recursos provenientes das contribuições sociais de que trata o art. 195, I, a, e II, para a realização de despesas distintas do pagamento de benefícios do regime geral de previdência social de que trata o art. 201. (Incluído pela Emenda Constitucional nº 20, de 1998)
+
+XII - na forma estabelecida na lei complementar de que trata o § 22 do art. 40, a utilização de recursos de regime próprio de previdência social, incluídos os valores integrantes dos fundos previstos no art. 249, para a realização de despesas distintas do pagamento dos benefícios previdenciários do respectivo fundo vinculado àquele regime e das despesas necessárias à sua organização e ao seu funcionamento; (Incluído pela Emenda Constitucional nº 103, de 2019)
+
+XIII - a transferência voluntária de recursos, a concessão de avais, as garantias e as subvenções pela União e a concessão de empréstimos e de financiamentos por instituições financeiras federais aos Estados, ao Distrito Federal e aos Municípios na hipótese de descumprimento das regras gerais de organização e de funcionamento de regime próprio de previdência social. (Incluído pela Emenda Constitucional nº 103, de 2019)
+
+XIV - a criação de fundo público, quando seus objetivos puderem ser alcançados mediante a vinculação de receitas orçamentárias específicas ou mediante a execução direta por programação orçamentária e financeira de órgão ou entidade da administração pública. (Incluído pela Emenda Constitucional nº 109, de 2021)
+
+§ 1º Nenhum investimento cuja execução ultrapasse um exercício financeiro poderá ser iniciado sem prévia inclusão no plano plurianual, ou sem lei que autorize a inclusão, sob pena de crime de responsabilidade.
+
+§ 2º Os créditos especiais e extraordinários terão vigência no exercício financeiro em que forem autorizados, salvo se o ato de autorização for promulgado nos últimos quatro meses daquele exercício, caso em que, reabertos nos limites de seus saldos, serão incorporados ao orçamento do exercício financeiro subseqüente.
+
+§ 3º A abertura de crédito extraordinário somente será admitida para atender a despesas imprevisíveis e urgentes, como as decorrentes de guerra, comoção interna ou calamidade pública, observado o disposto no art. 62.
+
+§ 4º É permitida a vinculação das receitas a que se referem os arts. 155, 156, 156-A, 157, 158 e as alíneas "a", "b", "d", "e" e "f" do inciso I e o inciso II do caput do art. 159 desta Constituição para pagamento de débitos com a União e para prestar-lhe garantia ou contragarantia. (Redação dada pela Emenda Constitucional nº 132, de 2023)
+
+§ 5º A transposição, o remanejamento ou a transferência de recursos de uma categoria de programação para outra poderão ser admitidos, no âmbito das atividades de ciência, tecnologia e inovação, com o objetivo de viabilizar os resultados de projetos restritos a essas funções, mediante ato do Poder Executivo, sem necessidade da prévia autorização legislativa prevista no inciso VI deste artigo. (Incluído pela Emenda Constitucional nº 85, de 2015)
+
+§ 6º Para fins da apuração ao término do exercício financeiro do cumprimento do limite de que trata o inciso III do caput deste artigo, as receitas das operações de crédito efetuadas no contexto da gestão da dívida pública mobiliária federal somente serão consideradas no exercício financeiro em que for realizada a respectiva despesa. (Incluído pela Emenda Constitucional nº 109, de 2021)
+
+§ 7º A lei não imporá nem transferirá qualquer encargo financeiro decorrente da prestação de serviço público, inclusive despesas de pessoal e seus encargos, para a União, os Estados, o Distrito Federal ou os Municípios, sem a previsão de fonte orçamentária e financeira necessária à realização da despesa ou sem a previsão da correspondente transferência de recursos financeiros necessários ao seu custeio, ressalvadas as obrigações assumidas espontaneamente pelos entes federados e aquelas decorrentes da fixação do salário mínimo, na forma do inciso IV do caput do art. 7º desta Constituição. (Incluído pela Emenda Constitucional nº 128, de 2022)
 
 
 > **Como já foi cobrado — CEBRASPE / 2021**
@@ -4927,16 +5662,6 @@ VII - a concessão ou utilização de créditos ilimitados;
 > 🔑 obrigação principal · multa tributária · homologação · declaração
 >
 > 🪤 Juros e multa integram a obrigação principal; a declaração do contribuinte constitui o crédito (Súmula 436 do STJ).
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; o item IV também está certo, e o item I é falso.
->
-> - Letra B: Errada; os itens I e III são falsos, pois juros são obrigação principal e a declaração constitui o crédito.
->
-> - Letra C: Errada; o item I é falso, já que juros integram a obrigação principal.
->
-> - Letra E: Errada; os itens I e III estão errados.
 >
 > 💡 Multa: não é tributo, mas é principal.
 >
@@ -5029,21 +5754,6 @@ Parágrafo único. A autoridade administrativa poderá desconsiderar atos ou neg
 > 💡 Fato: circunstâncias materiais. Jurídica: constituição definitiva.
 >
 
-> **Como já foi cobrado — CEBRASPE / 2022**
->
-> Julgue o item que se segue, à luz do Código Tributário Nacional. Caso a lei defina como fato gerador de determinado tributo uma situação jurídica, considera-se ocorrido o fato gerador e existentes os seus efeitos, desde o momento em que se verifiquem as circunstâncias materiais necessárias para a produção dos efeitos que normalmente lhe são próprios.
->
-> **Gabarito:** Errado
->
-> **Resolução**
->
-> ⚖️ **Art. 116** ▸ **II** · CTN
->
-> 📌 Na situação ==jurídica==, o fato gerador ocorre quando definitivamente constituída nos termos do direito aplicável; ~~circunstâncias materiais~~ valem para a situação de fato.
->
-> 🔑 situação jurídica · circunstâncias materiais · fato gerador
->
-
 > **Pegadinha provável:** Não confundir com situação jurídica, que exige constituição definitiva nos termos do direito aplicável.
 
 **Art. 117 · CTN**
@@ -5081,56 +5791,7 @@ II - sendo resolutória a condição, desde o momento da prática do ato ou da c
 >
 > 🪤 Confundir condição suspensiva, que posterga os efeitos, com resolutória, que extingue efeitos já produzidos.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; a doação é ato isolado, não complexivo, e a condição é suspensiva.
->
-> - Letra B: Errada; o fato gerador é instantâneo, mas a condição é suspensiva, pois os efeitos só começam com o nascimento do filho.
->
-> - Letra C: Errada; a doação não é fato gerador continuado, e sim instantâneo.
->
-> - Letra D: Errada; não é continuado nem sujeito a condição resolutória, que extinguiria efeitos já produzidos.
->
 > 💡 Suspensiva suspende; resolutória resolve.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Para os efeitos do art. 116, II, do CTN, e salvo disposição de lei em contrário, os atos ou negócios jurídicos condicionais reputam-se perfeitos e acabados, sendo suspensiva a condição:
->
-> - A) desde o momento da prática do ato ou da celebração do negócio.
->
-> - B) desde o momento de seu implemento.
->
-> - C) desde o momento da publicação da lei tributária.
->
-> - D) somente após o lançamento do crédito tributário.
->
-> - E) desde o momento da inscrição do débito em dívida ativa.
->
-> **Gabarito:** B
->
-> **Resolução**
->
-> ⚖️ **Art. 117** ▸ **inciso I** · CTN
->
-> 📌 Condição ==suspensiva==: o negócio se reputa perfeito desde o implemento; resolutória: desde a prática do ato.
->
-> 🔑 condição suspensiva · implemento · art. 116, II
->
-> 🪤 Inverter suspensiva e resolutória.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; Esse é o termo da condição resolutória.
->
-> - Letra C: Errada; A norma trata do momento do implemento ou da prática, não da publicação da lei.
->
-> - Letra D: Errada; A norma não condiciona ao lançamento.
->
-> - Letra E: Errada; A inscrição em dívida ativa é estranha a essa regra.
->
-> 💡 Suspensiva = implemento; resolutória = ato.
 >
 
 > **Pegadinha provável:** Confundir condição suspensiva, que posterga os efeitos, com resolutória, que extingue efeitos já produzidos.
@@ -5165,16 +5826,6 @@ II - sendo resolutória a condição, desde o momento da prática do ato ou da c
 > 🔑 fato gerador · alíquota zero · nula · cálculo
 >
 > 🪤 Isenção e imunidade afastam o dever por outras vias; aqui o fato gerador ocorre.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; elisão é planejamento lícito.
->
-> - Letra B: Errada; imunidade impede o fato gerador.
->
-> - Letra D: Errada; elusão é abuso de formas.
->
-> - Letra E: Errada; isenção exclui o crédito.
 >
 > 💡 Alíquota zero: há fato gerador, valor nulo.
 >
@@ -5215,16 +5866,6 @@ II - dos efeitos dos fatos efetivamente ocorridos.
 > 🔑 interpretação · validade jurídica dos atos · natureza do objeto e dos efeitos
 >
 > 🪤 Dizer que a ilicitude do ato afasta o fato gerador.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; A definição legal do fato gerador é exigida e esta regra não a dispensa.
->
-> - Letra B: Errada; Os efeitos dos fatos efetivamente ocorridos são abstraídos, mas não a ocorrência da situação definida em lei.
->
-> - Letra D: Errada; A capacidade tributária passiva tem regra própria e distinta desta.
->
-> - Letra E: Errada; Esta regra trata da obrigação principal, não da acessória.
 >
 > 💡 Abstrai validade e efeitos.
 >
@@ -5308,21 +5949,6 @@ III - a ==interrupção da prescrição==, em favor ou contra um dos obrigados, 
 > 🔑 pagamento · obrigados solidários · aproveita aos demais
 >
 
-> **Como já foi cobrado (questão inédita)**
->
-> Em regra, a isenção ou a remissão de crédito tributário exonera todos os obrigados solidários, salvo se outorgada pessoalmente a um deles.
->
-> **Gabarito:** Certo
->
-> **Resolução**
->
-> ⚖️ **Art. 125** ▸ **II** · CTN
->
-> 📌 A isenção ou remissão ==exonera todos== os obrigados, salvo se outorgada ==pessoalmente== a um deles.
->
-> 🔑 isenção · remissão · exonera todos os obrigados · pessoalmente
->
-
 **Art. 124 · CTN**
 
 **Art. 124.** São solidàriamente obrigadas:
@@ -5359,31 +5985,6 @@ Parágrafo único. A solidariedade referida neste artigo não comporta benefíci
 > 🔑 IPVA · decadência · cota ideal · 2013
 >
 > 🪤 Achar que a solidariedade divide a cobrança pelas frações ideais.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; a decadência atinge apenas parte das dívidas, e não todas.
->
-> - Letra B: Errada; ambos são responsáveis, e capacidade econômica do negócio informal não define o sujeito passivo.
->
-> - Letra C: Errada; a responsabilidade não é exclusiva de Lucas, pois ambos são proprietários.
->
-> - Letra D: Errada; coproprietários são solidários, sem benefício de ordem, e a cobrança não se limita às frações ideais.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> São solidariamente obrigadas as pessoas expressamente designadas por lei, ainda que não tenham interesse comum na situação que constitua o fato gerador.
->
-> **Gabarito:** Certo
->
-> **Resolução**
->
-> ⚖️ **Art. 124** ▸ **II** · CTN
->
-> 📌 São solidárias as pessoas ==expressamente designadas por lei==, mesmo sem ==interesse comum== no fato gerador.
->
-> 🔑 expressamente designadas por lei · interesse comum · solidariamente
 >
 
 > **Pegadinha provável:** Achar que a solidariedade divide a cobrança pelas frações ideais.
@@ -5462,53 +6063,6 @@ III - de estar a pessoa jurídica regularmente constituída, bastando que config
 > 🔑 capacidade tributária passiva · capacidade civil · IPTU · emancipado
 >
 > 🪤 O lançamento em nome do menor é válido; a incapacidade civil não o anula.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; imunidade exige previsão constitucional, e não há imunidade para bens de menores.
->
-> - Letra B: Errada; o incapaz pode ser sujeito passivo, pois a capacidade tributária passiva independe da civil.
->
-> - Letra C: Errada; o contribuinte é o proprietário, que figura no lançamento, e os pais apenas o representam.
->
-> - Letra D: Errada; a emancipação é irrelevante para a capacidade tributária passiva.
->
-
-> **Como já foi cobrado — CEBRASPE / 2026**
->
-> Duas amigas abriram uma loja de roupas e começaram a vender mercadorias antes de registrar a empresa nos órgãos competentes. Apesar da irregularidade, a loja funcionava normalmente, comprava de fornecedores e realizava vendas aos clientes. Nessa situação hipotética, de acordo com o CTN,
->
-> - A) a empresa somente adquirirá capacidade tributária passiva após obter inscrição no cadastro de contribuintes.
->
-> - B) a empresa somente responderá por tributos se suas sócias comprovarem capacidade civil.
->
-> - C) a loja não tem nenhuma responsabilidade tributária, pois não há empresa constituída.
->
-> - D) a empresa não possui capacidade tributária passiva, pois não foi regularmente constituída.
->
-> - E) a empresa possui capacidade tributária passiva, pois basta que configure uma unidade econômica ou profissional, ainda que esteja irregular.
->
-> **Gabarito:** E
->
-> **Resolução**
->
-> ⚖️ **Art. 126** · CTN
->
-> 📌 Capacidade tributária passiva ==independe== de regularidade: basta configurar ==unidade econômica ou profissional==, ainda que a loja esteja irregular, e não ~~inscrição ou constituição formal~~.
->
-> 🔑 capacidade tributária passiva · unidade econômica ou profissional · irregular · inscrição no cadastro
->
-> 🪤 A irregularidade é a isca de todas as alternativas erradas, mas não afasta a capacidade passiva.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; a capacidade passiva não depende de inscrição cadastral.
->
-> - Letra B: Errada; a capacidade civil dos sócios é irrelevante para a capacidade passiva.
->
-> - Letra C: Errada; a loja é unidade econômica e tem responsabilidade tributária.
->
-> - Letra D: Errada; a constituição regular não é requisito da capacidade passiva.
 >
 
 > **Pegadinha provável:** O lançamento em nome do menor é válido; a incapacidade civil não o anula.
@@ -5603,53 +6157,6 @@ III - quanto às pessoas jurídicas de direito público, qualquer de suas repart
 >
 > 🪤 Eleição é a regra; as demais hipóteses só valem na falta dela.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; o domicílio do ente público é qualquer repartição dentro do seu território, não do território nacional.
->
-> - Letra B: Errada; a autoridade pode recusar o domicílio que impossibilite ou dificulte a fiscalização.
->
-> - Letra C: Errada; firma individual tem como domicílio a sede, não a residência do representante.
->
-> - Letra E: Errada; sem eleição o domicílio da pessoa jurídica é a sede, não local fixado pelo fisco.
->
-
-> **Como já foi cobrado — CEBRASPE / 2025**
->
-> Acerca da capacidade tributária e do domicílio tributário, assinale a opção correta de acordo com as disposições do CTN.
->
-> - A) O domicílio tributário das pessoas jurídicas de direito privado, assim como o das firmas individuais, corresponde ao lugar de sua sede, ou, em relação aos atos ou fatos que derem origem à obrigação, o lugar de cada estabelecimento.
->
-> - B) Considera-se domicílio tributário de uma pessoa natural a sua residência habitual, ou, sendo esta incerta ou desconhecida, qualquer local onde a pessoa possa ser encontrada.
->
-> - C) A capacidade tributária passiva, isto é, a aptidão de uma pessoa para figurar no polo passivo de uma obrigação tributária, depende de sua capacidade civil, de modo que uma pessoa absolutamente incapaz não pode ser sujeito passivo de uma obrigação tributária.
->
-> - D) A capacidade tributária passiva depende de a pessoa natural considerar-se sujeita a medidas que importem, por exemplo, a privação ou limitação do exercício de atividades civis ou da administração direta de seus bens ou negócios.
->
-> - E) Uma pessoa jurídica em situação irregular por lhe faltar a regular inscrição no Cadastro Nacional das Pessoas Jurídicas, mesmo que configure uma unidade econômica ou profissional, não pode ser tributada.
->
-> **Gabarito:** A
->
-> **Resolução**
->
-> ⚖️ **Art. 127** ▸ **II** · CTN
->
-> 📌 O domicílio de pessoa jurídica de direito privado e de firma individual é a ==sede==; quanto aos atos, o local de cada estabelecimento.
->
-> 🔑 domicílio tributário · firmas individuais · sede · estabelecimento
->
-> 🪤 Falta de inscrição no CNPJ não impede a tributação.
->
-> ⚠️ ERROS
->
-> - Letra B: Errada; na falta de eleição vale a residência habitual e, se incerta, o centro da atividade, não qualquer local.
->
-> - Letra C: Errada; a capacidade passiva independe da capacidade civil.
->
-> - Letra D: Errada; a capacidade passiva não depende dessas medidas.
->
-> - Letra E: Errada; a falta de CNPJ não impede a tributação.
->
 
 > **Pegadinha provável:** Eleição é a regra; as demais hipóteses só valem na falta dela.
 
@@ -5720,47 +6227,6 @@ O sujeito passivo da obrigação principal é ==contribuinte==, quando tem rela�
 > 🔑 retenção de tributos · administração pública · responsável tributário · obrigação legal
 >
 
-> **Como já foi cobrado — CEBRASPE / 2024**
->
-> Quando uma indústria de alimentos é obrigada, por lei, a recolher os tributos decorrentes de fatos geradores anteriores à cadeia produtiva rural, essa obrigação decorre da
->
-> - A) substituição tributária regressiva.
->
-> - B) substituição tributária concomitante.
->
-> - C) antecipação do pagamento do tributo em relação ao fato gerador.
->
-> - D) responsabilidade tributária por solidariedade.
->
-> - E) responsabilidade tributária por sucessão.
->
-> **Gabarito:** A
->
-> **Resolução**
->
-> ⚖️ **Art. 128** · CTN
->
-> 📌 Indústria que recolhe tributo de fatos anteriores na cadeia produtiva rural exerce ==substituição regressiva==, e não ~~progressiva~~.
->
-> 🔑 substituição tributária regressiva · fatos geradores anteriores · indústria de alimentos · cadeia produtiva rural
->
-> 🪤 Progressiva trata de fato gerador futuro; regressiva, de fatos anteriores, como no diferimento.
->
-> ⚠️ ERROS
->
-> - Letra B: Errada; a substituição concomitante envolve fato gerador simultâneo, como na retenção, e não fatos anteriores.
->
-> - Letra C: Errada; antecipar o pagamento de fato gerador futuro é substituição progressiva, e não a de fatos anteriores.
->
-> - Letra D: Errada; a solidariedade pressupõe interesse comum e não transfere a obrigação a um substituto.
->
-> - Letra E: Errada; a sucessão decorre de transferência de patrimônio ou falecimento, e não de lei que atribui o pagamento ao industrial.
->
-> 💡 Regressiva olha para trás; progressiva, para frente.
->
-
-> **Pegadinha provável:** Progressiva trata de fato gerador futuro; regressiva, de fatos anteriores, como no diferimento.
-
 **Art. 130 · CTN**
 
 **Art. 130.** Os créditos tributários relativos a impostos cujo fato gerador seja a propriedade, o domínio útil ou a posse de bens imóveis, e bem assim os relativos a taxas pela prestação de serviços referentes a tais bens, ou a contribuições de melhoria, sub- rogam-se na pessoa dos respectivos adquirentes, salvo quando conste do título a prova de sua quitação.
@@ -5794,56 +6260,7 @@ Parágrafo único. No caso de arrematação em hasta pública, a sub-rogação o
 >
 > 🪤 Aplicar a regra do adquirente ao arrematante.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; A norma determina sub-rogação sobre o preço.
->
-> - Letra B: Errada; O crédito se sub-roga no preço, não se extingue.
->
-> - Letra C: Errada; A sub-rogação se dá sobre o preço.
->
-> - Letra D: Errada; Não há exigência de declaração do arrematante.
->
 > 💡 Hasta pública: o crédito vai para o preço.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> João adquiriu um imóvel urbano. Segundo o CTN, os créditos tributários relativos a impostos cujo fato gerador seja a propriedade do imóvel sub-rogam-se na pessoa do adquirente:
->
-> - A) em qualquer caso, mesmo que conste do título a prova de quitação.
->
-> - B) somente se o adquirente tiver conhecimento prévio da dívida.
->
-> - C) apenas quanto aos impostos, excluídas as taxas de serviços referentes ao bem.
->
-> - D) salvo quando conste do título a prova de sua quitação.
->
-> - E) apenas se houver convenção particular nesse sentido.
->
-> **Gabarito:** D
->
-> **Resolução**
->
-> ⚖️ **Art. 130** · CTN
->
-> 📌 Créditos de impostos, taxas e contribuição de melhoria sobre imóveis ==sub-rogam-se no adquirente==, salvo prova de quitação no título.
->
-> 🔑 sub-rogação · imóveis · adquirente · prova de quitação
->
-> 🪤 Ignorar a ressalva da quitação constante do título.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; A sub-rogação não ocorre se constar do título a prova de quitação.
->
-> - Letra B: Errada; A norma não exige conhecimento prévio.
->
-> - Letra C: Errada; A norma inclui taxas e contribuições de melhoria.
->
-> - Letra E: Errada; A sub-rogação decorre do CTN, não de convenção.
->
-> 💡 Imóvel: dívida acompanha o bem, salvo quitação no título.
 >
 
 > **Pegadinha provável:** Aplicar a regra do adquirente ao arrematante.
@@ -5884,16 +6301,6 @@ II - responsável, quando, sem revestir a condição de ==contribuinte==, sua ob
 > 🔑 responsável · disposição expressa de lei · contribuinte
 >
 > 🪤 Atribuir responsabilidade por contrato.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; Isso define o contribuinte.
->
-> - Letra C: Errada; Convenções não alteram o sujeito passivo; o responsável decorre de lei.
->
-> - Letra D: Errada; O responsável não reveste a condição de contribuinte.
->
-> - Letra E: Errada; Essa é a definição de sujeito ativo.
 >
 > 💡 Responsável = lei expressa, sem relação pessoal e direta.
 >
@@ -5974,7 +6381,7 @@ II – parente, em linha reta ou colateral até o 4o (quarto) grau, consangüín
 
 III – identificado como agente do falido ou do devedor em recuperação judicial com o objetivo de fraudar a sucessão tributária. (Incluído pela Lcp nº 118, de 2005)
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+§ 3o Em processo da ==falência==, o produto da ==alienação judicial== de empresa, filial ou unidade produtiva isolada permanecerá em conta de depósito à disposição do juízo de ==falência== pelo prazo de 1 (um) ano, contado da data de alienação, somente podendo ser utilizado para o pagamento de créditos extraconcursais ou de créditos que preferem ao tributário. (Incluído pela Lcp nº 118, de 2005)
 
 
 > **Como já foi cobrado — CEBRASPE / 2026**
@@ -6005,54 +6412,7 @@ III – identificado como agente do falido ou do devedor em recuperação judici
 >
 > 🪤 Multas também são transferidas na sucessão (jurisprudência do STJ).
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; só é subsidiária se o alienante continuar a atividade.
->
-> - Letra B: Errada; a responsabilidade passa ao adquirente, não se preserva integralmente em Beta.
->
-> - Letra C: Errada; a regra aqui é integral do adquirente, não solidária.
->
-> - Letra E: Errada; não há limite ao patrimônio transferido e abrange multas.
->
 > 💡 Cessou atividade? Adquirente integral.
->
-
-> **Como já foi cobrado — CEBRASPE / 2025**
->
-> Assinale a opção correta no que diz respeito à responsabilidade tributária e à responsabilidade dos sucessores, de terceiros e por infrações.
->
-> - A) Na hipótese de uma empresa ter apenas se instalado em prédio antes alugado a outra sociedade empresária devedora de tributos, aquela que veio a ocupá-lo posteriormente, também por força de locação, será considerada sucessora para os efeitos tributários, por se tratar de sucessão presumida.
->
-> - B) Em processo de falência, o produto da alienação judicial de empresa, filial ou unidade produtiva isolada permanecerá em conta de depósito à disposição do juízo de falência pelo prazo de um ano, contado da data de alienação, e somente poderá ser utilizado para o pagamento de créditos extraconcursais ou de créditos que preferem ao tributário.
->
-> - C) A norma atributiva de responsabilidade tributária aos adquirentes de fundo de comércio ou estabelecimentos comerciais não se aplica à hipótese de alienação judicial em processo de falência, ainda que o adquirente seja o sócio da sociedade falida.
->
-> - D) A pessoa jurídica de direito privado que adquirir o fundo de comércio de outra e permanecer com a respectiva exploração econômica sob outra razão social responde pelos tributos relativos ao fundo adquirido e devidos até à data do ato, de forma solidária com o alienante, se este prosseguir na exploração ou iniciar dentro de seis meses, a contar da data da alienação, nova atividade no mesmo ou em outro ramo do comércio, indústria ou profissão.
->
-> - E) Considere que a empresa Alfa tenha adquirido, em janeiro de 2025, o fundo de comércio da sociedade empresária Beta, que devia ao fisco estadual vultosa quantia referente ao ICMS dos exercícios de 2021 a 2024. Considere, ainda, que Alfa tenha continuado a exploração da atividade de Beta, mas com razão social diversa desta. Nessa situação, caso a empresa Beta cesse a exploração da atividade, Alfa responderá pelos tributos relativos ao fundo, a partir da data do ato de cessação, de forma integral.
->
-> **Gabarito:** B
->
-> **Resolução**
->
-> ⚖️ **Art. 133** ▸ **§ 3º** · CTN Lei 5.172/1966
->
-> 📌 Na falência, o produto da alienação fica em ==conta de depósito== por um ano e só paga créditos extraconcursais ou que preferem ao tributário, e não ~~qualquer credor~~.
->
-> 🔑 falência · alienação judicial · conta de depósito · créditos extraconcursais
->
-> 🪤 O prazo é de um ano, e só se pagam créditos extraconcursais ou que preferem ao tributário.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; a mera ocupação de prédio antes alugado a devedor não é sucessão, que exige aquisição de fundo de comércio ou estabelecimento.
->
-> - Letra C: Errada; a exceção da falência não vale quando o adquirente é sócio da sociedade falida, caso em que há responsabilidade.
->
-> - Letra D: Errada; se o alienante prossegue ou reinicia atividade em seis meses, a responsabilidade do adquirente é subsidiária, e não solidária.
->
-> - Letra E: Errada; o adquirente responde pelos tributos devidos até a data da aquisição, e o marco não é a cessação da atividade do alienante.
 >
 
 > **Pegadinha provável:** Multas também são transferidas na sucessão (jurisprudência do STJ).
@@ -6094,32 +6454,7 @@ III - o espólio, pelos tributos devidos pelo ==de cujus== até a data da ==aber
 >
 > 🪤 Na arrematação de imóvel o crédito se sub-roga no preço, e não na pessoa do arrematante.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; na arrematação em hasta pública a sub-rogação ocorre sobre o preço, e não na pessoa do arrematante.
->
-> - Letra B: Errada; a sucessora responde pelos tributos devidos até a data do ato, inclusive os de fatos anteriores ainda não lançados.
->
-> - Letra C: Errada; o espólio responde só pelos tributos devidos até a abertura da sucessão, e não pelos posteriores à partilha.
->
-> - Letra E: Errada; a sub-rogação no adquirente não ocorre quando consta do título a prova de quitação.
->
 > 💡 Falecimento: espólio até a abertura; meeiro e herdeiros até a partilha, limitados ao quinhão.
->
-
-> **Como já foi cobrado — CEBRASPE / 2025**
->
-> Julgue o item a seguir, à luz das normas de direito tributário. No caso de falecimento do contribuinte, a responsabilidade pelo pagamento dos tributos devidos até a data da abertura da sucessão recai sobre o espólio, e os tributos devidos até a data da partilha são de responsabilidade dos sucessores a qualquer título e do cônjuge meeiro, limitada essa responsabilidade pessoal ao montante do quinhão do legado ou da meação.
->
-> **Gabarito:** Certo
->
-> **Resolução**
->
-> ⚖️ **Art. 131** ▸ **II e III** · CTN Lei 5.172/1966
->
-> 📌 Espólio responde até a abertura da sucessão; sucessores e ==cônjuge meeiro== respondem até a partilha, limitados ao quinhão, legado ou meação.
->
-> 🔑 espólio · cônjuge meeiro · partilha · meação
 >
 
 > **Pegadinha provável:** Na arrematação de imóvel o crédito se sub-roga no preço, e não na pessoa do arrematante.
@@ -6146,23 +6481,6 @@ Parágrafo único. No caso de arrematação em hasta pública, a ==sub-rogação
 > 🔑 leilão · arrematante · edital · débitos tributários
 >
 > 💡 Arrematou? A dívida vai para o preço, não para o arrematante.
->
-
-> **Como já foi cobrado — CEBRASPE / 2025**
->
-> Em relação a aspectos concernentes à obrigação tributária e à cobrança do crédito tributário, julgue o item seguinte, à luz da jurisprudência dos tribunais superiores. Caso o CAU/MG adquira imóvel particular com débitos pretéritos de IPTU em aberto, por ser o conselho órgão integrante da administração pública com imunidade tributária, não haverá sub-rogação em relação a essas dívidas pendentes.
->
-> **Gabarito:** Errado
->
-> **Resolução**
->
-> ⚖️ **Art. 130** · CTN Lei 5.172/1966
->
-> 📌 Adquirente do imóvel responde pelo IPTU pretérito, mesmo imune; ==sub-rogação== ocorre, e não ~~inexiste por imunidade~~.
->
-> 🔑 CAU/MG · IPTU · sub-rogação · imunidade tributária
->
-> 💡 Imunidade olha o futuro; dívida antiga segue o imóvel.
 >
 
 **Art. 132 · CTN**
@@ -6198,58 +6516,7 @@ Parágrafo único. O disposto neste artigo aplica-se aos casos de extinção de 
 >
 > 🪤 Marcar só parte dos itens: o item III exige mais que AR negativo e o IV cede se o título provar a quitação.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; omite os itens III e IV, que também estão certos.
->
-> - Letra B: Errada; omite os itens II e III, que também estão certos.
->
-> - Letra C: Errada; omite os itens I e IV, que também estão certos.
->
-> - Letra D: Errada; omite os itens I e II, que também estão certos.
->
 > 💡 Sucessão, Súmula 435, AR negativo insuficiente e imóvel: tudo certo.
->
-
-> **Como já foi cobrado — CEBRASPE / 2022**
->
-> Situação hipotética 1A5-I A empresa Alfa-X Ltda., administrada pelo sócio-gerente Túlio, teve lavrado contra si auto de infração de ICMS em 2017, acompanhado de multas moratória e punitiva. O auditor responsável verificou que a empresa efetuou várias operações de venda de produtos com preço superior ao registrado na nota fiscal. Após a lavratura do citado auto de infração, a empresa foi incorporada em 2018 pela Beta-Y Ltda., que prosseguiu na exploração do objeto social, tendo Túlio e os demais sócios da Alfa-X se retirado do quadro social. No ano de 2019, a procuradoria-geral do estado promoveu execução fiscal do crédito tributário relativo ao auto de infração de 2017 contra a empresa Beta-Y, nessa oportunidade administrada pelo sócio-gerente Mauro. Após diligências na tentativa de citar a empresa, o oficial de justiça certificou a informação de que a empresa Beta-Y não mais funcionava no domicílio fiscal declarado. De acordo com a situação hipotética 1A5-I, quanto ao crédito tributário constituído contra a empresa Alfa-X, é correto afirmar que a empresa Beta-Y
->
-> - A) é responsável pelo crédito relativo ao ICMS e também pelas multas moratória e punitiva.
->
-> - B) é responsável pelo crédito relativo ao ICMS e à multa moratória, mas não à multa punitiva.
->
-> - C) é responsável pelo crédito relativo ao ICMS e às multas punitiva e moratória, esta apenas a partir da incorporação, em 2018.
->
-> - D) é responsável apenas pelo crédito relativo ao ICMS, visto que as multas são de responsabilidade pessoal de Túlio.
->
-> - E) não é responsável por quaisquer créditos, os quais são de responsabilidade pessoal de Túlio.
->
-> **Gabarito:** A
->
-> **Resolução**
->
-> ⚖️ **Art. 132** · CTN
->
-> 📌 Sucessora por incorporação responde pelo tributo e pelas ==multas== moratória e punitiva relativas a fatos até a sucessão, e não ~~só pelo tributo~~.
->
-> 🔑 incorporada · multa punitiva · ICMS · responsável
->
-> ⚠️ Súmula 554 do STJ: a sucessora responde também pelas multas moratórias e punitivas de fatos até a sucessão.
->
-> 🪤 A multa punitiva não fica só com o sócio antigo; acompanha a empresa sucedida.
->
-> ⚠️ ERROS
->
-> - Letra B: Errada; a sucessora responde também pela multa punitiva de fatos até a sucessão.
->
-> - Letra C: Errada; as multas abrangem fatos até a sucessão, e a moratória não se limita ao período após a incorporação.
->
-> - Letra D: Errada; as multas acompanham a sucessão e não ficam como responsabilidade pessoal só de Túlio.
->
-> - Letra E: Errada; a incorporadora é responsável, e Túlio não responde sozinho pelos créditos.
->
-> 💡 Sucessão leva tributo e multa.
 >
 
 > **Pegadinha provável:** Marcar só parte dos itens: o item III exige mais que AR negativo e o IV cede se o título provar a quitação.
@@ -6380,57 +6647,6 @@ Parágrafo único. O disposto neste artigo só se aplica, em matéria de ==penal
 >
 > 🔑 pais · filhos menores · benefício de ordem · penalidades
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; a responsabilidade por infrações é, em regra, objetiva.
->
-> - Letra B: Errada; só respondem pessoalmente em caso de excesso de poderes ou infração.
->
-> - Letra C: Errada; admite benefício de ordem, pois é subsidiária.
->
-> - Letra D: Errada; a sub-rogação ocorre no preço da arrematação, não na pessoa do adquirente.
->
-
-> **Como já foi cobrado — CEBRASPE / 2023**
->
-> De acordo com o disposto no CTN, são requisitos essenciais para que se atribua a responsabilidade tributária ao notário, tabelião e registrador em relação às obrigações tributárias que lhes competem fiscalizar: I possibilidade de exigência do recolhimento do tributo pelo contribuinte direto; II existência de conduta omissiva de natureza culposa; III prática de atos por esses agentes, ou perante eles, em razão do seu ofício e, quando em matéria de penalidades, que se relacionem somente às de caráter moratório. Assinale a opção correta.
->
-> - A) Apenas o item I está certo.
->
-> - B) Apenas o item III está certo.
->
-> - C) Apenas os itens I e III estão certos
->
-> - D) Apenas os itens II e III estão certos.
->
-> - E) Todos os itens estão certos.
->
-> **Gabarito:** D
->
-> **Resolução**
->
-> ⚖️ **Art. 134** ▸ **VI** · CTN
->
-> 📌 Tabelião responde quando há ==impossibilidade== de exigir o tributo do contribuinte, omissão e ato do ofício; em penalidades, só as moratórias, e não ~~possibilidade~~ de exigência.
->
-> 🔑 notário, tabelião e registrador · caráter moratório · contribuinte direto · responsabilidade tributária
->
-> 🪤 O item I troca impossibilidade por possibilidade de exigir do contribuinte.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; exige impossibilidade, e não possibilidade, de cobrar do contribuinte, e os itens II e III também estão certos.
->
-> - Letra B: Errada; o item II também está certo, pois a omissão é requisito.
->
-> - Letra C: Errada; o item I é falso, pois a regra é a impossibilidade de exigir do contribuinte.
->
-> - Letra E: Errada; o item I é falso, pois fala em possibilidade de exigência.
->
-> 💡 Terceiro só responde se o contribuinte não puder pagar.
->
-
-> **Pegadinha provável:** O item I troca impossibilidade por possibilidade de exigir do contribuinte.
 
 **Art. 135 · CTN**
 
@@ -6457,47 +6673,6 @@ III - os diretores, gerentes ou representantes de pessoas jurídicas de direito 
 >
 > 🔑 redirecionamento · execução fiscal · dissolução irregular · poderes de administração
 >
-
-> **Como já foi cobrado — CEBRASPE / 2025**
->
-> Assinale a opção correta acerca da responsabilidade tributária.
->
-> - A) A responsabilidade por infrações da legislação tributária depende da intenção do agente ou do responsável e da efetividade, natureza e extensão dos efeitos do ato, salvo disposição de lei em contrário.
->
-> - B) Uma empresa que deixe de funcionar no seu domicílio fiscal e de comunicar essa mudança aos órgãos competentes legitima o redirecionamento da execução fiscal para o sócio gerente, o que configura uma presunção juris tantum de dissolução irregular, à luz da jurisprudência do STJ.
->
-> - C) Os diretores, gerentes ou representantes de pessoas jurídicas de direito privado são pessoalmente responsáveis pelos créditos correspondentes a obrigações tributárias resultantes de atos intra vires por eles praticados.
->
-> - D) Segundo o CTN, são pessoalmente responsáveis pelos créditos correspondentes a obrigações tributárias resultantes de atos praticados dentro do escopo do contrato de trabalho, entre outros, os mandatários, prepostos e empregados.
->
-> - E) De acordo com o entendimento do STJ, o inadimplemento da obrigação tributária pela sociedade gera, por si só, a responsabilidade solidária do sócio-gerente.
->
-> **Gabarito:** B
->
-> **Resolução**
->
-> ⚖️ **Art. 135** ▸ **III** · CTN Lei 5.172/1966
->
-> 📌 ==Presume-se dissolvida irregularmente== a empresa que deixa o domicílio fiscal sem comunicar, o que legitima redirecionar ao sócio gerente, e não ~~mero inadimplemento~~.
->
-> 🔑 domicílio fiscal · sócio gerente · dissolução irregular · juris tantum
->
-> 🪤 A presunção é relativa: o sócio pode provar que não houve dissolução irregular.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; inverte a regra: a responsabilidade por infrações independe da intenção e dos efeitos do ato, salvo lei em contrário.
->
-> - Letra C: Errada; a responsabilidade pessoal decorre de atos com excesso de poderes ou infração de lei, contrato social ou estatutos, e não de atos intra vires.
->
-> - Letra D: Errada; mandatários, prepostos e empregados respondem por atos com excesso de poderes ou infração, e não por atos dentro do contrato de trabalho.
->
-> - Letra E: Errada; o mero inadimplemento da sociedade não gera, por si só, responsabilidade do sócio-gerente.
->
-> 💡 Sumiu do domicílio sem avisar: sócio-gerente responde.
->
-
-> **Pegadinha provável:** A presunção é relativa: o sócio pode provar que não houve dissolução irregular.
 
 **Palavras-chave:** solidariamente · redirecionamento · dissolução irregular · pais · excesso de poderes · execução fiscal · penalidades · domicílio fiscal
 
@@ -6582,32 +6757,7 @@ Parágrafo único. Não se considera espontânea a denúncia apresentada após o
 >
 > 🪤 Tributo declarado e não pago não é beneficiado pela denúncia espontânea; e ela é hipótese de exclusão apenas na literatura, não de suspensão ou extinção.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; para o STJ, tributo declarado e não pago não admite denúncia espontânea, pois a declaração já constitui o crédito.
->
-> - Letra B: Errada; a denúncia espontânea é causa de exclusão da responsabilidade por infrações, não de exclusão do crédito, que abrange isenção e anistia.
->
-> - Letra D: Errada; confunde o instituto com a delação de terceiros, pois a denúncia espontânea é ato do próprio infrator.
->
 > 💡 Fiscalização iniciada = espontaneidade perdida.
->
-
-> **Como já foi cobrado — CEBRASPE / 2026**
->
-> Acerca do crédito tributário, da responsabilidade tributária, da prescrição e da decadência, julgue o item subsequente. A denúncia espontânea acompanhada do parcelamento do tributo devido e dos juros de mora exclui a multa.
->
-> **Gabarito:** Errado
->
-> **Resolução**
->
-> ⚖️ **Art. 138** · CTN
->
-> 📌 A denúncia espontânea exige ==pagamento== integral do tributo e juros; o ~~parcelamento~~ não exclui a multa.
->
-> 🔑 denúncia espontânea · parcelamento · juros de mora · multa
->
-> ⚠️ A LC 236/2026 alterou o tratamento da denúncia espontânea; conferir o texto vigente.
 >
 
 > **Pegadinha provável:** Tributo declarado e não pago não é beneficiado pela denúncia espontânea; e ela é hipótese de exclusão apenas na literatura, não de suspensão ou extinção.
@@ -6646,23 +6796,6 @@ c) dos diretores, gerentes ou representantes de pessoas jurídicas de direito pr
 > 🪤 Só o dolo específico elementar torna a responsabilidade pessoal; dolo genérico não basta.
 >
 
-> **Como já foi cobrado (questão inédita)**
->
-> A responsabilidade é sempre pessoal ao agente nas infrações conceituadas por lei como crimes ou contravenções, ainda que praticadas no cumprimento de ordem expressa emitida por quem de direito.
->
-> **Gabarito:** Errado
->
-> **Resolução**
->
-> ⚖️ **Art. 137** ▸ **I** · CTN
->
-> 📌 Nas infrações que são crime ou contravenção, a responsabilidade é pessoal ao agente, mas ==não== quando cumpre ordem expressa de quem de direito, e não ~~sempre pessoal~~.
->
-> 🔑 sempre pessoal · crimes ou contravenções · ordem expressa · quem de direito
->
-> 💡 Ordem expressa afasta o caráter pessoal.
->
-
 > **Pegadinha provável:** Só o dolo específico elementar torna a responsabilidade pessoal; dolo genérico não basta.
 
 **Art. 136 · CTN**
@@ -6698,56 +6831,7 @@ c) dos diretores, gerentes ou representantes de pessoas jurídicas de direito pr
 >
 > 🪤 Falência não gera sucessão tributária, e responsabilidade se atribui por lei, nunca por ato infralegal.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; na alienação judicial em falência o adquirente não responde pelos tributos.
->
-> - Letra B: Errada; a responsabilidade pode ser subsidiária se o alienante continuar a atividade.
->
-> - Letra C: Errada; a atribuição de responsabilidade exige lei, não ato infralegal.
->
-> - Letra D: Errada; a responsabilidade do inventariante pelo espólio é subsidiária.
->
 > 💡 Infração tributária: objetiva.
->
-
-> **Como já foi cobrado — CEBRASPE / 2022**
->
-> Considere que alguém, em uma empresa, tenha cometido um ato infracional contra a legislação tributária. Nessa situação, a responsabilidade depende
->
-> - A) da intenção do agente.
->
-> - B) da extensão dos efeitos do ato.
->
-> - C) da efetividade do ato.
->
-> - D) da natureza do ato.
->
-> - E) da materialidade do ato.
->
-> **Gabarito:** E
->
-> **Resolução**
->
-> ⚖️ **Art. 136** · CTN
->
-> 📌 Responsabilidade por infração depende da ==materialidade== do ato, e não ~~da intenção~~ do agente, da efetividade, da natureza ou da extensão dos efeitos.
->
-> 🔑 ato infracional · materialidade do ato · intenção do agente · responsabilidade
->
-> ⚠️ Salvo disposição de lei em contrário, a responsabilidade por infração é objetiva.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; a intenção do agente é irrelevante na responsabilidade por infração.
->
-> - Letra B: Errada; a extensão dos efeitos do ato não condiciona a responsabilidade.
->
-> - Letra C: Errada; a efetividade do ato é irrelevante para a responsabilidade.
->
-> - Letra D: Errada; a natureza do ato não condiciona a responsabilidade.
->
-> 💡 Infração tributária: responsabilidade objetiva.
 >
 
 > **Pegadinha provável:** Falência não gera sucessão tributária, e responsabilidade se atribui por lei, nunca por ato infralegal.
@@ -6835,56 +6919,7 @@ A lei pode atribuir de modo expresso a responsabilidade a ==terceiro vinculado a
 >
 > 🪤 Supor que a substituição vale para qualquer mercadoria.
 >
-> ⚠️ ERROS
->
-> - Letra B: Errada; A atribuição é limitada ao que a lei de cada Estado prevê.
->
-> - Letra C: Errada; A norma remete à lei de cada Estado.
->
-> - Letra D: Errada; A norma remete à lei de cada Estado.
->
-> - Letra E: Errada; A norma abrange mercadorias, bens ou serviços previstos em lei estadual.
->
 > 💡 Só o que a lei do Estado previu.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> De acordo com a LC 87/1996, a lei estadual poderá atribuir a contribuinte do imposto ou a depositário a qualquer título a responsabilidade pelo seu pagamento, hipótese em que:
->
-> - A) assumirá a condição de contribuinte substituído.
->
-> - B) ficará dispensado de qualquer obrigação acessória.
->
-> - C) a atribuição dependerá de convênio com a União.
->
-> - D) assumirá a condição de substituto tributário.
->
-> - E) será exigido o imposto apenas do consumidor final.
->
-> **Gabarito:** D
->
-> **Resolução**
->
-> ⚖️ **Art. 6º** · LC 87/1996
->
-> 📌 A lei estadual pode atribuir responsabilidade a contribuinte ou depositário, que se torna ==substituto tributário==.
->
-> 🔑 substituto tributário · lei estadual · depositário
->
-> 🪤 Chamar o responsável de substituído.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; Quem assume a responsabilidade é o substituto tributário.
->
-> - Letra B: Errada; A norma não dispensa obrigações acessórias.
->
-> - Letra C: Errada; A norma trata de lei estadual.
->
-> - Letra E: Errada; A norma trata de contribuinte ou depositário que assume a responsabilidade.
->
-> 💡 Quem paga no lugar = substituto.
 >
 
 > **Pegadinha provável:** Supor que a substituição vale para qualquer mercadoria.
@@ -6915,7 +6950,25 @@ a) patrimônio, renda ou serviços, uns dos outros;
 
 b) entidades religiosas e templos de qualquer culto, inclusive suas organizações assistenciais e beneficentes; (Redação dada pela Emenda Constitucional nº 132, de 2023)
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+c) patrimônio, renda ou serviços dos partidos políticos, inclusive suas fundações, das entidades sindicais dos trabalhadores, das instituições de educação e de assistência social, sem fins lucrativos, atendidos os requisitos da lei;
+
+d) livros, jornais, periódicos e o papel destinado a sua impressão.
+
+e) fonogramas e videofonogramas musicais produzidos no Brasil contendo obras musicais ou literomusicais de autores brasileiros e/ou obras em geral interpretadas por artistas brasileiros bem como os suportes materiais ou arquivos digitais que os contenham, salvo na etapa de replicação industrial de mídias ópticas de leitura a laser. (Incluída pela Emenda Constitucional nº 75, de 15.10.2013)
+
+§ 1º A vedação do inciso III, b, não se aplica aos tributos previstos nos arts. 148, I, 153, I, II, IV e V; e 154, II; e a vedação do inciso III, c, não se aplica aos tributos previstos nos arts. 148, I, 153, I, II, III e V; e 154, II, nem à fixação da base de cálculo dos impostos previstos nos arts. 155, III, e 156, I. (Redação dada pela Emenda Constitucional nº 42, de 19.12.2003)
+
+§ 2º A vedação do inciso VI, "a", é extensiva às autarquias e às fundações instituídas e mantidas pelo poder público e à empresa pública prestadora de serviço postal, no que se refere ao patrimônio, à renda e aos serviços vinculados a suas finalidades essenciais ou às delas decorrentes. (Redação dada pela Emenda Constitucional nº 132, de 2023)
+
+§ 3º - As vedações do inciso VI, "a", e do parágrafo anterior não se aplicam ao patrimônio, à renda e aos serviços, relacionados com exploração de atividades econômicas regidas pelas normas aplicáveis a empreendimentos privados, ou em que haja contraprestação ou pagamento de preços ou tarifas pelo usuário, nem exonera o promitente comprador da obrigação de pagar imposto relativamente ao bem imóvel.
+
+§ 4º - As vedações expressas no inciso VI, alíneas "b" e "c", compreendem somente o patrimônio, a renda e os serviços, relacionados com as finalidades essenciais das entidades nelas mencionadas.
+
+§ 5º - A lei determinará medidas para que os consumidores sejam esclarecidos acerca dos impostos que incidam sobre mercadorias e serviços.
+
+§ 6º Qualquer subsídio ou isenção, redução de base de cálculo, concessão de crédito presumido, anistia ou remissão, relativos a impostos, taxas ou contribuições, só poderá ser concedido mediante lei específica, federal, estadual ou municipal, que regule exclusivamente as matérias acima enumeradas ou o correspondente tributo ou contribuição, sem prejuízo do disposto no art. 155, § 2.º, XII, g. (Redação dada pela Emenda Constitucional nº 3, de 1993)
+
+§ 7º A lei poderá atribuir a sujeito passivo de obrigação tributária a condição de responsável pelo pagamento de ==imposto ou contribuição==, cujo fato gerador deva ocorrer posteriormente, assegurada a imediata e preferencial restituição da quantia paga, caso não se realize o ==fato gerador presumido==. (Incluído pela Emenda Constitucional nº 3, de 1993)
 
 
 > **Como já foi cobrado (questão inédita)**
@@ -6944,56 +6997,7 @@ b) entidades religiosas e templos de qualquer culto, inclusive suas organizaçõ
 >
 > 🪤 Trocar imposto ou contribuição por taxa.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; A norma trata de fato gerador que deva ocorrer posteriormente.
->
-> - Letra C: Errada; O dispositivo não se refere a lei complementar.
->
-> - Letra D: Errada; O dispositivo trata de fato gerador posterior.
->
-> - Letra E: Errada; A norma trata de imposto ou contribuição.
->
 > 💡 Para frente = fato gerador futuro.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Segundo a Constituição Federal, a lei poderá atribuir a sujeito passivo de obrigação tributária a condição de responsável pelo pagamento de imposto ou contribuição cujo fato gerador deva ocorrer posteriormente, assegurada:
->
-> - A) a imediata e preferencial restituição da quantia paga, caso não se realize o fato gerador presumido.
->
-> - B) a restituição apenas ao final do exercício, caso não se realize o fato gerador presumido.
->
-> - C) a compensação obrigatória com outros tributos, vedada a restituição em dinheiro.
->
-> - D) a restituição imediata, desde que o contribuinte substituído a requeira em juízo.
->
-> - E) a manutenção do valor pago como crédito do Fisco, ainda que não ocorra o fato gerador.
->
-> **Gabarito:** A
->
-> **Resolução**
->
-> ⚖️ **Art. 150** ▸ **§ 7º** · CF
->
-> 📌 No fato gerador presumido, se ele não ocorrer, há ==restituição imediata e preferencial== da quantia paga.
->
-> 🔑 fato gerador presumido · restituição imediata e preferencial · substituição para frente
->
-> 🪤 Esquecer a restituição quando o fato gerador não ocorre.
->
-> ⚠️ ERROS
->
-> - Letra B: Errada; A CF assegura restituição imediata e preferencial.
->
-> - Letra C: Errada; A CF fala em restituição imediata e preferencial.
->
-> - Letra D: Errada; A CF não exige requerimento judicial.
->
-> - Letra E: Errada; Se não ocorrer o fato gerador presumido, há direito à restituição.
->
-> 💡 Presumido que não ocorreu = devolve já e primeiro.
 >
 
 > **Pegadinha provável:** Trocar imposto ou contribuição por taxa.
@@ -7037,56 +7041,7 @@ II - às empresas geradoras ou distribuidoras de energia elétrica, nas operaç�
 >
 > 🪤 Achar que lei estadual basta para alcançar outro Estado.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; A norma exige acordo específico entre os Estados interessados.
->
-> - Letra B: Errada; A norma não exige autorização do Senado.
->
-> - Letra C: Errada; A norma exige acordo entre os Estados.
->
-> - Letra E: Errada; A norma não condiciona a decisão judicial.
->
 > 💡 Interestadual = acordo.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Nas operações interestaduais com petróleo, combustíveis líquidos e gasosos dele derivados e energia elétrica, que tenham como destinatário consumidor final, a LC 87/1996 dispõe que o imposto incidente na operação:
->
-> - A) será devido ao Estado de origem e pago pelo adquirente.
->
-> - B) será devido ao Estado do remetente, dispensado o pagamento pelo adquirente.
->
-> - C) será dividido igualmente entre os Estados de origem e destino.
->
-> - D) será devido ao Estado do adquirente e pago pelo próprio adquirente.
->
-> - E) será devido ao Estado onde estiver localizado o adquirente e será pago pelo remetente.
->
-> **Gabarito:** E
->
-> **Resolução**
->
-> ⚖️ **Art. 9º** ▸ **§ 2º** · LC 87/1996
->
-> 📌 Petróleo, derivados e energia a consumidor final: imposto ao ==Estado do adquirente==, pago pelo remetente.
->
-> 🔑 petróleo · energia elétrica · consumidor final · Estado do adquirente
->
-> 🪤 Inverter credor e pagador.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; A norma fixa o Estado do adquirente como credor e o remetente como pagador.
->
-> - Letra B: Errada; O imposto é devido ao Estado do adquirente.
->
-> - Letra C: Errada; A norma não prevê divisão.
->
-> - Letra D: Errada; A norma determina que será pago pelo remetente.
->
-> 💡 Destino fica com o imposto; remetente paga.
 >
 
 > **Pegadinha provável:** Achar que lei estadual basta para alcançar outro Estado.
@@ -7121,16 +7076,6 @@ II - às empresas geradoras ou distribuidoras de energia elétrica, nas operaç�
 > 🔑 responsabilidade de terceiro · supletivo · substituição
 >
 > 🪤 Dizer que o contribuinte sempre permanece obrigado.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; A norma permite à lei atribuir a terceiro, e convenção não vale contra o Fisco.
->
-> - Letra B: Errada; A norma permite excluir o contribuinte.
->
-> - Letra D: Errada; O terceiro deve estar vinculado ao fato gerador.
->
-> - Letra E: Errada; O CTN exige atribuição de modo expresso pela lei.
 >
 > 💡 Lei expressa + vínculo + contribuinte excluído ou supletivo.
 >
@@ -7168,16 +7113,6 @@ II - às empresas geradoras ou distribuidoras de energia elétrica, nas operaç�
 >
 > 🪤 Confundir com o fato gerador da saída.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; A norma inclui a entrada no estabelecimento do adquirente ou outro por ele indicado.
->
-> - Letra C: Errada; A norma não trata da celebração do contrato.
->
-> - Letra D: Errada; A norma não trata da emissão da nota fiscal.
->
-> - Letra E: Errada; A norma não trata do pagamento do preço.
->
 > 💡 Substituição inclui a entrada.
 >
 
@@ -7209,49 +7144,12 @@ III - ocorrer qualquer saída ou evento que impossibilite a ocorrência do fato 
 
 § 3º Existindo preço final a consumidor sugerido pelo fabricante ou importador, poderá a lei estabelecer como base de cálculo este preço.
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+§ 4º A margem a que se refere a alínea c do inciso II do caput será estabelecida com base em preços usualmente praticados no mercado considerado, obtidos por levantamento, ainda que por amostragem ou através de informações e outros elementos fornecidos por entidades representativas dos respectivos setores, adotando-se a média ponderada dos preços coletados, devendo os critérios para sua fixação ser previstos em lei.
 
+§ 5º O imposto a ser pago por substituição tributária, na hipótese do inciso II do caput, corresponderá à diferença entre o valor resultante da aplicação da alíquota prevista para as operações ou prestações internas do Estado de destino sobre a respectiva base de cálculo e o valor do imposto devido pela operação ou prestação própria do substituto.
 
-> **Como já foi cobrado (questão inédita)**
->
-> Segundo a LC 87/1996, na substituição tributária em relação às operações ou prestações antecedentes ou concomitantes, a base de cálculo será:
->
-> - A) o valor da operação do substituto acrescido da margem de valor agregado.
->
-> - B) o preço final sugerido pelo fabricante, sempre.
->
-> - C) o valor da operação ou prestação praticado pelo contribuinte substituído.
->
-> - D) o valor de frete e seguro, isoladamente.
->
-> - E) a média ponderada dos preços coletados no mercado.
->
-> **Gabarito:** C
->
-> **Resolução**
->
-> ⚖️ **Art. 8º** ▸ **inciso I** · LC 87/1996
->
-> 📌 Antecedentes ou concomitantes: base = ==valor da operação do substituído==.
->
-> 🔑 base de cálculo · operações antecedentes · substituído
->
-> 🪤 Aplicar a margem de valor agregado às antecedentes.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; Essa composição é da base para operações subsequentes.
->
-> - Letra B: Errada; O preço sugerido é faculdade de lei, não é a regra geral.
->
-> - Letra D: Errada; A norma fala do valor da operação do substituído.
->
-> - Letra E: Errada; A média ponderada é a da margem de valor agregado, outra hipótese.
->
-> 💡 Antes/durante = valor do substituído; depois = soma com MVA.
->
+§ 6o Em substituição ao disposto no inciso II do caput, a base de cálculo em relação às operações ou prestações subseqüentes poderá ser o preço a consumidor final usualmente praticado no mercado considerado, relativamente ao serviço, à mercadoria ou sua similar, em condições de livre concorrência, adotando-se para sua apuração as regras estabelecidas no § 4o deste artigo. (Redação dada pela Lcp 114, de 16.12.2002)
 
-> **Pegadinha provável:** Aplicar a margem de valor agregado às antecedentes.
 
 **Palavras-chave:** lei estadual · operações antecedentes · fato gerador presumido · restituição imediata e preferencial · substituição para frente · art. 150, § 7º · fato gerador posterior · imposto ou contribuição
 
@@ -7331,56 +7229,7 @@ O ==crédito tributário== decorre da ==obrigação principal== e tem a mesma na
 >
 > 🪤 Admitir modificação do crédito por conveniência ou ato fora das hipóteses do CTN.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; A norma exige previsão no CTN, não juízo de conveniência da autoridade.
->
-> - Letra B: Errada; A norma se refere aos casos previstos no CTN, não a atos infralegais.
->
-> - Letra D: Errada; O CTN não admite modificação do crédito por acordo fora dos casos nele previstos.
->
-> - Letra E: Errada; Não há hipótese de modificação por critério subjetivo; só os casos previstos no CTN.
->
 > 💡 Fora dos casos do CTN, ninguém mexe no crédito.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Um ente federativo edita decreto criando hipótese de suspensão da exigibilidade do crédito tributário que não consta do CTN. À luz do art. 141, essa suspensão
->
-> - A) não é admissível, pois a exigibilidade só é suspensa ou excluída nos casos previstos no CTN.
->
-> - B) é admissível, pois o decreto é suficiente para criar hipóteses de suspensão.
->
-> - C) é admissível, desde que a hipótese beneficie o sujeito passivo.
->
-> - D) é admissível, se houver concordância da autoridade lançadora.
->
-> - E) é admissível por prazo determinado, ainda que fora das hipóteses do CTN.
->
-> **Gabarito:** A
->
-> **Resolução**
->
-> ⚖️ **Art. 141** · CTN
->
-> 📌 A exigibilidade só é ==suspensa ou excluída== nos casos previstos no CTN.
->
-> 🔑 suspensão · exclusão da exigibilidade · casos previstos
->
-> 🪤 Criar hipótese de suspensão por decreto ou ato de conveniência.
->
-> ⚠️ ERROS
->
-> - Letra B: Errada; A norma limita as hipóteses aos casos previstos no CTN.
->
-> - Letra C: Errada; A norma não admite exceções por benefício ao sujeito passivo.
->
-> - Letra D: Errada; A concordância da autoridade não substitui a previsão no CTN.
->
-> - Letra E: Errada; A norma não admite suspensão por prazo fora dos casos nele previstos.
->
-> 💡 Suspensão/exclusão: só as do CTN.
 >
 
 > **Pegadinha provável:** Admitir modificação do crédito por conveniência ou ato fora das hipóteses do CTN.
@@ -7404,47 +7253,6 @@ O ==crédito tributário== decorre da ==obrigação principal== e tem a mesma na
 >
 > 🔑 crédito tributário · obrigação principal · mesma natureza
 >
-
-> **Como já foi cobrado (questão inédita)**
->
-> Segundo o CTN, a respeito da relação entre a obrigação tributária e o crédito tributário, é correto afirmar que o crédito tributário
->
-> - A) decorre da obrigação principal e tem a mesma natureza desta.
->
-> - B) decorre da obrigação acessória e tem natureza própria, distinta da obrigação que o originou.
->
-> - C) decorre da obrigação principal, mas tem natureza distinta, por resultar do lançamento.
->
-> - D) decorre tanto da obrigação principal quanto da acessória, com a natureza de ambas.
->
-> - E) surge com o fato gerador, independentemente de vínculo com a obrigação principal.
->
-> **Gabarito:** A
->
-> **Resolução**
->
-> ⚖️ **Art. 139** · CTN
->
-> 📌 O crédito tributário ==decorre da obrigação principal== e tem a mesma natureza desta.
->
-> 🔑 crédito tributário · obrigação principal · mesma natureza
->
-> 🪤 Trocar a obrigação principal pela acessória como origem do crédito, ou afirmar natureza distinta.
->
-> ⚠️ ERROS
->
-> - Letra B: Errada; A norma faz o crédito decorrer da obrigação principal, com a mesma natureza dela.
->
-> - Letra C: Errada; O CTN diz que o crédito tem a mesma natureza da obrigação principal.
->
-> - Letra D: Errada; Só a obrigação principal origina o crédito tributário.
->
-> - Letra E: Errada; O crédito decorre da obrigação principal; há vínculo expresso.
->
-> 💡 Crédito = filho da obrigação principal, herda a natureza dela.
->
-
-> **Pegadinha provável:** Trocar a obrigação principal pela acessória como origem do crédito, ou afirmar natureza distinta.
 
 **Art. 140 · CTN**
 
@@ -7477,56 +7285,7 @@ O ==crédito tributário== decorre da ==obrigação principal== e tem a mesma na
 >
 > 🪤 Supor que excluir a exigibilidade extingue a obrigação.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; A norma diz que tais circunstâncias não afetam a obrigação de origem.
->
-> - Letra B: Errada; A norma não fala em efeito parcial sobre a obrigação; ela não é afetada.
->
-> - Letra C: Errada; Não há alteração de natureza da obrigação por essas circunstâncias.
->
-> - Letra D: Errada; A norma mantém a obrigação de origem; não cria obrigação nova.
->
 > 💡 Exigibilidade e garantias mudam; a obrigação fica.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> De acordo com o CTN, as circunstâncias que modificam o crédito tributário, sua extensão ou seus efeitos, bem como as garantias ou os privilégios a ele atribuídos,
->
-> - A) extinguem a obrigação tributária de origem quando reduzem a extensão do crédito.
->
-> - B) não afetam a obrigação tributária que lhe deu origem.
->
-> - C) afetam a obrigação tributária de origem, que passa a ter a extensão do crédito modificado.
->
-> - D) convertem a obrigação principal em obrigação acessória.
->
-> - E) só não afetam a obrigação de origem se forem anteriores ao lançamento.
->
-> **Gabarito:** B
->
-> **Resolução**
->
-> ⚖️ **Art. 140** · CTN
->
-> 📌 As circunstâncias que modificam o crédito, suas garantias ou privilégios ==não afetam a obrigação== tributária de origem.
->
-> 🔑 extensão · efeitos · garantias · privilégios · obrigação de origem
->
-> 🪤 Achar que a alteração do crédito altera ou extingue a obrigação que o originou.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; Segundo o CTN, tais circunstâncias não afetam a obrigação de origem.
->
-> - Letra C: Errada; A obrigação de origem permanece inalterada, nos termos do CTN.
->
-> - Letra D: Errada; O CTN não prevê conversão da obrigação por modificação do crédito.
->
-> - Letra E: Errada; A norma não distingue pelo momento: não afetam a obrigação de origem.
->
-> 💡 Mexeu no crédito? A obrigação de origem fica intacta.
 >
 
 > **Pegadinha provável:** Supor que excluir a exigibilidade extingue a obrigação.
@@ -7605,45 +7364,6 @@ O crédito tributário é constituído pelo ==lançamento==, de competência pri
 > 💡 Vale a lei do fato gerador.
 >
 
-> **Como já foi cobrado — CEBRASPE / 2024**
->
-> À luz do Código Tributário Nacional (CTN), assinale a opção correta a respeito do lançamento tributário.
->
-> - A) O lançamento tributário compete à autoridade administrativa, que, por sua vez, poderá delegá-lo a outros agentes públicos, quando julgar oportuno.
->
-> - B) Quando o valor tributário estiver expresso em moeda estrangeira, a taxa de conversão do câmbio deverá corresponder àquela em vigor na data do lançamento tributário, salvo disposição legal em sentido contrário.
->
-> - C) O lançamento tributário é marcado pela discricionariedade, porquanto está condicionado a juízo de valor da autoridade administrativa na avaliação dos elementos da regra matriz de incidência tributária.
->
-> - D) O lançamento tributário será regido pela lei vigente à época do fato gerador, exceto se esta for posteriormente revogada.
->
-> - E) A legislação tributária que amplie os poderes de investigação das autoridades administrativas, por meio de novos poderes de fiscalização, é aplicável a fatos geradores pretéritos à sua vigência.
->
-> **Gabarito:** E
->
-> **Resolução**
->
-> ⚖️ **Art. 144** ▸ **§ 1º** · CTN
->
-> 📌 Lei que amplia poderes de ==investigação== da autoridade aplica-se a fatos geradores pretéritos, e não ~~só aos futuros~~.
->
-> 🔑 poderes de investigação · fatos geradores pretéritos · lançamento · legislação tributária
->
-> 🪤 Regra geral é a lei da data do fato gerador; a exceção é a lei procedimental, que se aplica de imediato.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; o lançamento é privativo da autoridade administrativa, que não o delega por oportunidade.
->
-> - Letra B: Errada; a conversão usa o câmbio da data do fato gerador, e não do lançamento.
->
-> - Letra C: Errada; o lançamento é vinculado e obrigatório, não discricionário.
->
-> - Letra D: Errada; a regra da lei da data do fato gerador tem exceções, e a revogação posterior não é a exceção prevista.
->
-> 💡 Lei de fiscalização/procedimento retroage.
->
-
 > **Pegadinha provável:** A revogação posterior da lei não atinge lançamento de fato gerador anterior.
 
 **Art. 142 · CTN**
@@ -7662,7 +7382,47 @@ O crédito tributário é constituído pelo ==lançamento==, de competência pri
 
 I – 50% (cinquenta por cento) da penalidade aplicada, se efetuado o pagamento integral do crédito tributário no prazo previsto para apresentação de impugnação administrativa; (Incluído pela Lei Complementar nº 236, de 2026)
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+II – 40% (quarenta por cento) da penalidade aplicada, se efetuado o parcelamento do crédito tributário no prazo previsto para apresentação de impugnação administrativa; (Incluído pela Lei Complementar nº 236, de 2026)
+
+III – 30% (trinta por cento) da penalidade aplicada, se efetuado o pagamento integral do crédito tributário após o prazo referido no inciso I deste parágrafo e antes da sua inscrição em dívida ativa; (Incluído pela Lei Complementar nº 236, de 2026)
+
+IV – 20% (vinte por cento) da penalidade aplicada, se efetuado o parcelamento do crédito tributário após o prazo referido no inciso II deste parágrafo e antes da sua inscrição em dívida ativa. (Incluído pela Lei Complementar nº 236, de 2026)
+
+§ 6º Não haverá graduação, redução ou afastamento da penalidade em relação ao devedor contumaz, assim definido em lei específica. (Incluído pela Lei Complementar nº 236, de 2026)
+
+§ 7º A graduação das penalidades, na forma do § 5º deste artigo, não excluirá o dever de pagamento da obrigação tributária principal, com os devidos acréscimos legais, quando for o caso. (Incluído pela Lei Complementar nº 236, de 2026)
+
+§ 8º A aplicação de penalidade será acompanhada de demonstração da conduta infratora de forma individualizada por sujeito passivo. (Incluído pela Lei Complementar nº 236, de 2026)
+
+§ 9º São consideradas circunstâncias agravantes a prática dolosa de fraude, sonegação ou conluio ou a ocorrência de reincidência, podendo ser majorada a penalidade, observados os limites previstos no § 1º do art. 113-A desta Lei. (Incluído pela Lei Complementar nº 236, de 2026)
+
+§ 10. Os percentuais de redução previstos no § 5º deste artigo, na forma das legislações específicas: (Incluído pela Lei Complementar nº 236, de 2026)
+
+I – poderão ser majorados, quando verificada a ocorrência das seguintes circunstâncias atenuantes: (Incluído pela Lei Complementar nº 236, de 2026)
+
+a) cumprimento de obrigação acessória relacionada à conduta infringida, na hipótese de ==lançamento== da obrigação principal; (Incluído pela Lei Complementar nº 236, de 2026)
+
+b) readequação às normas tributárias, entre o início do procedimento fiscal e a lavratura do auto de infração, nos termos da legislação específica; (Incluído pela Lei Complementar nº 236, de 2026)
+
+c) configuração de bons antecedentes fiscais; (Incluído pela Lei Complementar nº 236, de 2026)
+
+d) ausência de prejuízo ao erário, decorrente da infração; (Incluído pela Lei Complementar nº 236, de 2026)
+
+e) existência de erro ou ignorância escusáveis do sujeito passivo, quanto à matéria de fato; ou (Incluído pela Lei Complementar nº 236, de 2026)
+
+f) pendência de julgamento sobre a matéria tratada no ==lançamento==, em uma das hipóteses previstas pelo art. 927 da Lei nº 13.105, de 16 de março de 2015 (Código de Processo Civil); (Incluído pela Lei Complementar nº 236, de 2026)
+
+II – no caso dos sujeitos passivos que participem de programa de conformidade estabelecido pela legislação tributária, serão de: (Incluído pela Lei Complementar nº 236, de 2026)
+
+a) 60% (sessenta por cento) da penalidade aplicada, se efetuado o pagamento integral do crédito tributário no prazo previsto para apresentação de impugnação administrativa; (Incluído pela Lei Complementar nº 236, de 2026)
+
+b) 50% (cinquenta por cento) da penalidade aplicada, se efetuado o parcelamento do crédito tributário no prazo previsto para apresentação de impugnação administrativa; (Incluído pela Lei Complementar nº 236, de 2026)
+
+c) 40% (quarenta por cento) da penalidade aplicada, se efetuado o pagamento integral do crédito tributário após o prazo referido no inciso I do § 5º deste artigo e antes da sua inscrição em dívida ativa; e (Incluído pela Lei Complementar nº 236, de 2026)
+
+d) 30% (trinta por cento) da penalidade aplicada, se efetuado o parcelamento do crédito tributário após o prazo referido no inciso II do § 5º deste artigo e antes da sua inscrição em dívida ativa. (Incluído pela Lei Complementar nº 236, de 2026)
+
+§ 11. (VETADO). (Incluído pela Lei Complementar nº 236, de 2026)
 
 
 > **Como já foi cobrado — CEBRASPE / 2023**
@@ -7682,47 +7442,6 @@ I – 50% (cinquenta por cento) da penalidade aplicada, se efetuado o pagamento 
 > 💡 Lançar não é opção: é dever.
 >
 
-> **Como já foi cobrado — CEBRASPE / 2022**
->
-> O lançamento tributário
->
-> - A) é um procedimento privativo da autoridade administrativa ou do contribuinte.
->
-> - B) constitui procedimento que tem como finalidade a elaboração da certidão da dívida ativa.
->
-> - C) destina-se a constituir o crédito tributário.
->
-> - D) inicia-se após a verificação da ocorrência do fato gerador.
->
-> - E) obriga a administração pública tributária a determinar, após o lançamento, a matéria tributável.
->
-> **Gabarito:** C
->
-> **Resolução**
->
-> ⚖️ **Art. 142** · CTN
->
-> 📌 O lançamento ==constitui== o crédito tributário, e não ~~elabora a certidão da dívida ativa~~ nem é privativo do contribuinte.
->
-> 🔑 lançamento tributário · crédito tributário · constituir · autoridade administrativa
->
-> 🪤 Lançamento é privativo da autoridade administrativa; a CDA é posterior, na inscrição em dívida ativa.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; o lançamento é privativo da autoridade administrativa, não do contribuinte.
->
-> - Letra B: Errada; sua finalidade é constituir o crédito, não elaborar a certidão da dívida ativa.
->
-> - Letra D: Errada; a verificação do fato gerador é uma das etapas do próprio procedimento de lançamento.
->
-> - Letra E: Errada; a determinação da matéria tributável integra o lançamento, e não vem depois dele.
->
-> 💡 Lançamento = constituição do crédito.
->
-
-> **Pegadinha provável:** Lançamento é privativo da autoridade administrativa; a CDA é posterior, na inscrição em dívida ativa.
-
 **Art. 143 · CTN**
 
 **Art. 143.** Salvo disposição de lei em contrário, quando o valor tributário esteja expresso em ==moeda estrangeira==, no ==lançamento== far- se-á sua conversão em moeda nacional ao ==câmbio do dia== da ocorrência do fato gerador da obrigação.
@@ -7741,21 +7460,6 @@ I – 50% (cinquenta por cento) da penalidade aplicada, se efetuado o pagamento 
 > 📌 Valor em moeda estrangeira converte-se ao câmbio do dia da ==ocorrência do fato gerador==, e não ~~do dia do lançamento~~.
 >
 > 🔑 moeda estrangeira · conversão · câmbio do dia · fato gerador
->
-
-> **Como já foi cobrado — CEBRASPE / 2021**
->
-> Considerando o que dispõem o Código Tributário Nacional e a legislação tributária, julgue o item a seguir. No âmbito do lançamento tributário, não pode a lei prever que o valor do tributo seja expresso em moeda estrangeira.
->
-> **Gabarito:** Errado
->
-> **Resolução**
->
-> ⚖️ **Art. 143** · CTN
->
-> 📌 Lei ==pode== prever tributo em moeda estrangeira, convertido em moeda nacional ao câmbio do dia do fato gerador, e não ~~é vedado~~.
->
-> 🔑 moeda estrangeira · valor do tributo · lei · lançamento tributário
 >
 
 **Palavras-chave:** lançamento · lançamento tributário · fato gerador · moeda estrangeira · poderes de investigação · lei então vigente · obrigatória · câmbio do dia
@@ -7849,34 +7553,7 @@ No lançamento ==por declaração==, o sujeito passivo ou terceiro presta inform
 >
 > 🪤 Pagamento parcial atrai a regra do fato gerador; sem pagamento, o primeiro dia do exercício seguinte.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; sem pagamento a decadência conta-se do primeiro dia do exercício seguinte.
->
-> - Letra B: Errada; sem pagamento, a regra não é o fato gerador.
->
-> - Letra C: Errada; a declaração não é marco da decadência.
->
-> - Letra E: Errada; o exercício seguinte vale sem pagamento.
->
 > 💡 Pagou algo: fato gerador.
->
-
-> **Como já foi cobrado — CEBRASPE / 2023**
->
-> Julgue o próximo item, relativo às receitas e às despesas públicas. O lançamento por homologação é aplicável aos casos em que a legislação determina a antecipação do pagamento do tributo devido pelo contribuinte, sem a exigência de prévio exame por parte da autoridade administrativa.
->
-> **Gabarito:** Certo
->
-> **Resolução**
->
-> ⚖️ **Art. 150** · CTN
->
-> 📌 Lançamento por ==homologação== aplica-se a tributo com pagamento antecipado, ==sem prévio exame== da autoridade administrativa.
->
-> 🔑 lançamento por homologação · antecipação do pagamento · prévio exame · autoridade administrativa
->
-> 💡 Autolançamento: paga primeiro, fisco confere depois.
 >
 
 > **Pegadinha provável:** Pagamento parcial atrai a regra do fato gerador; sem pagamento, o primeiro dia do exercício seguinte.
@@ -7932,33 +7609,6 @@ Parágrafo único. A revisão do ==lançamento== só pode ser iniciada enquanto 
 >
 > 🪤 A homologação tácita não vale em caso de dolo, fraude ou simulação; erro por si só não afasta a regra de decadência.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; o depósito integral suspende a exigibilidade e dispensa lançamento para prevenir decadência, que fica obstada na prática.
->
-> - Letra C: Errada; a declaração do contribuinte constitui o crédito sem condicionar à homologação pelo fisco.
->
-> - Letra D: Errada; a homologação tácita extingue o crédito, mas não vale em caso de dolo, fraude ou simulação.
->
-> - Letra E: Errada; a descrição é do lançamento por declaração, não do lançamento por homologação.
->
-
-> **Como já foi cobrado — CEBRASPE / 2024**
->
-> Julgue o item a seguir, relacionado às normas de processo tributário. O lançamento por homologação impede a realização de lançamento de ofício relacionado ao mesmo fato gerador no caso de inexatidão do valor do pagamento antecipado pelo obrigado.
->
-> **Gabarito:** Errado
->
-> **Resolução**
->
-> ⚖️ **Art. 149** ▸ **V** · CTN
->
-> 📌 Lançamento por homologação não impede ==lançamento de ofício== quando há inexatidão no pagamento antecipado, e ==não== ~~impede~~ a cobrança da diferença.
->
-> 🔑 lançamento por homologação · lançamento de ofício · pagamento antecipado · inexatidão
->
-> 💡 Pagou menos? O fisco lança de ofício a diferença.
->
 
 > **Pegadinha provável:** A homologação tácita não vale em caso de dolo, fraude ou simulação; erro por si só não afasta a regra de decadência.
 
@@ -7995,32 +7645,7 @@ Parágrafo único. A revisão do ==lançamento== só pode ser iniciada enquanto 
 >
 > 🪤 Valor de referência fixado pelo município parece legítimo, mas o STJ não admite arbitramento prévio unilateral.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; o STJ veda o arbitramento prévio com base em valor de referência unilateral do município.
->
-> - Letra B: Errada; direitos reais de garantia, como hipoteca, estão fora da incidência do ITBI.
->
-> - Letra C: Errada; o STF entende inconstitucional a progressividade de alíquotas do ITBI com base no valor venal.
->
-> - Letra E: Errada; o valor do IPTU não serve de piso do ITBI, cuja base acompanha o valor da transação.
->
 > 💡 Declarou, presumiu; só processo próprio derruba.
->
-
-> **Como já foi cobrado — CEBRASPE / 2023**
->
-> Quanto ao crédito, à imunidade e ao lançamento tributários, julgue o item a seguir. Quando o contribuinte não colaborar com a autoridade fiscal no fornecimento dos dados aptos à fiscalização tributária, o agente público deverá efetuar o lançamento por arbitramento, que não pode ser enquadrado como uma das espécies de modalidade de lançamento.
->
-> **Gabarito:** Certo
->
-> **Resolução**
->
-> ⚖️ **Art. 148** · CTN
->
-> 📌 O ==arbitramento== não é modalidade de lançamento, mas técnica de apuração da base de cálculo quando faltam dados confiáveis do contribuinte.
->
-> 🔑 arbitramento · modalidade de lançamento · fiscalização tributária · contribuinte
 >
 
 > **Pegadinha provável:** Valor de referência fixado pelo município parece legítimo, mas o STJ não admite arbitramento prévio unilateral.
@@ -8130,56 +7755,7 @@ O lançamento regularmente notificado só pode ser alterado por ==impugnação d
 >
 > 🪤 Distinguir erro de fato (permite revisão) de mudança de critério jurídico (não permite para o passado).
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; no lançamento por homologação o próprio sujeito passivo apura e antecipa o pagamento, sem indicação do fisco.
->
-> - Letra B: Errada; o lançamento por declaração admite declaração prestada por terceiro.
->
-> - Letra C: Errada; a revisão de ofício só ocorre nas hipóteses legais e dentro do prazo decadencial.
->
-> - Letra E: Errada; a revisão por erro de fato é admitida quando o fisco não o conhecia no lançamento anterior.
->
 > 💡 Critério jurídico novo = só para frente.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Segundo o CTN, a modificação introduzida, de ofício ou em consequência de decisão administrativa ou judicial, nos critérios jurídicos adotados pela autoridade no exercício do lançamento somente pode ser efetivada, em relação a um mesmo sujeito passivo, quanto a
->
-> - A) fato gerador ocorrido anteriormente à sua introdução, desde que não decaído o direito de lançar.
->
-> - B) qualquer fato gerador, anterior ou posterior, desde que ainda não pago o tributo.
->
-> - C) fato gerador ocorrido no mesmo exercício em que a modificação foi introduzida.
->
-> - D) fato gerador anterior, se a modificação beneficiar o sujeito passivo.
->
-> - E) fato gerador ocorrido posteriormente à sua introdução.
->
-> **Gabarito:** E
->
-> **Resolução**
->
-> ⚖️ **Art. 146** · CTN
->
-> 📌 A mudança de critério jurídico do lançamento só vale para ==fato gerador posterior== à sua introdução, quanto ao mesmo sujeito passivo.
->
-> 🔑 critério jurídico · fato gerador posterior · mesmo sujeito passivo
->
-> 🪤 Aplicar o novo critério jurídico a fatos geradores já ocorridos.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; A norma só permite a modificação para fato gerador posterior à introdução.
->
-> - Letra B: Errada; A norma restringe aos fatos geradores posteriores.
->
-> - Letra C: Errada; O critério é fato gerador posterior à introdução, não o exercício.
->
-> - Letra D: Errada; A norma não distingue por benefício; aplica-se a fato gerador posterior.
->
-> 💡 Critério novo = só para fato gerador futuro.
 >
 
 > **Pegadinha provável:** Distinguir erro de fato (permite revisão) de mudança de critério jurídico (não permite para o passado).
@@ -8226,21 +7802,6 @@ Parágrafo único. A revisão do lançamento só pode ser iniciada enquanto não
 > 💡 Pagamento antecipado fica sob condição resolutória da homologação.
 >
 
-> **Como já foi cobrado — CEBRASPE / 2024**
->
-> Acerca de princípios comuns do processo e do procedimento administrativo geral e tributário e do lançamento tributário, julgue o próximo item. O lançamento tributário poderá ser efetuado e revisto de ofício caso a pessoa legalmente obrigada, ainda que preste declaração no prazo e na forma da legislação tributária, deixe de atender, nesse prazo e nos termos legais, a pedido de esclarecimento formulado pela autoridade administrativa, recuse-se a prestá-lo ou não o preste satisfatoriamente, a juízo da referida autoridade.
->
-> **Gabarito:** Certo
->
-> **Resolução**
->
-> ⚖️ **Art. 149** ▸ **III** · CTN
->
-> 📌 Cabe lançamento de ==ofício== se o sujeito passivo, mesmo declarando, não atende ao pedido de esclarecimento ou o presta de modo insatisfatório.
->
-> 🔑 lançamento de ofício · pedido de esclarecimento · declaração · autoridade administrativa
->
-
 **Art. 145 · CTN**
 
 **Art. 145.** O lançamento regularmente notificado ao sujeito passivo só pode ser alterado em virtude de:
@@ -8272,41 +7833,16 @@ III - ==iniciativa de ofício== da autoridade administrativa, nos casos previsto
 >
 > ⚖️ **Art. 145** · CTN
 >
-> 📌 O lançamento notificado só se altera por ==impugnação==, recurso de ofício ou iniciativa de ofício nos casos que a lei prevê para a revisão de ofício.
+> 📌 O lançamento notificado só se altera por ==impugnação==, recurso de ofício ou iniciativa de ofício nos casos do art. 149.
 >
 > 🔑 alteração do lançamento · impugnação · recurso de ofício · art. 149
 >
-> 🪤 Admitir alteração de ofício fora dos casos legais de revisão de ofício.
+> 🪤 Admitir alteração de ofício fora dos casos do art. 149.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; O CTN limita a iniciativa de ofício aos casos de revisão de ofício previstos em lei.
->
-> - Letra B: Errada; Faltaria o recurso de ofício, e a iniciativa de ofício só cabe nos casos legais de revisão de ofício.
->
-> - Letra C: Errada; O CTN não prevê determinação do ente tributante fora dos casos de revisão de ofício.
->
-> - Letra E: Errada; A notificação posterior não é hipótese de alteração; há recurso de ofício e iniciativa de ofício nos casos legais.
->
-> 💡 Três portas: impugnação, recurso de ofício, revisão de ofício nos casos legais.
+> 💡 Três portas: impugnação, recurso de ofício, ofício do art. 149.
 >
 
-> **Como já foi cobrado (questão inédita)**
->
-> Depois de regularmente notificado o lançamento ao sujeito passivo, a alteração só pode decorrer de impugnação do sujeito passivo ou de recurso de ofício, sendo vedada a iniciativa de ofício da autoridade administrativa.
->
-> **Gabarito:** Errado
->
-> **Resolução**
->
-> ⚖️ **Art. 145** · CTN
->
-> 📌 Após a notificação, o lançamento pode ser alterado também por ==iniciativa de ofício== da autoridade, nos casos de revisão, e não ~~só por impugnação ou recurso~~.
->
-> 🔑 regularmente notificado · impugnação do sujeito passivo · recurso de ofício · iniciativa de ofício
->
-
-> **Pegadinha provável:** Admitir alteração de ofício fora dos casos legais de revisão de ofício.
+> **Pegadinha provável:** Admitir alteração de ofício fora dos casos do art. 149.
 
 **Art. 150 · CTN**
 
@@ -8349,7 +7885,6 @@ III - ==iniciativa de ofício== da autoridade administrativa, nos casos previsto
 - ★ O lançamento já notificado só se altera por impugnação, recurso de ofício ou iniciativa de ofício da autoridade, nos casos legalmente previstos.
 - ★ Mudança nos critérios jurídicos do lançamento vale, para o mesmo sujeito passivo, só para fatos geradores posteriores à sua introdução.
 - ★ Mudança nos critérios jurídicos do lançamento aplica-se ao mesmo sujeito passivo só a fatos geradores posteriores, e não a fatos anteriores.
-- O lançamento notificado só se altera por impugnação, recurso de ofício ou iniciativa de ofício nos casos que a lei prevê para a revisão de ofício.
 - Lançamento por homologação é revisável de ofício, e atos do sujeito passivo anteriores à homologação não influem na obrigação tributária.
 - A mudança de critério jurídico pelo fisco só vale para fatos geradores posteriores à sua introdução, e não para fatos anteriores.
 - Cabe lançamento de ofício se o sujeito passivo, mesmo declarando, não atende ao pedido de esclarecimento ou o presta de modo insatisfatório.
@@ -8420,7 +7955,15 @@ IX – o acordo decorrente de mediação, até a sua eventual dissolução, nos 
 
 X – a aceitação, pelo credor, nos termos da regulamentação estabelecida pelos órgãos de cobrança judicial dos créditos tributários, de apólice de seguro garantia ou de carta de fiança bancária oferecidas em execução fiscal, inclusive quando convencionadas por meio de negócio jurídico processual, enquanto estiverem em conformidade com as normas que regem sua aceitação e enquanto não caracterizada hipótese de sinistro. (Incluído pela Lei Complementar nº 236, de 2026)
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+§ 1º O disposto neste artigo não dispensa o cumprimento das obrigações assessórios dependentes da obrigação principal cujo crédito seja suspenso, ou dela conseqüentes. (Redação dada pela Lei Complementar nº 236, de 2026)
+
+§ 2º É vedada a exigência de caução ou garantia de depósito para apresentação de impugnações, recursos ou pedidos, nos termos do inciso III do caput deste artigo. (Incluído pela Lei Complementar nº 236, de 2026)
+
+§ 3º Estando em curso a execução fiscal do ==crédito tributário==, a suspensão de sua exigibilidade, nos termos do inciso VII do caput deste artigo, estará condicionada: (Incluído pela Lei Complementar nº 236, de 2026)
+
+I – à prévia ==suspensão da exigibilidade== do ==crédito tributário== na execução fiscal por outra das hipóteses previstas no caput deste artigo; ou (Incluído pela Lei Complementar nº 236, de 2026)
+
+II – ao oferecimento, pelo sujeito passivo, na arbitragem especial tributária e aduaneira, de garantia integral. (Incluído pela Lei Complementar nº 236, de 2026)
 
 
 > **Como já foi cobrado — CEBRASPE / 2026**
@@ -8445,32 +7988,7 @@ X – a aceitação, pelo credor, nos termos da regulamentação estabelecida pe
 >
 > 🔑 suspensão da exigibilidade · moratória · remissão · anistia
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; a remissão é causa de extinção do crédito.
->
-> - Letra B: Errada; a anistia é causa de exclusão do crédito.
->
-> - Letra C: Errada; a transação é causa de extinção do crédito.
->
 > 💡 Moratória suspende.
->
-
-> **Como já foi cobrado — CEBRASPE / 2026**
->
-> Acerca do crédito tributário, da responsabilidade tributária, da prescrição e da decadência, julgue o item subsequente. A moratória exclui o crédito tributário.
->
-> **Gabarito:** Errado
->
-> **Resolução**
->
-> ⚖️ **Art. 151** ▸ **I** · CTN
->
-> 📌 Moratória ==suspende== a exigibilidade do crédito tributário; não ~~exclui~~ o crédito.
->
-> 🔑 moratória · exclui · crédito tributário
->
-> 💡 Moratória, depósito, recurso, liminar e parcelamento SUSPENDEM.
 >
 
 **Art. 155 · CTN**
@@ -8697,32 +8215,7 @@ Parágrafo único. A lei disporá quanto aos efeitos da extinção total ou parc
 >
 > 🔑 causa de extinção · compensação · moratória · anistia
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; o depósito do montante integral suspende a exigibilidade, não extingue.
->
-> - Letra B: Errada; a moratória suspende a exigibilidade do crédito.
->
-> - Letra C: Errada; a anistia é causa de exclusão do crédito.
->
-> - Letra E: Errada; a isenção é causa de exclusão do crédito.
->
 > 💡 Extinguir: PCT-RPD. Suspender: MPDR-PCP. Excluir: isenção e anistia.
->
-
-> **Como já foi cobrado — CEBRASPE / 2026**
->
-> Em relação ao conceito de tributo e às suas espécies, julgue o item a seguir. Dado que o tributo é necessariamente uma obrigação pecuniária, é inadmissível que a legislação autorize a extinção da obrigação tributária por meio de dação em pagamento de bens imóveis.
->
-> **Gabarito:** Errado
->
-> **Resolução**
->
-> ⚖️ **Art. 156** ▸ **XI** · CTN (Lei 5.172/1966)
->
-> 📌 A ==dação em pagamento== de bem imóvel, na forma e condição da lei, ==extingue== o crédito tributário; ~~é inadmissível~~ a previsão legal.
->
-> 🔑 obrigação pecuniária · dação em pagamento · bens imóveis · extinção da obrigação tributária
 >
 
 **Art. 173 · CTN**
@@ -8762,53 +8255,6 @@ Parágrafo único. O direito a que se refere êste artigo extingue-se definitiva
 >
 > 🪤 A banca descreve a prescrição (cobrança do crédito já constituído) como se fosse decadência.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; a decadência extingue o próprio crédito, não só a exigibilidade.
->
-> - Letra B: Errada; a decadência se aplica a todas as modalidades de lançamento.
->
-> - Letra C: Errada; perder o direito de impugnar é preclusão, não decadência tributária.
->
-> - Letra E: Errada; essa é a definição de prescrição, que atinge a cobrança do crédito já constituído.
->
-
-> **Como já foi cobrado — CEBRASPE / 2026**
->
-> Considerando as normas do direito tributário, assinale a opção correta em relação à diferença entre decadência e prescrição.
->
-> - A) O prazo da prescrição corre antes da constituição definitiva do crédito tributário; o da decadência somente se inicia após o vencimento da execução fiscal.
->
-> - B) A decadência extingue a pretensão de cobrar judicialmente o crédito tributário já constituído, ao passo que a prescrição extingue o direito de a fazenda pública constituir o crédito tributário pelo lançamento.
->
-> - C) A decadência atinge o direito de constituir o crédito tributário e a prescrição, a pretensão de cobrar judicialmente o crédito já constituído.
->
-> - D) A decadência somente se aplica a tributos sujeitos a lançamento por homologação e a prescrição, apenas aos tributos sujeitos a lançamento de ofício.
->
-> - E) Decadência e prescrição possuem o mesmo objeto, diferenciando-se apenas pelo prazo aplicável a cada espécie tributária.
->
-> **Gabarito:** C
->
-> **Resolução**
->
-> ⚖️ **Art. 173** e **Art. 174** · CTN
->
-> 📌 A ==decadência== atinge o direito de constituir o crédito e a ==prescrição== atinge a pretensão de cobrá-lo, e não ~~o inverso~~.
->
-> 🔑 decadência · prescrição · constituir o crédito tributário
->
-> 🪤 Trocar os conceitos entre as alternativas é a pegadinha comum.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; a decadência corre antes do lançamento.
->
-> - Letra B: Errada; inverte os conceitos.
->
-> - Letra D: Errada; ambas se aplicam a qualquer tributo, conforme a fase.
->
-> - Letra E: Errada; os objetos são diferentes.
->
 
 > **Pegadinha provável:** A banca descreve a prescrição (cobrança do crédito já constituído) como se fosse decadência.
 
@@ -8838,66 +8284,39 @@ IX – pelo ato inicial da execução fiscal extrajudicial, nos termos da legisl
 
 § 2º (VETADO). (Incluído pela Lei Complementar nº 236, de 2026)
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+§ 3º A ==prescrição== interrompida recomeça a correr da data do ato que a interrompeu, ou do último ato do processo judicial ou extrajudicial para a interromper. (Incluído pela Lei Complementar nº 236, de 2026)
+
+§ 4º (VETADO). (Incluído pela Lei Complementar nº 236, de 2026)
 
 
 > **Como já foi cobrado — CEBRASPE / 2026**
 >
-> Acerca do crédito tributário, da responsabilidade tributária, da prescrição e da decadência, julgue o item subsequente. O protesto interrompe a prescrição para a cobrança do crédito tributário.
+> Considerando as normas do direito tributário, assinale a opção correta em relação à diferença entre decadência e prescrição.
 >
-> **Gabarito:** Certo
+> - A) O prazo da prescrição corre antes da constituição definitiva do crédito tributário; o da decadência somente se inicia após o vencimento da execução fiscal.
 >
-> **Resolução**
+> - B) A decadência extingue a pretensão de cobrar judicialmente o crédito tributário já constituído, ao passo que a prescrição extingue o direito de a fazenda pública constituir o crédito tributário pelo lançamento.
 >
-> ⚖️ **Art. 174** ▸ **parágrafo único** ▸ **II** · CTN
+> - C) A decadência atinge o direito de constituir o crédito tributário e a prescrição, a pretensão de cobrar judicialmente o crédito já constituído.
 >
-> 📌 O ==protesto== judicial interrompe a prescrição da cobrança do crédito tributário, ao lado do despacho que ordena a citação e do reconhecimento do débito.
+> - D) A decadência somente se aplica a tributos sujeitos a lançamento por homologação e a prescrição, apenas aos tributos sujeitos a lançamento de ofício.
 >
-> 🔑 protesto · prescrição · crédito tributário
->
-> ⚠️ A lei fala em protesto judicial; o protesto extrajudicial não consta da lista de causas de interrupção. A LC 236/2026 alterou a matéria; conferir o vigente.
->
-> 🪤 O item não diz 'judicial'; não confundir com o protesto extrajudicial da certidão de dívida ativa.
->
-
-> **Como já foi cobrado — CEBRASPE / 2026**
->
-> Em ação de execução fiscal ajuizada pela fazenda nacional contra microempresa optante do Simples Nacional, foram inscritos créditos tributários relativos a períodos de apuração mensais e não pagos, cujos vencimentos ocorreram entre junho e dezembro do exercício de 2022, tendo o contribuinte apresentado exceção de pré-executividade, sob a alegação de prescrição. O tribunal regional afastou a prescrição, tendo considerado como termo inicial do prazo prescricional a data de entrega da declaração anual de informações socioeconômicas e fiscais (DEFIS), em interpretação à Lei Complementar n.º 123/2006. Nessa situação hipotética, de acordo com o CTN, a Lei Complementar n.º 123/2006 e a jurisprudência do STJ, o entendimento do tribunal regional está
->
-> - A) equivocado quanto ao termo inicial do prazo prescricional, que coincide com o último dia do ano-calendário em que ocorreram os fatos geradores, em razão da sistemática de apuração anualizada do Simples Nacional.
->
-> - B) correto, pois a DEFIS é o instrumento declaratório apto a fixar o termo inicial do prazo prescricional dos tributos do Simples Nacional, em razão de seu caráter de confissão de dívida.
->
-> - C) equivocado quanto ao termo inicial do prazo prescricional dos tributos sujeitos ao Simples Nacional, pois o prazo se inicia, em regra, no dia seguinte ao do vencimento da obrigação tributária ou no dia seguinte à data em que o tributo for declarado e não pago, prevalecendo o que ocorrer por último.
->
-> - D) correto quanto ao afastamento da prescrição, pois o prazo prescricional aplicável é o quinquenal, cujo termo inicial é a data do lançamento realizado de ofício pela fazenda nacional, dispensada qualquer declaração do contribuinte.
->
-> - E) equivocado quanto ao prazo prescricional, pois, por se tratar de tributo sujeito a lançamento por homologação, aplica-se o prazo decadencial de cinco anos, contados do fato gerador, sendo descabido cogitar em prescrição enquanto não homologado expressamente o lançamento.
+> - E) Decadência e prescrição possuem o mesmo objeto, diferenciando-se apenas pelo prazo aplicável a cada espécie tributária.
 >
 > **Gabarito:** C
 >
 > **Resolução**
 >
-> ⚖️ **Art. 174** · CTN
+> ⚖️ **Art. 173** e **Art. 174** · CTN
 >
-> 📌 No Simples Nacional, a prescrição conta-se do ==dia seguinte== ao vencimento ou à declaração do débito, o que ocorrer por último, e não ~~da DEFIS~~.
+> 📌 A ==decadência== atinge o direito de constituir o crédito e a ==prescrição== atinge a pretensão de cobrá-lo, e não ~~o inverso~~.
 >
-> 🔑 Simples Nacional · DEFIS · prazo prescricional · termo inicial
+> 🔑 decadência · prescrição · constituir o crédito tributário
 >
-> 🪤 A DEFIS é declaração anual e não fixa o termo inicial dos débitos mensais.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; o termo não é o fim do ano-calendário.
->
-> - Letra B: Errada; a DEFIS não é o marco dos débitos mensais.
->
-> - Letra D: Errada; não há lançamento de ofício na hipótese, e o termo é o vencimento ou a declaração.
->
-> - Letra E: Errada; confunde decadência com prescrição, que corre após o vencimento ou a declaração.
+> 🪤 Trocar os conceitos entre as alternativas é a pegadinha comum.
 >
 
-> **Pegadinha provável:** O item não diz 'judicial'; não confundir com o protesto extrajudicial da certidão de dívida ativa.
+> **Pegadinha provável:** Trocar os conceitos entre as alternativas é a pegadinha comum.
 
 **Art. 163 · CTN**
 
@@ -8929,47 +8348,6 @@ IV - na ordem decrescente dos montantes.
 > 🪤 Inverter a ordem: prescrição é crescente e montante é decrescente.
 >
 > 💡 Primeiro o que prescreve antes, depois o maior valor.
->
-
-> **Como já foi cobrado — CEBRASPE / 2023**
->
-> Com base no Código Tributário Nacional (CTN) e na jurisprudência dos tribunais superiores, assinale a opção correta, a respeito do pagamento como forma de extinção do crédito tributário.
->
-> - A) Julgada improcedente a ação de consignação em pagamento de determinado crédito tributário formalizada pelo contribuinte não será possível acrescer juros de mora à cobrança do crédito tributário.
->
-> - B) Existindo mais de um crédito tributário relativo ao mesmo imposto, o pagamento total de um deles gera presunção de adimplemento em relação aos demais.
->
-> - C) Não havendo o pagamento integral do crédito tributário no vencimento, ser-lhe-ão acrescidos juros de mora, ainda que na pendência de consulta formalizada pelo contribuinte à administração tributária dentro do prazo legal para o pagamento do tributo.
->
-> - D) A concessão de desconto em razão da antecipação do pagamento somente poderá ser concedida por meio de lei em sentido estrito.
->
-> - E) No caso de o sujeito passivo possuir, perante determinado estado da Federação, dois débitos tributários vencidos atinentes ao ICMS, sendo um na condição de responsável tributário e outro por obrigação própria, este último deverá ser considerado em primeiro lugar na ordem de imputação de pagamento a ser implementada pela autoridade tributária.
->
-> **Gabarito:** E
->
-> **Resolução**
->
-> ⚖️ **Art. 163** ▸ **I** · CTN (Lei 5.172/1966)
->
-> 📌 Na imputação do pagamento, as obrigações ==próprias== do sujeito passivo vêm antes das por responsabilidade tributária, e não ~~o contrário~~.
->
-> 🔑 imputação de pagamento · responsável tributário · juros de mora · consulta
->
-> ⚠️ A LC 236/2026 alterou regras de consulta e de juros de mora; conferir o texto vigente.
->
-> 🪤 Inverter a ordem: obrigação própria antes da obrigação por responsabilidade.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; improcedente a consignação, o crédito é cobrado com juros de mora.
->
-> - Letra B: Errada; o pagamento de um crédito não faz presumir o pagamento de outros do mesmo imposto.
->
-> - Letra C: Errada; os juros não incidem na pendência de consulta formulada dentro do prazo para pagamento.
->
-> - Letra D: Errada; o desconto por antecipação pode ser concedido pela legislação tributária, não só por lei em sentido estrito.
->
-> 💡 Primeiro o que é seu, depois o de terceiros.
 >
 
 > **Pegadinha provável:** Inverter a ordem: prescrição é crescente e montante é decrescente.
@@ -9007,16 +8385,6 @@ Parágrafo único. A legislação tributária pode conceder desconto pela anteci
 >
 > 🪤 A banca troca o marco da notificação pelo fato gerador ou pela inscrição em dívida ativa.
 >
-> ⚠️ ERROS
->
-> - Letra B: Errada; vencimento no primeiro dia do exercício seguinte não é a regra supletiva do CTN.
->
-> - Letra C: Errada; a inscrição em dívida ativa ocorre depois do vencimento, com o crédito não pago.
->
-> - Letra D: Errada; o fato gerador faz nascer a obrigação, não marca o vencimento.
->
-> - Letra E: Errada; a notificação do sujeito passivo é o marco da contagem, não é dispensada.
->
 > 💡 Sem data fixada: notificação + 30 dias.
 >
 
@@ -9039,43 +8407,6 @@ V - a condições peculiares a determinada região do território da entidade tr
 Parágrafo único. O despacho referido neste artigo não gera direito adquirido, aplicando-se, quando cabível, o disposto no artigo 155.
 
 
-> **Como já foi cobrado — CEBRASPE / 2024**
->
-> Assinale a opção que identifica a forma de extinção total do crédito tributário concedida por despacho fundamentado em decorrência da situação econômica do sujeito passivo.
->
-> - A) anistia
->
-> - B) isenção
->
-> - C) remissão
->
-> - D) exclusão
->
-> - E) perdão tributário
->
-> **Gabarito:** C
->
-> **Resolução**
->
-> ⚖️ **Art. 172** ▸ **I** · CTN (Lei 5.172/1966)
->
-> 📌 A ==remissão== extingue o crédito por despacho fundamentado da autoridade, considerando a situação econômica do sujeito passivo, e não ~~anistia~~ nem ~~isenção~~.
->
-> 🔑 remissão · despacho fundamentado · situação econômica · anistia
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; a anistia perdoa infrações e é causa de exclusão do crédito.
->
-> - Letra B: Errada; a isenção decorre de lei e exclui o crédito, não o extingue.
->
-> - Letra D: Errada; a exclusão impede a constituição do crédito, não o extingue.
->
-> - Letra E: Errada; perdão tributário é termo genérico, sem previsão como modalidade; a figura legal é a remissão.
->
-> 💡 Remissão: perdão do crédito; anistia: perdão da infração.
->
-
 **Art. 164 · CTN**
 
 **Art. 164.** A importância de ==crédito tributário== pode ser consignada judicialmente pelo sujeito passivo, nos casos:
@@ -9090,21 +8421,6 @@ III - de exigência, por mais de uma pessoa jurídica de direito público, de tr
 
 § 2º Julgada procedente a consignação, o pagamento se reputa efetuado e a importância consignada é convertida em renda; julgada improcedente a consignação no todo ou em parte, cobra-se o crédito acrescido de juros de mora, sem prejuízo das penalidades cabíveis.
 
-
-> **Como já foi cobrado — CEBRASPE / 2024**
->
-> No que se refere às ações tributárias, julgue o item a seguir. O crédito tributário pode ser consignado judicialmente pelo sujeito passivo mesmo quando o consignante não se propõe a pagar o crédito objeto da consignação, caso em que esta será convertida em ação declaratória de inexistência de relação jurídica tributária.
->
-> **Gabarito:** Errado
->
-> **Resolução**
->
-> ⚖️ **Art. 164** · CTN (Lei 5.172/1966)
->
-> 📌 A ==consignação== em pagamento serve a quem ==quer pagar== e é impedido; ~~sem intenção de pagar~~ não cabe nem se converte em declaratória.
->
-> 🔑 consignado judicialmente · consignação · pagar · ação declaratória
->
 
 **Art. 151 · CTN**
 
@@ -9130,25 +8446,23 @@ IX – o acordo decorrente de mediação, até a sua eventual dissolução, nos 
 
 X – a aceitação, pelo credor, nos termos da regulamentação estabelecida pelos órgãos de cobrança judicial dos créditos tributários, de apólice de seguro garantia ou de carta de fiança bancária oferecidas em execução fiscal, inclusive quando convencionadas por meio de negócio jurídico processual, enquanto estiverem em conformidade com as normas que regem sua aceitação e enquanto não caracterizada hipótese de sinistro. (Incluído pela Lei Complementar nº 236, de 2026)
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+§ 1º O disposto neste artigo não dispensa o cumprimento das obrigações assessórios dependentes da obrigação principal cujo crédito seja suspenso, ou dela conseqüentes. (Redação dada pela Lei Complementar nº 236, de 2026)
+
+§ 2º É vedada a exigência de caução ou garantia de depósito para apresentação de impugnações, recursos ou pedidos, nos termos do inciso III do caput deste artigo. (Incluído pela Lei Complementar nº 236, de 2026)
+
+§ 3º Estando em curso a execução fiscal do ==crédito tributário==, a suspensão de sua exigibilidade, nos termos do inciso VII do caput deste artigo, estará condicionada: (Incluído pela Lei Complementar nº 236, de 2026)
+
+I – à prévia suspensão da exigibilidade do ==crédito tributário== na execução fiscal por outra das hipóteses previstas no caput deste artigo; ou (Incluído pela Lei Complementar nº 236, de 2026)
+
+II – ao oferecimento, pelo sujeito passivo, na arbitragem especial tributária e aduaneira, de garantia integral. (Incluído pela Lei Complementar nº 236, de 2026)
 
 
-> **Como já foi cobrado — CEBRASPE / 2023**
->
-> Acerca de denúncia espontânea, suspensão, extinção e exclusão do crédito tributário, julgue o item a seguir. O procedimento de apresentar de uma só vez ou em parcelas créditos de precatórios judiciais para compensar e quitar a dívida tributária tem a mesma consequência jurídica do procedimento do parcelamento.
->
-> **Gabarito:** Errado
->
-> **Resolução**
->
-> ⚖️ **Art. 156** ▸ **II** e **Art. 151** ▸ **VI** · CTN (Lei 5.172/1966)
->
-> 📌 A ==compensação== com precatórios ==extingue== o crédito, enquanto o parcelamento apenas suspende a exigibilidade; ~~a mesma consequência~~ é erro.
->
-> 🔑 precatórios judiciais · compensar · parcelamento
->
-> 💡 Compensa: extingue. Parcela: suspende.
->
+**Art. 171 · CTN**
+
+**Art. 171.** A lei pode facultar, nas condições que estabeleça, aos sujeitos ativo e passivo da obrigação tributária celebrar transação que, mediante concessões mútuas, importe em determinação de litígio e conseqüente extinção de ==crédito tributário==.
+
+Parágrafo único. A lei indicará a autoridade competente para autorizar a transação em cada caso.
+
 
 **Palavras-chave:** prescrição · decadência · remissão · crédito tributário · lançamento · dação em pagamento · compensação · extinção do crédito tributário
 
@@ -9237,55 +8551,6 @@ Parágrafo único. a ==exclusão do crédito tributário== não dispensa o cumpr
 >
 > 🪤 Confundir isenção com remissão, que extingue o crédito.
 >
-> ⚠️ ERROS
->
-> - Letra B: Errada; remissão é causa de extinção, e não de exclusão como a isenção.
->
-> - Letra C: Errada; anistia é espécie de exclusão distinta da isenção, e esta não se confunde com ela.
->
-> - Letra D: Errada; extinção abrange pagamento, compensação, remissão e outras, e não a isenção.
->
-> - Letra E: Errada; suspensão abrange moratória, parcelamento e outras, e não a isenção.
->
-> 💡 Exclusão: isenção e anistia.
->
-
-> **Como já foi cobrado — CEBRASPE / 2026**
->
-> Considerando as hipóteses de exclusão e extinção do crédito tributário previstas no CTN, assinale a opção correta.
->
-> - A) A transação impede o surgimento do crédito tributário por ser modalidade de exclusão do crédito tributário.
->
-> - B) A anistia extingue o crédito tributário já constituído, produzindo os mesmos efeitos do pagamento.
->
-> - C) A isenção é modalidade de exclusão do crédito tributário, ao passo que a remissão é modalidade de extinção do crédito tributário.
->
-> - D) A compensação configura modalidade de exclusão do crédito tributário por afastar sua exigibilidade.
->
-> - E) A remissão é modalidade de exclusão do crédito tributário, pois impede sua cobrança.
->
-> **Gabarito:** C
->
-> **Resolução**
->
-> ⚖️ **Art. 175** · CTN
->
-> 📌 A isenção ==exclui== o crédito; a remissão ==extingue== o crédito tributário, e não ~~exclusão~~.
->
-> 🔑 isenção · remissão · exclusão · extinção
->
-> 🪤 Trocar remissão por exclusão: só isenção e anistia excluem.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; transação extingue o crédito, não o exclui.
->
-> - Letra B: Errada; anistia exclui o crédito, não o extingue.
->
-> - Letra D: Errada; compensação extingue o crédito, não o exclui.
->
-> - Letra E: Errada; remissão extingue o crédito, não o exclui.
->
 > 💡 Exclusão: isenção e anistia.
 >
 
@@ -9312,45 +8577,6 @@ Parágrafo único. a ==isenção== pode ser restrita a determinada região do te
 >
 > 🔑 isenção · exclusão do crédito tributário · lei · condições e requisitos
 >
-
-> **Como já foi cobrado — CEBRASPE / 2023**
->
-> Ocorrerá exclusão do crédito tributário se a União
->
-> - A) decretar uma isenção.
->
-> - B) promulgar uma lei de anistia tributária de multas futuras.
->
-> - C) decretar uma anistia de multas passadas.
->
-> - D) decretar um parcelamento de dívida.
->
-> - E) promulgar uma lei de isenção.
->
-> **Gabarito:** E
->
-> **Resolução**
->
-> ⚖️ **Art. 176** · CTN (Lei 5.172/1966)
->
-> 📌 Isenção só nasce de ==lei== do ente competente e exclui o crédito, e não ~~decreto~~.
->
-> 🔑 exclusão do crédito tributário · lei de isenção · anistia · parcelamento
->
-> 🪤 Pensar que decreto basta para conceder isenção ou anistia.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; isenção exige lei, e decreto não a concede.
->
-> - Letra B: Errada; a anistia só alcança infrações passadas, e não multas futuras.
->
-> - Letra C: Errada; a anistia também depende de lei, e não de decreto.
->
-> - Letra D: Errada; parcelamento suspende a exigibilidade e não exclui o crédito.
->
-
-> **Pegadinha provável:** Pensar que decreto basta para conceder isenção ou anistia.
 
 **Art. 181 · CTN**
 
@@ -9395,16 +8621,6 @@ d) sob condição do pagamento de tributo no prazo fixado pela lei que a concede
 >
 > 🪤 Achar que a anistia alcança infrações futuras ou crimes.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; a anistia exige lei específica do ente competente.
->
-> - Letra B: Errada; a anistia alcança só infrações anteriores à vigência da lei que a concede.
->
-> - Letra C: Errada; atos qualificados em lei como crimes ou contravenções, como regra, ficam fora da anistia.
->
-> - Letra D: Errada; a anistia perdoa infração e penalidade, e não extingue o tributo nem alcança fatos futuros.
->
 
 > **Pegadinha provável:** Achar que a anistia alcança infrações futuras ou crimes.
 
@@ -9442,16 +8658,6 @@ II - salvo disposição em contrário, às infrações resultantes de conluio en
 > 🔑 anistia · ilícitos tributários · lei concedente · contravenções penais
 >
 > 🪤 Confundir anistia, que perdoa penalidade, com remissão ou isenção do tributo.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; a anistia não alcança contravenções penais, em regra.
->
-> - Letra B: Errada; a anistia não dispensa o cumprimento das obrigações acessórias.
->
-> - Letra D: Errada; seus efeitos alcançam infrações passadas, e não impedem a tributação.
->
-> - Letra E: Errada; a anistia perdoa penalidade e não dissolve o fato gerador nem redime a dívida de tributo.
 >
 
 > **Pegadinha provável:** Confundir anistia, que perdoa penalidade, com remissão ou isenção do tributo.
@@ -9551,33 +8757,6 @@ II - na hipótese do inciso III do art. 165, da data em que se tornar definitiva
 >
 > 🪤 Usar a antiga tese dos cinco mais cinco anos, contados do fato gerador, que foi superada pela lei complementar de 2005.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; o direito à repetição de indébito prescreve mesmo quando o tributo é declarado inconstitucional.
->
-> - Letra B: Errada; o prazo é de 5 anos e não de 10, e não se conta do fato gerador.
->
-> - Letra C: Errada; o prazo de 5 anos não se conta da homologação do lançamento, e sim do pagamento indevido.
->
-> - Letra E: Errada; a prescrição começa no pagamento indevido, e não depende de citação da fazenda pública.
->
-
-> **Como já foi cobrado — CEBRASPE / 2021**
->
-> Maurício recebeu em sua residência o carnê do IPVA do exercício de 2015, em 5 de janeiro daquele ano. A notificação foi acompanhada de opção de pagamento à vista, com vencimento em 26 de janeiro de 2015. Caso Maurício não realizasse o pagamento nesta data, seria automaticamente incluído na opção de parcelamento, com vencimento da primeira parcela em 26 de fevereiro de 2015 e das demais no mesmo dia dos cinco meses subsequentes, independentemente de sua anuência. Maurício não realizou o pagamento à vista nem o parcelado. Ao tentar vender seu veículo em 2020, identificou o débito e pagou as parcelas vencidas do IPVA de 2015, acrescidas de juros e multa, em 17 de fevereiro de 2020. A respeito dessa situação hipotética, julgue o item a seguir. Caso Maurício realize pedido administrativo de restituição do IPVA pago, não será interrompido o prazo prescricional para eventual ação judicial com a mesma finalidade.
->
-> **Gabarito:** Certo
->
-> **Resolução**
->
-> ⚖️ **Art. 168** · CTN (Lei 5.172/1966)
->
-> 📌 Pedido administrativo de restituição ==não interrompe== o prazo prescricional da ação judicial de restituição.
->
-> 🔑 pedido administrativo · restituição · prazo prescricional · ação judicial
->
-> ⚠️ A LC 236/2026 mexeu em dispositivos de restituição e indébito; conferir o texto vigente.
->
 
 > **Pegadinha provável:** Usar a antiga tese dos cinco mais cinco anos, contados do fato gerador, que foi superada pela lei complementar de 2005.
 
@@ -9612,31 +8791,6 @@ II - na hipótese do inciso III do art. 165, da data em que se tornar definitiva
 >
 > 🪤 O item I trata a taxa como tributo indireto e o item III exige prova em qualquer tributo direto; ambos estão errados.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; o item II está certo, logo é incorreto dizer que nenhum item está certo.
->
-> - Letra B: Errada; a taxa tem contraprestação ligada ao contribuinte e é tributo direto, então o item I erra.
->
-> - Letra D: Errada; o item III generaliza, pois a prova de não repasse só se exige em tributos que comportem transferência.
->
-> - Letra E: Errada; o enriquecimento sem causa não autoriza exigir prova de não repasse em tributo direto.
->
-
-> **Como já foi cobrado — CEBRASPE / 2021**
->
-> Com relação ao Sistema Tributário Nacional e ao tratamento conferido ao crédito tributário pelo Código Tributário Nacional, julgue o item que se segue. Determinados tributos autorizam a denominada repercussão financeira do encargo tributário, de modo que, havendo pagamento de crédito tributário a maior, somente aquele sujeito que comprovar ter assumido o referido encargo tributário ou estar por esse autorizado pode demandar a restituição do indébito.
->
-> **Gabarito:** Certo
->
-> **Resolução**
->
-> ⚖️ **Art. 166** · CTN (Lei 5.172/1966)
->
-> 📌 Em tributo com ==repercussão== financeira, só quem provar ter assumido o encargo, ou ter autorização de quem o assumiu, pede a restituição.
->
-> 🔑 repercussão financeira · encargo tributário · restituição · indébito
->
 
 > **Pegadinha provável:** O item I trata a taxa como tributo indireto e o item III exige prova em qualquer tributo direto; ambos estão errados.
 
@@ -9662,25 +8816,6 @@ Parágrafo único. A ==restituição== vence juros não capitalizáveis, a parti
 > 🔑 repetição do indébito · juros de mora · penalidades pecuniárias · caráter formal
 >
 > 💡 Restituição leva juros e multas, menos multa formal.
->
-
-> **Como já foi cobrado — CEBRASPE / 2024**
->
-> No que se refere às ações tributárias, julgue o item a seguir. O sujeito passivo tem direito, independentemente de prévio protesto, à restituição total ou parcial de tributo indevido, embora desacompanhada de eventuais juros de mora e penalidades pecuniárias cobradas e recolhidas.
->
-> **Gabarito:** Errado
->
-> **Resolução**
->
-> ⚖️ **Art. 167** · CTN (Lei 5.172/1966)
->
-> 📌 A restituição total ou parcial do indevido, sem protesto, ==inclui== juros de mora e penalidades pecuniárias recolhidas, e não ~~desacompanhada~~ deles.
->
-> 🔑 prévio protesto · restituição · juros de mora · penalidades pecuniárias
->
-> ⚠️ Ficam fora as penalidades de caráter formal não prejudicadas pela causa da restituição.
->
-> 💡 Restitui o tributo, restitui o acessório na mesma proporção.
 >
 
 **Art. 165 · CTN**
@@ -9709,23 +8844,6 @@ III - reforma, anulação, revogação ou rescisão de decisão condenatória.
 > 🔑 repetição de indébito · erro da autoridade administrativa · protesto prévio · restituição
 >
 
-> **Como já foi cobrado (questão inédita)**
->
-> Quando o tributo é pago em valor maior que o devido, a restituição só pode ser pleiteada se o sujeito passivo tiver feito prévio protesto.
->
-> **Gabarito:** Errado
->
-> **Resolução**
->
-> ⚖️ **Art. 165** · CTN
->
-> 📌 A restituição do pagamento a maior ==independe== de ~~prévio protesto~~.
->
-> 🔑 maior que o devido · prévio protesto · restituição
->
-> 💡 Protesto prévio: dispensado.
->
-
 **Art. 169 · CTN**
 
 **Art. 169.** Prescreve em ==dois anos== a ação anulatória da decisão administrativa que denegar a ==restituição==.
@@ -9750,131 +8868,12 @@ Parágrafo único. O prazo de prescrição é interrompido pelo início da açã
 > 💡 Anulatória: 2 anos; interrompe e recomeça pela metade.
 >
 
-> **Como já foi cobrado — CEBRASPE / 2023**
->
-> João, dois anos e seis meses após o pagamento de determinado imposto, formalizou pedido administrativo de restituição daquele valor vertido aos cofres públicos, por considerá-lo indevido. O pedido administrativo foi indeferido. Três anos depois, João, inconformado, buscou judicialmente a anulação dessa última decisão para tentar reaver aqueles valores. Considerando a situação hipotética apresentada, assinale a opção correta.
->
-> - A) O pedido administrativo formalizado por João é extemporâneo, visto que foi ultrapassado o prazo prescricional de dois anos para pedir a restituição administrativa em face de pagamento indevido.
->
-> - B) O prazo para João formalizar judicialmente a repetição de indébito prescreveu, porque superado o prazo prescricional de três anos do pagamento indevido.
->
-> - C) O prazo prescricional para pedir administrativamente a restituição de indébito foi observado, mas, no caso de ação judicial, após o indeferimento administrativo, o prazo é reduzido à metade, o que não foi observado por João.
->
-> - D) Os prazos administrativo e judicial para pleitear a repetição de indébito foram devidamente observados por João, que poderá alcançar êxito na demanda.
->
-> - E) O prazo para João buscar judicialmente a restituição dos valores, via ação anulatória da decisão administrativa, prescreveu, porque foram ultrapassados os dois anos contados da decisão administrativa que denegou a restituição.
->
-> **Gabarito:** E
->
-> **Resolução**
->
-> ⚖️ **Art. 169** · CTN (Lei 5.172/1966)
->
-> 📌 A anulatória da decisão que denegou a restituição ==prescreve em dois anos== da decisão, e não ~~em três~~ ou prazo reduzido à metade; João perdeu o prazo.
->
-> 🔑 restituição · prazo prescricional · decisão administrativa · dois anos
->
-> ⚠️ A LC 236/2026 mexeu em dispositivos de restituição; conferir o texto vigente.
->
-> 🪤 Confundir com os cinco anos do pedido de restituição: aqui o prazo é o da anulatória.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; o pedido administrativo, feito dois anos e meio após o pagamento, estava dentro do prazo de cinco anos.
->
-> - Letra B: Errada; o prazo da repetição é de cinco anos, não três, e o caso é de ação anulatória.
->
-> - Letra C: Errada; não há redução à metade nesse caso; o prazo da anulatória é de dois anos da decisão.
->
-> - Letra D: Errada; o prazo judicial de dois anos já foi ultrapassado, pois passaram três anos.
->
-
-> **Pegadinha provável:** Confundir com os cinco anos do pedido de restituição: aqui o prazo é o da anulatória.
-
 **Art. 170 · CTN**
 
 **Art. 170.** A lei pode, nas condições e sob as garantias que estipular, ou cuja estipulação em cada caso atribuir à autoridade administrativa, autorizar a compensação de créditos tributários com créditos líquidos e certos, vencidos ou vincendos, do sujeito passivo contra a Fazenda Pública. (Vide Decreto nº 7.212, de 2010)
 
 Parágrafo único. Sendo vincendo o crédito do sujeito passivo, a lei determinará, para os efeitos dêste artigo, a apuração do seu montante, não podendo, porém, cominar redução maior que a correspondente ao juro de 1% (um por cento) ao mês pelo tempo a decorrer entre a data da compensação e a do vencimento.
 
-
-> **Como já foi cobrado — CEBRASPE / 2025**
->
-> Acerca da compensação e da restituição tributárias, assinale a opção correta.
->
-> - A) A lei pode atribuir à autoridade administrativa a competência para estipular garantias necessárias à compensação de créditos tributários do sujeito passivo contra a fazenda pública.
->
-> - B) O sujeito passivo que apurar crédito decorrente de sentença judicial transitada em julgado, relativo a tributo ou contribuição administrados pela Secretaria da Fazenda do Estado de Roraima, poderá utilizá-lo na compensação de débitos próprios relativos a quaisquer tributos e contribuições administrados pela Receita Federal do Brasil.
->
-> - C) Embora seja legítimo estabelecer condições e requisitos para o seu exercício, a compensação tributária é direito subjetivo dos contribuintes, razão por que aos entes tributantes é vedado impedir que direitos líquidos, certos e exigíveis contra si oponíveis sejam utilizados na quitação de tributos de sua competência.
->
-> - D) É possível a compensação de crédito tributário reconhecido em sentença judicial alvo de recurso de apelação sem efeito suspensivo pendente de julgamento no tribunal.
->
-> - E) Prescreve em cinco anos a ação anulatória da decisão administrativa que denegar a restituição tributária.
->
-> **Gabarito:** A
->
-> **Resolução**
->
-> ⚖️ **Art. 170** · CTN (Lei 5.172/1966)
->
-> 📌 A lei pode ==atribuir à autoridade administrativa== a estipulação das garantias necessárias à compensação, e não ~~direito subjetivo irrestrito~~ do contribuinte.
->
-> 🔑 compensação · garantias · autoridade administrativa · sentença judicial
->
-> 🪤 Tratar a compensação como direito subjetivo independente de lei do ente tributante.
->
-> ⚠️ ERROS
->
-> - Letra B: Errada; crédito de tributo estadual não se compensa com tributos federais, pois são entes e competências distintos.
->
-> - Letra C: Errada; a compensação depende de lei que a autorize e fixe condições, não sendo direito subjetivo irrestrito.
->
-> - Letra D: Errada; é vedada a compensação de crédito judicial antes do trânsito em julgado.
->
-> - Letra E: Errada; a anulatória contra decisão que denega a restituição prescreve em dois anos.
->
-> 💡 Compensação: só se a lei autorizar.
->
-
-> **Como já foi cobrado — CEBRASPE / 2022**
->
-> A respeito da compensação tributária, observada a jurisprudência dos tribunais dos superiores e o CTN, assinale a opção correta.
->
-> - A) A compensação tributária realizada pelo contribuinte pode ser convalidada por meio de mandado de segurança.
->
-> - B) A compensação tributária é disciplinada pela lei vigente no momento da ocorrência do fato gerador dos tributos.
->
-> - C) A compensação de ofício promovida unilateralmente pela administração tributária, ainda que presente a reciprocidade de dívidas com o contribuinte, viola a liberdade negocial do credor, não sendo admitida no ordenamento jurídico.
->
-> - D) É vedada a alegação de compensação nos embargos à execução fiscal, independentemente de esta ter sido ou não efetuada à época do ajuizamento da execução.
->
-> - E) Uma vez ajuizada ação de repetição de indébito e tendo sido este reconhecido, a compensação dos valores recolhidos a maior está condicionada ao trânsito em julgado da demanda, mesmo nas hipóteses de reconhecida inconstitucionalidade do tributo indevidamente recolhido.
->
-> **Gabarito:** E
->
-> **Resolução**
->
-> ⚖️ **Art. 170-A** · CTN (Lei 5.172/1966)
->
-> 📌 Compensação de valores reconhecidos em ação de repetição exige ==trânsito em julgado==, mesmo se o tributo for inconstitucional, e não ~~antes do trânsito~~.
->
-> 🔑 compensação tributária · repetição de indébito · trânsito em julgado · inconstitucionalidade
->
-> 🪤 Achar que a inconstitucionalidade do tributo dispensa o trânsito em julgado.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; compensação feita pelo contribuinte sem amparo não é convalidada por mandado de segurança, que não serve para validar compensação já feita.
->
-> - Letra B: Errada; a compensação é regida pela lei vigente na data do encontro de contas, e não na do fato gerador.
->
-> - Letra C: Errada; a compensação de ofício, com reciprocidade de dívidas, é admitida no ordenamento.
->
-> - Letra D: Errada; é possível alegar compensação em embargos à execução fiscal quando já efetuada antes do ajuizamento.
->
-
-> **Pegadinha provável:** Tratar a compensação como direito subjetivo independente de lei do ente tributante.
 
 **Palavras-chave:** restituição · repetição de indébito · prazo prescricional · juros de mora · penalidades pecuniárias · prévio protesto · dois anos · trânsito em julgado
 
@@ -9955,23 +8954,6 @@ Parágrafo único. O disposto neste artigo não se aplica na hipótese de terem 
 > 💡 Inscrição marca a presunção.
 >
 
-> **Como já foi cobrado — CEBRASPE / 2026**
->
-> Com base nas disposições do Código Tributário Nacional referentes às garantias e aos privilégios do crédito tributário e às certidões, julgue o próximo item. Se o devedor tributário, devidamente citado, não pagar nem apresentar bens à penhora no prazo legal e não forem encontrados bens penhoráveis, o juiz determinará a indisponibilidade de seus bens e direitos até o valor total exigível, devendo, ainda, determinar o imediato levantamento da indisponibilidade dos bens ou valores que excederem esse limite.
->
-> **Gabarito:** Certo
->
-> **Resolução**
->
-> ⚖️ **Art. 185-A** · CTN
->
-> 📌 Sem pagamento nem bens penhoráveis após citação, o juiz determina a ==indisponibilidade== de bens até o valor exigível e libera o excesso.
->
-> 🔑 indisponibilidade · citado · bens penhoráveis
->
-> 💡 Indisponibilidade limitada ao valor da dívida.
->
-
 **Art. 188 · CTN**
 
 **Art. 188.** São ==extraconcursais== os créditos tributários decorrentes de ==fatos geradores== ocorridos no curso do processo de ==falência==. (Redação dada pela Lcp nº 118, de 2005)
@@ -10007,33 +8989,6 @@ Parágrafo único. O disposto neste artigo não se aplica na hipótese de terem 
 >
 > 🪤 Crédito tributário não prefere a extraconcursais nem a restituições.
 >
-> ⚠️ ERROS
->
-> - Letra B: Errada; há exceções à preferência, como as legais e a ordem de classificação.
->
-> - Letra C: Errada; na falência o crédito tributário não prefere a extraconcursais e restituições.
->
-> - Letra D: Errada; há exceções, como a prova de quitação dispensada em certos casos.
->
-> - Letra E: Errada; não há presunção se o devedor reservou bens suficientes.
->
-> 💡 Fato gerador na falência: extraconcursal.
->
-
-> **Como já foi cobrado — CEBRASPE / 2026**
->
-> Com base no Código Tributário Nacional (CTN) e na jurisprudência dos tribunais superiores, julgue o item seguinte, referente ao crédito tributário e à administração tributária. Os créditos tributários decorrentes de fatos geradores ocorridos no curso do processo de falência são considerados extraconcursais.
->
-> **Gabarito:** Certo
->
-> **Resolução**
->
-> ⚖️ **Art. 188** · CTN
->
-> 📌 Créditos tributários de fatos geradores no curso da falência são ==extraconcursais==.
->
-> 🔑 extraconcursais · falência · fatos geradores
->
 > 💡 Fato gerador na falência: extraconcursal.
 >
 
@@ -10062,49 +9017,6 @@ Parágrafo único. A natureza das garantias atribuídas ao crédito tributário 
 >
 > 💡 A natureza da garantia não altera a natureza da obrigação tributária.
 >
-
-> **Como já foi cobrado — CEBRASPE / 2022**
->
-> A respeito das garantias e dos privilégios do crédito tributário previstos no Código Tributário Nacional, assinale a opção correta.
->
-> - A) O rol das garantias atribuídas ao crédito tributário, previsto no Código Tributário Nacional, é taxativo, inadmitindo-se novas previsões sobre a matéria.
->
-> - B) Uma das garantias atribuídas ao crédito tributário no Código Tributário Nacional é a de que, na falência, o crédito tributário prefere aos créditos extraconcursais.
->
-> - C) Não são extraconcursais os créditos tributários decorrentes de fatos geradores ocorridos no curso do processo de falência.
->
-> - D) Na nova sistemática da recuperação judicial, os créditos tributários preferem a quaisquer outros, exceto os derivados da legislação trabalhista, de acordo com o art. 83 da Lei n.º 11.101/2005, com redação dada pela Lei n.º 14.112/2020.
->
-> - E) O rol das garantias atribuídas ao crédito tributário no Código Tributário Nacional, por ser exemplificativo, possibilitou a criação da averbação pré-executória, nos termos do inciso II do § 3.º do art. 20-B da Lei n.º 10.522/2002.
->
-> **Gabarito:** E
->
-> **Resolução**
->
-> ⚖️ **Art. 183** ▸ **Caput** · CTN
->
-> 📌 O rol de garantias do crédito tributário é ==exemplificativo==, o que permitiu a averbação pré-executória, e não ~~taxativo~~.
->
-> 🔑 averbação pré-executória · exemplificativo · garantias · crédito tributário
->
-> ⚠️ Conferir a situação atual da averbação pré-executória da Lei 10.522, questionada no STF.
->
-> 🪤 Dizer que o rol é taxativo parece coerente, mas o CTN admite outras garantias previstas em lei.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; o rol não é taxativo, pois o CTN admite outras garantias previstas em lei.
->
-> - Letra B: Errada; na falência, o crédito tributário não prefere aos extraconcursais, que vêm antes.
->
-> - Letra C: Errada; créditos de fatos geradores ocorridos no curso da falência são extraconcursais.
->
-> - Letra D: Errada; a preferência do crédito tributário não alcança a recuperação judicial nesses termos, que tratam da falência.
->
-> 💡 Garantia fora do CTN? Basta estar em lei.
->
-
-> **Pegadinha provável:** Dizer que o rol é taxativo parece coerente, mas o CTN admite outras garantias previstas em lei.
 
 **Art. 186 · CTN**
 
@@ -10174,45 +9086,6 @@ III - Municípios, conjuntamente e pró rata. (Vide ADPF 357)
 
 Parágrafo único. Contestado o crédito tributário, proceder-se-á na forma do disposto no § 1º do artigo anterior.
 
-
-> **Como já foi cobrado — CEBRASPE / 2024**
->
-> Com base no CTN e na jurisprudência dos tribunais superiores, assinale a opção correta a respeito das garantias e dos privilégios do crédito tributário.
->
-> - A) No curso dos processos de inventário ou arrolamento, a cobrança dos créditos tributários imputados ao de cujus ou a seu espólio, sejam eles vencidos ou vincendos, gozará de preferência em relação a quaisquer outros créditos habilitados no curso daqueles processos.
->
-> - B) O devedor tributário que, devidamente citado no âmbito de processo judicial, não pagar nem apresentar bens à penhora no prazo legal sofrerá a indisponibilidade de todos os seus bens e direitos.
->
-> - C) No que concerne à cobrança do crédito tributário, o concurso de preferência somente se verifica entre pessoas jurídicas de direito público, tendo prevalência a União.
->
-> - D) Não há presunção de fraude no caso de devedor de crédito tributário regularmente inscrito em dívida ativa que apenas onera — e não aliena — os bens ou as rendas de que dispõe.
->
-> - E) Na falência, o crédito tributário prefere aos créditos extraconcursais.
->
-> **Gabarito:** A
->
-> **Resolução**
->
-> ⚖️ **Art. 189** · CTN
->
-> 📌 Em inventário ou arrolamento, créditos tributários, vencidos ou vincendos, ==preferem== a quaisquer outros habilitados, e não ~~apenas parte~~.
->
-> 🔑 inventário · arrolamento · espólio · preferência
->
-> 🪤 Cuidado com indisponibilidade de todos os bens: é só até o valor exigível.
->
-> ⚠️ ERROS
->
-> - Letra B: Errada; a indisponibilidade vai só até o valor exigível.
->
-> - Letra C: Errada; o concurso não ocorre somente entre entes públicos, e a União não prevalece sobre estados.
->
-> - Letra D: Errada; a presunção alcança também a oneração de bens ou rendas.
->
-> - Letra E: Errada; na falência o crédito tributário não prefere aos extraconcursais.
->
-
-> **Pegadinha provável:** Cuidado com indisponibilidade de todos os bens: é só até o valor exigível.
 
 **Palavras-chave:** dívida ativa · extraconcursais · falência · fatos geradores · fraudulenta · alienação · indisponibilidade · citado
 
@@ -10301,6 +9174,11 @@ Parágrafo único. A obrigação prevista neste artigo não abrange a prestaçã
 > 🔑 leiloeiros · corretores · intimados por escrito · sigilo legal
 >
 
+**Art. 200 · CTN**
+
+**Art. 200.** As autoridades administrativas federais poderão requisitar o auxílio da fôrça pública federal, estadual ou municipal, e recìprocamente, quando vítimas de embaraço ou desacato no exercício de suas funções, ou quando necessário à efetivação de medida prevista na legislação tributária, ainda que não se configure fato definido em lei como crime ou contravenção.
+
+
 > **Como já foi cobrado — CEBRASPE / 2021**
 >
 > Lei municipal determina que os corretores de imóveis e os oficiais de registro de imóveis comuniquem à fazenda pública, para efeito de fiscalização tributária, todas as operações de venda e compra de imóveis que intermedeiem ou registrem. A lei dispõe, ainda, que as informações podem ser compartilhadas com as fazendas públicas estaduais e federal e que é permitido o acesso forçado ao estabelecimento comercial caso o contribuinte resista à fiscalização no local. Conforme o CTN, é correto afirmar que essa lei municipal é
@@ -10329,55 +9207,8 @@ Parágrafo único. A obrigação prevista neste artigo não abrange a prestaçã
 >
 > 🪤 O acesso forçado parece ilegal, mas o CTN admite requisição de força pública diante de embaraço.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; também são legais a comunicação por corretores e oficiais e o auxílio de força pública.
->
-> - Letra B: Errada; nenhuma das disposições contraria o CTN.
->
-> - Letra C: Errada; o CTN admite requisição de força pública diante de embaraço à fiscalização.
->
-> - Letra D: Errada; o CTN obriga corretores e oficiais, quando intimados, a prestar informações, ressalvado o sigilo legal.
->
 
 > **Pegadinha provável:** O acesso forçado parece ilegal, mas o CTN admite requisição de força pública diante de embaraço.
-
-**Art. 200 · CTN**
-
-**Art. 200.** As autoridades administrativas federais poderão requisitar o auxílio da fôrça pública federal, estadual ou municipal, e recìprocamente, quando vítimas de embaraço ou desacato no exercício de suas funções, ou quando necessário à efetivação de medida prevista na legislação tributária, ainda que não se configure fato definido em lei como crime ou contravenção.
-
-
-> **Como já foi cobrado (questão inédita)**
->
-> A requisição de auxílio da força pública pelas autoridades administrativas federais só é admitida quando o embaraço ou desacato sofrido pela autoridade configurar fato definido em lei como crime ou contravenção.
->
-> **Gabarito:** Errado
->
-> **Resolução**
->
-> ⚖️ **Art. 200** · CTN
->
-> 📌 A requisição de ==força pública== é admitida quando há embaraço ou desacato, ou quando necessária à efetivação de medida prevista na legislação, ainda que ~~não configure crime ou contravenção~~.
->
-> 🔑 força pública · embaraço · desacato · crime ou contravenção
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> O acompanhamento de força policial na fiscalização realizada em estabelecimento ou domicílio do contribuinte é condicionado ao justo receio de resistência ao ato fiscalizatório, o qual deverá ser reduzido a termo e constar do documento entregue ao contribuinte fiscalizado.
->
-> **Gabarito:** Certo
->
-> **Resolução**
->
-> ⚖️ **Art. 200** · CTN
->
-> 📌 Força policial na fiscalização depende de ==justo receio== de resistência, que será ==reduzido a termo== e constará do documento entregue ao fiscalizado.
->
-> 🔑 força policial · justo receio · reduzido a termo
->
-> ⚠️ Redação atual pode ter sido alterada pela LC 236/2026; conferir.
->
 
 **Art. 195 · CTN**
 
@@ -10401,23 +9232,6 @@ Parágrafo único. Os livros obrigatórios de escrituração comercial e fiscal 
 > 🔑 livros contábeis · prescrição · guarda · um ano
 >
 
-> **Como já foi cobrado (questão inédita)**
->
-> Disposições legais que excluam ou limitem o direito de examinar mercadorias, livros, arquivos, documentos, papéis e efeitos comerciais ou fiscais não têm aplicação para os efeitos da legislação tributária.
->
-> **Gabarito:** Certo
->
-> **Resolução**
->
-> ⚖️ **Art. 195** · CTN
->
-> 📌 Disposições legais que excluam ou limitem o direito de ==examinar== mercadorias, livros e documentos ==não têm aplicação== para efeitos da legislação tributária.
->
-> 🔑 examinar mercadorias · livros · excluam ou limitem · legislação tributária
->
-> 💡 Sigilo comercial não barra o exame fiscal.
->
-
 **Art. 196 · CTN**
 
 **Art. 196.** A autoridade administrativa que proceder ou presidir quaisquer diligências de ==fiscalização== lavrará os termos necessários para que se documente o procedimento, na forma da legislação aplicável. (Redação dada pela Lei Complementar nº 236, de 2026)
@@ -10434,7 +9248,9 @@ III – a forma de confirmação de sua autenticidade pelo contribuinte; e (Incl
 
 IV – o prazo de duração do procedimento. (Incluído pela Lei Complementar nº 236, de 2026)
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+§ 3º A realização de procedimento de ==fiscalização== em estabelecimento ou domicílio do contribuinte deverá ser feita mediante a entrega de uma das vias do documento a que se refere o § 2º deste artigo ao contribuinte, seu representante legal ou preposto. (Incluído pela Lei Complementar nº 236, de 2026)
+
+§ 4º Na hipótese de que trata o § 3º deste artigo, o acompanhamento de força policial será condicionado ao justo receio de resistência ao ato fiscalizatório, que deverá ser reduzido a termo e constará do documento a ser entregue ao contribuinte fiscalizado. (Incluído pela Lei Complementar nº 236, de 2026)
 
 
 > **Como já foi cobrado — CEBRASPE / 2021**
@@ -10463,29 +9279,6 @@ IV – o prazo de duração do procedimento. (Incluído pela Lei Complementar n�
 >
 > 🪤 Decreto estadual não limita o exame de livros, e a força pública cabe mesmo sem crime.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; a força pública pode ser requisitada mesmo quando o embaraço não configure crime ou contravenção.
->
-> - Letra B: Errada; normas que limitam o exame de livros não se aplicam à administração tributária.
->
-> - Letra C: Errada; a obrigação de conservar os livros vai até a prescrição dos créditos.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Quando os termos de fiscalização forem lavrados em separado dos livros fiscais exibidos, será entregue à pessoa sujeita à fiscalização cópia autenticada pela autoridade responsável.
->
-> **Gabarito:** Certo
->
-> **Resolução**
->
-> ⚖️ **Art. 196** · CTN
->
-> 📌 Termos lavrados em separado dos livros exibidos geram ==cópia autenticada== entregue à pessoa fiscalizada.
->
-> 🔑 termos de fiscalização · livros fiscais · cópia autenticada
->
 
 > **Pegadinha provável:** Decreto estadual não limita o exame de livros, e a força pública cabe mesmo sem crime.
 
@@ -10507,7 +9300,11 @@ III – diálogo e cooperação; (Incluído pela Lei Complementar nº 236, de 20
 
 IV – transparência, previsibilidade e segurança jurídica; (Incluído pela Lei Complementar nº 236, de 2026)
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+V – busca da conformidade tributária; (Incluído pela Lei Complementar nº 236, de 2026)
+
+VI – prevenção de litígios e de imposição de penalidades; (Incluído pela Lei Complementar nº 236, de 2026)
+
+VII – proporcionalidade e imparcialidade. (Incluído pela Lei Complementar nº 236, de 2026)
 
 
 > **Como já foi cobrado (questão inédita)**
@@ -10527,23 +9324,6 @@ IV – transparência, previsibilidade e segurança jurídica; (Incluído pela L
 > 💡 Imune também é fiscalizado.
 >
 
-> **Como já foi cobrado (questão inédita)**
->
-> A legislação tributária que regula a competência e os poderes das autoridades de fiscalização aplica-se a pessoas naturais ou jurídicas, contribuintes ou não, inclusive às que gozem de imunidade tributária ou de isenção de caráter pessoal.
->
-> **Gabarito:** Certo
->
-> **Resolução**
->
-> ⚖️ **Art. 194** ▸ **Parágrafo único** · CTN
->
-> 📌 As normas de ==fiscalização== aplicam-se a pessoas naturais ou jurídicas, contribuintes ou não, inclusive às com ==imunidade== ou isenção de caráter pessoal.
->
-> 🔑 fiscalização · imunidade tributária · isenção de caráter pessoal · contribuintes ou não
->
-> 💡 Fiscalizar alcança até quem não paga.
->
-
 **Art. 37 · CF**
 
 **Art. 37.** A administração pública direta e indireta de qualquer dos Poderes da União, dos Estados, do Distrito Federal e dos Municípios obedecerá aos princípios de legalidade, impessoalidade, moralidade, publicidade e eficiência e, também, ao seguinte: (Redação dada pela Emenda Constitucional nº 19, de 1998)
@@ -10560,47 +9340,92 @@ V - as funções de confiança, exercidas exclusivamente por servidores ocupante
 
 VI - é garantido ao servidor público civil o direito à livre associação sindical;
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+VII - o direito de greve será exercido nos termos e nos limites definidos em lei específica; (Redação dada pela Emenda Constitucional nº 19, de 1998)
 
+VIII - a lei reservará percentual dos cargos e empregos públicos para as pessoas portadoras de deficiência e definirá os critérios de sua admissão;
 
-> **Como já foi cobrado — CEBRASPE / 2024**
->
-> A respeito da matéria concernente à administração e à fiscalização tributárias, julgue os seguintes itens, com base na CF e no CTN. I É vedada a divulgação, por parte da fazenda pública, de informações relativas a representações fiscais para fins penais relacionadas aos contribuintes. II As administrações tributárias da União, dos estados, do Distrito Federal e dos municípios devem atuar de forma integrada, incluído o compartilhamento de cadastros e de informações fiscais, por meio de lei ou convênio. III As informações relativas a bens e negócios dos contribuintes que estejam sob a guarda de tabeliães e das instituições financeiras somente podem ser fornecidas à administração tributária após autorização judicial. Assinale a opção correta.
->
-> - A) Apenas o item I está certo.
->
-> - B) Apenas o item II está certo.
->
-> - C) Apenas os itens I e III estão certos.
->
-> - D) Apenas os itens II e III estão certos.
->
-> - E) Todos os itens estão certos.
->
-> **Gabarito:** B
->
-> **Resolução**
->
-> ⚖️ **Art. 37** ▸ **XXII** · CF/1988
->
-> 📌 Administrações tributárias atuam de forma ==integrada==, compartilhando cadastros e informações por lei ou convênio, e não ~~só com autorização judicial~~.
->
-> 🔑 integrada · compartilhamento de cadastros · convênio · autorização judicial
->
-> 🪤 O item III parece correto, mas o fisco acessa dados de bancos e tabeliães sem autorização judicial.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; o item I está errado, pois representações fiscais para fins penais podem ser divulgadas.
->
-> - Letra C: Errada; os itens I e III estão errados.
->
-> - Letra D: Errada; o item III está errado, pois o fisco acessa tais informações sem autorização judicial.
->
-> - Letra E: Errada; os itens I e III estão errados.
->
+IX - a lei estabelecerá os casos de contratação por tempo determinado para atender a necessidade temporária de excepcional interesse público; (Vide Emenda constitucional nº 106, de 2020)
 
-> **Pegadinha provável:** O item III parece correto, mas o fisco acessa dados de bancos e tabeliães sem autorização judicial.
+X - a remuneração dos servidores públicos e o subsídio de que trata o § 4º do art. 39 somente poderão ser fixados ou alterados por lei específica, observada a iniciativa privativa em cada caso, assegurada revisão geral anual, sempre na mesma data e sem distinção de índices; (Redação dada pela Emenda Constitucional nº 19, de 1998) (Regulamento)
+
+X-A - todo e qualquer valor percebido por agente público de qualquer dos Poderes, relacionado ao exercício de cargo, emprego ou função pública, independentemente da natureza jurídica da parcela, da denominação adotada, da periodicidade ou do caráter normal ou extraordinário do pagamento, deverá ser divulgado, de forma individualizada e discriminada, em portal da transparência do respectivo ente federativo e em portal nacional de remunerações, a ser gerido pela União; (Incluído pela Emenda Constitucional nº 143, de 2026)
+
+XI - a remuneração e o subsídio dos ocupantes de cargos, funções e empregos públicos da administração direta, autárquica e fundacional, dos membros de qualquer dos Poderes da União, dos Estados, do Distrito Federal e dos Municípios, dos detentores de mandato eletivo e dos demais agentes políticos e os proventos, pensões ou outra espécie remuneratória, percebidos cumulativamente ou não, incluídas as vantagens pessoais ou de qualquer outra natureza, não poderão exceder o subsídio mensal, em espécie, dos Ministros do Supremo Tribunal Federal, aplicando-se como limite, nos Municípios, o subsídio do Prefeito, e nos Estados e no Distrito Federal, o subsídio mensal do Governador no âmbito do Poder Executivo, o subsídio dos Deputados Estaduais e Distritais no âmbito do Poder Legislativo e o subsídio dos Desembargadores do Tribunal de Justiça, limitado a noventa inteiros e vinte e cinco centésimos por cento do subsídio mensal, em espécie, dos Ministros do Supremo Tribunal Federal, no âmbito do Poder Judiciário, aplicável este limite aos membros do Ministério Público, aos Procuradores e aos Defensores Públicos; (Redação dada pela Emenda Constitucional nº 41, 19.12.2003)
+
+XII - os vencimentos dos cargos do Poder Legislativo e do Poder Judiciário não poderão ser superiores aos pagos pelo Poder Executivo;
+
+XIII - é vedada a vinculação ou equiparação de quaisquer espécies remuneratórias para o efeito de remuneração de pessoal do serviço público; (Redação dada pela Emenda Constitucional nº 19, de 1998)
+
+XIV - os acréscimos pecuniários percebidos por servidor público não serão computados nem acumulados para fins de concessão de acréscimos ulteriores; (Redação dada pela Emenda Constitucional nº 19, de 1998)
+
+XV - o subsídio e os vencimentos dos ocupantes de cargos e empregos públicos são irredutíveis, ressalvado o disposto nos incisos XI e XIV deste artigo e nos arts. 39, § 4º, 150, II, 153, III, e 153, § 2º, I; (Redação dada pela Emenda Constitucional nº 19, de 1998)
+
+XVI - é vedada a acumulação remunerada de cargos públicos, exceto, quando houver compatibilidade de horários, observado em qualquer caso o disposto no inciso XI: (Redação dada pela Emenda Constitucional nº 19, de 1998)
+
+a) a de dois cargos de professor; (Redação dada pela Emenda Constitucional nº 19, de 1998)
+
+b) a de um cargo de professor com outro de qualquer natureza; (Redação dada pela Emenda Constitucional nº 138, de 2025)
+
+c) a de dois cargos ou empregos privativos de profissionais de saúde, com profissões regulamentadas; (Redação dada pela Emenda Constitucional nº 34, de 2001)
+
+XVII - a proibição de acumular estende-se a empregos e funções e abrange autarquias, fundações, empresas públicas, sociedades de economia mista, suas subsidiárias, e sociedades controladas, direta ou indiretamente, pelo poder público; (Redação dada pela Emenda Constitucional nº 19, de 1998)
+
+XVIII - a administração fazendária e seus servidores fiscais terão, dentro de suas áreas de competência e jurisdição, precedência sobre os demais setores administrativos, na forma da lei;
+
+XIX - somente por lei específica poderá ser criada autarquia e autorizada a instituição de empresa pública, de sociedade de economia mista e de fundação, cabendo à lei complementar, neste último caso, definir as áreas de sua atuação; (Redação dada pela Emenda Constitucional nº 19, de 1998)
+
+XX - depende de autorização legislativa, em cada caso, a criação de subsidiárias das entidades mencionadas no inciso anterior, assim como a participação de qualquer delas em empresa privada;
+
+XXI - ressalvados os casos especificados na legislação, as obras, serviços, compras e alienações serão contratados mediante processo de licitação pública que assegure igualdade de condições a todos os concorrentes, com cláusulas que estabeleçam obrigações de pagamento, mantidas as condições efetivas da proposta, nos termos da lei, o qual somente permitirá as exigências de qualificação técnica e econômica indispensáveis à garantia do cumprimento das obrigações. (Regulamento)
+
+XXII - as administrações tributárias da União, dos Estados, do Distrito Federal e dos Municípios, atividades essenciais ao funcionamento do Estado, exercidas por servidores de carreiras específicas, terão recursos prioritários para a realização de suas atividades e atuarão de forma integrada, inclusive com o compartilhamento de cadastros e de ==informações== fiscais, na forma da lei ou convênio. (Incluído pela Emenda Constitucional nº 42, de 19.12.2003)
+
+§ 1º A publicidade dos atos, programas, obras, serviços e campanhas dos órgãos públicos deverá ter caráter educativo, informativo ou de orientação social, dela não podendo constar nomes, símbolos ou imagens que caracterizem promoção pessoal de autoridades ou servidores públicos.
+
+§ 2º A não observância do disposto nos incisos II e III implicará a nulidade do ato e a punição da autoridade responsável, nos termos da lei.
+
+§ 3º A lei disciplinará as formas de participação do usuário na administração pública direta e indireta, regulando especialmente: (Redação dada pela Emenda Constitucional nº 19, de 1998)
+
+I - as reclamações relativas à prestação dos serviços públicos em geral, asseguradas a manutenção de serviços de atendimento ao usuário e a avaliação periódica, externa e interna, da qualidade dos serviços; (Incluído pela Emenda Constitucional nº 19, de 1998)
+
+II - o acesso dos usuários a registros administrativos e a ==informações== sobre atos de governo, observado o disposto no art. 5º, X e XXXIII; (Incluído pela Emenda Constitucional nº 19, de 1998) (Vide Lei nº 12.527, de 2011)
+
+III - a disciplina da representação contra o exercício negligente ou abusivo de cargo, emprego ou função na administração pública. (Incluído pela Emenda Constitucional nº 19, de 1998)
+
+§ 4º Os atos de improbidade administrativa importarão a suspensão dos direitos políticos, a perda da função pública, a indisponibilidade dos bens e o ressarcimento ao erário, na forma e gradação previstas em lei, sem prejuízo da ação penal cabível.
+
+§ 5º A lei estabelecerá os prazos de ==prescrição== para ilícitos praticados por qualquer agente, servidor ou não, que causem prejuízos ao erário, ressalvadas as respectivas ações de ressarcimento.
+
+§ 6º As pessoas jurídicas de direito público e as de direito privado prestadoras de serviços públicos responderão pelos danos que seus agentes, nessa qualidade, causarem a terceiros, assegurado o direito de regresso contra o responsável nos casos de dolo ou culpa.
+
+§ 7º A lei disporá sobre os requisitos e as restrições ao ocupante de cargo ou emprego da administração direta e indireta que possibilite o acesso a ==informações== privilegiadas. (Incluído pela Emenda Constitucional nº 19, de 1998)
+
+§ 8º A autonomia gerencial, orçamentária e financeira dos órgãos e entidades da administração direta e indireta poderá ser ampliada mediante contrato, a ser firmado entre seus administradores e o poder público, que tenha por objeto a fixação de metas de desempenho para o órgão ou entidade, cabendo à lei dispor sobre: (Incluído pela Emenda Constitucional nº 19, de 1998) (Regulamento) (Vigência)
+
+I - o prazo de duração do contrato; (Incluído pela Emenda Constitucional nº 19, de 1998)
+
+II - os controles e critérios de avaliação de desempenho, direitos, obrigações e responsabilidade dos dirigentes; (Incluído pela Emenda Constitucional nº 19, de 1998)
+
+III - a remuneração do pessoal. (Incluído pela Emenda Constitucional nº 19, de 1998)
+
+§ 9º O disposto no inciso XI aplica-se às empresas públicas e às sociedades de economia mista, e suas subsidiárias, que receberem recursos da União, dos Estados, do Distrito Federal ou dos Municípios para pagamento de despesas de pessoal ou de custeio em geral. (Incluído pela Emenda Constitucional nº 19, de 1998)
+
+§ 10. É vedada a percepção simultânea de proventos de aposentadoria decorrentes do art. 40 ou dos arts. 42 e 142 com a remuneração de cargo, emprego ou função pública, ressalvados os cargos acumuláveis na forma desta Constituição, os cargos eletivos e os cargos em comissão declarados em lei de livre nomeação e exoneração. (Incluído pela Emenda Constitucional nº 20, de 1998) (Vide Emenda Constitucional nº 20, de 1998)
+
+§ 11. Não serão computadas, para efeito dos limites remuneratórios de que trata o inciso XI do caput deste artigo, as parcelas de caráter indenizatório expressamente previstas em lei ordinária, aprovada pelo Congresso Nacional, de caráter nacional, aplicada a todos os Poderes e órgãos constitucionalmente autônomos. (Redação dada pela Emenda Constitucional nº 135, de 2024)
+
+§ 12. Para os fins do disposto no inciso XI do caput deste artigo, fica facultado aos Estados e ao Distrito Federal fixar, em seu âmbito, mediante emenda às respectivas Constituições e Lei Orgânica, como limite único, o subsídio mensal dos Desembargadores do respectivo Tribunal de Justiça, limitado a noventa inteiros e vinte e cinco centésimos por cento do subsídio mensal dos Ministros do Supremo Tribunal Federal, não se aplicando o disposto neste parágrafo aos subsídios dos Deputados Estaduais e Distritais e dos Vereadores. (Incluído pela Emenda Constitucional nº 47, de 2005)
+
+§ 13. O servidor público titular de cargo efetivo poderá ser readaptado para exercício de cargo cujas atribuições e responsabilidades sejam compatíveis com a limitação que tenha sofrido em sua capacidade física ou mental, enquanto permanecer nesta condição, desde que possua a habilitação e o nível de escolaridade exigidos para o cargo de destino, mantida a remuneração do cargo de origem. (Incluído pela Emenda Constitucional nº 103, de 2019)
+
+§ 14. A aposentadoria concedida com a utilização de tempo de contribuição decorrente de cargo, emprego ou função pública, inclusive do Regime Geral de Previdência Social, acarretará o rompimento do vínculo que gerou o referido tempo de contribuição. (Incluído pela Emenda Constitucional nº 103, de 2019)
+
+§ 15. É vedada a complementação de aposentadorias de servidores públicos e de pensões por morte a seus dependentes que não seja decorrente do disposto nos §§ 14 a 16 do art. 40 ou que não seja prevista em lei que extinga regime próprio de previdência social. (Incluído pela Emenda Constitucional nº 103, de 2019)
+
+§ 16. Os órgãos e entidades da administração pública, individual ou conjuntamente, devem realizar avaliação das políticas públicas, inclusive com divulgação do objeto a ser avaliado e dos resultados alcançados, na forma da lei. (Incluído pela Emenda Constitucional nº 109, de 2021)
+
+§ 19. Os órgãos e entidades da administração pública direta e indireta de qualquer dos Poderes da União, dos Estados, do Distrito Federal e dos Municípios poderão instituir, na forma da lei, centros de serviços compartilhados para a gestão unificada de atividades administrativas e de apoio operacional, admitida a cooperação interfederativa e entre Poderes, com vistas à obtenção de economia de escala e eficiência do gasto público. (Incluído pela Emenda Constitucional nº 143, de 2026)
+
 
 **Art. 199 · CTN**
 
@@ -10608,47 +9433,6 @@ VI - é garantido ao servidor público civil o direito à livre associação sin
 
 Parágrafo único. A Fazenda Pública da União, na forma estabelecida em tratados, acordos ou convênios, poderá permutar ==informações== com Estados estrangeiros no interesse da arrecadação e da ==fiscalização== de tributos. (Incluído pela Lcp nº 104, de 2001)
 
-
-> **Como já foi cobrado — CEBRASPE / 2021**
->
-> Lei municipal determina que os corretores de imóveis e os oficiais de registro de imóveis comuniquem à fazenda pública, para efeito de fiscalização tributária, todas as operações de venda e compra de imóveis que intermedeiem ou registrem. A lei dispõe, ainda, que as informações podem ser compartilhadas com as fazendas públicas estaduais e federal e que é permitido o acesso forçado ao estabelecimento comercial caso o contribuinte resista à fiscalização no local. Conforme o CTN, é correto afirmar que essa lei municipal é
->
-> - A) legal apenas quanto à disposição que permite o compartilhamento de dados entre as fazendas públicas municipal e estadual.
->
-> - B) ilegal em todas as suas disposições.
->
-> - C) ilegal apenas quanto à previsão de autorizar o acesso forçado ao estabelecimento do contribuinte.
->
-> - D) ilegal apenas quanto à obrigação de os corretores de imóveis divulgarem dados pessoais e sigilosos dos contribuintes.
->
-> - E) legal em todas as suas disposições.
->
-> **Gabarito:** E
->
-> **Resolução**
->
-> ⚖️ **Art. 197**, **Art. 199** e **Art. 200** · CTN
->
-> 📌 Lei é ==legal== em todas as disposições: CTN permite comunicação por corretores e oficiais, compartilhamento entre fazendas e auxílio de força pública, e não ~~ilegal~~.
->
-> 🔑 corretores de imóveis · oficiais de registro de imóveis · compartilhadas · acesso forçado
->
-> ⚠️ Em caso real, conferir a proteção constitucional do domicílio quanto ao acesso forçado.
->
-> 🪤 O acesso forçado parece ilegal, mas o CTN admite requisição de força pública diante de embaraço.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; também são legais a comunicação por corretores e oficiais e o auxílio de força pública.
->
-> - Letra B: Errada; nenhuma das disposições contraria o CTN.
->
-> - Letra C: Errada; o CTN admite requisição de força pública diante de embaraço à fiscalização.
->
-> - Letra D: Errada; o CTN obriga corretores e oficiais, quando intimados, a prestar informações, ressalvado o sigilo legal.
->
-
-> **Pegadinha provável:** O acesso forçado parece ilegal, mas o CTN admite requisição de força pública diante de embaraço.
 
 **Palavras-chave:** intimação escrita · força pública · fiscalização · prescrição · imunidade tributária · isenção de caráter pessoal · informações · segredo
 
@@ -10713,7 +9497,11 @@ Parágrafo único. A Fazenda Pública da União, na forma estabelecida em tratad
 
 § 2º - ==Dívida Ativa== Tributária é o crédito da Fazenda Pública dessa natureza, proveniente de obrigação legal relativa a tributos e respectivos adicionais e multas, e ==Dívida Ativa== não Tributária são os demais créditos da Fazenda Pública, tais como os provenientes de empréstimos compulsórios, contribuições estabelecidas em lei, multas de qualquer origem ou natureza, exceto as tributárias, foros, laudêmios, aluguéis ou taxas de ocupação, custas processuais, preços de serviços prestados por estabelecimentos públicos, indenizações, reposições, restituições, alcances dos responsáveis definitivamente julgados, bem assim os créditos decorrentes de obrigações em moeda estrangeira, de subrogação de hipoteca, fiança, aval ou outra garantia, de contratos em geral ou de outras obrigações legais. (Incluído pelo Decreto Lei nº 1.735, de 1979)
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+§ 3º - O valor do crédito da Fazenda Nacional em moeda estrangeira será convertido ao correspondente valor na moeda nacional à taxa cambial oficial, para compra, na data da notificação ou intimação do devedor, pela autoridade administrativa, ou, à sua falta, na data da inscrição da ==Dívida Ativa==, incidindo, a partir da conversão, a atualização monetária e os juros de mora, de acordo com preceitos legais pertinentes aos débitos tributários. (Incluído pelo Decreto Lei nº 1.735, de 1979)
+
+§ 4º - A receita da ==Dívida Ativa== abrange os créditos mencionados nos parágrafos anteriores, bem como os valores correspondentes à respectiva atualização monetária, à multa e juros de mora e ao encargo de que tratam o art. 1º do Decreto-lei nº 1.025, de 21 de outubro de 1969, e o art. 3º do Decreto-lei nº 1.645, de 11 de dezembro de 1978. (Incluído pelo Decreto Lei nº 1.735, de 1979)
+
+§ 5º - A ==Dívida Ativa== da União será apurada e inscrita na Procuradoria da Fazenda Nacional. (Incluído pelo Decreto Lei nº 1.735, de 1979)
 
 
 > **Como já foi cobrado — CEBRASPE / 2026**
@@ -10735,25 +9523,6 @@ Parágrafo único. A Fazenda Pública da União, na forma estabelecida em tratad
 > 🪤 O item ficaria errado se dissesse que a inscrição aumenta o patrimônio líquido (fato modificativo).
 >
 > 💡 Inscrever não enriquece: troca crédito por crédito.
->
-
-> **Como já foi cobrado — CEBRASPE / 2026**
->
-> A dívida ativa da União será apurada e inscrita pela Secretaria da Receita Federal do Brasil, órgão competente para assegurar a liquidez e certeza do crédito tributário federal.
->
-> **Gabarito:** Errado
->
-> **Resolução**
->
-> ⚖️ **Art. 39** ▸ **§ 5º** · Lei 4.320/1964
->
-> 📌 A ==dívida ativa da União== é apurada e inscrita na Procuradoria da Fazenda Nacional, não na Receita Federal.
->
-> 🔑 dívida ativa da União · Procuradoria-Geral da Fazenda Nacional · apuração e inscrição · Receita Federal
->
-> ⚠️ A Constituição confia à PGFN a representação da União na execução da dívida ativa tributária.
->
-> 💡 Dívida ativa da União: PGFN.
 >
 
 > **Pegadinha provável:** O item ficaria errado se dissesse que a inscrição aumenta o patrimônio líquido (fato modificativo).
@@ -10791,56 +9560,7 @@ Parágrafo único. A Fazenda Pública da União, na forma estabelecida em tratad
 >
 > 🪤 Cair no 'a qualquer momento': o limite para substituir a CDA é a decisão de primeira instância.
 >
-> ⚠️ ERROS
->
-> - Letra B: Errada; a presunção de certeza e liquidez é relativa e pode ser ilidida por prova inequívoca.
->
-> - Letra C: Errada; o termo de inscrição deve indicar a maneira de calcular juros de mora e demais encargos.
->
-> - Letra D: Errada; erros ou omissões geram nulidade sanável até a decisão de primeira instância.
->
-> - Letra E: Errada; a substituição da CDA tem limite temporal, a decisão de primeira instância, e não pode mudar o sujeito passivo.
->
 > 💡 Corrige erro material ou formal, nunca o devedor.
->
-
-> **Como já foi cobrado — CEBRASPE / 2022**
->
-> De acordo com o Código Tributário Nacional, caso seja ajuizada ação de execução fiscal com base em certidão da dívida ativa que não contenha todas as informações necessárias e indispensáveis, tal omissão
->
-> - A) é causa para que o juiz, a qualquer momento, de ofício, determine a complementação das informações, desde que antes de proferida a sentença.
->
-> - B) pode não afetar o curso do processo de cobrança, se o juiz entender que determinada informação não seja de fato relevante.
->
-> - C) torna nulo o processo de cobrança, devendo a administração tributária consertar a certidão e promover nova ação.
->
-> - D) somente afetará a cobrança caso o sujeito passivo a argua na primeira oportunidade de falar nos autos.
->
-> - E) é causa de nulidade do processo de cobrança dela decorrente, podendo a nulidade ser sanada até a decisão de primeira instância.
->
-> **Gabarito:** E
->
-> **Resolução**
->
-> ⚖️ **Art. 203** · CTN
->
-> 📌 A omissão de requisito da CDA gera ==nulidade sanável== até a decisão de primeira instância, e não ~~nulidade insanável~~.
->
-> 🔑 certidão da dívida ativa · nulidade · primeira instância · execução fiscal
->
-> 🪤 Confundir o limite de sanação, que é a decisão de primeira instância, com a sentença ou com nova ação.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; o limite para sanar é a decisão de primeira instância, e não a sentença.
->
-> - Letra B: Errada; a omissão de requisito é causa de nulidade, sem juízo de relevância pelo juiz.
->
-> - Letra C: Errada; a nulidade é sanável por substituição da CDA, sem necessidade de nova ação.
->
-> - Letra D: Errada; o prazo de sanação não depende de arguição do sujeito passivo na primeira oportunidade.
->
-> 💡 Nulidade da CDA: sana-se até a 1ª instância.
 >
 
 > **Pegadinha provável:** Cair no 'a qualquer momento': o limite para substituir a CDA é a decisão de primeira instância.
@@ -10867,23 +9587,6 @@ Parágrafo único. A presunção a que se refere este artigo é relativa e pode 
 > 🔑 dívida ativa · prova pré-constituída · penalidades pecuniárias · regularmente inscrita
 >
 > 💡 Inscrição gera certeza, liquidez e prova pré-constituída.
->
-
-> **Como já foi cobrado — CEBRASPE / 2022**
->
-> Julgue o item a seguir, pertinentes a execução fiscal. Presume-se certo, mas não líquido, um débito de um contribuinte que o fisco inscreva em dívida ativa.
->
-> **Gabarito:** Errado
->
-> **Resolução**
->
-> ⚖️ **Art. 204** · CTN
->
-> 📌 Dívida inscrita goza de presunção de ==certeza e liquidez==, e não ~~só de certeza~~.
->
-> 🔑 dívida ativa · presume-se certo · líquido · execução fiscal
->
-> 💡 Certeza + liquidez + prova pré-constituída.
 >
 
 **Art. 201 · CTN**
@@ -10993,25 +9696,6 @@ A lei pode exigir que a quitação de tributo seja provada por ==certidão negat
 > 💡 Exigibilidade suspensa = CPEN.
 >
 
-> **Como já foi cobrado — CEBRASPE / 2025**
->
-> Julgue o item seguinte, no que diz respeito a crédito e administração tributários. A certidão positiva de débitos tributários poderá ser emitida com efeito de negativa mesmo quando existir débito tributário em curso de cobrança com exigibilidade suspensa.
->
-> **Gabarito:** Certo
->
-> **Resolução**
->
-> ⚖️ **Art. 206** · CTN
->
-> 📌 Débito com ==exigibilidade suspensa== não impede a certidão positiva com efeito de negativa.
->
-> 🔑 certidão positiva · efeito de negativa · exigibilidade suspensa · cobrança
->
-> 🪤 Supor que qualquer débito em cobrança veda a certidão com efeito de negativa.
->
-> 💡 Suspensa, penhorada ou não vencida: CPEN.
->
-
 > **Pegadinha provável:** Achar que débito parcelado só permite certidão positiva comum.
 
 **Art. 205 · CTN**
@@ -11051,56 +9735,7 @@ Parágrafo único. A ==certidão negativa== será sempre expedida nos termos em 
 >
 > 🪤 Trocar o prazo de 10 dias ou o marco inicial (entrada do requerimento).
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; O prazo da certidão negativa, nesse caso, é de 10 dias.
->
-> - Letra C: Errada; O prazo é de 10 dias, não 15.
->
-> - Letra D: Errada; O prazo é de 10 dias, não 30.
->
-> - Letra E: Errada; O prazo conta da entrada do requerimento na repartição.
->
 > 💡 10 dias, da entrada do pedido.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Segundo o CTN, a lei poderá exigir que a prova da quitação de determinado tributo, quando exigível, seja feita por certidão negativa, expedida
->
-> - A) à vista de requerimento do interessado, que contenha as informações necessárias à identificação de sua pessoa, domicílio fiscal e ramo de negócio ou atividade e indique o período a que se refere o pedido.
->
-> - B) de ofício pela autoridade, independentemente de requerimento do interessado.
->
-> - C) à vista de requerimento verbal do interessado, sem identificação do período.
->
-> - D) somente a pedido de autoridade judicial, que indique o período de interesse.
->
-> - E) à vista de requerimento do interessado, dispensando a identificação do domicílio fiscal.
->
-> **Gabarito:** A
->
-> **Resolução**
->
-> ⚖️ **Art. 205** · CTN
->
-> 📌 A certidão negativa é expedida ==a requerimento do interessado==, com identificação, domicílio fiscal, atividade e período.
->
-> 🔑 certidão negativa · requerimento · quitação · período
->
-> 🪤 Achar que a certidão é expedida de ofício ou sem indicar o período.
->
-> ⚠️ ERROS
->
-> - Letra B: Errada; A norma exige requerimento do interessado.
->
-> - Letra C: Errada; O requerimento deve indicar o período a que se refere o pedido.
->
-> - Letra D: Errada; A norma fala em requerimento do interessado, não de autoridade judicial.
->
-> - Letra E: Errada; O requerimento deve conter informações para identificação, incluindo domicílio fiscal.
->
-> 💡 Sem requerimento completo, sem certidão.
 >
 
 > **Pegadinha provável:** Trocar o prazo de 10 dias ou o marco inicial (entrada do requerimento).
@@ -11124,47 +9759,6 @@ Parágrafo único. A ==certidão negativa== será sempre expedida nos termos em 
 >
 > 🔑 prova de quitação · caducidade de direito · ato imprescindível · disposição legal
 >
-
-> **Como já foi cobrado (questão inédita)**
->
-> Segundo o CTN, a prova de quitação de tributos será dispensada, independentemente de disposição legal permissiva, quando se tratar de prática de ato
->
-> - A) de natureza empresarial, desde que o contribuinte alegue urgência, sem responsabilidade dos participantes.
->
-> - B) indispensável para evitar a caducidade de direito, ficando os participantes isentos de qualquer responsabilidade.
->
-> - C) indispensável para evitar a caducidade de direito, respondendo somente o sujeito passivo originário.
->
-> - D) indispensável para evitar a caducidade de direito, respondendo os participantes também pelas infrações de responsabilidade pessoal do infrator.
->
-> - E) indispensável para evitar a caducidade de direito, respondendo todos os participantes no ato pelo tributo devido, juros de mora e penalidades cabíveis, exceto as relativas a infrações de responsabilidade pessoal do infrator.
->
-> **Gabarito:** E
->
-> **Resolução**
->
-> ⚖️ **Art. 207** · CTN
->
-> 📌 A prova de quitação é dispensada para ato ==indispensável para evitar a caducidade==, mas todos os participantes respondem pelo tributo.
->
-> 🔑 dispensa de quitação · caducidade · participantes · penalidades
->
-> 🪤 Esquecer que os participantes respondem pelo tributo, juros e penalidades (salvo infração pessoal).
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; A norma exige ato indispensável para evitar caducidade e mantém a responsabilidade dos participantes.
->
-> - Letra B: Errada; Os participantes respondem pelo tributo, juros de mora e penalidades cabíveis.
->
-> - Letra C: Errada; Respondem todos os participantes no ato.
->
-> - Letra D: Errada; As infrações de responsabilidade pessoal do infrator são excetuadas.
->
-> 💡 Evitar caducidade dispensa a prova, não o tributo.
->
-
-> **Pegadinha provável:** Esquecer que os participantes respondem pelo tributo, juros e penalidades (salvo infração pessoal).
 
 **Art. 208 · CTN**
 
@@ -11198,16 +9792,6 @@ Parágrafo único. O disposto neste artigo não exclui a responsabilidade crimin
 > 🔑 responsabilidade pessoal · funcionário · dolo ou fraude · certidão
 >
 > 🪤 Atribuir a responsabilidade ao ente público ou limitá-la aos juros.
->
-> ⚠️ ERROS
->
-> - Letra B: Errada; A norma responsabiliza pessoalmente o funcionário que expedir a certidão.
->
-> - Letra C: Errada; A norma trata da responsabilidade do funcionário, pelo crédito e juros de mora.
->
-> - Letra D: Errada; A norma não exige vantagem pecuniária; basta dolo ou fraude com erro contra a Fazenda.
->
-> - Letra E: Errada; A responsabilidade é pelo crédito tributário e juros de mora acrescidos.
 >
 > 💡 Certidão fraudulenta: paga o funcionário.
 >
@@ -11291,7 +9875,11 @@ II – inscrições na ==Dívida Ativa== da Fazenda Pública; (Incluído pela Lc
 
 III - ==parcelamento== ou ==moratória==; e (Redação dada pela Lei Complementar nº 187, de 2021)
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+IV - incentivo, renúncia, benefício ou ==imunidade== de natureza tributária cujo beneficiário seja pessoa jurídica. (Incluído pela Lei Complementar nº 187, de 2021)
+
+§ 4º Sem prejuízo do disposto no art. 197, a administração tributária poderá requisitar informações cadastrais e patrimoniais de sujeito passivo de crédito tributário a órgãos ou entidades, públicos ou privados, que, inclusive por obrigação legal, operem cadastros e registros ou controlem operações de bens e direitos. (Incluído pela Lei Complementar nº 208, de 2024)
+
+§ 5º Independentemente da requisição prevista no § 4º deste artigo, os órgãos e as entidades da administração pública direta e indireta de qualquer dos Poderes colaborarão com a administração tributária visando ao compartilhamento de bases de dados de natureza cadastral e patrimonial de seus administrados e supervisionados. (Incluído pela Lei Complementar nº 208, de 2024)
 
 
 > **Como já foi cobrado — CEBRASPE / 2026**
@@ -11320,55 +9908,6 @@ III - ==parcelamento== ou ==moratória==; e (Redação dada pela Lei Complementa
 >
 > 🪤 A alternativa sobre inventariantes parece correta, mas omite a ressalva do sigilo legal do informante.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; a obrigação de informar comporta ressalva de sigilo legal e profissional, não bastando a intimação.
->
-> - Letra C: Errada; a permuta com estados estrangeiros é feita por tratado, acordo ou convênio, sem autorização específica do Congresso.
->
-> - Letra D: Errada; é permitida a divulgação de informações sobre incentivo, renúncia, benefício ou imunidade de pessoa jurídica.
->
-> - Letra E: Errada; os livros são conservados até a prescrição dos créditos, e não por dez anos.
->
-
-> **Como já foi cobrado — CEBRASPE / 2026**
->
-> Assinale a opção correta em relação ao sigilo fiscal e à dívida ativa, de acordo com o que dispõe o Código Tributário Nacional (CTN).
->
-> - A) A presunção de certeza e liquidez de que goza a dívida regularmente inscrita é absoluta, não podendo ser questionada por terceiros.
->
-> - B) As requisições da administração tributária em face de órgãos ou entidades, públicos ou privados, somente alcançam as informações cadastrais.
->
-> - C) As informações relativas a inscrições na dívida ativa da fazenda pública são de caráter sigiloso.
->
-> - D) O termo de inscrição da dívida ativa prescinde da indicação da origem e da natureza do crédito.
->
-> - E) Não se insere no contexto do sigilo fiscal a divulgação de informações relativas a incentivo, renúncia, benefício ou imunidade de natureza tributária cujo beneficiário seja pessoa jurídica.
->
-> **Gabarito:** E
->
-> **Resolução**
->
-> ⚖️ **Art. 198** ▸ **§ 3º** ▸ **IV** · CTN
->
-> 📌 Divulgar informação sobre incentivo, renúncia, benefício ou imunidade de ==pessoa jurídica== não ofende o sigilo fiscal, e não ~~é vedado~~.
->
-> 🔑 sigilo fiscal · dívida ativa · pessoa jurídica · imunidade
->
-> 🪤 A presunção de certeza da dívida ativa parece absoluta, mas é relativa e admite prova em contrário.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; a presunção de certeza e liquidez é relativa e pode ser afastada por prova inequívoca, inclusive de terceiro.
->
-> - Letra B: Errada; as requisições alcançam também informações patrimoniais, e não só cadastrais.
->
-> - Letra C: Errada; inscrições na dívida ativa podem ser divulgadas e não são sigilosas.
->
-> - Letra D: Errada; o termo de inscrição deve indicar a origem, a natureza e o fundamento legal do crédito.
->
-> 💡 Benefício de PJ é público.
->
 
 > **Pegadinha provável:** A alternativa sobre inventariantes parece correta, mas omite a ressalva do sigilo legal do informante.
 
@@ -11392,25 +9931,6 @@ Parágrafo único. A Fazenda Pública da União, na forma estabelecida em tratad
 > 📌 A fazenda nacional pode trocar informações com estados estrangeiros por ==tratado, acordo ou convênio==.
 >
 > 🔑 tratado internacional · estados estrangeiros · troque informações
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> A Fazenda Pública da União poderá permutar informações com Estados estrangeiros no interesse da arrecadação e da fiscalização de tributos, desde que haja previsão em tratados, acordos ou convênios; já a permuta entre as Fazendas Públicas da União, dos Estados, do Distrito Federal e dos Municípios dependerá exclusivamente de convênio, vedada a previsão por lei.
->
-> **Gabarito:** Errado
->
-> **Resolução**
->
-> ⚖️ **Art. 199** · CTN
->
-> 📌 A permuta de informações entre as Fazendas Públicas da União, Estados, DF e Municípios pode ser prevista em ==lei ou convênio==, e não ~~exclusivamente convênio~~.
->
-> 🔑 permuta · Estados estrangeiros · convênio · Fazendas Públicas
->
-> ⚠️ Conferir o vigente: a redação do dispositivo foi alterada por lei complementar recente.
->
-> 💡 Entre entes federados: lei ou convênio.
 >
 
 **Palavras-chave:** sigilo fiscal · parcelamento · divulgação · representações fiscais para fins penais · moratória · dívida ativa · imunidade · situação econômica ou financeira
@@ -11500,7 +10020,23 @@ XII - identificar os representantes da administração tributária e suas funç�
 
 XIII - ter resguardado o sigilo das informações prestadas à administração tributária, salvo na hipótese de ausência de sigilo, autorização legal ou determinação judicial;
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+XIV - obter reparação de danos em caso de haver trânsito em julgado de sentença condenatória por crime de excesso de exação, previsto no § 1º do art. 316 do Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal);
+
+XV - receber cobrança de tributos e multas no montante legalmente devido;
+
+XVI - receber tratamento diferenciado e facilitado, em caso de hipossuficiência;
+
+XVII - ter a garantia, prestada por meio de fiança bancária ou seguro garantia, liquidada apenas após o trânsito em julgado de decisão de mérito em seu desfavor.
+
+§ 1º Os direitos dispostos neste artigo podem ser exercidos por procurador que represente o contribuinte nas esferas administrativa ou judicial, mediante apresentação de documento constitutivo da representação.
+
+§ 2º É vedada a exigência de prévio pagamento de custas, oferecimento de garantia ou apresentação de prova de quitação de obrigações tributárias, principais ou acessórias, para o exercício dos direitos previstos neste artigo, salvo se prevista em lei.
+
+§ 3º Ressalvam-se ao disposto no inciso IV do caput deste artigo as informações fiscais referentes a outro contribuinte ou cujo sigilo, decretado por decisão judicial ou por força de lei, seja indispensável para a ==fiscalização== ou a cobrança do tributo.
+
+§ 4º O contribuinte será informado sobre os meios necessários para a operacionalização do direito disposto no inciso VII do caput deste artigo.
+
+§ 5º O direito ao acompanhamento por ==advogado== de que trata o inciso X do caput deste artigo não pode ser utilizado como impedimento à regular realização de procedimento de ==fiscalização==.
 
 
 > **Como já foi cobrado (questão inédita)**
@@ -11523,62 +10059,13 @@ XIII - ter resguardado o sigilo das informações prestadas à administração t
 >
 > ⚖️ **Art. 4º** ▸ **VII** · LC 225/2026
 >
-> 📌 O contribuinte tem direito de ==recorrer pelo menos 1 vez== da decisão contrária ao seu pedido, devendo ser informado dos meios para isso.
+> 📌 O contribuinte tem direito de ==recorrer pelo menos 1 vez== da decisão contrária ao seu pedido, devendo ser informado dos meios para isso (§ 4º).
 >
 > 🔑 recurso · decisão contrária · direitos · art. 4º, VII
 >
 > 🪤 Trocar o número mínimo de recursos ou restringir o direito a decisões sancionatórias.
 >
-> ⚠️ ERROS
->
-> - Letra B: Errada; A norma garante recurso pelo menos 1 vez.
->
-> - Letra C: Errada; A norma fala em decisão contrária ao seu pedido.
->
-> - Letra D: Errada; A norma manda informar o contribuinte sobre os meios necessários.
->
-> - Letra E: Errada; A norma apenas admite o procurador; não o exige.
->
 > 💡 Decisão contra o pedido: recurso, no mínimo 1 vez.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Segundo a Lei Complementar nº 225/2026, a respeito do direito do contribuinte de se fazer assistir por advogado nos processos administrativos, é correto afirmar que:
->
-> - A) suspende a fiscalização até que o advogado constituído compareça, devendo o procedimento aguardar a sua presença.
->
-> - B) limita-se ao processo administrativo contencioso, não alcançando os procedimentos de fiscalização.
->
-> - C) não pode ser utilizado como impedimento à regular realização de procedimento de fiscalização.
->
-> - D) só pode ser exercido pelo próprio contribuinte, sendo vedada a representação por procurador.
->
-> - E) constitui dever do contribuinte, e não direito, cujo descumprimento sujeita o sujeito passivo às implicações legais.
->
-> **Gabarito:** C
->
-> **Resolução**
->
-> ⚖️ **Art. 4º** ▸ **§ 5º** · LC 225/2026
->
-> 📌 O direito ao ==acompanhamento por advogado== nos processos e na fiscalização não pode servir de impedimento à regular realização do procedimento de fiscalização.
->
-> 🔑 advogado · fiscalização · direitos do contribuinte · art. 4º
->
-> 🪤 Marcar que o direito de ser assistido por advogado paralisa a fiscalização.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; A lei veda usar o direito como impedimento à fiscalização.
->
-> - Letra B: Errada; A lei cita notadamente os procedimentos de fiscalização.
->
-> - Letra D: Errada; A lei admite o exercício dos direitos por procurador, mediante documento constitutivo.
->
-> - Letra E: Errada; A lei o enumera entre os direitos do contribuinte.
->
-> 💡 Advogado acompanha, mas não trava a fiscalização.
 >
 
 > **Pegadinha provável:** Trocar o número mínimo de recursos ou restringir o direito a decisões sancionatórias.
@@ -11601,7 +10088,41 @@ II - reiterada: a manutenção de créditos tributários em situação irregular
 
 III - injustificada: a ausência de motivos objetivos que afastem a configuração da contumácia.
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+§ 3º A situação irregular do crédito tributário para configuração da inadimplência substancial e reiterada de que tratam os incisos I e II do § 2º deste artigo caracteriza-se pela:
+
+I - ausência de patrimônio conhecido em montante igual ou superior ao valor principal do débito; ou
+
+II - não ocorrência de moratória, depósito do seu montante integral ou garantia idônea, parcelamento ou medida judicial que suspenda a exigibilidade do crédito tributário.
+
+§ 4º Na ausência da lei própria referida na alínea "b" do inciso I do § 2º deste artigo, findo o prazo previsto no art. 57 desta Lei Complementar, os valores e critérios de que trata a alínea "a" do inciso I do § 2º deste artigo serão aplicáveis aos Estados, ao Distrito Federal e aos Municípios.
+
+§ 5º Podem ser alegados pelo sujeito passivo para demonstrar a ocorrência de motivos objetivos que afastem a configuração de contumácia de que trata o inciso III do § 2º deste artigo a ocorrência de:
+
+I - circunstâncias externas que envolvam estado de calamidade reconhecido pelo poder público;
+
+II - apuração de resultado negativo no exercício financeiro corrente e no anterior, salvo indícios de fraude ou má-fé;
+
+III - no caso de execução fiscal, ausência da prática de fraude à execução, como a não ocorrência de distribuição de lucros e dividendos, de pagamento de juros sobre capital próprio, de redução do capital social ou de concessão de empréstimos ou mútuos pelo devedor.
+
+§ 6º Para a demonstração dos motivos que afastam a configuração da contumácia, nos termos do inciso III do § 2º deste artigo, são necessárias a consistência e a veracidade das informações cadastrais e da escrituração das obrigações acessórias.
+
+§ 7º Também será considerado ==devedor contumaz== o sujeito passivo que for parte relacionada de pessoa jurídica baixada ou declarada inapta nos últimos 5 (cinco) anos com créditos tributários em situação irregular cujo montante totalize valor igual ou superior a R$ 15.000.000,00 (quinze milhões de reais), inscritos ou não em dívida ativa da União, ou que mantém a qualificação de devedora contumaz.
+
+§ 8º Para os fins do disposto no § 7º deste artigo, aplica-se o conceito de partes relacionadas de que trata o ==art. 4º== da Lei nº 14.596, de 14 de junho de 2023.
+
+§ 9º Do total de créditos tributários a que se refere a alínea "a" do inciso I do § 2º deste artigo serão deduzidos:
+
+I - os valores que dispensem a apresentação de garantia na forma do ==art. 4º== da Lei nº 14.689, de 20 de setembro de 2023;
+
+II - os créditos tributários objeto de impugnação ou ==recurso== embasado em controvérsia jurídica relevante e disseminada, conforme o art. 16 da Lei nº 13.988, de 14 de abril de 2020, ou na hipótese de afetação de julgamento de recursos repetitivos a que se refere o art. 1.036 da Lei nº 13.105, de 16 de março de 2015 (Código de Processo Civil);
+
+III - os saldos dos créditos tributários em moratória, parcelados ou objeto de acordo de transação tributária que estejam adimplentes;
+
+IV - os créditos tributários suspensos por medida judicial;
+
+V - os créditos tributários inscritos em dívida ativa com exigibilidade suspensa; e
+
+VI - as demais parcelas previstas na lei específica de que trata o art. 57 desta Lei Complementar.
 
 
 > **Como já foi cobrado (questão inédita)**
@@ -11630,16 +10151,6 @@ III - injustificada: a ausência de motivos objetivos que afastem a configuraç�
 >
 > 🪤 Trocar 4 consecutivos por alternados ou alterar o prazo de 12 meses.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; São 4 os períodos consecutivos.
->
-> - Letra B: Errada; Inversão: 4 consecutivos e 6 alternados.
->
-> - Letra C: Errada; Não há essa regra; o prazo é de 12 meses.
->
-> - Letra D: Errada; O prazo legal é de 12 meses.
->
 > 💡 4 seguidos ou 6 alternados, em 12 meses.
 >
 
@@ -11663,7 +10174,35 @@ b) apresentar defesa com efeito suspensivo, assegurado o direito ao contraditór
 
 § 2º O enquadramento como ==devedor contumaz== e as consequentes medidas aplicadas poderão ser reavaliadas por meio de pedido fundamentado de interessado que demonstre a cessação dos motivos que o tenha justificado, inclusive com base em caso fortuito ou de força maior.
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+§ 3º As confederações sindicais patronais de âmbito nacional poderão impugnar a qualificação de ==devedor contumaz== de seus membros e representados até a prolação de decisão na primeira instância administrativa.
+
+§ 4º A apresentação de defesa de que trata o § 3º deste artigo não torna as entidades referidas partes no processo administrativo para identificação do ==devedor contumaz== nem lhes garante o direito à interposição de ==recurso==.
+
+§ 5º O efeito suspensivo de que trata a alínea "b" do inciso III do caput deste artigo não será assegurado no caso de o sujeito passivo incidir em qualquer das seguintes hipóteses:
+
+I - tiver sido constituído como pessoa jurídica utilizada para a prática de fraude, conluio ou sonegação fiscal, inclusive em proveito de terceiras empresas;
+
+II - tiver participado, segundo evidências, de organização constituída com o propósito de não recolher tributos ou de burlar os mecanismos de cobrança de créditos fiscais, inclusive por meio de emissão de documentos fiscais que relatem operações fictícias ou cessão de créditos inexistentes ou de terceiros;
+
+III - utilizar como insumo, produzir, comercializar ou armazenar mercadoria roubada, furtada, falsificada, adulterada ou objeto de contrabando ou descaminho;
+
+IV - for fraudulentamente constituída, gerida, dirigida ou administrada por interpostas pessoas que não sejam os verdadeiros sócios ou acionistas;
+
+V - inexistir, de fato, no local em que declara ter o seu domicílio fiscal; ou
+
+VI - no caso de pessoa física, seja na condição de contribuinte ou corresponsável, deliberadamente ocultar bens, receitas ou direitos, inclusive por parte de pessoa jurídica da qual seja sócia, acionista ou administradora de forma ostensiva ou oculta.
+
+§ 6º O sujeito passivo declarado ==devedor contumaz== que incidir nas hipóteses do § 5º deste artigo poderá ter sua inscrição baixada no cadastro de contribuintes da respectiva administração tributária, nos termos do art. 81-A da Lei nº 9.430, de 27 de dezembro de 1996.
+
+§ 7º A sanção de que trata o § 6º deste artigo:
+
+I - deverá ser precedida de notificação do sujeito passivo, que terá o prazo de 30 (trinta) dias para manifestação ou regularização das pendências; e
+
+II - não dispensa o sujeito passivo do cumprimento das demais obrigações, inclusive acessórias, nem dispensa a aplicação de outras medidas que visem a acelerar a tramitação de processos administrativos tributários, garantir o recebimento dos créditos tributários ou assegurar a reparação de danos econômicos, sociais ou concorrenciais.
+
+§ 8º O processo administrativo de que trata este artigo poderá abranger vários devedores relacionados entre si, assegurada a análise individualizada do preenchimento dos requisitos previstos nesta Seção.
+
+§ 9º As disposições da Lei nº 9.784, de 29 de janeiro de 1999 (Lei do Processo Administrativo Federal), aplicam-se subsidiariamente ao processo de que trata este artigo.
 
 
 > **Como já foi cobrado (questão inédita)**
@@ -11691,16 +10230,6 @@ b) apresentar defesa com efeito suspensivo, assegurado o direito ao contraditór
 > 🔑 devedor contumaz · notificação prévia · 30 dias · efeito suspensivo
 >
 > 🪤 Reduzir o prazo, retirar o efeito suspensivo ou restringir as formas de regularização.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; O prazo é de 30 dias.
->
-> - Letra C: Errada; A defesa prevista tem efeito suspensivo.
->
-> - Letra D: Errada; A regularização admite também parcelamento ou demonstração de patrimônio conhecido.
->
-> - Letra E: Errada; O prazo conta-se da notificação.
 >
 > 💡 30 dias, da notificação, com defesa suspensiva.
 >
@@ -11731,7 +10260,7 @@ I - preste serviço público essencial, nos termos do art. 10 da Lei nº 7.783, 
 
 II - opere infraestruturas críticas, nos termos do Decreto nº 9.573, de 22 de novembro de 2018.
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+§ 2º Nas hipóteses do § 1º deste artigo, a penalidade de que trata a alínea "c" do inciso I do caput deste artigo somente será aplicável em relação aos processos licitatórios ou outros tipos de vínculos com a administração pública celebrados após o sujeito passivo ser considerado ==devedor contumaz==.
 
 
 > **Como já foi cobrado (questão inédita)**
@@ -11758,22 +10287,12 @@ II - opere infraestruturas críticas, nos termos do Decreto nº 9.573, de 22 de 
 >
 > 🔑 devedor contumaz · medidas · recuperação judicial · convolação em falência
 >
-> 🪤 Afirmar prazo fixo da inaptidão ou ignorar as ressalvas previstas na lei.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; A norma permite a aplicação isolada ou cumulativa.
->
-> - Letra B: Errada; O impedimento inclui remissão e anistia, além dos demais benefícios.
->
-> - Letra C: Errada; A lei ressalva contratos vigentes de serviço público essencial e infraestruturas críticas.
->
-> - Letra E: Errada; A inaptidão vale enquanto perdurarem as condições que a causaram.
+> 🪤 Afirmar prazo fixo da inaptidão ou ignorar as ressalvas do § 1º.
 >
 > 💡 Contumaz não propõe recuperação judicial.
 >
 
-> **Pegadinha provável:** Afirmar prazo fixo da inaptidão ou ignorar as ressalvas previstas na lei.
+> **Pegadinha provável:** Afirmar prazo fixo da inaptidão ou ignorar as ressalvas do § 1º.
 
 **Art. 15 · LC 225**
 
@@ -11810,16 +10329,6 @@ II - os créditos tributários tiverem sido extintos ou houver demonstração de
 >
 > 🪤 Tratar os requisitos como alternativos.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; Os dois requisitos são cumulativos, ligados por 'e'.
->
-> - Letra C: Errada; Exige-se patrimônio igual ou superior aos débitos, e não 50%.
->
-> - Letra D: Errada; A lei exige que não haja novos créditos.
->
-> - Letra E: Errada; A lei não condiciona a decisão judicial; a reavaliação é admitida em outra regra.
->
 > 💡 Dois requisitos, ligados por 'e'.
 >
 
@@ -11842,47 +10351,6 @@ II - o adimplemento substancial dos parcelamentos.
 § 2º Considera-se adimplemento substancial dos parcelamentos o pagamento superior a 75% (setenta e cinco por cento) dos créditos tributários parcelados.
 
 
-> **Como já foi cobrado (questão inédita)**
->
-> Na hipótese de negociação das dívidas pelo devedor contumaz, a Lei Complementar nº 225/2026 considera adimplemento substancial dos parcelamentos:
->
-> - A) o pagamento superior a 50% dos créditos tributários parcelados.
->
-> - B) o pagamento superior a 90% dos créditos tributários parcelados.
->
-> - C) o pagamento da totalidade das parcelas vencidas até a data da revisão, qualquer que seja o valor.
->
-> - D) o pagamento de 12 parcelas, independentemente do valor dos créditos parcelados.
->
-> - E) o pagamento superior a 75% dos créditos tributários parcelados.
->
-> **Gabarito:** E
->
-> **Resolução**
->
-> ⚖️ **Art. 14** ▸ **§ 2º** · LC 225/2026
->
-> 📌 ==Adimplemento substancial== dos parcelamentos é o pagamento superior a 75% dos créditos tributários parcelados.
->
-> 🔑 adimplemento substancial · 75% · parcelamento · devedor contumaz
->
-> 🪤 Trocar o percentual de 75%.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; O percentual legal é 75%.
->
-> - Letra B: Errada; O percentual legal é 75%.
->
-> - Letra C: Errada; O critério é percentual do total parcelado.
->
-> - Letra D: Errada; Não há critério por número de parcelas.
->
-> 💡 Substancial = mais de 75%.
->
-
-> **Pegadinha provável:** Trocar o percentual de 75%.
-
 **Art. 16 · LC 225**
 
 **Art. 16.** Compete à Secretaria Especial da Receita Federal do Brasil (RFB) a inclusão do ==devedor contumaz== nos cadastros por ela administrados, bem como a retirada dessa informação quando houver a descaracterização dessa condição ou, ainda, quando houver efeito suspensivo em processo administrativo ou judicial, sem prejuízo do registro ou da baixa dessa caracterização no Cadastro Informativo de créditos não quitados do setor público federal (Cadin), de que trata a Lei nº 10.522, de 19 de julho de 2002.
@@ -11893,47 +10361,6 @@ II - o adimplemento substancial dos parcelamentos.
 
 § 3º Os Estados, o Distrito Federal e os Municípios, sem prejuízo do disposto no caput e nos §§ 1º e 2º deste artigo, poderão estruturar cadastro de devedores contumazes distinto do utilizado pela RFB, bem como promover a sua divulgação nos sites das administrações tributárias estaduais, distrital e municipais.
 
-
-> **Como já foi cobrado (questão inédita)**
->
-> A respeito do cadastro de devedores contumazes na Lei Complementar nº 225/2026, é correto afirmar que:
->
-> - A) compete à RFB a inclusão do devedor contumaz nos cadastros por ela administrados e a retirada da informação quando houver descaracterização ou efeito suspensivo em processo administrativo ou judicial.
->
-> - B) compete a cada ente federativo, com exclusão da RFB, manter o único cadastro nacional de devedores contumazes.
->
-> - C) Estados, DF e Municípios não podem estruturar cadastro de devedores contumazes distinto do utilizado pela RFB.
->
-> - D) os dados de identificação do devedor contumaz são sigilosos e vedada sua divulgação nos sites das administrações tributárias.
->
-> - E) as administrações dos demais entes informam a inclusão ao Ministério da Fazenda, não à RFB, para registro nos cadastros.
->
-> **Gabarito:** A
->
-> **Resolução**
->
-> ⚖️ **Art. 16** · LC 225/2026
->
-> 📌 A ==RFB== inclui e retira o devedor contumaz dos cadastros que administra; os demais entes informam a ela inclusões e exclusões.
->
-> 🔑 RFB · cadastro · divulgação · Cadin
->
-> 🪤 Afirmar sigilo dos dados ou vedar cadastros próprios dos demais entes.
->
-> ⚠️ ERROS
->
-> - Letra B: Errada; A norma atribui à RFB os cadastros por ela administrados.
->
-> - Letra C: Errada; A norma permite cadastro distinto.
->
-> - Letra D: Errada; A norma determina a divulgação nos sites após o procedimento.
->
-> - Letra E: Errada; A norma manda informar à RFB.
->
-> 💡 RFB cadastra; entes informam; dados são divulgados.
->
-
-> **Pegadinha provável:** Afirmar sigilo dos dados ou vedar cadastros próprios dos demais entes.
 
 **Art. 25 · LC 225**
 
@@ -11948,53 +10375,43 @@ II - o adimplemento substancial dos parcelamentos.
 § 4º Não incide a multa de mora prevista no art. 61 da Lei nº 9.430, de 27 de dezembro de 1996, para a regularização realizada dentro dos prazos previstos neste artigo.
 
 
-> **Como já foi cobrado (questão inédita)**
->
-> No âmbito dos processos de revelação e monitoramento do Confia, o débito reconhecido pelo contribuinte na forma do art. 25 da Lei Complementar nº 225/2026 poderá ser quitado mediante:
->
-> - A) pagamento de 20% de entrada e o restante em até 60 prestações mensais e sucessivas.
->
-> - B) pagamento de 30% de entrada e o restante em até 120 prestações mensais e sucessivas.
->
-> - C) pagamento em até 60 prestações mensais, dispensada a entrada.
->
-> - D) pagamento de 30% de entrada e o restante em até 60 prestações mensais e sucessivas.
->
-> - E) pagamento de 30% de entrada e 60 prestações sem acréscimo de juros.
->
-> **Gabarito:** D
->
-> **Resolução**
->
-> ⚖️ **Art. 25** ▸ **§ 1º** · LC 225/2026
->
-> 📌 O débito reconhecido é quitado com ==30% de entrada== e o restante em até 60 prestações mensais, acrescidas de Selic e 1% no mês do pagamento.
->
-> 🔑 Confia · plano de regularização · 30% · 60 prestações · Selic
->
-> 🪤 Trocar o percentual da entrada ou o número de prestações; confundir 120 dias com 120 prestações.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; A entrada é de 30%.
->
-> - Letra B: Errada; O parcelamento é em até 60 prestações; 120 dias é o prazo do plano.
->
-> - Letra C: Errada; Há entrada de 30%.
->
-> - Letra E: Errada; A norma acresce Selic acumulada e 1% de juros de mora no mês do pagamento.
->
-> 💡 30% de entrada + 60 prestações; os 120 dias são do plano.
->
+**Art. 41 · LC 225**
 
-> **Pegadinha provável:** Trocar o percentual da entrada ou o número de prestações; confundir 120 dias com 120 prestações.
+**Art. 41.** Os contribuintes detentores dos selos de que tratam os incisos I e II do caput do art. 40 desta Lei Complementar farão jus aos seguintes benefícios:
+
+I - fruição do bônus de adimplência fiscal, correspondente ao desconto de 1% (um por cento) no pagamento à vista do valor devido da CSLL até a data de vencimento;
+
+II - vedação ao registro ou à averbação de arrolamento de bens e direitos em órgãos de registro, exceto nos casos de preparação de proposição de medida cautelar fiscal;
+
+III - preferência de contratação, como critério de desempate em processos licitatórios, respeitada a preferência das microempresas e empresas de pequeno porte prevista no art. 44 da Lei Complementar nº 123, de 14 de dezembro de 2006 (Estatuto Nacional da Microempresa e da Empresa de Pequeno Porte); e
+
+IV - priorização de demandas ou pedidos efetuados perante a administração tributária federal, respeitadas as demais prioridades definidas na legislação.
+
+§ 1º O benefício previsto no inciso I do caput deste artigo somente será concedido após, no mínimo, 12 (doze) meses de detenção dos selos.
+
+§ 2º O percentual previsto no inciso I do caput deste artigo será acrescido de 1 (um) ponto percentual para cada período adicional de 12 (doze) meses em que o contribuinte mantiver os selos referidos no caput deste artigo, até o limite de 3% (três por cento).
+
+§ 3º O bônus de adimplência fiscal será limitado aos seguintes valores:
+
+I - R$ 250.000,00 (duzentos e cinquenta mil reais) anuais, no primeiro ano do benefício;
+
+II - R$ 500.000,00 (quinhentos mil reais) anuais, no segundo ano do benefício;
+
+III - R$ 1.000.000,00 (um milhão de reais) anuais, a partir do terceiro ano do benefício.
+
+§ 4º A parcela do bônus de adimplência fiscal não aproveitada em determinado período de apuração não se estenderá a períodos posteriores.
+
+§ 5º O bônus de adimplência fiscal não será computado na apuração de base de cálculo de quaisquer tributos.
+
+§ 6º O benefício previsto no inciso I do caput deste artigo não se aplica às pessoas jurídicas tributadas pelo Regime Especial Unificado de Arrecadação de Tributos e Contribuições devidos pelas Microempresas e Empresas de Pequeno Porte (Simples Nacional), de que trata a Lei Complementar nº 123, de 14 de dezembro de 2006 (Estatuto Nacional da Microempresa e da Empresa de Pequeno Porte).
+
 
 **Palavras-chave:** devedor contumaz · 12 meses · advogado · fiscalização · direitos do contribuinte · art. 4º · recurso · decisão contrária
 
 **O que a banca cobra**
 
 - ★ O direito ao acompanhamento por advogado nos processos e na fiscalização não pode servir de impedimento à regular realização do procedimento de fiscalização.
-- ★ O contribuinte tem direito de recorrer pelo menos 1 vez da decisão contrária ao seu pedido, devendo ser informado dos meios para isso.
+- ★ O contribuinte tem direito de recorrer pelo menos 1 vez da decisão contrária ao seu pedido, devendo ser informado dos meios para isso (§ 4º).
 - ★ A inadimplência reiterada é a manutenção de créditos em situação irregular em 4 períodos consecutivos ou 6 alternados, no prazo de 12 meses.
 - Notificado, o sujeito passivo tem 30 dias da notificação para regularizar a situação ou apresentar defesa com efeito suspensivo.
 - Entre as medidas ao devedor contumaz está o impedimento de propor ou prosseguir recuperação judicial, motivando a convolação em falência a pedido da Fazenda.
@@ -12074,56 +10491,7 @@ Parágrafo único. Os prazos só se iniciam ou vencem no dia de ==expediente nor
 >
 > 🪤 Trocar a regra de exclusão/inclusão (início × vencimento) ou afirmar que a regra é dia útil.
 >
-> ⚠️ ERROS
->
-> - Letra B: Errada; Em regra os prazos são em dias corridos, e o dia do início é excluído e o do vencimento incluído.
->
-> - Letra C: Errada; O decreto manda excluir o dia do início e incluir o do vencimento.
->
-> - Letra D: Errada; O dia do vencimento é incluído.
->
-> - Letra E: Errada; A norma impede que o prazo se inicie ou vença em dia sem expediente normal.
->
 > 💡 Começo fora, fim dentro; a regra é corrido.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Quanto à suspensão do curso do prazo processual no processo administrativo fiscal regido pelo Decreto nº 70.235/1972, é correto afirmar que
->
-> - A) o curso do prazo processual fica suspenso entre 1º de dezembro e 31 de janeiro, não havendo sessões de julgamento no Conselho Administrativo de Recursos Fiscais.
->
-> - B) o curso do prazo processual fica suspenso entre 20 de dezembro e 20 de janeiro, inclusive, período em que não haverá sessões de julgamento no Conselho Administrativo de Recursos Fiscais.
->
-> - C) o curso do prazo processual fica suspenso entre 20 de dezembro e 20 de janeiro, mas as sessões de julgamento no Conselho Administrativo de Recursos Fiscais prosseguem normalmente.
->
-> - D) o curso do prazo processual fica suspenso entre 20 de dezembro e 20 de janeiro, exclusivamente quanto aos prazos do sujeito passivo.
->
-> - E) o curso do prazo processual fica suspenso entre 20 de dezembro e 20 de janeiro, excluído o dia 20 de janeiro, e não há sessões em nenhuma instância.
->
-> **Gabarito:** B
->
-> **Resolução**
->
-> ⚖️ **Art. 5º-A** ▸ **caput e parágrafo único** · Decreto 70.235/1972
->
-> 📌 ==Suspende-se o curso do prazo processual== de 20 de dezembro a 20 de janeiro, inclusive, sem sessões de julgamento no órgão de segunda instância (CARF).
->
-> 🔑 suspensão do prazo · 20 de dezembro a 20 de janeiro · sem sessões de julgamento
->
-> 🪤 Alterar as datas do recesso ou dizer que as sessões continuam.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; As datas da suspensão são 20 de dezembro a 20 de janeiro.
->
-> - Letra C: Errada; A vedação de sessões alcança o órgão de julgamento de segunda instância.
->
-> - Letra D: Errada; A suspensão alcança o curso do prazo processual, sem limitá-lo ao sujeito passivo.
->
-> - Letra E: Errada; O período é inclusive; a vedação de sessões se refere ao órgão de julgamento de segunda instância.
->
-> 💡 Dia 20 abre e dia 20 fecha: dezembro a janeiro.
 >
 
 > **Pegadinha provável:** Trocar a regra de exclusão/inclusão (início × vencimento) ou afirmar que a regra é dia útil.
@@ -12168,16 +10536,6 @@ III - O começo de despacho aduaneiro de mercadoria importada.
 > 🔑 início do procedimento · espontaneidade · 90 dias · prorrogação sucessiva
 >
 > 🪤 Dizer que o prazo é improrrogável, prorrogável só uma vez ou que alcança o despacho aduaneiro.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; A regra admite prorrogação sucessiva por igual período.
->
-> - Letra B: Errada; O prazo previsto é de 90 dias.
->
-> - Letra D: Errada; A prorrogação é sucessiva e se dá por qualquer ato escrito, sem despacho da autoridade julgadora.
->
-> - Letra E: Errada; A regra se refere apenas ao primeiro ato de ofício escrito e à apreensão.
 >
 > 💡 Noventa e vai de novo: prorroga com ato escrito.
 >
@@ -12227,16 +10585,6 @@ VI - A assinatura do atuante e a indicação de seu cargo ou função e o númer
 >
 > 🪤 Misturar requisitos do auto de infração com os da notificação de lançamento.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; Esse é conteúdo da notificação de lançamento, e A norma dispensa assinatura em processo eletrônico.
->
-> - Letra B: Errada; O prazo é de 20 dias úteis.
->
-> - Letra C: Errada; O auto é lavrado no local da verificação da falta.
->
-> - Letra E: Errada; A norma exige local, data e hora da lavratura.
->
 > 💡 Auto = local da falta; notificação = chefe do órgão.
 >
 
@@ -12272,7 +10620,7 @@ c) destine-se a contrapor fatos ou razões posteriormente trazidas aos autos.
 
 § 5º A juntada de documentos após a impugnação deverá ser requerida à autoridade julgadora, mediante petição em que se demonstre, com fundamentos, a ocorrência de uma das condições previstas nas alíneas do parágrafo anterior.
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+§ 6º Caso já tenha sido proferida a decisão, os documentos apresentados permanecerão nos autos para, se for interposto recurso, serem apreciados pela autoridade julgadora de segunda instância.
 
 
 > **Como já foi cobrado (questão inédita)**
@@ -12300,16 +10648,6 @@ c) destine-se a contrapor fatos ou razões posteriormente trazidas aos autos.
 > 🔑 preclusão · prova documental · impugnação · petição fundamentada
 >
 > 🪤 Dizer que a prova documental pode ser juntada livremente a qualquer tempo, ou que não admite exceção.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; A prova documental deve ser apresentada na impugnação, precluindo o direito de fazê-lo depois.
->
-> - Letra B: Errada; A juntada posterior deve ser requerida à autoridade julgadora por petição.
->
-> - Letra C: Errada; A norma traz três exceções, entre elas contrapor fatos ou razões posteriormente trazidas aos autos.
->
-> - Letra D: Errada; Proferida a decisão, os documentos permanecem nos autos para apreciação na segunda instância.
 >
 > 💡 Prova na impugnação; depois, só com exceção e com petição.
 >
@@ -12355,16 +10693,6 @@ c) destine-se a contrapor fatos ou razões posteriormente trazidas aos autos.
 >
 > 🪤 Trocar o prazo (30 ou 15 dias) ou negar o efeito suspensivo.
 >
-> ⚠️ ERROS
->
-> - Letra B: Errada; A norma atribui efeito suspensivo ao recurso voluntário.
->
-> - Letra C: Errada; O recurso pode ser total ou parcial.
->
-> - Letra D: Errada; O prazo é de 20 dias úteis.
->
-> - Letra E: Errada; O prazo é de 20 dias úteis contados da ciência da decisão.
->
 > 💡 Voluntário suspende; vinte úteis da ciência.
 >
 
@@ -12383,47 +10711,6 @@ II - deixar de aplicar pena de perda de mercadorias ou outros bens cominada à i
 § 2º Não sendo interposto o recurso, o servidor que verificar o fato representará à autoridade julgadora, por intermédio de seu chefe imediato, no sentido de que seja observada aquela formalidade.
 
 
-> **Como já foi cobrado (questão inédita)**
->
-> Em matéria de recurso de ofício, segundo o Decreto nº 70.235/1972, a autoridade de primeira instância recorrerá de ofício sempre que a decisão exonerar o sujeito passivo do pagamento de tributo e encargos de multa
->
-> - A) de valor total fixado em lei complementar, sendo o recurso interposto mediante petição no prazo de 20 dias úteis.
->
-> - B) de valor total fixado em ato do Ministro de Estado da Fazenda, sendo o recurso interposto mediante declaração na própria decisão.
->
-> - C) de qualquer valor, hipótese em que o recurso será interposto pelo sujeito passivo no prazo de 20 dias úteis.
->
-> - D) de valor total fixado em ato do Ministro de Estado da Fazenda, cabendo ao órgão preparador interpô-lo em 30 dias.
->
-> - E) de valor total fixado em ato do Ministro de Estado da Fazenda, não se aplicando se a decisão deixar de aplicar a pena de perda de mercadorias.
->
-> **Gabarito:** B
->
-> **Resolução**
->
-> ⚖️ **Art. 34** ▸ **inciso I e § 1º** · Decreto 70.235/1972
->
-> 📌 O ==recurso de ofício== é interposto pela autoridade de primeira instância, mediante declaração na própria decisão, quando a exoneração superar o valor fixado em ato do Ministro da Fazenda.
->
-> 🔑 recurso de ofício · exoneração · valor fixado pelo Ministro da Fazenda · declaração na decisão
->
-> 🪤 Atribuir a interposição ao contribuinte ou exigir petição e prazo.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; O valor é fixado em ato do Ministro de Estado da Fazenda e o recurso é interposto por declaração na própria decisão.
->
-> - Letra C: Errada; O recurso de ofício depende do valor fixado e é interposto pela própria autoridade, na decisão.
->
-> - Letra D: Errada; A interposição se dá por declaração na própria decisão.
->
-> - Letra E: Errada; Deixar de aplicar a pena de perda de bens também autoriza o recurso de ofício.
->
-> 💡 De ofício: a própria decisão recorre.
->
-
-> **Pegadinha provável:** Atribuir a interposição ao contribuinte ou exigir petição e prazo.
-
 **Art. 42 · Decreto 70.235**
 
 **Art. 42.** São definitivas as decisões:
@@ -12436,47 +10723,6 @@ III - De instância especial.
 
 Parágrafo único. Serão também definitivas as decisões de primeira instância na parte que não for objeto de ==recurso voluntário== ou não estiver sujeita a ==recurso de ofício==.
 
-
-> **Como já foi cobrado (questão inédita)**
->
-> Segundo o Decreto nº 70.235/1972, são definitivas as decisões
->
-> - A) de primeira instância, a partir da ciência do sujeito passivo, mesmo estando em curso o prazo para recurso voluntário.
->
-> - B) de segunda instância, ainda que caiba recurso e o prazo para interpô-lo esteja em curso.
->
-> - C) de primeira instância, esgotado o prazo para recurso voluntário sem que este tenha sido interposto.
->
-> - D) de primeira instância, inclusive na parte sujeita a recurso de ofício ainda não apreciado.
->
-> - E) de instância especial, somente após o pedido de reconsideração ao Ministro da Fazenda.
->
-> **Gabarito:** C
->
-> **Resolução**
->
-> ⚖️ **Art. 42** ▸ **inciso I** · Decreto 70.235/1972
->
-> 📌 A decisão de primeira instância é ==definitiva== quando esgotado o prazo para recurso voluntário sem interposição.
->
-> 🔑 definitividade · prazo esgotado · recurso voluntário · recurso de ofício
->
-> 🪤 Considerar definitiva a decisão ainda sujeita a recurso ou à parte pendente de recurso de ofício.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; A decisão de primeira instância só é definitiva esgotado o prazo sem recurso.
->
-> - Letra B: Errada; A de segunda instância é definitiva se não couber recurso ou, se cabível, decorrido o prazo sem interposição.
->
-> - Letra D: Errada; A norma só torna definitiva a parte que não estiver sujeita a recurso de ofício.
->
-> - Letra E: Errada; As decisões de instância especial são definitivas, e não cabe reconsideração de ato do Ministro.
->
-> 💡 Só é definitiva quando o prazo do recurso acaba.
->
-
-> **Pegadinha provável:** Considerar definitiva a decisão ainda sujeita a recurso ou à parte pendente de recurso de ofício.
 
 **Art. 59 · Decreto 70.235**
 
@@ -12493,46 +10739,14 @@ II - Os despachos e decisões proferidos por autoridade incompetente ou com pret
 § 3º Quando puder decidir do mérito a favor do sujeito passivo a quem aproveitaria a declaração de nulidade, a autoridade julgadora não a pronunciará nem mandará repetir o ato ou suprir-lhe a falta.
 
 
-> **Como já foi cobrado (questão inédita)**
->
-> Sobre as nulidades no processo administrativo fiscal, nos termos do Decreto nº 70.235/1972, é correto afirmar que
->
-> - A) a nulidade de um ato contamina todos os atos do processo, que deverá ser integralmente refeito.
->
-> - B) as irregularidades, incorreções e omissões diferentes das hipóteses de nulidade também acarretam a nulidade do ato.
->
-> - C) quando puder decidir o mérito a favor do sujeito passivo, a autoridade julgadora deverá pronunciar a nulidade e mandar repetir o ato.
->
-> - D) a nulidade de qualquer ato só prejudica os posteriores que dele diretamente dependam ou sejam consequência.
->
-> - E) são nulos apenas os despachos e decisões proferidos por autoridade incompetente, e não os atos lavrados por pessoa incompetente.
->
-> **Gabarito:** D
->
-> **Resolução**
->
-> ⚖️ **Art. 59** ▸ **§ 1º** · Decreto 70.235/1972
->
-> 📌 A ==nulidade== de um ato só prejudica os posteriores que dele diretamente dependam ou sejam consequência.
->
-> 🔑 nulidade · atos posteriores · pessoa incompetente · preterição do direito de defesa
->
-> 🪤 Dizer que a nulidade contamina todo o processo ou que se declara mesmo quando o mérito favorece o sujeito passivo.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; A nulidade prejudica apenas os atos posteriores dependentes ou consequentes.
->
-> - Letra B: Errada; Essas irregularidades não importam em nulidade.
->
-> - Letra C: Errada; Nesse caso a autoridade não pronuncia a nulidade nem manda repetir o ato.
->
-> - Letra E: Errada; Também são nulos os atos e termos lavrados por pessoa incompetente.
->
-> 💡 Nulidade atinge só os atos dependentes.
->
+**Art. 48 · Decreto 70.235**
 
-> **Pegadinha provável:** Dizer que a nulidade contamina todo o processo ou que se declara mesmo quando o mérito favorece o sujeito passivo.
+**Art. 48.** Salvo o disposto no artigo seguinte, nenhum procedimento fiscal será instaurado contra o sujeito passivo relativamente à espécie consultada, a partir da apresentação da consulta até o trigésimo dia subsequente à data da ciência:
+
+I - De decisão de primeira instância da qual não haja sido interposto recurso;
+
+II - De decisão de segunda instância.
+
 
 **Palavras-chave:** 20 dias úteis · recurso voluntário · recurso de ofício · dias corridos · exclui o início · inclui o vencimento · expediente normal · suspensão do prazo
 
@@ -12626,23 +10840,6 @@ Parágrafo único. A falta de atendimento da exigência da autoridade, no prazo 
 > 💡 Fraude ao fisco: lei tributária especial.
 >
 
-> **Como já foi cobrado — CEBRASPE / 2025**
->
-> A respeito do processo administrativo tributário, do processo judicial tributário e dos crimes contra a ordem tributária previstos na Lei n.º 8.137/1990, julgue o item subsecutivo. Constitui crime funcional contra a ordem tributária punível com detenção deixar de fornecer, quando obrigatório, nota fiscal relativa à prestação de serviço, ou fornecê-la em desacordo com a legislação.
->
-> **Gabarito:** Errado
->
-> **Resolução**
->
-> ⚖️ **Art. 1º** ▸ **V** · Lei 8.137/1990
->
-> 📌 Não fornecer nota fiscal obrigatória é crime de ==particular== com ==reclusão==, e não crime ~~funcional~~ com ~~detenção~~.
->
-> 🔑 crime funcional · nota fiscal · detenção · prestação de serviço
->
-> 💡 Crime funcional exige servidor público; nota fiscal é dever do contribuinte.
->
-
 **Art. 2 · Lei 8.137**
 
 **Art. 2º** Constitui crime da mesma natureza:
@@ -12688,56 +10885,7 @@ Pena - detenção, de 6 (seis) meses a 2 (dois) anos, e multa.
 >
 > 🪤 Confundir a inadimplência tributária comum com a apropriação dolosa do imposto cobrado do consumidor.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; o parcelamento suspende a pretensão punitiva, e só o pagamento integral extingue a punibilidade.
->
-> - Letra C: Errada; a representação fiscal para fins penais só segue ao Ministério Público depois da decisão final administrativa, inclusive nesse crime.
->
-> - Letra D: Errada; esses crimes são materiais e dependem do lançamento definitivo do tributo, conforme súmula vinculante do STF.
->
-> - Letra E: Errada; a mera garantia da execução fiscal não extingue a punibilidade, que exige o pagamento integral do tributo.
->
 > 💡 ICMS cobrado e retido + contumácia + dolo = crime.
->
-
-> **Como já foi cobrado — CEBRASPE / 2024**
->
-> Mauro, na condição de sujeito passivo da obrigação, deixou de recolher, no prazo legal, valor de contribuição social descontado que deveria ter sido recolhido aos cofres públicos. Nessa situação, a conduta praticada por Mauro configura
->
-> - A) crime contra as finanças públicas, previsto no Código Penal.
->
-> - B) crime de sonegação de contribuição previdenciária, previsto no Código Penal.
->
-> - C) crime de falsidade ideológica, previsto no Código Penal.
->
-> - D) crime de estelionato, previsto no Código Penal.
->
-> - E) crime contra a ordem tributária, previsto na Lei n.º 8.137/1990.
->
-> **Gabarito:** E
->
-> **Resolução**
->
-> ⚖️ **Art. 2º** ▸ **II** · Lei 8.137/1990
->
-> 📌 Deixar de recolher no prazo valor de contribuição descontada é ==crime contra a ordem tributária== da Lei 8.137, e não ~~crime do Código Penal~~.
->
-> 🔑 sujeito passivo · contribuição social · descontado · ordem tributária
->
-> 🪤 Cuidado: a apropriação indébita previdenciária está no Código Penal, mas aqui o enunciado remete à lei tributária.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; o crime não é contra as finanças públicas.
->
-> - Letra B: Errada; o enunciado trata de tributo descontado, e não de sonegação previdenciária.
->
-> - Letra C: Errada; não há falsidade ideológica na conduta de apenas não recolher.
->
-> - Letra D: Errada; não há fraude contra particular, e sim apropriação de valor tributário.
->
-> 💡 Valor descontado e não recolhido: apropriação.
 >
 
 > **Pegadinha provável:** Confundir a inadimplência tributária comum com a apropriação dolosa do imposto cobrado do consumidor.
@@ -12771,16 +10919,6 @@ Pena - detenção, de 6 (seis) meses a 2 (dois) anos, e multa.
 >
 > 🔑 onerosidade excessiva · penas pecuniárias · reduzi-las · décima parte
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; a redução é maior que a terça parte.
->
-> - Letra B: Errada; o limite é a décima parte.
->
-> - Letra D: Errada; a sexta parte não é o limite legal.
->
-> - Letra E: Errada; a sétima parte não é o limite legal.
->
 > 💡 Redução máxima: um décimo.
 >
 
@@ -12810,7 +10948,13 @@ VI - sonegar insumos ou bens, recusando-se a vendê-los a quem pretenda comprá-
 
 VII - induzir o consumidor ou usuário a erro, por via de indicação ou afirmação falsa ou enganosa sobre a natureza, qualidade de bem ou serviço, utilizando-se de qualquer meio, inclusive a veiculação ou divulgação publicitária;
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+VIII - destruir, inutilizar ou danificar matéria-prima ou mercadoria, com o fim de provocar alta de preço, em proveito próprio ou de terceiros;
+
+IX - vender, ter em depósito para vender ou expor à venda ou, de qualquer forma, entregar matéria-prima ou mercadoria, em condições impróprias ao consumo;
+
+Pena - detenção, de 2 (dois) a 5 (cinco) anos, ou multa.
+
+Parágrafo único. Nas hipóteses dos incisos II, III e IX pune-se a modalidade culposa, reduzindo-se a pena e a detenção de 1/3 (um terço) ou a de multa à quinta parte.
 
 
 > **Como já foi cobrado — CEBRASPE / 2023**
@@ -12838,16 +10982,6 @@ VII - induzir o consumidor ou usuário a erro, por via de indicação ou afirma�
 > 🔑 produtos impróprios · prazo de validade · norma penal em branco · CDC
 >
 > 🪤 O CDC define o que é produto impróprio para o consumo.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; o crime é de mera conduta, dispensando exigir resultado.
->
-> - Letra C: Errada; o crime é de perigo abstrato, não de perigo concreto.
->
-> - Letra D: Errada; a modalidade culposa é punida.
->
-> - Letra E: Errada; não se exige demonstrar a nocividade à saúde.
 >
 > 💡 Norma em branco: o conceito vem de outra norma.
 >
@@ -12941,26 +11075,16 @@ Parágrafo único. O requerimento da medida cautelar, na hipótese dos incisos V
 >
 > ⚖️ **Art. 1º** ▸ **Parágrafo único** · Lei 8.397/1992
 >
-> 📌 A cautelar fiscal ==independe da constituição do crédito== apenas em duas hipóteses: bens em nome de terceiros após a notificação e alienação de bens sem comunicar o órgão fazendário.
+> 📌 A cautelar fiscal ==independe da constituição do crédito== apenas nas hipóteses do art. 2º, V, b, e VII.
 >
 > 🔑 cautelar fiscal · constituição do crédito · terceiros · comunicação
 >
-> 🪤 Estender a dispensa a todas as hipóteses de cabimento da cautelar.
->
-> ⚠️ ERROS
->
-> - Letra B: Errada; Essa hipótese não está entre as que dispensam a prévia constituição do crédito.
->
-> - Letra C: Errada; Essa hipótese não está entre as que dispensam a prévia constituição do crédito.
->
-> - Letra D: Errada; Essa hipótese não está entre as que dispensam a prévia constituição do crédito.
->
-> - Letra E: Errada; A dispensa vale só para as duas hipóteses indicadas, não para qualquer hipótese de cabimento.
+> 🪤 Estender a dispensa a todas as hipóteses do art. 2º.
 >
 > 💡 Só V-b (bens em nome de terceiros) e VII dispensam crédito.
 >
 
-> **Pegadinha provável:** Estender a dispensa a todas as hipóteses de cabimento da cautelar.
+> **Pegadinha provável:** Estender a dispensa a todas as hipóteses do art. 2º.
 
 **Art. 2 · Lei 8.397**
 
@@ -13015,16 +11139,6 @@ IX - pratica outros atos que dificultem ou impeçam a satisfação do crédito.
 >
 > 🪤 Trocar 30% por 50% ou o patrimônio pelo faturamento.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; O percentual legal é de 30%.
->
-> - Letra B: Errada; A norma abrange inscritos ou não.
->
-> - Letra D: Errada; O parâmetro é o patrimônio conhecido.
->
-> - Letra E: Errada; Não há prazo de inscrição nessa hipótese.
->
 > 💡 30% do patrimônio, inscrito ou não.
 >
 
@@ -13059,26 +11173,16 @@ II - prova documental de algum dos casos mencionados no artigo antecedente.
 >
 > ⚖️ **Art. 3º** · Lei 8.397/1992
 >
-> 📌 São essenciais a prova ==literal da constituição do crédito== e a prova documental de algum dos casos de cabimento da cautelar.
+> 📌 São essenciais a prova ==literal da constituição do crédito== e a prova documental de algum dos casos do art. 2º.
 >
 > 🔑 requisitos · prova literal · prova documental · art. 3º
 >
-> 🪤 Exigir todos os casos de cabimento ou dispensar a prova do crédito.
+> 🪤 Exigir todos os casos do art. 2º ou dispensar a prova do crédito.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; A prova do crédito é literal.
->
-> - Letra B: Errada; Basta algum dos casos.
->
-> - Letra C: Errada; A norma exige prova do crédito, não da execução.
->
-> - Letra D: Errada; A prova literal da constituição do crédito é essencial.
->
-> 💡 Crédito: prova literal; caso de cabimento: documental, qualquer um.
+> 💡 Crédito: prova literal; caso do art. 2º: documental, qualquer um.
 >
 
-> **Pegadinha provável:** Exigir todos os casos de cabimento ou dispensar a prova do crédito.
+> **Pegadinha provável:** Exigir todos os casos do art. 2º ou dispensar a prova do crédito.
 
 **Art. 4 · Lei 8.397**
 
@@ -13121,16 +11225,6 @@ b) do inadimplemento da obrigação fiscal, nos demais casos.
 >
 > 🪤 Estender a indisponibilidade a todo o ativo ou excluir os administradores.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; A norma limita ao ativo permanente.
->
-> - Letra C: Errada; A norma permite a extensão aos que têm tais poderes.
->
-> - Letra D: Errada; A extensão é ao acionista controlador e aos administradores.
->
-> - Letra E: Errada; A norma prevê efeito imediato.
->
 > 💡 Pessoa jurídica: ativo permanente.
 >
 
@@ -13169,16 +11263,6 @@ Parágrafo único. Se a execução judicial estiver em Tribunal, será competent
 >
 > 🪤 Atribuir competência ao presidente do Tribunal ou ao juízo do domicílio.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; A norma fixa o juiz da execução.
->
-> - Letra B: Errada; Será competente o relator do recurso.
->
-> - Letra C: Errada; O pedido é ao juiz.
->
-> - Letra E: Errada; Aplica-se ao juiz da execução da Dívida Ativa de qualquer ente.
->
 > 💡 Quem executa, cautela; no Tribunal, o relator.
 >
 
@@ -13191,47 +11275,6 @@ Parágrafo único. Se a execução judicial estiver em Tribunal, será competent
 Parágrafo único. Do despacho que conceder liminarmente a medida cautelar caberá agravo de instrumento.
 
 
-> **Como já foi cobrado (questão inédita)**
->
-> Segundo a Lei nº 8.397/1992, a respeito da liminar na medida cautelar fiscal:
->
-> - A) o juiz a concederá liminarmente, dispensada a Fazenda Pública de justificação prévia e de caução, cabendo agravo de instrumento do despacho concessivo.
->
-> - B) a Fazenda Pública deve realizar justificação prévia antes da concessão da liminar.
->
-> - C) a Fazenda Pública deve prestar caução para obter a liminar.
->
-> - D) do despacho que a conceder cabe apelação, com efeito suspensivo.
->
-> - E) somente poderá ser concedida após a contestação do requerido.
->
-> **Gabarito:** A
->
-> **Resolução**
->
-> ⚖️ **Art. 7º** · Lei 8.397/1992
->
-> 📌 A liminar é concedida sem ==justificação prévia nem caução==, e o despacho concessivo desafia agravo de instrumento.
->
-> 🔑 liminar · caução · justificação prévia · agravo de instrumento
->
-> 🪤 Exigir caução ou justificação, ou indicar apelação.
->
-> ⚠️ ERROS
->
-> - Letra B: Errada; A norma dispensa a justificação prévia.
->
-> - Letra C: Errada; A norma dispensa a caução.
->
-> - Letra D: Errada; Cabe agravo de instrumento.
->
-> - Letra E: Errada; A concessão é liminar, antes da defesa.
->
-> 💡 Liminar sem caução; recurso é agravo.
->
-
-> **Pegadinha provável:** Exigir caução ou justificação, ou indicar apelação.
-
 **Art. 8 · Lei 8.397**
 
 **Art. 8º** O requerido será citado para, no prazo de quinze dias, contestar o pedido, indicando as provas que pretenda produzir.
@@ -13243,47 +11286,6 @@ a) de citação, devidamente cumprido;
 b) da execução da medida ==cautelar fiscal==, quando concedida liminarmente.
 
 
-> **Como já foi cobrado (questão inédita)**
->
-> De acordo com a Lei nº 8.397/1992, o requerido na medida cautelar fiscal será citado para contestar o pedido no prazo de:
->
-> - A) dez dias, contado da juntada aos autos do mandado de citação cumprido.
->
-> - B) cinco dias, contado da publicação da decisão que concedeu a medida.
->
-> - C) quinze dias, contado da publicação da decisão que concedeu a liminar.
->
-> - D) trinta dias, contado da juntada aos autos do mandado de citação cumprido.
->
-> - E) quinze dias, contado da juntada aos autos do mandado de citação cumprido ou do mandado de execução da medida, quando concedida liminarmente.
->
-> **Gabarito:** E
->
-> **Resolução**
->
-> ⚖️ **Art. 8º** · Lei 8.397/1992
->
-> 📌 O prazo de contestação é de ==quinze dias==, contados da juntada do mandado de citação ou da execução da liminar.
->
-> 🔑 contestação · 15 dias · juntada do mandado
->
-> 🪤 Trocar o prazo ou o termo inicial.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; O prazo é de 15 dias.
->
-> - Letra B: Errada; O prazo é de 15 dias, da juntada do mandado.
->
-> - Letra C: Errada; Conta-se da juntada do mandado, não da publicação.
->
-> - Letra D: Errada; O prazo é de 15 dias.
->
-> 💡 15 dias da juntada do mandado.
->
-
-> **Pegadinha provável:** Trocar o prazo ou o termo inicial.
-
 **Art. 9 · Lei 8.397**
 
 **Art. 9º** Não sendo contestado o pedido, presumir-se-ão aceitos pelo requerido, como verdadeiros, os fatos alegados pela Fazenda Pública, caso em que o Juiz decidirá em dez dias.
@@ -13291,61 +11293,42 @@ b) da execução da medida ==cautelar fiscal==, quando concedida liminarmente.
 Parágrafo único. Se o requerido contestar no prazo legal, o Juiz designará audiência de instrução e julgamento, havendo prova a ser nela produzida.
 
 
-> **Como já foi cobrado (questão inédita)**
->
-> Se o requerido não contestar o pedido de medida cautelar fiscal, nos termos da Lei nº 8.397/1992:
->
-> - A) o juiz designará audiência de instrução e julgamento obrigatoriamente, ainda que não haja prova a produzir.
->
-> - B) presumem-se aceitos como verdadeiros os fatos alegados pela Fazenda Pública, e o juiz decidirá em dez dias.
->
-> - C) não se produz presunção de veracidade, devendo a Fazenda provar novamente os fatos alegados.
->
-> - D) o juiz decidirá em trinta dias, após a oitiva do Ministério Público.
->
-> - E) a medida cessa automaticamente a sua eficácia, por falta de contestação.
->
-> **Gabarito:** B
->
-> **Resolução**
->
-> ⚖️ **Art. 9º** · Lei 8.397/1992
->
-> 📌 Sem contestação, presumem-se ==verdadeiros os fatos== alegados pela Fazenda e o juiz decide em dez dias.
->
-> 🔑 revelia · presunção de veracidade · dez dias
->
-> 🪤 Afirmar que a falta de contestação não gera presunção.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; A audiência é para o caso de contestação com prova a produzir.
->
-> - Letra C: Errada; A norma presume aceitos os fatos.
->
-> - Letra D: Errada; O prazo para decidir é de dez dias.
->
-> - Letra E: Errada; A falta de contestação gera presunção, não cessa a eficácia.
->
-> 💡 Não contestou, presume-se verdadeiro; decide em 10 dias.
->
+**Art. 10 · Lei 8.397**
 
-> **Pegadinha provável:** Afirmar que a falta de contestação não gera presunção.
+**Art. 10.** A medida ==cautelar fiscal== decretada poderá ser substituída, a qualquer tempo, pela prestação de garantia correspondente ao valor da prestação da Fazenda Pública, na forma do art. 9° da Lei n° 6.830, de 22 de setembro de 1980.
+
+Parágrafo único. A Fazenda Pública será ouvida necessariamente sobre o pedido de substituição, no prazo de cinco dias, presumindo-se da omissão a sua aquiescência.
+
+
+**Art. 13 · Lei 8.397**
+
+**Art. 13.** Cessa a eficácia da medida ==cautelar fiscal==:
+
+I - se a Fazenda Pública não propuser a execução judicial da Dívida Ativa no prazo fixado no art. 11 desta Lei;
+
+II - se não for executada dentro de trinta dias;
+
+III - se for julgada extinta a execução judicial da Dívida Ativa da Fazenda Pública;
+
+IV - se o requerido promover a quitação do débito que está sendo executado.
+
+Parágrafo único. Se, por qualquer motivo, cessar a eficácia da medida, é defeso à Fazenda Pública repetir o pedido pelo mesmo fundamento.
+
 
 **Palavras-chave:** cautelar fiscal · constituição do crédito · terceiros · comunicação · patrimônio conhecido · débitos inscritos ou não · requisitos · prova literal
 
 **O que a banca cobra**
 
-- ★ A cautelar fiscal independe da constituição do crédito apenas em duas hipóteses: bens em nome de terceiros após a notificação e alienação de bens sem comunicar o órgão fazendário.
+- ★ A cautelar fiscal independe da constituição do crédito apenas nas hipóteses do art. 2º, V, b, e VII.
 - ★ Débitos, inscritos ou não, que somados ultrapassem trinta por cento do patrimônio conhecido autorizam a cautelar fiscal.
-- ★ São essenciais a prova literal da constituição do crédito e a prova documental de algum dos casos de cabimento da cautelar.
+- ★ São essenciais a prova literal da constituição do crédito e a prova documental de algum dos casos do art. 2º.
 - Na pessoa jurídica a indisponibilidade recai só sobre o ativo permanente, estendível ao acionista controlador e aos administradores.
 - A cautelar é requerida ao juiz da execução da Dívida Ativa; se a execução estiver em Tribunal, ao relator do recurso.
 - A liminar é concedida sem justificação prévia nem caução, e o despacho concessivo desafia agravo de instrumento.
 - O prazo de contestação é de quinze dias, contados da juntada do mandado de citação ou da execução da liminar.
 - Sem contestação, presumem-se verdadeiros os fatos alegados pela Fazenda e o juiz decide em dez dias.
 - A cautelar pode ser substituída por garantia a qualquer tempo; a Fazenda é ouvida em 5 dias e o silêncio vale como aquiescência.
-- Cessa a eficácia se a medida não for executada em trinta dias; a execução deve ser proposta em 60 dias.
+- Cessa a eficácia se a medida não for executada em trinta dias; a execução deve ser proposta em 60 dias (art. 11).
 
 > Macete: Só V-b (bens em nome de terceiros) e VII dispensam crédito. 30% do patrimônio, inscrito ou não.
 
@@ -13428,56 +11411,7 @@ III – a ==multa tributária== prefere apenas aos créditos ==subordinados==. (
 >
 > 🪤 Aplicar à falência a regra geral do caput.
 >
-> ⚠️ ERROS
->
-> - Letra B: Errada; Na falência há ressalvas na própria regra.
->
-> - Letra C: Errada; Não prefere aos de garantia real, no limite do bem.
->
-> - Letra D: Errada; Não prefere aos extraconcursais.
->
-> - Letra E: Errada; Não prefere às restituições.
->
 > 💡 Caput prefere; na falência, ressalvas.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> De acordo com o Código Tributário Nacional, no tocante à multa tributária no processo de falência:
->
-> - A) a multa tributária prefere aos créditos quirografários.
->
-> - B) a multa tributária é equiparada ao tributo principal para fins de preferência.
->
-> - C) a multa tributária prefere a todos os créditos, exceto os trabalhistas.
->
-> - D) a multa tributária prefere apenas aos créditos subordinados.
->
-> - E) a multa tributária não é exigível da massa falida.
->
-> **Gabarito:** D
->
-> **Resolução**
->
-> ⚖️ **Art. 186** ▸ **Parágrafo único** ▸ **III** · CTN
->
-> 📌 Na falência, a ==multa tributária== prefere apenas aos créditos subordinados.
->
-> 🔑 multa tributária · falência · subordinados · art. 186
->
-> 🪤 Equiparar a multa ao tributo.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; Prefere apenas aos subordinados.
->
-> - Letra B: Errada; A norma dá tratamento próprio à multa.
->
-> - Letra C: Errada; Prefere apenas aos subordinados.
->
-> - Letra E: Errada; O CTN regula sua preferência, não a exclui.
->
-> 💡 Multa: só vence os subordinados.
 >
 
 > **Pegadinha provável:** Aplicar à falência a regra geral do caput.
@@ -13521,56 +11455,7 @@ III - Municípios, conjuntamente e pró rata. (Vide ADPF 357)
 >
 > 🪤 Exigir habilitação do fisco no quadro de credores.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; Não se sujeita a habilitação em nenhuma delas.
->
-> - Letra B: Errada; Não é sujeita a concurso nem a habilitação.
->
-> - Letra C: Errada; A regra inclui inventário e arrolamento.
->
-> - Letra D: Errada; A norma dispensa a habilitação.
->
 > 💡 Fisco cobra por execução, não habilita.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Segundo o Código Tributário Nacional, o concurso de preferência entre pessoas jurídicas de direito público obedece à seguinte ordem:
->
-> - A) União; Municípios; Estados, Distrito Federal e Territórios.
->
-> - B) Estados, Distrito Federal e Territórios; União; Municípios.
->
-> - C) União; Estados, Distrito Federal e Territórios, conjuntamente e pro rata; Municípios, conjuntamente e pro rata.
->
-> - D) União, Estados, Distrito Federal, Territórios e Municípios, conjuntamente e pro rata.
->
-> - E) União e Estados, conjuntamente e pro rata; Municípios; Distrito Federal.
->
-> **Gabarito:** C
->
-> **Resolução**
->
-> ⚖️ **Art. 187** ▸ **Parágrafo único** · CTN
->
-> 📌 O concurso de preferência entre entes segue: ==União==; Estados, DF e Territórios pro rata; Municípios pro rata.
->
-> 🔑 concurso de preferência · União · Estados · Municípios · pro rata
->
-> 🪤 Inverter a ordem ou ratear todos juntos.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; Os Estados vêm antes dos Municípios.
->
-> - Letra B: Errada; A União é a primeira.
->
-> - Letra D: Errada; Há três níveis de ordem, não rateio único.
->
-> - Letra E: Errada; Estados e DF concorrem entre si, após a União.
->
-> 💡 União, Estados/DF, Municípios.
 >
 
 > **Pegadinha provável:** Exigir habilitação do fisco no quadro de credores.
@@ -13595,7 +11480,43 @@ c) (Revogada pela Lei nº 14.112, de 24/12/2020, publicada na Edição Extra B d
 
 d) (Alínea acrescida pela Lei Complementar nº 147, de 7/8/2014, e revogada pela Lei nº 14.112, de 24/12/2020, publicada na Edição Extra B do DOU de 24/12/2020, em vigor 30 dias após a publicação)
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+V - (Revogado pela Lei nº 14.112, de 24/12/2020, publicada na Edição Extra B do DOU de 24/12/2020, em vigor 30 dias após a publicação)
+
+a) (Revogada pela Lei nº 14.112, de 24/12/2020, publicada na Edição Extra B do DOU de 24/12/2020, em vigor 30 dias após a publicação)
+
+b) (Revogada pela Lei nº 14.112, de 24/12/2020, publicada na Edição Extra B do DOU de 24/12/2020, em vigor 30 dias após a publicação)
+
+c) (Revogada pela Lei nº 14.112, de 24/12/2020, publicada na Edição Extra B do DOU de 24/12/2020, em vigor 30 dias após a publicação)
+
+VI - os créditos quirografários, a saber: (Inciso com redação dada pela Lei nº 14.112, de 24/12/2020, publicada na Edição Extra B do DOU de 24/12/2020, em vigor 30 dias após a publicação)
+
+a) aqueles não previstos nos demais incisos deste artigo;
+
+b) os saldos dos créditos não cobertos pelo produto da alienação dos bens vinculados ao seu pagamento; e (Alínea com redação dada pela Lei nº 14.112, de 24/12/2020, publicada na Edição Extra B do DOU de 24/12/2020, em vigor 30 dias após a publicação)
+
+c) os saldos dos créditos derivados da legislação trabalhista que excederem o limite estabelecido no inciso I do caput deste artigo; (Alínea com redação dada pela Lei nº 14.112, de 24/12/2020, publicada na Edição Extra B do DOU de 24/12/2020, em vigor 30 dias após a publicação)
+
+VII - as multas contratuais e as penas pecuniárias por infração das leis penais ou administrativas, incluídas as multas tributárias; (Inciso com redação dada pela Lei nº 14.112, de 24/12/2020, publicada na Edição Extra B do DOU de 24/12/2020, em vigor 30 dias após a publicação)
+
+VIII - os créditos ==subordinados==, a saber: (Inciso com redação dada pela Lei nº 14.112, de 24/12/2020, publicada na Edição Extra B do DOU de 24/12/2020, em vigor 30 dias após a publicação)
+
+a) os previstos em lei ou em contrato; e (Alínea com redação dada pela Lei nº 14.112, de 24/12/2020, publicada na Edição Extra B do DOU de 24/12/2020, em vigor 30 dias após a publicação)
+
+b) os créditos dos sócios e dos administradores sem vínculo empregatício cuja contratação não tenha observado as condições estritamente comutativas e as práticas de mercado; e (Alínea com redação dada pela Lei nº 14.112, de 24/12/2020, publicada na Edição Extra B do DOU de 24/12/2020, em vigor 30 dias após a publicação)
+
+IX - os juros vencidos após a decretação da ==falência==, conforme previsto no art.124 desta Lei. (Inciso acrescido pela Lei nº 14.112, de 24/12/2020, publicada na Edição Extra B do DOU de 24/12/2020, em vigor 30 dias após a publicação)
+
+§ 1º Para os fins do inciso II do caput deste artigo, será considerado como valor do bem objeto de garantia real a importância efetivamente arrecadada com sua venda, ou, no caso de alienação em bloco, o valor de avaliação do bem individualmente considerado.
+
+§ 2º Não são oponíveis à massa os valores decorrentes de direito de sócio ao recebimento de sua parcela do capital social na liquidação da sociedade.
+
+§ 3º As cláusulas penais dos contratos unilaterais não serão atendidas se as obrigações neles estipuladas se vencerem em virtude da ==falência==.
+
+§ 4º (Revogado pela Lei nº 14.112, de 24/12/2020, publicada na Edição Extra B do DOU de 24/12/2020, em vigor 30 dias após a publicação)
+
+§ 5º Para os fins do disposto nesta Lei, os créditos cedidos a qualquer título manterão sua natureza e classificação. (Parágrafo acrescido pela Lei nº 14.112, de 24/12/2020, publicada na Edição Extra B do DOU de 24/12/2020, em vigor 30 dias após a publicação)
+
+§ 6º Para os fins do disposto nesta Lei, os créditos que disponham de privilégio especial ou geral em outras normas integrarão a classe dos créditos quirografários. (Parágrafo acrescido pela Lei nº 14.112, de 24/12/2020, publicada na Edição Extra B do DOU de 24/12/2020, em vigor 30 dias após a publicação)
 
 
 > **Como já foi cobrado (questão inédita)**
@@ -13623,16 +11544,6 @@ d) (Alínea acrescida pela Lei Complementar nº 147, de 7/8/2014, e revogada pel
 > 🔑 art. 83 · ordem de classificação · crédito tributário · terceiro
 >
 > 🪤 Antecipar o crédito tributário ou incluir as multas na mesma classe.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; A primeira posição é a dos créditos trabalhistas.
->
-> - Letra C: Errada; A segunda posição é a dos créditos com garantia real.
->
-> - Letra D: Errada; A norma exclui as multas tributárias.
->
-> - Letra E: Errada; Os quirografários vêm depois dos tributários.
 >
 > 💡 Trabalho, garantia real, tributo.
 >
@@ -13674,16 +11585,6 @@ d) (Alínea acrescida pela Lei Complementar nº 147, de 7/8/2014, e revogada pel
 >
 > 🪤 Considerar tais créditos concursais.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; A norma os declara extraconcursais.
->
-> - Letra B: Errada; São extraconcursais.
->
-> - Letra C: Errada; A norma não distingue principal e multa.
->
-> - Letra D: Errada; O critério é fato gerador ocorrido no curso do processo.
->
 > 💡 Fato gerador na falência = extraconcursal.
 >
 
@@ -13703,7 +11604,19 @@ I-C - aos créditos em dinheiro objeto de restituição, conforme previsto no ar
 
 I-D - às remunerações devidas ao administrador judicial e aos seus auxiliares, aos reembolsos devidos a membros do Comitê de Credores, e aos créditos derivados da legislação trabalhista ou decorrentes de acidentes de trabalho relativos a serviços prestados após a decretação da ==falência==; (Inciso acrescido pela Lei nº 14.112, de 24/12/2020, publicada na Edição Extra B do DOU de 24/12/2020, em vigor 30 dias após a publicação)
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+I-E - às obrigações resultantes de atos jurídicos válidos praticados durante a recuperação judicial, nos termos do art. 67 desta Lei, ou após a decretação da ==falência==; (Inciso acrescido pela Lei nº 14.112, de 24/12/2020, publicada na Edição Extra B do DOU de 24/12/2020, em vigor 30 dias após a publicação)
+
+II - às quantias fornecidas à massa falida pelos credores; (Inciso com redação dada pela Lei nº 14.112, de 24/12/2020, publicada na Edição Extra B do DOU de 24/12/2020, em vigor 30 dias após a publicação)
+
+III - às despesas com arrecadação, administração, realização do ativo, distribuição do seu produto e custas do processo de ==falência==; (Inciso com redação dada pela Lei nº 14.112, de 24/12/2020, publicada na Edição Extra B do DOU de 24/12/2020, em vigor 30 dias após a publicação)
+
+IV - às custas judiciais relativas às ações e às execuções em que a massa falida tenha sido vencida; (Inciso com redação dada pela Lei nº 14.112, de 24/12/2020, publicada na Edição Extra B do DOU de 24/12/2020, em vigor 30 dias após a publicação)
+
+V - aos tributos relativos a fatos geradores ocorridos após a decretação da ==falência==, respeitada a ordem estabelecida no ==art. 83== desta Lei. (Inciso com redação dada pela Lei nº 14.112, de 24/12/2020, publicada na Edição Extra B do DOU de 24/12/2020, em vigor 30 dias após a publicação)
+
+§ 1º As despesas referidas no inciso I-A do caput deste artigo serão pagas pelo administrador judicial com os recursos disponíveis em caixa. (Parágrafo acrescido pela Lei nº 14.112, de 24/12/2020, publicada na Edição Extra B do DOU de 24/12/2020, em vigor 30 dias após a publicação)
+
+§ 2º O disposto neste artigo não afasta a hipótese prevista no art. 122 desta Lei. (Parágrafo acrescido pela Lei nº 14.112, de 24/12/2020, publicada na Edição Extra B do DOU de 24/12/2020, em vigor 30 dias após a publicação)
 
 
 > **Como já foi cobrado (questão inédita)**
@@ -13726,26 +11639,16 @@ I-D - às remunerações devidas ao administrador judicial e aos seus auxiliares
 >
 > ⚖️ **Art. 84** ▸ **V** · Lei 11.101/2005
 >
-> 📌 Tributos de fatos geradores ==após a decretação== da falência são extraconcursais e precedem a ordem dos créditos concursais.
+> 📌 Tributos de fatos geradores ==após a decretação== da falência são extraconcursais e precedem a ordem do art. 83.
 >
 > 🔑 art. 84 · extraconcursais · fato gerador posterior
 >
-> 🪤 Classificar tais tributos na ordem dos créditos concursais, como créditos tributários.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; A lei os trata como extraconcursais.
->
-> - Letra C: Errada; A norma trata dos fatos posteriores à decretação.
->
-> - Letra D: Errada; Extraconcursais têm precedência sobre a ordem dos concursais.
->
-> - Letra E: Errada; Extraconcursais têm precedência sobre a ordem dos concursais.
+> 🪤 Classificar tais tributos no art. 83, III.
 >
 > 💡 Depois da quebra: extraconcursal.
 >
 
-> **Pegadinha provável:** Classificar tais tributos na ordem dos créditos concursais, como créditos tributários.
+> **Pegadinha provável:** Classificar tais tributos no art. 83, III.
 
 **Art. 86 · Lei 11.101**
 
@@ -13762,47 +11665,6 @@ IV - às Fazendas Públicas, relativamente a tributos passíveis de retenção n
 Parágrafo único. (Revogado pela Lei nº 14.112, de 24/12/2020, publicada na Edição Extra B do DOU de 24/12/2020, em vigor 30 dias após a publicação)
 
 
-> **Como já foi cobrado (questão inédita)**
->
-> Na falência, segundo a Lei nº 11.101/2005, proceder-se-á à restituição em dinheiro:
->
-> - A) às Fazendas Públicas, relativamente a qualquer tributo vencido e não pago pelo falido.
->
-> - B) às Fazendas Públicas, apenas quanto às multas tributárias, na ordem do inciso VII do art. 83.
->
-> - C) aos entes públicos, vedada a restituição de tributos passíveis de retenção na fonte.
->
-> - D) às Fazendas Públicas, relativamente a tributos passíveis de retenção na fonte, de descontos de terceiros ou de sub-rogação e a valores recebidos pelos agentes arrecadadores e não recolhidos aos cofres públicos.
->
-> - E) às Fazendas Públicas, mediante habilitação no quadro-geral, na classe quirografária.
->
-> **Gabarito:** D
->
-> **Resolução**
->
-> ⚖️ **Art. 86** ▸ **IV** · Lei 11.101/2005
->
-> 📌 Cabe ==restituição em dinheiro== às Fazendas quanto a tributos retidos na fonte, descontos de terceiros, sub-rogação e valores não recolhidos por agentes arrecadadores.
->
-> 🔑 restituição em dinheiro · retenção na fonte · art. 86
->
-> 🪤 Estender a restituição a qualquer tributo devido.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; A norma se limita a retenções, descontos, sub-rogação e valores não recolhidos.
->
-> - Letra B: Errada; A norma trata de tributos retidos.
->
-> - Letra C: Errada; A norma a permite.
->
-> - Letra E: Errada; A restituição precede e independe da classificação.
->
-> 💡 Tributo retido de terceiros se restitui.
->
-
-> **Pegadinha provável:** Estender a restituição a qualquer tributo devido.
-
 **Art. 6 · Lei 11.101**
 
 **Art. 6º** A decretação da ==falência== ou o deferimento do processamento da recuperação judicial implica: (“Caput” do artigo com redação dada pela Lei nº 14.112, de 24/12/2020, publicada na Edição Extra B do DOU de 24/12/2020, em vigor 30 dias após a publicação)
@@ -13815,49 +11677,44 @@ III - proibição de qualquer forma de retenção, arresto, penhora, sequestro, 
 
 § 1º Terá prosseguimento no juízo no qual estiver se processando a ação que demandar quantia ilíquida.
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+§ 2º É permitido pleitear, perante o administrador judicial, habilitação, exclusão ou modificação de créditos derivados da relação de trabalho, mas as ações de natureza trabalhista, inclusive as impugnações a que se refere o art. 8º desta Lei, serão processadas perante a justiça especializada até a apuração do respectivo crédito, que será inscrito no quadro-geral de credores pelo valor determinado em sentença.
 
+§ 3º O juiz competente para as ações referidas nos §§ 1º e 2º deste artigo poderá determinar a reserva da importância que estimar devida na recuperação judicial ou na ==falência==, e, uma vez reconhecido líquido o direito, será o crédito incluído na classe própria.
 
-> **Como já foi cobrado (questão inédita)**
->
-> Segundo a Lei nº 11.101/2005, quanto às execuções fiscais na recuperação judicial:
->
-> - A) a suspensão não se aplica a elas, admitida a competência do juízo da recuperação para determinar a substituição dos atos de constrição sobre bens de capital essenciais à atividade empresarial até o encerramento da recuperação.
->
-> - B) a suspensão prevista no caput se aplica às execuções fiscais, que ficam suspensas até o fim da recuperação.
->
-> - C) o juízo da recuperação deve determinar o arquivamento das execuções fiscais e a expedição de certidão de crédito para habilitação.
->
-> - D) o juízo da recuperação pode substituir atos de constrição sobre quaisquer bens, e não apenas os bens de capital essenciais.
->
-> - E) a substituição dos atos de constrição vale somente por 90 dias, findos os quais as constrições retornam.
->
-> **Gabarito:** A
->
-> **Resolução**
->
-> ⚖️ **Art. 6º** ▸ **§ 7º-B** · Lei 11.101/2005
->
-> 📌 A suspensão das ações ==não se aplica às execuções fiscais==, mas o juízo da recuperação pode substituir constrições sobre bens de capital essenciais.
->
-> 🔑 execução fiscal · recuperação judicial · bens de capital essenciais · art. 6º
->
-> 🪤 Aplicar às execuções fiscais o stay period.
->
-> ⚠️ ERROS
->
-> - Letra B: Errada; Há regra que afasta a suspensão para as execuções fiscais.
->
-> - Letra C: Errada; A norma veda certidão de crédito e arquivamento para habilitação.
->
-> - Letra D: Errada; A competência é sobre bens de capital essenciais.
->
-> - Letra E: Errada; Vale até o encerramento da recuperação judicial.
->
-> 💡 Execução fiscal não para; só substitui constrição.
->
+§ 4º Na recuperação judicial, as suspensões e a proibição de que tratam os incisos I, II e III do caput deste artigo perdurarão pelo prazo de 180 (cento e oitenta) dias, contado do deferimento do processamento da recuperação, prorrogável por igual período, uma única vez, em caráter excepcional, desde que o devedor não haja concorrido com a superação do lapso temporal. (Parágrafo com redação dada pela Lei nº 14.112, de 24/12/2020, publicada na Edição Extra B do DOU de 24/12/2020, em vigor 30 dias após a publicação)
 
-> **Pegadinha provável:** Aplicar às execuções fiscais o stay period.
+§ 4º-A. O decurso do prazo previsto no § 4º deste artigo sem a deliberação a respeito do plano de recuperação judicial proposto pelo devedor faculta aos credores a propositura de plano alternativo, na forma dos §§ 4º, 5º, 6º e 7º do art. 56 desta Lei, observado o seguinte:
+
+I - as suspensões e a proibição de que tratam os incisos I, II e III do caput deste artigo não serão aplicáveis caso os credores não apresentem plano alternativo no prazo de 30 (trinta) dias, contado do final do prazo referido no § 4º deste artigo ou no § 4º do art. 56 desta Lei;
+
+II - as suspensões e a proibição de que tratam os incisos I, II e III do caput deste artigo perdurarão por 180 (cento e oitenta) dias contados do final do prazo referido no § 4º deste artigo, ou da realização da assembleia-geral de credores referida no § 4º do art. 56 desta Lei, caso os credores apresentem plano alternativo no prazo referido no inciso I deste parágrafo ou no prazo referido no § 4º do art. 56 desta Lei. (Parágrafo acrescido pela Lei nº 14.112, de 24/12/2020, publicada na Edição Extra B do DOU de 24/12/2020, em vigor 30 dias após a publicação)
+
+§ 5º O disposto no § 2º deste artigo aplica-se à recuperação judicial durante o período de suspensão de que trata o § 4º deste artigo. (Parágrafo com redação dada pela Lei nº 14.112, de 24/12/2020, publicada na Edição Extra B do DOU de 24/12/2020, em vigor 30 dias após a publicação)
+
+§ 6º Independentemente da verificação periódica perante os cartórios de distribuição, as ações que venham a ser propostas contra o devedor deverão ser comunicadas ao juízo da ==falência== ou da recuperação judicial:
+
+I - pelo juiz competente, quando do recebimento da petição inicial;
+
+II - pelo devedor, imediatamente após a citação.
+
+§ 7º (Revogado pela Lei nº 14.112, de 24/12/2020, publicada na Edição Extra B do DOU de 24/12/2020, em vigor 30 dias após a publicação)
+
+§ 7º-A. O disposto nos incisos I, II e III do caput deste artigo não se aplica aos créditos referidos nos §§ 3º e 4º do art. 49 desta Lei, admitida, todavia, a competência do juízo da recuperação judicial para determinar a suspensão dos atos de constrição que recaiam sobre bens de capital essenciais à manutenção da atividade empresarial durante o prazo de suspensão a que se refere o § 4º deste artigo, a qual será implementada mediante a cooperação jurisdicional, na forma do art. 69 da Lei nº 13.105, de 16 de março de 2015 (Código de Processo Civil), observado o disposto no art. 805 do referido Código. (Parágrafo acrescido pela Lei nº 14.112, de 24/12/2020)
+
+§ 7º-B. O disposto nos incisos I, II e III do caput deste artigo não se aplica às execuções fiscais, admitida, todavia, a competência do juízo da recuperação judicial para determinar a substituição dos atos de constrição que recaiam sobre bens de capital essenciais à manutenção da atividade empresarial até o encerramento da recuperação judicial, a qual será implementada mediante a cooperação jurisdicional, na forma do art. 69 da Lei nº 13.105, de 16 de março de 2015 (Código de Processo Civil), observado o disposto no art. 805 do referido Código. (Parágrafo acrescido pela Lei nº 14.112, de 24/12/2020, publicada na Edição Extra B do DOU de 24/12/2020, em vigor 30 dias após a publicação)
+
+§ 8º A distribuição do pedido de ==falência== ou de recuperação judicial ou a homologação de recuperação extrajudicial previne a jurisdição para qualquer outro pedido de ==falência==, de recuperação judicial ou de homologação de recuperação extrajudicial relativo ao mesmo devedor. (Parágrafo com redação dada pela Lei nº 14.112, de 24/12/2020, publicada na Edição Extra B do DOU de 24/12/2020, em vigor 30 dias após a publicação)
+
+§ 9º O processamento da recuperação judicial ou a decretação da ==falência== não autoriza o administrador judicial a recusar a eficácia da convenção de arbitragem, não impedindo ou suspendendo a instauração de procedimento arbitral. (Parágrafo acrescido pela Lei nº 14.112, de 24/12/2020, publicada na Edição Extra B do DOU de 24/12/2020, em vigor 30 dias após a publicação)
+
+§ 10. (VETADO na Lei nº 14.112, de 24/12/2020)
+
+§ 11. O disposto no § 7º-B deste artigo aplica-se, no que couber, às execuções fiscais e às execuções de ofício que se enquadrem respectivamente nos incisos VII e VIII do caput do art. 114 da Constituição Federal, vedados a expedição de certidão de crédito e o arquivamento das execuções para efeito de habilitação na recuperação judicial ou na ==falência==. (Parágrafo acrescido pela Lei nº 14.112, de 24/12/2020, publicada na Edição Extra B do DOU de 24/12/2020, em vigor 30 dias após a publicação)
+
+§ 12. Observado o disposto no art. 300 da Lei nº 13.105, de 16 de março de 2015 (Código de Processo Civil), o juiz poderá antecipar total ou parcialmente os efeitos do deferimento do processamento da recuperação judicial. (Parágrafo acrescido pela Lei nº 14.112, de 24/12/2020, publicada na Edição Extra B do DOU de 24/12/2020, em vigor 30 dias após a publicação)
+
+§ 13. Não se sujeitam aos efeitos da recuperação judicial os contratos e obrigações decorrentes dos atos cooperativos praticados pelas sociedades cooperativas com seus cooperados, na forma do art. 79 da Lei nº 5.764, de 16 de dezembro de 1971, consequentemente, não se aplicando a vedação contida no inciso II do art. 2º quando a sociedade operadora de plano de assistência à saúde for cooperativa médica. (Parágrafo acrescido pela Lei nº 14.112, de 24/12/2020, vetado pelo Presidente da República, mantido pelo Congresso Nacional e publicado na Edição Extra D do DOU de 26/3/2021)
+
 
 **Art. 133 · CTN**
 
@@ -13881,49 +11738,8 @@ II – parente, em linha reta ou colateral até o 4o (quarto) grau, consangüín
 
 III – identificado como agente do falido ou do devedor em recuperação judicial com o objetivo de fraudar a sucessão tributária. (Incluído pela Lcp nº 118, de 2005)
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+§ 3o Em processo da ==falência==, o produto da alienação judicial de empresa, filial ou unidade produtiva isolada permanecerá em conta de depósito à disposição do juízo de ==falência== pelo prazo de 1 (um) ano, contado da data de alienação, somente podendo ser utilizado para o pagamento de créditos ==extraconcursais== ou de créditos que preferem ao tributário. (Incluído pela Lcp nº 118, de 2005)
 
-
-> **Como já foi cobrado (questão inédita)**
->
-> Uma empresa em falência teve seu estabelecimento alienado judicialmente ao irmão de um dos sócios da falida, que continuou a exploração. Nos termos do Código Tributário Nacional, o adquirente:
->
-> - A) não responde, pois a alienação judicial em processo de falência afasta a sucessão em qualquer hipótese.
->
-> - B) responde apenas subsidiariamente, se o alienante prosseguir na exploração.
->
-> - C) responde pelos tributos relativos ao estabelecimento adquirido, pois o benefício da alienação judicial em falência não se aplica ao parente colateral até o 4º grau de sócio do falido.
->
-> - D) não responde, pois o parentesco só afasta o benefício se em linha reta.
->
-> - E) responde somente se tiver adquirido o estabelecimento por preço vil.
->
-> **Gabarito:** C
->
-> **Resolução**
->
-> ⚖️ **Art. 133** ▸ **§ 2º** ▸ **II** · CTN
->
-> 📌 A alienação judicial em falência afasta a sucessão, ==salvo== se o adquirente for sócio ou parente (reta ou colateral até o 4º grau) do falido ou de seus sócios.
->
-> 🔑 sucessão tributária · alienação judicial · falência · parente até 4º grau
->
-> 🪤 Achar que a alienação judicial afasta a sucessão sempre.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; A norma afasta o benefício quando o adquirente é parente de sócio.
->
-> - Letra B: Errada; A sucessão decorre da alienação a parente, independentemente do alienante.
->
-> - Letra D: Errada; A regra inclui parentes em linha reta ou colateral até o 4º grau.
->
-> - Letra E: Errada; O texto não condiciona ao preço.
->
-> 💡 Falência afasta sucessão, exceto parentes e sócios.
->
-
-> **Pegadinha provável:** Achar que a alienação judicial afasta a sucessão sempre.
 
 **Palavras-chave:** falência · extraconcursais · art. 83 · ordem de classificação · crédito tributário · terceiro · multa tributária · subordinados
 
@@ -13935,9 +11751,9 @@ III – identificado como agente do falido ou do devedor em recuperação judici
 - A cobrança judicial do crédito tributário não se sujeita a concurso de credores nem a habilitação em falência, recuperação, inventário ou arrolamento.
 - O concurso de preferência entre entes segue: União; Estados, DF e Territórios pro rata; Municípios pro rata.
 - São extraconcursais os créditos tributários de fatos geradores ocorridos no curso do processo de falência.
-- Tributos de fatos geradores após a decretação da falência são extraconcursais e precedem a ordem dos créditos concursais.
+- Tributos de fatos geradores após a decretação da falência são extraconcursais e precedem a ordem do art. 83.
 - Cabe restituição em dinheiro às Fazendas quanto a tributos retidos na fonte, descontos de terceiros, sub-rogação e valores não recolhidos por agentes arrecadadores.
-- A suspensão das ações não se aplica às execuções fiscais, mas o juízo da recuperação pode substituir constrições sobre bens de capital essenciais.
+- A suspensão do art. 6º não se aplica às execuções fiscais, mas o juízo da recuperação pode substituir constrições sobre bens de capital essenciais.
 - A alienação judicial em falência afasta a sucessão, salvo se o adquirente for sócio ou parente (reta ou colateral até o 4º grau) do falido ou de seus sócios.
 
 > Macete: Trabalho, garantia real, tributo. Multa: só vence os subordinados.
@@ -14012,34 +11828,7 @@ Parágrafo único. A autoridade administrativa poderá desconsiderar atos ou neg
 >
 > 🪤 A banca troca a lei ordinária por lei complementar ou diz que a norma é inconstitucional.
 >
-> ⚠️ ERROS
->
-> - Letra B: Errada; a acessória abrange prestações positivas ou negativas, e não apenas comportamentos comissivos.
->
-> - Letra C: Errada; descreve a situação de fato, pois na situação jurídica o fato gerador ocorre quando definitivamente constituída nos termos do direito aplicável.
->
-> - Letra D: Errada; a definição legal abstrai-se da validade jurídica dos atos e dos efeitos dos fatos, não apenas destes.
->
-> - Letra E: Errada; o fato gerador da principal é definido em lei, e não em regulamento do fisco.
->
 > 💡 Dissimulação pode ser desconsiderada; elisão lícita não.
->
-
-> **Como já foi cobrado — CEBRASPE / 2024**
->
-> Julgue o item a seguir, acerca de administração tributária. A melhor forma de um gestor de tributos conseguir reduzir o peso dos encargos tributários sobre a empresa é escolher uma ação simulada, modificando a característica de alguns bens nos livros fiscais e, com isso, sua taxa de tributação.
->
-> **Gabarito:** Errado
->
-> **Resolução**
->
-> ⚖️ **Art. 116** ▸ **Parágrafo único** · CTN
->
-> 📌 Reduzir a carga por ==simulação== é ==evasão== ilícita; o caminho lícito é o planejamento (elisão), e não ~~ação simulada~~.
->
-> 🔑 ação simulada · gestor de tributos · encargos tributários · taxa de tributação
->
-> 💡 Simulou, evadiu.
 >
 
 > **Pegadinha provável:** A banca troca a lei ordinária por lei complementar ou diz que a norma é inconstitucional.
@@ -14095,16 +11884,6 @@ Parágrafo único. A revisão do lançamento só pode ser iniciada enquanto não
 >
 > 🪤 Esperar declaração do contribuinte ou decisão judicial para lançar.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; A norma prevê lançamento de ofício nesse caso.
->
-> - Letra B: Errada; O lançamento de ofício dispensa impugnação prévia; ocorre por iniciativa da autoridade.
->
-> - Letra D: Errada; A simulação, dolo ou fraude leva ao lançamento de ofício, não por declaração.
->
-> - Letra E: Errada; A norma autoriza o lançamento de ofício.
->
 > 💡 Fraude/simulação: lança de ofício.
 >
 
@@ -14152,16 +11931,6 @@ Parágrafo único. A revisão do lançamento só pode ser iniciada enquanto não
 > 🔑 homologação tácita · cinco anos · dolo · fraude · simulação
 >
 > 🪤 Aplicar a homologação tácita mesmo diante de dolo, fraude ou simulação.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; A norma ressalva apenas dolo, fraude ou simulação; o pagamento parcial não é exceção prevista nesse dispositivo.
->
-> - Letra B: Errada; A norma ressalva a comprovação de dolo, fraude ou simulação.
->
-> - Letra C: Errada; A notificação posterior não é exceção prevista.
->
-> - Letra E: Errada; A norma não prevê exceção por valor.
 >
 > 💡 Dolo, fraude, simulação: não há homologação tácita.
 >
@@ -14252,56 +12021,7 @@ Parágrafo único. A ==autoridade administrativa== poderá desconsiderar atos ou
 >
 > 🪤 Atribuir a desconsideração ao Judiciário ou ao próprio contribuinte.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; O dispositivo atribui a desconsideração à autoridade administrativa.
->
-> - Letra B: Errada; O dispositivo não prevê desconsideração pelo sujeito passivo.
->
-> - Letra D: Errada; O dispositivo atribui a faculdade à autoridade administrativa.
->
-> - Letra E: Errada; O dispositivo fala em autoridade administrativa, nos procedimentos de lei ordinária.
->
 > 💡 Desconsiderar: autoridade administrativa.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Segundo o CTN, a autoridade administrativa poderá desconsiderar atos ou negócios jurídicos praticados com a finalidade de
->
-> - A) reduzir o valor do tributo, ainda que sem dissimulação do fato gerador.
->
-> - B) adiar o pagamento do tributo, independentemente de dissimulação.
->
-> - C) descumprir obrigação acessória, ainda que o fato gerador esteja evidenciado.
->
-> - D) questionar a validade da lei tributária, por vício de competência.
->
-> - E) dissimular a ocorrência do fato gerador do tributo ou a natureza dos elementos constitutivos da obrigação tributária.
->
-> **Gabarito:** E
->
-> **Resolução**
->
-> ⚖️ **Art. 116** ▸ **parágrafo único** · CTN
->
-> 📌 Pode-se desconsiderar atos ou negócios praticados para ==dissimular o fato gerador== ou a natureza dos elementos da obrigação.
->
-> 🔑 dissimulação · desconsideração · fato gerador · negócio jurídico
->
-> 🪤 Ampliar a desconsideração para qualquer redução de tributo.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; A norma exige a finalidade de dissimular; reduzir o tributo, por si só, não basta.
->
-> - Letra B: Errada; O dispositivo trata de dissimulação, não de adiamento do pagamento.
->
-> - Letra C: Errada; O dispositivo trata de dissimulação do fato gerador ou dos elementos da obrigação.
->
-> - Letra D: Errada; O dispositivo trata de desconsiderar atos ou negócios, não de questionar a lei.
->
-> 💡 Dissimulou? Autoridade desconsidera.
 >
 
 > **Pegadinha provável:** Atribuir a desconsideração ao Judiciário ou ao próprio contribuinte.
@@ -14341,56 +12061,7 @@ II - dos efeitos dos fatos efetivamente ocorridos.
 >
 > 🪤 Condicionar o fato gerador à validade do ato.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; A norma manda abstrair da validade jurídica dos atos.
->
-> - Letra B: Errada; A norma afasta a exigência de validade jurídica.
->
-> - Letra D: Errada; A norma não exige declaração judicial de validade.
->
-> - Letra E: Errada; A norma abstrai da validade; não a exige.
->
 > 💡 Ato inválido, fato gerador ocorrido.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Segundo o CTN, a definição legal do fato gerador é interpretada abstraindo-se também dos efeitos dos fatos efetivamente ocorridos. Em um negócio praticado e depois desfeito pelas partes, essa regra indica que
->
-> - A) os efeitos posteriores do fato efetivamente ocorrido apagam o fato gerador.
->
-> - B) o fato gerador só se configura se os efeitos do ato forem mantidos.
->
-> - C) a interpretação depende dos efeitos econômicos finais do negócio para o contribuinte.
->
-> - D) os efeitos posteriores do fato efetivamente ocorrido são desconsiderados na interpretação do fato gerador.
->
-> - E) o fato gerador depende da vontade das partes em manter o negócio.
->
-> **Gabarito:** D
->
-> **Resolução**
->
-> ⚖️ **Art. 118** ▸ **inciso II** · CTN
->
-> 📌 O fato gerador é interpretado abstraindo-se dos ==efeitos dos fatos== efetivamente ocorridos.
->
-> 🔑 efeitos dos fatos · abstração · fato gerador
->
-> 🪤 Fazer o fato gerador depender dos efeitos finais do negócio.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; A norma manda abstrair dos efeitos dos fatos efetivamente ocorridos.
->
-> - Letra B: Errada; A norma afasta a relevância dos efeitos para a definição do fato gerador.
->
-> - Letra C: Errada; A norma manda abstrair dos efeitos; não os coloca como critério.
->
-> - Letra E: Errada; A norma não condiciona o fato gerador à vontade das partes.
->
-> 💡 Efeitos posteriores não apagam o fato gerador.
 >
 
 > **Pegadinha provável:** Condicionar o fato gerador à validade do ato.
@@ -14438,16 +12109,6 @@ IV - a eqüidade.
 >
 > 🪤 Confundir a vedação da analogia (exigir tributo) com a da equidade (dispensar tributo).
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; A norma veda a exigência de tributo não previsto em lei.
->
-> - Letra C: Errada; A norma prevê a analogia como primeiro meio na ausência de disposição expressa.
->
-> - Letra D: Errada; A norma se dirige à autoridade competente para aplicar a legislação tributária.
->
-> - Letra E: Errada; A vedação de dispensa de tributo devido é da equidade, e a analogia veda a exigência de tributo não previsto em lei.
->
 > 💡 Analogia não cria tributo.
 >
 
@@ -14484,16 +12145,6 @@ IV - a eqüidade.
 >
 > 🪤 Usar o direito privado para definir efeitos tributários.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; Os princípios de direito privado servem justamente para pesquisar o conteúdo dos institutos.
->
-> - Letra B: Errada; A pesquisa do alcance é usada, nos termos do CTN.
->
-> - Letra C: Errada; A pesquisa das formas é admitida pelo CTN.
->
-> - Letra D: Errada; A pesquisa da definição é admitida; o que se veda é definir efeitos tributários.
->
 > 💡 Direito privado define o instituto; o efeito tributário vem da lei tributária.
 >
 
@@ -14528,22 +12179,12 @@ IV - a eqüidade.
 >
 > 🔑 institutos de direito privado · competência tributária · Constituição
 >
-> 🪤 Estender essa vedação a qualquer matéria tributária.
+> 🪤 Estender a vedação do art. 110 a qualquer matéria tributária.
 >
-> ⚠️ ERROS
->
-> - Letra B: Errada; A norma se refere a definir ou limitar competências tributárias.
->
-> - Letra C: Errada; A norma não trata de isenções.
->
-> - Letra D: Errada; A norma não trata de penalidades.
->
-> - Letra E: Errada; A norma não trata do lançamento de ofício.
->
-> 💡 Conceito constitucional de direito privado fica intocado.
+> 💡 Art. 110: conceito constitucional de direito privado fica intocado.
 >
 
-> **Pegadinha provável:** Estender essa vedação a qualquer matéria tributária.
+> **Pegadinha provável:** Estender a vedação do art. 110 a qualquer matéria tributária.
 
 **Art. 149 · CTN**
 
@@ -14569,47 +12210,6 @@ IX - quando se comprove que, no lançamento anterior, ocorreu fraude ou falta fu
 
 Parágrafo único. A revisão do lançamento só pode ser iniciada enquanto não extinto o direito da Fazenda Pública.
 
-
-> **Como já foi cobrado (questão inédita)**
->
-> Autoridade fiscal constata que o contribuinte, em benefício de terceiro, simulou negócio jurídico para ocultar o fato gerador. Segundo o CTN, a simulação comprovada
->
-> - A) impede a revisão do lançamento, por violação ao ato jurídico perfeito.
->
-> - B) autoriza o lançamento ou a revisão de ofício pela autoridade administrativa.
->
-> - C) só autoriza o lançamento se houver decisão judicial prévia.
->
-> - D) exige impugnação do sujeito passivo para nova apuração.
->
-> - E) só autoriza o lançamento se houver prejuízo comprovado à Fazenda em valor determinado.
->
-> **Gabarito:** B
->
-> **Resolução**
->
-> ⚖️ **Art. 149** ▸ **inciso VII** · CTN
->
-> 📌 A ==simulação== comprovada autoriza o lançamento ou revisão de ofício.
->
-> 🔑 simulação · lançamento de ofício · revisão
->
-> 🪤 Exigir decisão judicial ou impugnação para lançar em caso de simulação.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; A norma autoriza o lançamento ou revisão de ofício na simulação.
->
-> - Letra C: Errada; A norma não exige decisão judicial prévia.
->
-> - Letra D: Errada; A norma trata de iniciativa de ofício.
->
-> - Letra E: Errada; A norma não exige prejuízo em valor determinado.
->
-> 💡 Simulou? Lançamento de ofício.
->
-
-> **Pegadinha provável:** Exigir decisão judicial ou impugnação para lançar em caso de simulação.
 
 **Palavras-chave:** desconsideração · fato gerador · dissimulação · lei ordinária · autoridade administrativa · negócio jurídico · procedimentos · analogia
 
@@ -14693,58 +12293,7 @@ II - dos ==efeitos dos fatos efetivamente ocorridos==.
 >
 > 🪤 Os itens II e III parecem corretos, mas invertem a lei vigente no fato gerador e o momento da retificação.
 >
-> ⚠️ ERROS
->
-> - Letra B: Errada; o item II é falso, pois a lei do fato gerador vale mesmo se depois revogada, e o item I está certo.
->
-> - Letra C: Errada; o item III é falso, pois a retificação para reduzir tributo é anterior à notificação.
->
-> - Letra D: Errada; os itens II e III são falsos.
->
-> - Letra E: Errada; os itens II e III são falsos.
->
 > 💡 Declaração: retifica antes da notificação.
->
-
-> **Como já foi cobrado — CEBRASPE / 2025**
->
-> A respeito do fato gerador dos tributos, à luz do CTN e do entendimento jurisprudencial do STJ, julgue os itens seguintes. I O CTN consagra o princípio do non olet, segundo o qual o produto de atividade ilícita é passível de tributação, desde que realizada, no mundo dos fatos, a hipótese de incidência da obrigação tributária. II Eventual renda obtida por meio de tráfico de drogas deve ser tributada, já que o que se tributa é o aumento patrimonial, e não o tráfico em si, sendo a ilicitude circunstância acidental à aplicação da norma de tributação. III De acordo com o STJ, no caso de importação ilícita de mercadorias, reconhecida a sua ilicitude e aplicada a pena de perdimento dos bens àquele que realizou a importação, não lhe poderá ser cobrado o imposto de importação, já que a conduta de importar mercadorias é elemento essencial do tipo tributário e a ilicitude da importação afeta a própria incidência da regra tributária. Assinale a opção correta.
->
-> - A) Apenas o item I está certo.
->
-> - B) Apenas o item III está certo.
->
-> - C) Apenas os itens I e II estão certos.
->
-> - D) Apenas os itens II e III estão certos.
->
-> - E) Todos os itens estão certos.
->
-> **Gabarito:** E
->
-> **Resolução**
->
-> ⚖️ **Art. 118** · CTN
->
-> 📌 Os ==três itens== estão certos: vale o ==non olet== para atividade ilícita e, aplicado o perdimento, não se cobra imposto de importação.
->
-> 🔑 non olet · tráfico de drogas · pena de perdimento · imposto de importação
->
-> ⚠️ O item III segue entendimento do STJ sobre perdimento na importação ilícita; conferir a evolução da jurisprudência.
->
-> 🪤 Achar que a ilicitude afasta a tributação em todos os casos, ou que o perdimento não afeta o imposto de importação.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; os itens II e III também estão certos, e a alternativa os ignora.
->
-> - Letra B: Errada; o item III está certo, mas I e II também estão.
->
-> - Letra C: Errada; omite o item III, que também está certo.
->
-> - Letra D: Errada; omite o item I, que também está certo, pois o non olet decorre do CTN.
->
-> 💡 Pecunia non olet.
 >
 
 > **Pegadinha provável:** Os itens II e III parecem corretos, mas invertem a lei vigente no fato gerador e o momento da retificação.
@@ -14779,16 +12328,6 @@ II - dos ==efeitos dos fatos efetivamente ocorridos==.
 > 🔑 direito privado · interpretação · efeitos tributários
 >
 > 🪤 Usar o direito privado para definir os efeitos tributários.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; A norma veda usar o direito privado para definir efeitos tributários.
->
-> - Letra C: Errada; Eles se usam para pesquisar definição, conteúdo e alcance.
->
-> - Letra D: Errada; A norma não admite essa exceção.
->
-> - Letra E: Errada; A norma reserva à lei tributária a definição dos efeitos tributários.
 >
 > 💡 Instituto vem do direito privado; efeito tributário vem da lei tributária.
 >

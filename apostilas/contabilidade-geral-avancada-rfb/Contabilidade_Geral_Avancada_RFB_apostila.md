@@ -50,14 +50,6 @@ Quando os estoques são vendidos, o custo escriturado desses itens deve ser reco
 >
 > 🪤 Dividendos e aumento de capital são transações com sócios: não geram despesa nem receita.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; o simples pedido não gera receita antes da prestação do serviço.
->
-> - Letra B: Errada; dividendos são distribuição aos sócios, reduzindo o patrimônio líquido sem passar pelo resultado.
->
-> - Letra C: Errada; contribuições dos sócios não são receitas.
->
 > 💡 Entregou o controle: baixa o estoque e reconhece o custo.
 >
 
@@ -189,16 +181,6 @@ A entidade não deve elaborar suas ==demonstrações contábeis== com base no pr
 >
 > 🪤 O fato ocorre depois do período, mas não basta divulgá-lo: ele muda a própria base de elaboração.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; a intenção de liquidar não autoriza apresentação resumida.
->
-> - Letra C: Errada; não se prevê a elaboração em duas versões.
->
-> - Letra D: Errada; ajustes pontuais não bastam, pois o pressuposto deixa de ser aplicável.
->
-> - Letra E: Errada; a nota explicativa não permite manter a base de continuidade.
->
 
 > **Pegadinha provável:** O fato ocorre depois do período, mas não basta divulgá-lo: ele muda a própria base de elaboração.
 
@@ -293,58 +275,7 @@ Parágrafo único. Na companhia em que o ciclo operacional da empresa tiver dura
 >
 > 🪤 O prazo conta da data do balanço, e não da data da venda.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; há valores a receber dentro do exercício seguinte.
->
-> - Letra B: Errada; não corresponde a nenhum dos direitos de curto prazo.
->
-> - Letra C: Errada; considera apenas a impressora.
->
-> - Letra D: Errada; exclui o móvel, que também vence no exercício seguinte.
->
 > 💡 Venceu até o fim do ano seguinte: circulante.
->
-
-> **Como já foi cobrado — FGV / 2026**
->
-> Ao investigar uma entidade que realiza auditoria independente, um Agente de Polícia Judiciária verificou que a entidade havia concedido muitos empréstimos em 10/12/2025 a outras sociedades, do seguinte modo: • R$ 500.000,00 à sociedade coligada, com vencimento previsto para 30/06/2026; • R$ 600.000,00 à sociedade da qual era acionista minoritária, sem exercer influência significativa, com pagamento previsto para 30/09/2026; • R$ 700.000,00 à sociedade controlada, com pagamento previsto para 30/12/2026; • R$ 800.000,00 à sociedade externa, que não detinha participação acionária, com pagamento previsto para 30/03/2027. No Balanço Patrimonial de 31/12/2025, é esperado que o ativo realizável a longo prazo tenha o seguinte impacto causado pela concessão dos empréstimos:
->
-> - A) R$ 800.000,00.
->
-> - B) R$ 1.200.000,00.
->
-> - C) R$ 1.500.000,00.
->
-> - D) R$ 2.000.000,00.
->
-> - E) R$ 2.600.000,00.
->
-> **Gabarito:** D
->
-> **Resolução**
->
-> ⚖️ **Art. 179** ▸ **II** · Lei 6.404/1976
->
-> 📌 Vão ao longo prazo os empréstimos não usuais a coligada e controlada e o vencível após o exercício seguinte, somando ==R$ 2.000.000==, e não ~~todos~~.
->
-> 🔑 realizável a longo prazo · coligada · controlada · empréstimos
->
-> ⚠️ A solução pressupõe que os empréstimos não sejam negócios usuais da entidade.
->
-> 🪤 A sociedade da qual se é apenas acionista minoritária, sem influência, segue a regra do prazo.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; considera só o empréstimo à sociedade externa.
->
-> - Letra B: Errada; considera só coligada e controlada e omite o vencimento em 2027.
->
-> - Letra C: Errada; omite um dos empréstimos a sociedade ligada.
->
-> - Letra E: Errada; inclui o empréstimo de curto prazo à sociedade sem influência.
->
-> 💡 Coligada ou controlada: longo prazo, qualquer que seja o vencimento.
 >
 
 > **Pegadinha provável:** O prazo conta da data do balanço, e não da data da venda.
@@ -380,56 +311,7 @@ Os seguintes termos são usados nesta Norma, com os significados abaixo especifi
 >
 > 🪤 As aplicações com vencimento em um ano tentam entrar na soma.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; considera só o caixa e omite o saldo bancário.
->
-> - Letra B: Errada; considera só o banco e omite o dinheiro em caixa.
->
-> - Letra D: Errada; soma caixa e aplicações de um ano e deixa o banco de fora.
->
-> - Letra E: Errada; inclui as aplicações de um ano, que não são disponibilidades.
->
 > 💡 Disponível é dinheiro de uso imediato.
->
-
-> **Como já foi cobrado — FGV / 2026**
->
-> Uma entidade, que tinha como política operacional vender somente mediante pagamento à vista, apresentava em seu Balanço Patrimonial, em 30/06/2026, R$ 50.000 em caixa. Em 01 de julho, a entidade utilizou o dinheiro em caixa do seguinte modo: compra de R$ 15.000 em estoques com expectativa de venda em até 60 dias; pagamento de R$ 12.000 referentes a três meses de aluguel antecipado, que será apropriado linearmente a partir de julho; depósito de R$ 23.000 em conta corrente. Na data, o valor reconhecido como Caixa e Equivalentes de Caixa era de
->
-> - A) R$ 23.000.
->
-> - B) R$ 27.000.
->
-> - C) R$ 35.000.
->
-> - D) R$ 38.000.
->
-> - E) R$ 50.000.
->
-> **Gabarito:** A
->
-> **Resolução**
->
-> ⚖️ **Item 6** · NBC TG 03
->
-> 📌 Após a compra e o aluguel antecipado, o depósito em conta continua disponível, e o ==caixa e equivalentes== fica em ==R$ 23.000==, e não ~~R$ 50.000~~.
->
-> 🔑 Caixa e Equivalentes de Caixa · estoques · aluguel antecipado · conta corrente
->
-> 🪤 Depositar em conta corrente não reduz o caixa e equivalentes, apenas muda o local do dinheiro.
->
-> ⚠️ ERROS
->
-> - Letra B: Errada; não corresponde ao saldo restante após a compra e o aluguel.
->
-> - Letra C: Errada; desconta só a compra de estoques e mantém o aluguel pago no caixa.
->
-> - Letra D: Errada; desconta só o aluguel e mantém no caixa o valor usado em estoques.
->
-> - Letra E: Errada; ignora as saídas para estoques e aluguel antecipado.
->
-> 💡 Caixa e banco são o mesmo grupo.
 >
 
 > **Pegadinha provável:** As aplicações com vencimento em um ano tentam entrar na soma.
@@ -465,56 +347,7 @@ Os seguintes termos são usados nesta Norma, com os significados abaixo especifi
 >
 > 🪤 A lei não fixou prazo próprio para o fim desse saldo.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; a permanência não se vincula à vida da empresa.
->
-> - Letra B: Errada; o diferido não depende de venda a terceiros.
->
-> - Letra D: Errada; a lei não estabelece prazo determinado para esse saldo.
->
-> - Letra E: Errada; o saldo tratado é justamente o que não pode ser reclassificado.
->
 > 💡 Diferido antigo morre amortizando.
->
-
-> **Como já foi cobrado — FGV / 2024**
->
-> Em 31/12/2008, uma sociedade empresária apresentava o saldo de R$100.000 em seu ativo diferido. Os contadores verificaram que, destes, R$80.000 poderiam ser alocados a outro grupo de contas, enquanto R$20.000, não poderiam, pela sua natureza. Assinale a opção que indica o procedimento contábil em relação ao saldo de R$20.000, de acordo com a Lei 6.404/76 e suas modificações.
->
-> - A) Manutenção em ativo diferido.
->
-> - B) Transferência para ajuste de avaliação patrimonial.
->
-> - C) Transferência para ajustes de exercícios anteriores.
->
-> - D) Lançamento como despesa de operações descontinuadas.
->
-> - E) Alocação proporcional, com base na alocação do restante do ativo.
->
-> **Gabarito:** A
->
-> **Resolução**
->
-> ⚖️ **Art. 299-A** · Lei 6.404/1976
->
-> 📌 A parcela que pela natureza não pode ser realocada é ==mantida== no ativo diferido até a amortização completa, e não ~~transferida ou baixada~~.
->
-> 🔑 ativo diferido · natureza · Manutenção · saldo
->
-> 🪤 A extinção do grupo não obriga a baixar o saldo antigo que não pôde ser realocado.
->
-> ⚠️ ERROS
->
-> - Letra B: Errada; ajuste de avaliação patrimonial trata de variações de valor justo.
->
-> - Letra C: Errada; não há erro nem mudança de critério a ajustar nesse saldo.
->
-> - Letra D: Errada; não se trata de operação descontinuada.
->
-> - Letra E: Errada; não existe rateio proporcional do saldo não alocável.
->
-> 💡 Não coube em outro grupo, fica no diferido.
 >
 
 > **Pegadinha provável:** A lei não fixou prazo próprio para o fim desse saldo.
@@ -549,16 +382,6 @@ Os equivalentes de caixa são mantidos com a finalidade de atender a compromisso
 > 🔑 Caixa e equivalentes de Caixa · Conta corrente · Investimentos · um ano
 >
 > 🪤 O investimento bancário parece equivalente de caixa, mas o prazo de um ano o exclui.
->
-> ⚠️ ERROS
->
-> - Letra B: Errada; inclui estoques de perecíveis e omite a conta corrente.
->
-> - Letra C: Errada; soma recebíveis ao banco e ao caixa sem serem equivalentes.
->
-> - Letra D: Errada; não separa os itens sem liquidez imediata, como recebíveis e investimento anual.
->
-> - Letra E: Errada; inclui recebíveis, investimento de um ano e outros itens que não são caixa.
 >
 > 💡 Equivalente de caixa: prazo curtíssimo, em regra até três meses da aquisição.
 >
@@ -603,16 +426,6 @@ Um passivo fiscal diferido deve ser reconhecido para todas as diferenças tempor
 > 🔑 imposto de renda diferido · depreciação · passivo não circulante · diferença temporária
 >
 > 🪤 Existir diferença temporária não torna o lançamento correto: ela é tributável e gera passivo.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; tributo diferido não integra o imobilizado.
->
-> - Letra C: Errada; a diferença gera passivo, e não ativo.
->
-> - Letra D: Errada; há diferença temporária, mas o registro em ativo circulante está errado.
->
-> - Letra E: Errada; valores diferentes de depreciação não justificam ativo circulante.
 >
 > 💡 Paga menos agora, deve depois: passivo.
 >
@@ -700,56 +513,7 @@ Quando a entidade quebrar um acordo contratual (covenant) de empréstimo de long
 >
 > 🪤 O acordo antes da autorização das demonstrações parece salvar o longo prazo, mas é evento posterior que não gera ajuste.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; o julgamento da administração não supera a falta do direito de adiar.
->
-> - Letra B: Errada; a concordância veio depois da data do balanço.
->
-> - Letra C: Errada; a expectativa de pagamento não define a classificação.
->
-> - Letra D: Errada; a incerteza sobre superávits futuros não é o motivo, mas sim o descumprimento já ocorrido.
->
 > 💡 Perdão depois do balanço: fica no circulante e vai para nota.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Em 31/12/X1, a Cia. Delta possuía empréstimo de longo prazo a vencer em 2030. Antes dessa data, descumpriu cláusula contratual (índice de endividamento), tornando o passivo exigível à ordem do credor. Em 20/02/X2, antes da autorização para emissão das demonstrações contábeis, o credor concordou em não exigir o pagamento antecipado. No balanço de 31/12/X1, o empréstimo deve ser classificado:
->
-> - A) no passivo circulante, pois na data do balanço a entidade não tinha direito incondicional de diferir a liquidação por pelo menos doze meses.
->
-> - B) no passivo não circulante, pois a concordância do credor, posterior à data do balanço, elimina a exigibilidade antecipada.
->
-> - C) no passivo não circulante, pois a anuência do credor é evento subsequente que origina ajuste.
->
-> - D) no passivo não circulante, mantendo o vencimento original contratado.
->
-> - E) parte no circulante e parte no não circulante, proporcionalmente ao prazo restante após a anuência.
->
-> **Gabarito:** A
->
-> **Resolução**
->
-> ⚖️ **Item 74** · NBC TG 26
->
-> 📌 A quebra de ==covenant== até a data do balanço, tornando o passivo exigível, leva à classificação como ==circulante==, mesmo com anuência do credor posterior à data do balanço.
->
-> 🔑 covenant · passivo circulante · direito incondicional de diferir · doze meses
->
-> 🪤 Aceitar a anuência posterior do credor como motivo para manter o passivo no longo prazo.
->
-> ⚠️ ERROS
->
-> - Letra B: Errada; a concordância posterior não altera a classificação na data do balanço.
->
-> - Letra C: Errada; o refinanciamento ou a anuência posterior só justifica divulgação, sem ajuste da classificação.
->
-> - Letra D: Errada; o vencimento original não prevalece sobre a exigibilidade existente na data do balanço.
->
-> - Letra E: Errada; a norma não prevê rateio; o passivo exigível à ordem do credor é circulante.
->
-> 💡 Vale o direito de diferir na data do balanço; waiver posterior só gera divulgação.
 >
 
 > **Pegadinha provável:** O acordo antes da autorização das demonstrações parece salvar o longo prazo, mas é evento posterior que não gera ajuste.
@@ -784,16 +548,6 @@ Na situação em que a entidade apresente separadamente seus ativos e passivos c
 > 🔑 depreciação acelerada · diferença temporária · passivo diferido · Passivo não Circulante
 >
 > 🪤 O passivo circulante atrai porque a depreciação fiscal dura dois anos, mas tributo diferido nunca é circulante.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; a diferença gera passivo, e não há investimento.
->
-> - Letra B: Errada; o efeito tributário não integra o imobilizado.
->
-> - Letra C: Errada; tributo diferido não é classificado no circulante.
->
-> - Letra E: Errada; a dedução antecipada gera tributo a pagar no futuro, não a recuperar.
 >
 > 💡 Paga menos agora, paga mais depois: passivo diferido.
 >
@@ -839,16 +593,6 @@ O ==passivo== deve ser classificado como circulante quando satisfizer qualquer d
 >
 > 🪤 Registrar o total contratado reconhece dívida sobre dinheiro ainda não recebido.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; o vencimento é de longo prazo, não circulante.
->
-> - Letra B: Errada; antecipa parcelas não recebidas e erra o prazo.
->
-> - Letra D: Errada; inclui parcelas ainda não recebidas.
->
-> - Letra E: Errada; não há parcela de curto prazo, e o total ainda não foi recebido.
->
 > 💡 Só deve o que já entrou: janeiro e fevereiro.
 >
 
@@ -885,16 +629,6 @@ O ==passivo== contingente é divulgado, como exigido pelo item 86, a menos que s
 >
 > 🪤 Reconhecer provisão só porque o valor é estimável: faltou a saída de recursos ser provável.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; a provisão exige também saída de recursos provável, o que não ocorre.
->
-> - Letra C: Errada; o passivo contingente é divulgado a menos que a possibilidade de saída seja remota.
->
-> - Letra D: Errada; a entidade não deve reconhecer passivo contingente.
->
-> - Letra E: Errada; não se reconhece provisão parcial por probabilidade; sem requisitos atendidos, não há provisão.
->
 > 💡 Provável: provisiona; possível: divulga; remota: silêncio.
 >
 
@@ -930,16 +664,6 @@ Quando se espera que algum ou todos os desembolsos necessários para liquidar um
 > 🔑 provisão · reembolso · praticamente certo · ativo separado · seguro
 >
 > 🪤 Compensar o reembolso no passivo do balanço; apenas a despesa na demonstração do resultado pode ser apresentada líquida do reembolso.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; o reembolso é ativo separado; o passivo não é reduzido pelo reembolso.
->
-> - Letra B: Errada; reembolso não se compensa no balanço; é tratado como ativo separado.
->
-> - Letra C: Errada; com recebimento praticamente certo, o reembolso deve ser reconhecido.
->
-> - Letra D: Errada; a provisão é a melhor estimativa do desembolso total, R$ 100.000.
 >
 > 💡 Balanço: bruto (provisão + ativo); DRE: pode ser líquido.
 >
@@ -1043,56 +767,7 @@ d) (Revogada pela Lei nº 11.638, de 28/12/2007)
 >
 > 🪤 Ações de outras empresas podem ser investimento; as próprias, nunca.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; ações da própria emissão não são participação societária ativa.
->
-> - Letra B: Errada; não são bem incorpóreo usado na atividade.
->
-> - Letra C: Errada; não são bem corpóreo de uso.
->
-> - Letra D: Errada; não representam direito a receber no longo prazo.
->
 > 💡 Ação própria não é ativo.
->
-
-> **Como já foi cobrado — FGV / 2026**
->
-> Uma entidade foi constituída em 01/01/2025, com a integralização de R$ 400.000 de capital social. Na data, o capital social autorizado era de R$ 900.000, enquanto o capital subscrito era de R$ 600.000. Assinale a opção que indica o capital a integralizar.
->
-> - A) Zero.
->
-> - B) R$ 100.000.
->
-> - C) R$ 200.000.
->
-> - D) R$ 300.000.
->
-> - E) R$ 500.000.
->
-> **Gabarito:** C
->
-> **Resolução**
->
-> ⚖️ **Art. 182** · Lei 6.404/1976
->
-> 📌 O capital a integralizar é o ==subscrito== menos o já integralizado, e não se calcula pelo ~~capital autorizado~~.
->
-> 🔑 capital social autorizado · subscrito · integralização · capital a integralizar
->
-> 🪤 O capital autorizado é só um limite para futuros aumentos e não entra na conta.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; ainda há parcela subscrita não paga.
->
-> - Letra B: Errada; não corresponde à diferença entre subscrito e integralizado.
->
-> - Letra D: Errada; é a diferença entre autorizado e subscrito.
->
-> - Letra E: Errada; é a diferença entre autorizado e integralizado.
->
-> 💡 600.000 − 400.000 = 200.000.
 >
 
 > **Pegadinha provável:** Ações de outras empresas podem ser investimento; as próprias, nunca.
@@ -1132,58 +807,7 @@ d) (Revogada pela Lei nº 11.638, de 28/12/2007)
 >
 > 🪤 O percentual de 5% incide sobre o lucro, que não foi informado.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; aplica 5% sobre o capital, percentual que incide sobre o lucro.
->
-> - Letra B: Errada; não corresponde ao teto calculado sobre o capital social.
->
-> - Letra D: Errada; aplica percentual indevido ao capital social.
->
-> - Letra E: Errada; não usa o capital social como base do limite.
->
 > 💡 Legal: 5% do lucro, até 20% do capital.
->
-
-> **Como já foi cobrado — FGV / 2026**
->
-> Em 31/12/2025, a reserva legal, apresentada no Balanço Patrimonial de uma sociedade empresária, correspondia a 20% de seu capital social. Além disso, a soma da reserva legal e das reservas de capital correspondiam a 30% do capital social. Nesse caso, de acordo com a Lei 6.404/76 e alterações, a sociedade empresária
->
-> - A) poderá deixar de constituir a reserva de capital.
->
-> - B) poderá deixar de constituir a reserva legal.
->
-> - C) deverá aumentar o montante distribuído como dividendos.
->
-> - D) deverá destinar parte da reserva legal à constituição de reserva estatutária.
->
-> - E) deverá destinar parte da reserva legal à constituição de reservas de lucros a realizar.
->
-> **Gabarito:** B
->
-> **Resolução**
->
-> ⚖️ **Art. 193** ▸ **§ 1º** · Lei 6.404/1976
->
-> 📌 Com a reserva legal já em ==20% do capital==, a companhia pode deixar de constituí-la, e não ~~transferi-la para outras reservas~~.
->
-> 🔑 reserva legal · reservas de capital · capital social · deixar de constituir
->
-> ⚠️ A dispensa pela soma com as reservas de capital exige superar 30%; aqui o que resolve é o teto de 20% já atingido.
->
-> 🪤 A dispensa vale para a reserva legal, não para a reserva de capital.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; reservas de capital decorrem de transações específicas e não são dispensáveis por esse limite.
->
-> - Letra C: Errada; o limite da reserva legal não impõe aumento de dividendos.
->
-> - Letra D: Errada; a reserva legal não pode ser transferida para reserva estatutária.
->
-> - Letra E: Errada; a reserva legal não serve para formar reserva de lucros a realizar.
->
-> 💡 20% é teto; acima de 30% com as reservas de capital é faculdade.
 >
 
 > **Pegadinha provável:** O percentual de 5% incide sobre o lucro, que não foi informado.
@@ -1231,56 +855,7 @@ Parágrafo único. A reserva constituída com o produto da venda de partes benef
 >
 > 🪤 As outras opções dão à reserva de capital destinações típicas de lucro.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; a remuneração de administradores é despesa ou participação no lucro.
->
-> - Letra C: Errada; juros sobre capital próprio não estão entre as destinações permitidas.
->
-> - Letra D: Errada; a reserva de contingências se forma com lucro líquido.
->
-> - Letra E: Errada; a reserva de capital não recompõe lucro abaixo do estimado.
->
 > 💡 Capital absorve prejuízo, compra ações e vira capital.
->
-
-> **Como já foi cobrado — FGV / 2025**
->
-> Uma sociedade empresária utilizou o saldo de sua reserva de capital para absorver os prejuízos do período. Como o prejuízo era maior do que o saldo desta reserva, utilizou parte da reserva de lucros também. O procedimento aplicado neste processo é considerado
->
-> - A) correto, uma vez que se deve evitar o reconhecimento do prejuízo.
->
-> - B) correto, uma vez que esta é uma das utilidades da reserva de capital.
->
-> - C) correto, uma vez que assegura aos acionistas o pagamento de dividendos.
->
-> - D) incorreto, uma vez que não mostra ao usuário que houve prejuízo no período.
->
-> - E) incorreto, uma vez que a reserva de capital deve ser utilizada após a absorção da reserva de lucros, se o saldo ainda for negativo.
->
-> **Gabarito:** E
->
-> **Resolução**
->
-> ⚖️ **Art. 200** ▸ **I** · Lei 6.404/1976
->
-> 📌 O prejuízo é absorvido primeiro pelas reservas de lucros; a ==reserva de capital== só cobre o que ultrapassar esse saldo.
->
-> 🔑 reserva de capital · prejuízos · reserva de lucros · absorver
->
-> 🪤 A reserva de capital pode absorver prejuízos, mas não antes das reservas de lucros.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; o prejuízo apurado deve ser reconhecido.
->
-> - Letra B: Errada; a utilidade existe, mas a ordem de absorção foi invertida.
->
-> - Letra C: Errada; absorver prejuízo não garante dividendos.
->
-> - Letra D: Errada; o prejuízo continua evidenciado nas demonstrações, e o problema é a ordem de absorção.
->
-> 💡 Ordem: lucros acumulados, reservas de lucros, reserva legal e só depois capital.
 >
 
 > **Pegadinha provável:** As outras opções dão à reserva de capital destinações típicas de lucro.
@@ -1316,56 +891,7 @@ A entidade incorre normalmente em vários custos na emissão ou aquisição de s
 >
 > 🪤 Os custos de transação aumentam o custo das ações; não são subtraídos nem levados ao resultado.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; não é investimento e os custos não são subtraídos.
->
-> - Letra B: Errada; o valor está certo, mas a classificação não é ativo.
->
-> - Letra C: Errada; os custos de transação se somam ao custo de aquisição.
->
-> - Letra D: Errada; omite os custos de transação.
->
 > 💡 100 + 12 = 112, redutora.
->
-
-> **Como já foi cobrado — FGV / 2024**
->
-> Após a sua constituição, uma sociedade empresária iniciou um processo para captar recursos por meio da emissão de novas ações. Para isso, incorreu em custos de transação de R$50.000. Enquanto os recursos referentes à alienação das ações não são captados, os custos de transação devem ser contabilizados como
->
-> - A) Ativo.
->
-> - B) Passivo.
->
-> - C) Receita.
->
-> - D) Despesa.
->
-> - E) Patrimônio líquido.
->
-> **Gabarito:** A
->
-> **Resolução**
->
-> ⚖️ **Item 37** · NBC TG 39
->
-> 📌 Antes da captação, os custos de transação da emissão de ações ficam em conta transitória do ==Ativo==, como ==pagamento antecipado==, e não ~~em despesa~~.
->
-> 🔑 custos de transação · emissão de novas ações · Ativo · captados
->
-> 🪤 A conta redutora do patrimônio líquido só recebe o valor depois que os recursos são captados.
->
-> ⚠️ ERROS
->
-> - Letra B: Errada; o gasto incorrido não representa obrigação da entidade por si só.
->
-> - Letra C: Errada; custo de captação não é ganho.
->
-> - Letra D: Errada; o custo de emitir ações não transita pelo resultado.
->
-> - Letra E: Errada; a redução do patrimônio líquido só ocorre após a captação.
->
-> 💡 Antes de captar: ativo. Depois de captar: redutora do PL.
 >
 
 > **Pegadinha provável:** Os custos de transação aumentam o custo das ações; não são subtraídos nem levados ao resultado.
@@ -1407,56 +933,7 @@ A entidade incorre normalmente em vários custos na emissão ou aquisição de s
 >
 > 🪤 Capitalizar lucros não traz dinheiro novo de nenhum acionista.
 >
-> ⚠️ ERROS
->
-> - Letra B: Errada; a falta de novas ações não revela a composição acionária.
->
-> - Letra C: Errada; capitalizar lucros não indica risco de descontinuidade.
->
-> - Letra D: Errada; o aumento veio de lucros, não de aporte do controlador.
->
-> - Letra E: Errada; a relevância do valor não define o número de ações.
->
 > 💡 Sem valor nominal: capital sobe e as ações podem ficar iguais.
->
-
-> **Como já foi cobrado — FGV / 2024**
->
-> Em 2023, uma sociedade empresária teve o seu capital social aumentado com a utilização de lucros e reservas. Em relação ao aumento, analise os impactos a seguir: I. variação nas contas que formam o patrimônio líquido. II. aumento ou diminuição do patrimônio líquido total. III. aumento ou diminuição do resultado do exercício. A transação trouxe o(s) seguinte(s) impacto(s) para a sociedade empresária:
->
-> - A) I, apenas.
->
-> - B) I e II, apenas.
->
-> - C) I e III, apenas.
->
-> - D) II e III, apenas.
->
-> - E) I, II e III.
->
-> **Gabarito:** A
->
-> **Resolução**
->
-> ⚖️ **Art. 169** · Lei 6.404/1976
->
-> 📌 O aumento de capital com lucros e reservas apenas ==remaneja== contas, com ==variação interna== do patrimônio líquido, e não ~~muda o total nem o resultado~~.
->
-> 🔑 capital social · lucros e reservas · patrimônio líquido · resultado do exercício
->
-> 🪤 Capital maior não significa patrimônio líquido maior quando a origem já está dentro dele.
->
-> ⚠️ ERROS
->
-> - Letra B: Errada; o total do patrimônio líquido não muda, pois a transferência é interna.
->
-> - Letra C: Errada; o resultado do exercício não é afetado pela capitalização.
->
-> - Letra D: Errada; nem o total do patrimônio nem o resultado se alteram, e há variação entre contas.
->
-> - Letra E: Errada; só ocorre a mudança na composição das contas.
->
-> 💡 Reserva virou capital: troca de gaveta.
 >
 
 > **Pegadinha provável:** Capitalizar lucros não traz dinheiro novo de nenhum acionista.
@@ -1465,86 +942,6 @@ A entidade incorre normalmente em vários custos na emissão ou aquisição de s
 
 Se a entidade readquire seus próprios instrumentos patrimoniais, esses instrumentos (ações em ==tesouraria==) devem ser deduzidos do ==patrimônio líquido==. Nenhum ganho ou perda deve ser reconhecido no resultado na compra, venda, emissão ou cancelamento de instrumentos patrimoniais da própria entidade. Tais ações em ==tesouraria== podem ser adquiridas e mantidas pela entidade ou outro membro do grupo consolidado. Montantes pagos ou recebidos devem ser contabilizados diretamente no patrimônio.
 
-
-> **Como já foi cobrado — FGV / 2026**
->
-> Em 31/12/2024, uma sociedade empresária apresentava os seguintes saldos em seu Balanço Patrimonial: Disponibilidades R$ 100.000; Capital Social: R$ 100.000. Em 02/01/2025, ela adquiriu ações próprias, para mantê-las em tesouraria, por R$ 22.000. Na data, o valor nominal das ações adquiridas era de R$ 20.000. Em 30/12/2025, a sociedade empresária vendeu as ações que estavam em tesouraria por R$ 25.000. O efeito patrimonial obtido com a venda foi de
->
-> - A) R$ 3.000, reconhecido em Reserva de lucros.
->
-> - B) R$ 3.000, reconhecido em Reserva de capital.
->
-> - C) R$ 5.000, reconhecido em Reserva de lucros.
->
-> - D) R$ 5.000, reconhecido em Reserva de capital.
->
-> - E) R$ 5.000, reconhecido em Lucros acumulados.
->
-> **Gabarito:** B
->
-> **Resolução**
->
-> ⚖️ **Item 33** · NBC TG 39
->
-> 📌 O ganho na venda de ações em tesouraria é a diferença entre venda e ==custo de aquisição==, ==R$ 3.000==, em reserva de capital, e não ~~calculado sobre o valor nominal~~.
->
-> 🔑 ações · tesouraria · valor nominal · Reserva de capital
->
-> 🪤 O valor nominal de R$ 20.000 é dado para induzir ao ganho de R$ 5.000.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; o valor está certo, mas a transação com sócios não gera reserva de lucros.
->
-> - Letra C: Errada; usa o valor nominal como custo e indica a reserva indevida.
->
-> - Letra D: Errada; o ganho se mede sobre o custo de aquisição, não sobre o nominal.
->
-> - Letra E: Errada; o ganho não vai a lucros acumulados e o valor também está incorreto.
->
-> 💡 Tesouraria: compara com o custo, e o ganho não passa pelo resultado.
->
-
-> **Como já foi cobrado — FGV / 2024**
->
-> Em junho de 2024, uma sociedade empresária resolveu comprar as suas próprias ações para mantê-las em tesouraria. Assinale a opção que indica o impacto da transação nos elementos patrimoniais da sociedade empresária.
->
-> - A) Aumento e diminuição no ativo.
->
-> - B) Aumento e diminuição no passivo.
->
-> - C) Aumento no ativo e no patrimônio líquido.
->
-> - D) Diminuição no ativo e no patrimônio líquido.
->
-> - E) Aumento e diminuição no patrimônio líquido.
->
-> **Gabarito:** D
->
-> **Resolução**
->
-> ⚖️ **Item 33** · NBC TG 39
->
-> 📌 Comprar ações próprias provoca ==diminuição== no ativo e no patrimônio líquido, e não ~~troca entre ativos~~.
->
-> 🔑 próprias ações · tesouraria · ativo · patrimônio líquido
->
-> 🪤 A ação adquirida não entra no ativo, por isso não há permuta.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; o ativo só diminui, pois a ação própria não é ativo.
->
-> - Letra B: Errada; o passivo não é afetado.
->
-> - Letra C: Errada; há redução, não aumento.
->
-> - Letra E: Errada; há apenas redução do patrimônio líquido.
->
-> 💡 Saiu caixa, entrou redutora do PL.
->
-
-> **Pegadinha provável:** O valor nominal de R$ 20.000 é dado para induzir ao ganho de R$ 5.000.
 
 **Art. 30 · Lei 6.404**
 
@@ -1569,131 +966,95 @@ d) a compra quando, resolvida a redução do capital mediante restituição, em 
 § 5º No caso da alínea d do 1º, as ações adquiridas serão retiradas definitivamente de circulação.
 
 
-> **Como já foi cobrado — FGV / 2025**
->
-> Em agosto de 2025, uma sociedade empresária adquiriu ações de sua própria emissão para mantê-las em tesouraria pelo valor unitário de R$ 12,00. Na data, o valor de mercado da ação era de R$ 10,00. As ações compradas foram apresentadas em conta redutora do patrimônio líquido. O procedimento foi considerado incorreto, uma vez que
->
-> - A) as ações devem ser apresentadas como ativo.
->
-> - B) a compra de ações de emissão própria deve ser justificada previamente em notas explicativas.
->
-> - C) o tipo de compra não pode ser realizado no meio do exercício social.
->
-> - D) o preço de aquisição não pode ser superior ao valor de mercado.
->
-> - E) as ações devem ser apresentadas com sinal positivo no patrimônio líquido.
->
-> **Gabarito:** D
->
-> **Resolução**
->
-> ⚖️ **Art. 30** ▸ **§ 1º** ▸ **"b"** · Lei 6.404/1976
->
-> 📌 Na aquisição de ações próprias para tesouraria, o preço ==não pode superar== o valor de mercado, e a apresentação correta é ~~no ativo~~ redutora do patrimônio líquido.
->
-> 🔑 ações · tesouraria · valor de mercado · preço de aquisição
->
-> 🪤 A apresentação como redutora está certa; o problema está no preço pago.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; ações próprias não são ativo.
->
-> - Letra B: Errada; o erro não está na falta de justificativa prévia em notas.
->
-> - Letra C: Errada; não há vedação de compra no meio do exercício.
->
-> - Letra E: Errada; a conta tem natureza redutora, com sinal negativo.
->
-> 💡 Comprou R$ 12 o que vale R$ 10: irregular.
->
-
-> **Como já foi cobrado — FGV / 2024**
->
-> Uma companhia, que apresenta saldos nas contas Reservas de Lucros e de Capital, compra as suas próprias ações para retirá-las definitivamente de circulação. Na operação, o valor do capital social é mantido. Assinale a opção que indica a contrapartida prioritária da conta “Disponibilidades”.
->
-> - A) Capital Social.
->
-> - B) Reserva Legal.
->
-> - C) Reserva Estatutária.
->
-> - D) Provisão para Contingências.
->
-> - E) Ajustes de Avaliação Patrimonial.
->
-> **Gabarito:** C
->
-> **Resolução**
->
-> ⚖️ **Art. 30** ▸ **§ 1º** ▸ **b** · Lei 6.404/1976
->
-> 📌 A compra de ações para cancelamento, sem reduzir o capital, usa lucros ou reservas, exceto a legal, como a ==Reserva Estatutária==, e não o ~~Capital Social~~.
->
-> 🔑 Reserva Estatutária · capital social · próprias ações · Disponibilidades
->
-> 🪤 A reserva legal é reserva de lucros, mas está expressamente fora dessa utilização.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; o enunciado informa que o capital social é mantido.
->
-> - Letra B: Errada; a reserva legal não pode ser usada nessa operação.
->
-> - Letra D: Errada; provisão é passivo e não financia a recompra.
->
-> - Letra E: Errada; não é lucro nem reserva disponível para a operação.
->
-> 💡 Recompra sem mexer no capital: reservas, menos a legal.
->
-
-> **Pegadinha provável:** A apresentação como redutora está certa; o problema está no preço pago.
-
 **Art. 1 · Lei 6.404**
 
 **Art. 1º** A companhia ou sociedade anônima terá o capital dividido em ações, e a responsabilidade dos ==sócios== ou acionistas será limitada ao preço de emissão das ações subscritas ou adquiridas.
 
 
-> **Como já foi cobrado — FGV / 2026**
->
-> Uma sociedade anônima foi constituída em 01/01/2026, com a subscrição de 10.000 ações. O capital subscrito foi de R$ 500.000, sendo que foram integralizados R$ 400.000, em dinheiro. Em 31/12/2026, cada ação estava cotada a R$ 55. De acordo com a Lei nº 6.404/1976 e alterações, a responsabilidade dos acionistas da sociedade anônima é limitada ao total de
->
-> - A) R$ 100.000.
->
-> - B) R$ 150.000.
->
-> - C) R$ 400.000.
->
-> - D) R$ 500.000.
->
-> - E) R$ 550.000.
->
-> **Gabarito:** D
->
-> **Resolução**
->
-> ⚖️ **Art. 1º** · Lei 6.404/1976
->
-> 📌 A responsabilidade dos acionistas é limitada ao ==preço de emissão== das ações subscritas, e não ao ~~valor integralizado ou de cotação~~.
->
-> 🔑 sociedade anônima · subscrição · responsabilidade dos acionistas · limitada
->
-> 🪤 A cotação e o valor já pago são distratores: vale o que foi subscrito.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; é apenas a parcela ainda não integralizada.
->
-> - Letra B: Errada; é a diferença entre a cotação total e o valor integralizado.
->
-> - Letra C: Errada; é só o valor já pago.
->
-> - Letra E: Errada; usa a cotação de mercado, que não define a responsabilidade.
->
-> 💡 S.A.: cada um responde pelo que subscreveu.
->
+**Art. 106 · NBC TG 26**
 
-> **Pegadinha provável:** A cotação e o valor já pago são distratores: vale o que foi subscrito.
+A entidade deve apresentar a demonstração das mutações do ==patrimônio líquido==, conforme requerido no item 10. A demonstração das mutações do ==patrimônio líquido== inclui as seguintes informações: (Redação alterada pela Resolução CFC n.º 1.376/11)
+
+(a) o resultado abrangente do período, apresentando separadamente o montante total atribuível aos proprietários da entidade controladora e o montante correspondente à participação de não controladores;
+
+(b) para cada componente do ==patrimônio líquido==, os efeitos da aplicação retrospectiva ou da reapresentação retrospectiva, reconhecidos de acordo com a NBC TG 23; (Redação alterada pela Resolução CFC n.º 1.376/11)
+
+(c) eliminado;
+
+(d) para cada componente do ==patrimônio líquido==, a conciliação do saldo no início e no final do período, demonstrando-se separadamente (no mínimo) as mutações decorrentes: (Alterada pela NBC TG 26 (R5))
+
+(i) do resultado líquido;
+
+(ii) de cada item dos outros resultados abrangentes; e
+
+(iii) de transações com os proprietários realizadas na condição de proprietário, demonstrando separadamente suas integralizações e as distribuições realizadas, bem como modificações nas participações em controladas que não implicaram perda do controle. Informação a ser apresentada na demonstração das mutações do ==patrimônio líquido== ou nas notas explicativas (Título incluído pela Resolução CFC n.º 1.376/11)
+
+
+**Art. 199 · Lei 6.404**
+
+**Art. 199.** O saldo das reservas de lucros, exceto as para contingências, de incentivos fiscais e de lucros a realizar, não poderá ultrapassar o ==capital social==. Atingindo esse limite, a assembléia deliberará sobre aplicação do excesso na integralização ou no aumento do ==capital social== ou na distribuição de dividendos. (Artigo com redação dada pela Lei nº 11.638, de 28/12/2007)
+
+
+**Art. 202 · Lei 6.404**
+
+**Art. 202.** Os acionistas têm direito de receber como dividendo obrigatório, em cada exercício, a parcela dos lucros estabelecida no estatuto ou, se este for omisso, a importância determinada de acordo com as seguintes normas: (“Caput” do artigo com redação dada pela Lei nº 10.303, de 31/10/2001)
+
+I - metade do lucro líquido do exercício diminuído ou acrescido dos seguintes valores: (“Caput” do inciso com redação dada pela Lei nº 10.303, de 31/10/2001)
+
+a) importância destinada à constituição da ==reserva legal== (art. 193); e (Alínea acrescida pela Lei nº 10.303, de 31/10/2001)
+
+b) importância destinada à formação da reserva para contingências (art. 195) e reversão da mesma reserva formada em exercícios anteriores; (Alínea acrescida pela Lei nº 10.303, de 31/10/2001)
+
+II - o pagamento do dividendo determinado nos termos do inciso I poderá ser limitado ao montante do lucro líquido do exercício que tiver sido realizado, desde que a diferença seja registrada como reserva de lucros a realizar (art. 197); (Inciso com redação dada pela Lei nº 10.303, de 31/10/2001)
+
+III - os lucros registrados na reserva de lucros a realizar, quando realizados e se não tiverem sido absorvidos por prejuízos em exercícios subseqüentes, deverão ser acrescidos ao primeiro dividendo declarado após a realização. (Inciso com redação dada pela Lei nº 10.303, de 31/10/2001)
+
+§ 1º O estatuto poderá estabelecer o dividendo como porcentagem do lucro ou do ==capital social==, ou fixar outros critérios para determiná-lo, desde que sejam regulados com precisão e minúcia e não sujeitem os acionistas minoritários ao arbítrio dos órgãos de administração ou da maioria.
+
+§ 2º Quando o estatuto for omisso e a assembléia-geral deliberar alterá-lo para introduzir norma sobre a matéria, o dividendo obrigatório não poderá ser inferior a 25% (vinte e cinco por cento) do lucro líquido ajustado nos termos do inciso I deste artigo. (Parágrafo com redação dada pela Lei nº 10.303, de 31/10/2001)
+
+§ 3º A assembléia-geral pode, desde que não haja oposição de qualquer acionista presente, deliberar a distribuição de dividendo inferior ao obrigatório, nos termos deste artigo, ou a retenção de todo o lucro líquido, nas seguintes sociedades: ("Caput" do parágrafo com redação dada pela Lei nº 10.303, de 31/10/2001)
+
+I - companhias abertas exclusivamente para a captação de recursos por debêntures não conversíveis em ações; (Inciso acrescido pela Lei nº 10.303, de 31/10/2001)
+
+II - companhias fechadas, exceto nas controladas por companhias abertas que não se enquadrem na condição prevista no inciso I. (Inciso acrescido pela Lei nº 10.303, de 31/10/2001)
+
+§ 4º O dividendo previsto neste artigo não será obrigatório no exercício social em que os órgãos da administração informarem à assembléia-geral ordinária ser ele incompatível com a situação financeira da companhia. O conselho fiscal, se em funcionamento, deverá dar parecer sobre essa informação e, na companhia aberta, seus administradores encaminharão à Comissão de Valores Mobiliários, dentro de 5 (cinco) dias da realização da assembléia-geral, exposição justificativa da informação transmitida à assembléia.
+
+§ 5º Os lucros que deixarem de ser distribuídos nos termos do § 4º serão registrados como reserva especial e, se não absorvidos por prejuízos em exercícios subseqüentes, deverão ser pagos como dividendo assim que o permitir a situação financeira da companhia.
+
+§ 6º Os lucros não destinados nos termos dos arts. 193 a 197 deverão ser distribuídos como dividendos. (Parágrafo acrescido pela Lei nº 10.303, de 31/10/2001)
+
+
+**Art. 186 · Lei 6.404**
+
+**Art. 186.** A demonstração de lucros ou prejuízos acumulados discriminará:
+
+I - o saldo do início do período, os ajustes de exercícios anteriores e a correção monetária do saldo inicial;
+
+II - as reversões de reservas e o lucro líquido do exercício;
+
+III - as transferências para reservas, os dividendos, a parcela dos lucros incorporada ao capital e o saldo ao fim do período.
+
+§ 1º Como ajustes de exercícios anteriores serão considerados apenas os decorrentes de efeitos da mudança de critério contábil, ou da retificação de erro imputável a determinado exercício anterior, e que não possam ser atribuídos a fatos subseqüentes.
+
+§ 2º A demonstração de lucros ou prejuízos acumulados deverá indicar o montante do dividendo por ação do ==capital social== e poderá ser incluída na demonstração das mutações do ==patrimônio líquido==, se elaborada e publicada pela companhia.
+
+
+**Art. 9 · NBC TG 41**
+
+A companhia deve calcular o valor do resultado básico por ação para o lucro ou prejuízo atribuível aos titulares de ações ordinárias (ou capital próprio ordinário) da companhia e, se apresentado, o lucro ou prejuízo resultante das operações continuadas atribuível a esses titulares de ações ordinárias.
+
+
+**Art. 10 · NBC TG 41**
+
+O resultado básico por ação deve ser calculado dividindo-se o lucro ou prejuízo atribuível aos titulares de ações ordinárias da companhia (o numerador) pelo número médio ponderado de ações ordinárias em poder dos acionistas (excluídas as mantidas em ==tesouraria==) (o denominador) durante o período.
+
+
+**Art. 11 · NBC TG 41**
+
+O objetivo da informação relativa ao resultado básico por ação é proporcionar a mensuração da participação de cada ação da companhia no desempenho da entidade durante o período. Resultado
+
 
 **Palavras-chave:** patrimônio líquido · capital social · ativo · reserva de capital · tesouraria · passivo · sócios · reserva legal
 
@@ -1802,50 +1163,7 @@ b) os custos, despesas, encargos e perdas, pagos ou incorridos, correspondentes 
 >
 > 🪤 A parcela de um terço paga em junho induz a marcar o valor do desembolso.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; metade do curso já foi prestada em junho.
->
-> - Letra B: Errada; é o valor da parcela paga, critério de caixa.
->
-> - Letra D: Errada; inclui as aulas que só ocorreram em julho.
->
 > 💡 Competência olha o serviço prestado, não o boleto.
->
-
-> **Como já foi cobrado — FGV / 2025**
->
-> A empresa ABC S.A. comprou materiais, em agosto de X1, com a finalidade de utilizá-los em suas atividades. O pagamento foi realizado em novembro de X1, e os materiais foram utilizados na prestação de serviços em setembro de X1. Esses materiais devem ser reconhecidos como despesa no mês de
->
-> - A) novembro de X1.
->
-> - B) setembro de X1.
->
-> - C) agosto de X1.
->
-> - D) dezembro de X1.
->
-> **Gabarito:** B
->
-> **Resolução**
->
-> ⚖️ **Art. 187** ▸ **§ 1º** · Lei 6.404/1976
->
-> 📌 Os materiais viram despesa quando são ==consumidos== na prestação de serviços, ou seja, ==em setembro==, e não ~~na compra ou no pagamento~~.
->
-> 🔑 materiais · despesa · utilizados · setembro
->
-> 🪤 A compra em agosto apenas forma estoque, e o pagamento em novembro apenas quita a dívida.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; é o mês do pagamento.
->
-> - Letra C: Errada; na compra, os materiais entram no ativo como estoque.
->
-> - Letra D: Errada; nenhum fato ligado aos materiais ocorre nesse mês.
->
-> 💡 Comprou é ativo; usou é despesa.
 >
 
 > **Pegadinha provável:** A parcela de um terço paga em junho induz a marcar o valor do desembolso.
@@ -1866,7 +1184,11 @@ II - (revogado). (Parágrafo com redação dada pela Lei nº 11.941, de 27/5/200
 
 § 4º As demonstrações financeiras serão assinadas pelos administradores e por contabilistas legalmente habilitados.
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+§ 5º As normas expedidas pela Comissão de Valores Mobiliários a que se refere o § 3º deste artigo deverão ser elaboradas em consonância com os padrões internacionais de contabilidade adotados nos principais mercados de valores mobiliários. (Parágrafo acrescido pela Lei nº 11.638, de 28/12/2007)
+
+§ 6º As companhias fechadas poderão optar por observar as normas sobre demonstrações financeiras expedidas pela Comissão de Valores Mobiliários para as companhias abertas. (Parágrafo acrescido pela Lei nº 11.638, de 28/12/2007)
+
+§ 7º (Revogado pela Medida Provisória nº 449, de 3/12/2008, convertida na Lei nº 11.941, de 27/5/2009)
 
 
 > **Como já foi cobrado — FGV / 2026**
@@ -1895,56 +1217,7 @@ II - (revogado). (Parágrafo com redação dada pela Lei nº 11.941, de 27/5/200
 >
 > 🪤 A contrapartida da despesa é um passivo, não um ativo.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; a despesa nasce no mês trabalhado, antes do pagamento.
->
-> - Letra C: Errada; o pagamento ocorre apenas no mês seguinte.
->
-> - Letra D: Errada; a despesa tem como contrapartida uma obrigação, não um ativo.
->
-> - Letra E: Errada; não há ativo correspondente a reconhecer antes da despesa.
->
 > 💡 Trabalhou, é despesa; pagou depois, baixa a dívida.
->
-
-> **Como já foi cobrado — FGV / 2026**
->
-> Em 30/11/2025, uma entidade anunciou que pagaria uma bonificação de R$ 30.000 a seus empregados, em função das boas avaliações recebidas em novembro, pelo bom atendimento a clientes no mês. A bonificação foi paga integralmente em janeiro de 2026. De acordo com o Regime de Competência, a entidade reconheceu a despesa com a bonificação de
->
-> - A) R$ 30.000 em novembro de 2025.
->
-> - B) R$ 30.000 em dezembro de 2025.
->
-> - C) R$ 30.000 em janeiro de 2026.
->
-> - D) R$ 2.500 de janeiro a dezembro de 2025.
->
-> - E) R$ 2.727 de janeiro a novembro de 2025.
->
-> **Gabarito:** A
->
-> **Resolução**
->
-> ⚖️ **Art. 177** · Lei 6.404/1976
->
-> 📌 A despesa de R$30.000 pertence a ==novembro de 2025==, mês do ==serviço premiado== e do anúncio, e não ao ~~pagamento~~.
->
-> 🔑 bonificação · novembro · Regime de Competência · despesa
->
-> 🪤 A data do pagamento em janeiro não define o período da despesa.
->
-> ⚠️ ERROS
->
-> - Letra B: Errada; dezembro não é o mês do desempenho premiado.
->
-> - Letra C: Errada; segue o regime de caixa.
->
-> - Letra D: Errada; a bonificação se refere só a um mês, sem rateio anual.
->
-> - Letra E: Errada; não há motivo para ratear entre meses anteriores.
->
-> 💡 Fato gerador manda; caixa não.
 >
 
 > **Pegadinha provável:** A contrapartida da despesa é um passivo, não um ativo.
@@ -1980,56 +1253,7 @@ A entidade deve elaborar as suas demonstrações contábeis, exceto para a demon
 >
 > 🪤 Várias opções descrevem a competência com aparência de regime de caixa.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; documento fiscal e despesa incorrida não dependem de fluxo financeiro.
->
-> - Letra B: Errada; descreve o regime de competência.
->
-> - Letra D: Errada; usa contrato e consumo, critérios alheios ao caixa.
->
-> - Letra E: Errada; compromissos futuros não representam movimentação de dinheiro.
->
 > 💡 Caixa: só conta o dinheiro que se move.
->
-
-> **Como já foi cobrado — FGV / 2026**
->
-> Em 01/06/2024, uma entidade pagou, antecipadamente, 18 meses de aluguel. Por conta da antecipação, recebeu um desconto comercial de 10% sobre o valor mensal do aluguel. A entidade elaborou a sua Demonstração do Resultado, em 31/12/2024 e em 31/12/2025, de acordo com o Regime de Caixa. Ao comparar o resultado do período com o que seria obtido se tivesse seguido o Regime de Competência, constatou que os resultados de 31/12/2024 e de 31/12/2025, de acordo com o Regime de Caixa, estavam, respectivamente,
->
-> - A) igual e igual.
->
-> - B) subavaliado e subavaliado.
->
-> - C) superavaliado e subavaliado.
->
-> - D) subavaliado e superavaliado.
->
-> - E) superavaliado e superavaliado.
->
-> **Gabarito:** D
->
-> **Resolução**
->
-> ⚖️ **Item 27** · NBC TG 26
->
-> 📌 Pelo caixa, o resultado fica ==subavaliado== em 2024 e ==superavaliado== em 2025, pois todo o aluguel foi lançado no pagamento, e não ~~ao longo do uso~~.
->
-> 🔑 antecipadamente · Regime de Caixa · subavaliado · superavaliado
->
-> 🪤 A pergunta trata do resultado, que se move no sentido oposto ao da despesa.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; o pagamento antecipado separa os resultados dos dois regimes.
->
-> - Letra B: Errada; no segundo ano o caixa não registra a despesa incorrida.
->
-> - Letra C: Errada; inverte os efeitos sobre os dois anos.
->
-> - Letra E: Errada; no primeiro ano a despesa maior reduz o resultado.
->
-> 💡 Despesa a mais, lucro a menos.
 >
 
 > **Pegadinha provável:** Várias opções descrevem a competência com aparência de regime de caixa.
@@ -2073,52 +1297,7 @@ A entidade transfere o controle do bem ou serviço ao longo do tempo e, portanto
 >
 > 🪤 Os percentuais de recebimento e a entrega do relatório desviam da apropriação mensal do serviço.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; corresponde apenas à entrada de 20% dos clientes de março.
->
-> - Letra B: Errada; considera só os contratos iniciados em março, pelo preço integral.
->
-> - Letra C: Errada; não reflete a metade do preço apropriada a cada contrato ativo.
->
-> - Letra E: Errada; reconhece o preço integral dos contratos de fevereiro, ignorando o rateio.
->
 > 💡 Contrato de dois meses, metade em cada um.
->
-
-> **Como já foi cobrado — FGV / 2024**
->
-> Em 01/01/2024, Clara matriculou seus filhos em aulas de natação, por meio de pacote semestral de R$4.200, pagos à vista. Clara acordou com a escola de natação que seus filhos não frequentariam as aulas no mês de abril, de modo que o pacote teria validade até 31/07/2024. As crianças iniciaram as aulas em 01/01. Assinale a opção que indica a receita contabilizada pela escola de natação em janeiro de 2024, de acordo com o Regime de Competência.
->
-> - A) Zero.
->
-> - B) R$600.
->
-> - C) R$700.
->
-> - D) R$4.200.
->
-> **Gabarito:** C
->
-> **Resolução**
->
-> ⚖️ **Item 35** · NBC TG 47
->
-> 📌 O pacote remunera ==seis meses de aulas==, sem contar abril, e gera receita de ==R$700== em janeiro, e não ~~o total recebido~~.
->
-> 🔑 pacote semestral · receita · abril · Regime de Competência
->
-> 🪤 Dividir por sete meses inclui abril, em que não há aulas.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; houve aulas em janeiro.
->
-> - Letra B: Errada; divide por sete meses, incluindo abril sem aulas.
->
-> - Letra D: Errada; é o total recebido, critério de caixa.
->
-> 💡 Divide pelos meses com aula, não pelo prazo do contrato.
 >
 
 > **Pegadinha provável:** Os percentuais de recebimento e a entrega do relatório desviam da apropriação mensal do serviço.
@@ -2139,7 +1318,45 @@ III - os investimentos em participação no capital social de outras sociedades,
 
 IV - os demais investimentos, pelo custo de aquisição, deduzido de provisão para atender às perdas prováveis na realização do seu valor, ou para redução do custo de aquisição ao valor de mercado, quando este for inferior;
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+V - os direitos classificados no imobilizado, pelo custo de aquisição, deduzido do saldo da respectiva conta de depreciação, amortização ou exaustão;
+
+VI - (Revogado pela Medida Provisória nº 449, de 3/12/2008, convertida na Lei nº 11.941, de 27/5/2009)
+
+VII - os direitos classificados no intangível, pelo custo incorrido na aquisição deduzido do saldo da respectiva conta de amortização; (Inciso acrescido pela Lei nº 11.638, de 28/12/2007)
+
+VIII - os elementos do ativo decorrentes de operações de longo prazo serão ajustados a valor presente, sendo os demais ajustados quando houver efeito relevante. (Inciso acrescido pela Lei nº 11.638, de 28/12/2007)
+
+§ 1º Para efeitos do disposto neste artigo, considera-se valor justo: ("Caput" do parágrafo com redação dada pela Lei nº 11.941, de 27/5/2009)
+
+a) das matérias-primas e dos bens em almoxarifado, o preço pelo qual possam ser repostos, mediante compra no mercado;
+
+b) dos bens ou direitos destinados à venda, o preço líquido de realização mediante venda no mercado, deduzidos os impostos e demais despesas necessárias para a venda, e a margem de lucro;
+
+c) dos investimentos, o valor líquido pelo qual possam ser alienados a terceiros.
+
+d) dos instrumentos financeiros, o valor que pode se obter em um mercado ativo, decorrente de transação não compulsória realizada entre partes independentes; e, na ausência de um mercado ativo para um determinado instrumento financeiro: (“Caput” da alínea acrescida pela Lei nº 11.638, de 28/12/2007)
+
+1) o valor que se pode obter em um mercado ativo com a negociação de outro instrumento financeiro de natureza, prazo e risco similares; (Item acrescido pela Lei nº 11.638, de 28/12/2007)
+
+2) o valor presente líquido dos fluxos de caixa futuros para instrumentos financeiros de natureza, prazo e risco similares; ou (Item acrescido pela Lei nº 11.638, de 28/12/2007)
+
+3) o valor obtido por meio de modelos matemático-estatísticos de precificação de instrumentos financeiros. (Item acrescido pela Lei nº 11.638, de 28/12/2007)
+
+§ 2º A diminuição do valor dos elementos dos ativos imobilizado e intangível será registrada periodicamente nas contas de: ("Caput" do parágrafo com redação dada pela Lei nº 11.941, de 27/5/2009)
+
+a) depreciação, quando corresponder à perda do valor dos direitos que têm por objeto bens físicos sujeitos a desgaste ou perda de utilidade por uso, ação da natureza ou obsolescência;
+
+b) amortização, quando corresponder à perda do valor do capital aplicado na aquisição de direitos da propriedade industrial ou comercial e quaisquer outros com existência ou exercício de duração limitada, ou cujo objeto sejam bens de utilização por prazo legal ou contratualmente limitado;
+
+c) exaustão, quando corresponder à perda do valor, decorrente da sua exploração, de direitos cujo objeto sejam recursos minerais ou florestais, ou bens aplicados nessa exploração.
+
+§ 3º A companhia deverá efetuar, periodicamente, análise sobre a recuperação dos valores registrados no imobilizado e no intangível, a fim de que sejam: ("Caput" do parágrafo com redação dada pela Lei nº 11.941, de 27/5/2009)
+
+I - registradas as perdas de valor do capital aplicado quando houver decisão de interromper os empreendimentos ou atividades a que se destinavam ou quando comprovado que não poderão produzir resultados suficientes para recuperação desse valor; ou (Inciso acrescido pela Lei nº 11.638, de 28/12/2007)
+
+II - revisados e ajustados os critérios utilizados para determinação da vida útil econômica estimada e para cálculo da depreciação, exaustão e amortização. (Inciso acrescido pela Lei nº 11.638, de 28/12/2007)
+
+§ 4° Os estoques de mercadorias fungíveis destinadas à venda poderão ser avaliados pelo valor de mercado, quando esse for o costume mercantil aceito pela técnica contábil.
 
 
 > **Como já foi cobrado — FGV / 2026**
@@ -2168,16 +1385,6 @@ IV - os demais investimentos, pelo custo de aquisição, deduzido de provisão p
 >
 > 🪤 A perda estimada é redutora do ativo, não uma obrigação.
 >
-> ⚠️ ERROS
->
-> - Letra B: Errada; a receita a receber aumenta o ativo, não o passivo.
->
-> - Letra C: Errada; ignora a perda estimada.
->
-> - Letra D: Errada; não há obrigação e a perda foi ignorada.
->
-> - Letra E: Errada; a perda estimada reduz o ativo em vez de criar passivo.
->
 > 💡 Receita menos perda estimada.
 >
 
@@ -2191,49 +1398,12 @@ Se a obrigação de performance não for satisfeita ao longo do tempo de acordo 
 
 (b) o cliente possui a titularidade legal do ativo – titularidade legal pode indicar qual parte do contrato tem a capacidade de direcionar o uso do ativo e de obter substancialmente a totalidade dos benefícios restantes desse ativo ou de restringir o acesso de outras entidades a esses benefícios. Portanto, a transferência da titularidade legal do ativo pode indicar que o cliente obteve o controle do ativo. Se a entidade retém a titularidade legal exclusivamente como proteção contra o não pagamento pelo cliente, esses direitos da entidade não impedem o cliente de obter o controle do ativo;
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+(c) a entidade transferiu a posse física do ativo – a posse física do ativo pelo cliente pode indicar que o cliente tem a capacidade de direcionar o uso do ativo e de obter substancialmente a totalidade dos benefícios restantes desse ativo ou de restringir o acesso de outras entidades a esses benefícios. Contudo, a posse física pode não coincidir com o controle do ativo. Por exemplo, em alguns contratos de recompra e em alguns contratos de consignação, o cliente ou consignatário pode ter a posse física do ativo que a entidade controla. Por outro lado, em alguns acordos onde há o faturamento, mas não há a entrega (bill-and-hold), a entidade pode ter a posse física do ativo que o cliente controla. Os itens B64 a B76, B77 e B78 e B79 a B82 fornecem orientação sobre a contabilização de contratos de recompra, contratos de consignação e acordos de venda na qual a entrega da mercadoria é retardada a pedido do comprador (bill-andhold), respectivamente;
 
+(d) o cliente possui os riscos e os benefícios significativos da propriedade do ativo – a transferência dos riscos e benefícios significativos da propriedade do ativo para o cliente pode indicar que o cliente obteve a capacidade de direcionar o uso do ativo e de obter substancialmente a totalidade dos benefícios restantes desse ativo. Contudo, ao avaliar os riscos e os benefícios significativos da propriedade do ativo prometido, a entidade deve excluir quaisquer riscos que deem origem à obrigação de performance separada adicional à obrigação de performance que consiste em transferir o ativo. Por exemplo, a entidade pode ter transferido o controle do ativo ao cliente, mas ainda não ter satisfeito à obrigação de performance adicional que consiste em prestar serviços de manutenção relacionados ao ativo transferido;
 
-> **Como já foi cobrado — FGV / 2024**
->
-> Em janeiro de 2024, uma equipe de fotógrafos foi contratada por uma sociedade empresária, para tirar fotos e produzir material institucional, por R$ 20.000. O valor foi recebido integralmente em fevereiro, enquanto as fotos foram tiradas em março. O material foi finalizado e aprovado em abril, quando foi entregue à sociedade empresária, que planejava iniciar a divulgação em maio. De acordo com Regime de Competência, a receita de R$ 20.000 deve ser reconhecida pela equipe de fotógrafos em
->
-> - A) janeiro.
->
-> - B) fevereiro.
->
-> - C) março.
->
-> - D) abril.
->
-> - E) maio.
->
-> **Gabarito:** D
->
-> **Resolução**
->
-> ⚖️ **Item 38** · NBC TG 47
->
-> 📌 A receita é reconhecida quando o material é ==entregue e aprovado==, ==em abril==, e não ~~no recebimento ou nas fotos~~.
->
-> 🔑 receita · entregue · abril · Regime de Competência
->
-> 🪤 Tirar as fotos em março não conclui a obrigação de entregar o material.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; em janeiro houve apenas a contratação.
->
-> - Letra B: Errada; o recebimento antecipado gera obrigação, não receita.
->
-> - Letra C: Errada; o material ainda não estava finalizado nem entregue.
->
-> - Letra E: Errada; a divulgação pelo cliente não afeta a receita dos fotógrafos.
->
-> 💡 Entregou e aprovou, reconheceu.
->
+(e) o cliente aceitou o ativo – o aceite do ativo pelo cliente pode indicar que ele obteve a capacidade de direcionar o uso do ativo e de obter substancialmente a totalidade dos benefícios restantes desse ativo. Para avaliar o efeito da cláusula contratual de aceite pelo cliente sobre quando o controle do ativo é transferido, a entidade deve considerar a orientação dos itens B83 a B86. Mensuração do progresso para a satisfação completa de obrigação de performance
 
-> **Pegadinha provável:** Tirar as fotos em março não conclui a obrigação de entregar o material.
 
 **Art. 182 · Lei 6.404**
 
@@ -2257,47 +1427,6 @@ d) (Revogada pela Lei nº 11.638, de 28/12/2007)
 
 § 5º As ações em tesouraria deverão ser destacadas no balanço como dedução da conta do ==patrimônio líquido== que registrar a origem dos recursos aplicados na sua aquisição.
 
-
-> **Como já foi cobrado — FGV / 2024**
->
-> De acordo com a redação dada pela Lei nº 11.941/09 em relação à Lei nº 6.404/76, são classificados como ajustes de avaliação patrimonial, as contrapartidas de aumentos ou diminuições de valor atribuídos a elementos do ativo e do passivo, em decorrência da sua avaliação a valor justo, enquanto não computadas no resultado do exercício em obediência a(o):
->
-> - A) Regime de competência.
->
-> - B) Essência sobre a forma.
->
-> - C) Premissa da continuidade operacional.
->
-> - D) Característica qualitativa da tempestividade.
->
-> - E) Característica qualitativa da comparabilidade.
->
-> **Gabarito:** A
->
-> **Resolução**
->
-> ⚖️ **Art. 182** ▸ **§ 3º** · Lei 6.404/1976
->
-> 📌 A variação a valor justo fica no patrimônio líquido até transitar pelo resultado, conforme o ==regime de competência==, e não ~~outro princípio ou característica qualitativa~~.
->
-> 🔑 ajustes de avaliação patrimonial · valor justo · resultado do exercício · competência
->
-> 🪤 Os demais conceitos contábeis soam plausíveis, mas não constam da redação legal.
->
-> ⚠️ ERROS
->
-> - Letra B: Errada; trata da representação da realidade econômica, não citada na regra.
->
-> - Letra C: Errada; a continuidade é premissa de elaboração, não o critério de transferência ao resultado.
->
-> - Letra D: Errada; refere-se à informação disponível a tempo de decidir.
->
-> - Letra E: Errada; refere-se à possibilidade de comparar informações.
->
-> 💡 Ajuste espera no PL até a competência chamar ao resultado.
->
-
-> **Pegadinha provável:** Os demais conceitos contábeis soam plausíveis, mas não constam da redação legal.
 
 **Palavras-chave:** regime de competência · despesa · regime de caixa · receita · patrimônio líquido · salário · fevereiro · abril
 
@@ -2382,16 +1511,6 @@ O ==nível de detalhamento== da escrituração contábil deve estar alinhado às
 >
 > 🪤 Supor que a norma contábil fixa um plano de contas único; só o regulador setorial pode exigi-lo.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; a Interpretação não sugere nem impõe plano de contas.
->
-> - Letra B: Errada; o detalhamento é proporcional à complexidade das operações e aos requisitos de informação.
->
-> - Letra D: Errada; o detalhamento deve atender às necessidades de informação dos usuários.
->
-> - Letra E: Errada; a Interpretação aplica-se a todas as entidades, independentemente de natureza e porte.
->
 > 💡 Detalhe sob medida: quem manda no plano de contas é o usuário (ou o regulador).
 >
 
@@ -2427,16 +1546,6 @@ A escrituração em forma contábil de que trata o item 5 deve conter, no mínim
 > 🔑 lançamento · partidas dobradas · histórico · conta devedora · conta credora · valor
 >
 > 🪤 Inventar requisito formal (assinatura por lançamento) que a norma não exige; as assinaturas são formalidades dos livros e das demonstrações.
->
-> ⚠️ ERROS
->
-> - Letra B: Errada; a data do registro integra o conteúdo mínimo.
->
-> - Letra C: Errada; as contas devedora e credora integram o conteúdo mínimo.
->
-> - Letra D: Errada; o histórico ou o código padronizado integra o conteúdo mínimo.
->
-> - Letra E: Errada; a identificação unívoca do lançamento integra o conteúdo mínimo.
 >
 > 💡 Lançamento = data, débito, crédito, histórico, valor, identificação.
 >
@@ -2474,16 +1583,6 @@ A escrituração contábil deve ser executada: a) em idioma e em moeda corrente 
 >
 > 🪤 Admitir correção por rasura 'ressalvada'; a norma veda emendas e rasuras.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; a escrituração é em idioma e moeda corrente nacionais.
->
-> - Letra B: Errada; a norma exige ausência de entrelinhas, borrões, rasuras ou emendas.
->
-> - Letra C: Errada; a escrituração deve basear-se em documentos ou elementos que evidenciem os fatos, sem dispensa por valor.
->
-> - Letra D: Errada; a ordem cronológica de dia, mês e ano é exigida.
->
 > 💡 Nada de rasura: estorno e lançamento novo.
 >
 
@@ -2519,16 +1618,6 @@ Admite-se o uso de códigos e/ou abreviaturas, nos históricos dos lançamentos,
 > 🔑 histórico · códigos · abreviaturas · permanentes e uniformes · Livro Diário
 >
 > 🪤 Deixar o significado dos códigos só em manual interno.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; a norma admite códigos e abreviaturas, observadas as condições.
->
-> - Letra B: Errada; o significado deve constar do Diário ou de registro especial formalizado.
->
-> - Letra D: Errada; devem ser permanentes e uniformes, não variáveis por lançador.
->
-> - Letra E: Errada; o significado deve constar do Diário ou de registro especial com as formalidades extrínsecas.
 >
 > 💡 Código vale se for fixo, igual para todos e explicado no livro.
 >
@@ -2612,16 +1701,6 @@ No ==Livro Diário== devem ser lançadas, em ==ordem cronológica==, com individ
 >
 > 🪤 Confundir Diário (cronológico) com Razão (por conta).
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; o Diário registra todas as operações e fatos que provoquem variações patrimoniais.
->
-> - Letra B: Errada; essa é a lógica do Livro Razão; o Diário segue ordem cronológica.
->
-> - Letra C: Errada; exige-se individualização e clareza de todas as operações.
->
-> - Letra D: Errada; exige-se referência ao documento probante em cada lançamento.
->
 > 💡 Diário = o que aconteceu, quando; Razão = cada conta e seu saldo.
 >
 
@@ -2657,16 +1736,6 @@ Os livros contábeis obrigatórios, entre eles o ==Livro Diário== e o Livro Raz
 > 🔑 formalidades extrínsecas · encadernação · folhas numeradas · termo de abertura · termo de encerramento
 >
 > 🪤 Trocar formalidades do livro em papel pelas do livro digital.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; a norma exige encadernação e numeração sequencial das folhas.
->
-> - Letra B: Errada; os termos são assinados pelo titular ou representante legal e pelo profissional.
->
-> - Letra D: Errada; exige-se também a assinatura do profissional da contabilidade habilitado.
->
-> - Letra E: Errada; a assinatura digital é a formalidade dos livros em forma digital.
 >
 > 💡 Papel: encaderna, numera, termos; digital: assinatura digital.
 >
@@ -2704,16 +1773,6 @@ Os livros contábeis obrigatórios, entre eles o ==Livro Diário== e o Livro Raz
 >
 > 🪤 Achar que autenticação é sempre obrigatória, ou que só o contador assina.
 >
-> ⚠️ ERROS
->
-> - Letra B: Errada; a assinatura digital pela entidade e pelo profissional é formalidade exigida.
->
-> - Letra C: Errada; isso é formalidade do livro em forma não digital.
->
-> - Letra D: Errada; a assinatura digital é da entidade e do profissional.
->
-> - Letra E: Errada; a autenticação é exigida quando houver legislação específica que a determine.
->
 > 💡 Digital = duas assinaturas digitais; autentica se a lei específica mandar.
 >
 
@@ -2749,16 +1808,6 @@ As demonstrações contábeis devem ser transcritas no ==Livro Diário==, comple
 > 🔑 demonstrações contábeis · transcrição · Livro Diário · assinaturas
 >
 > 🪤 Trocar o livro (Razão no lugar do Diário) ou o signatário (auditor no lugar do contador).
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; a transcrição é no Diário e exige assinaturas.
->
-> - Letra B: Errada; exige-se assinatura do titular ou representante legal e do profissional.
->
-> - Letra C: Errada; as assinaturas exigidas são do titular ou representante legal e do profissional da contabilidade.
->
-> - Letra E: Errada; a norma exige a transcrição no Livro Diário.
 >
 > 💡 Balanço no Diário, com duas assinaturas: dono e contador.
 >
@@ -2796,16 +1845,6 @@ Quando o ==Livro Diário== e o Livro Razão forem gerados por processo que utili
 >
 > 🪤 Escolher livros fiscais ou auxiliares conhecidos no lugar do registro indicado na norma.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; a norma indica o registro Balancetes Diários e Balanços, não o de inventário.
->
-> - Letra C: Errada; o Livro Caixa não substitui o registro exigido para fichas ou folhas soltas.
->
-> - Letra D: Errada; registro auxiliar de duplicatas não é o registro indicado para esse caso.
->
-> - Letra E: Errada; a norma exige o registro específico para Diário e Razão gerados em fichas ou folhas soltas.
->
 > 💡 Folha solta pede Balancetes Diários e Balanços.
 >
 
@@ -2816,92 +1855,10 @@ Quando o ==Livro Diário== e o Livro Razão forem gerados por processo que utili
 Em caso de escrituração contábil em forma digital, não há necessidade de impressão e ==encadernação== em forma de livro, porém o arquivo magnético autenticado pelo ==registro público== competente deve ser mantido pela entidade.
 
 
-> **Como já foi cobrado (questão inédita)**
->
-> Em caso de escrituração contábil em forma digital, a ITG 2000 estabelece que:
->
-> - A) é sempre obrigatória a impressão e a encadernação em forma de livro.
->
-> - B) a entidade fica dispensada de manter o arquivo, cabendo a guarda ao órgão de registro.
->
-> - C) não há necessidade de impressão e encadernação em forma de livro, mas o arquivo magnético autenticado pelo registro público competente deve ser mantido pela entidade.
->
-> - D) é obrigatória a impressão apenas das demonstrações contábeis, para arquivo em livro.
->
-> - E) o arquivo deve ser mantido pela entidade, sem necessidade de autenticação pelo registro público competente.
->
-> **Gabarito:** C
->
-> **Resolução**
->
-> ⚖️ **Item 17** · ITG 2000
->
-> 📌 Escrituração ==digital== dispensa impressão e encadernação, mas a entidade mantém o arquivo magnético autenticado pelo registro público competente.
->
-> 🔑 escrituração digital · arquivo magnético · autenticação · impressão · encadernação
->
-> 🪤 Imaginar que digital dispensa também a guarda do arquivo.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; a norma dispensa impressão e encadernação na escrituração digital.
->
-> - Letra B: Errada; o arquivo magnético autenticado deve ser mantido pela entidade.
->
-> - Letra D: Errada; não se exige impressão em forma de livro.
->
-> - Letra E: Errada; o item prevê que o arquivo magnético mantido seja autenticado pelo registro público competente.
->
-> 💡 Digital: sem papel, com arquivo guardado.
->
-
-> **Pegadinha provável:** Imaginar que digital dispensa também a guarda do arquivo.
-
 **Art. 19 · ITG 2000**
 
 A entidade é responsável pelo ==registro público== de livros contábeis em órgão competente e por averbações exigidas pela legislação de recuperação judicial, sendo atribuição do profissional de contabilidade a comunicação formal dessas exigências à entidade. Escrituração contábil de filial
 
-
-> **Como já foi cobrado (questão inédita)**
->
-> De acordo com a ITG 2000, a responsabilidade pelo registro público de livros contábeis em órgão competente e por averbações exigidas pela legislação de recuperação judicial é:
->
-> - A) exclusiva do profissional da contabilidade, que responde sozinho pelo registro.
->
-> - B) do Conselho Regional de Contabilidade, que promove o registro dos livros.
->
-> - C) do auditor independente, quando a entidade for auditada.
->
-> - D) do profissional da contabilidade, cabendo à entidade apenas fiscalizar o cumprimento.
->
-> - E) da entidade, cabendo ao profissional da contabilidade a comunicação formal dessas exigências à entidade.
->
-> **Gabarito:** E
->
-> **Resolução**
->
-> ⚖️ **Item 19** · ITG 2000
->
-> 📌 A ==entidade== responde pelo registro público dos livros e averbações; ao profissional cabe a ==comunicação formal== dessas exigências.
->
-> 🔑 registro público · livros contábeis · recuperação judicial · averbações · comunicação formal
->
-> 🪤 Atribuir ao contador a responsabilidade pelo registro, quando a norma só lhe atribui o dever de comunicar.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; o registro público é responsabilidade da entidade; o profissional comunica a exigência.
->
-> - Letra B: Errada; a norma atribui a responsabilidade à entidade.
->
-> - Letra C: Errada; a norma não atribui essa responsabilidade ao auditor.
->
-> - Letra D: Errada; à entidade cabe a responsabilidade; ao profissional, comunicar formalmente.
->
-> 💡 Entidade registra; contador avisa por escrito.
->
-
-> **Pegadinha provável:** Atribuir ao contador a responsabilidade pelo registro, quando a norma só lhe atribui o dever de comunicar.
 
 **Art. 177 · Lei 6.404**
 
@@ -2919,49 +1876,12 @@ II - (revogado). (Parágrafo com redação dada pela Lei nº 11.941, de 27/5/200
 
 § 4º As demonstrações financeiras serão assinadas pelos administradores e por contabilistas legalmente habilitados.
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+§ 5º As normas expedidas pela Comissão de Valores Mobiliários a que se refere o § 3º deste artigo deverão ser elaboradas em consonância com os padrões internacionais de contabilidade adotados nos principais mercados de valores mobiliários. (Parágrafo acrescido pela Lei nº 11.638, de 28/12/2007)
 
+§ 6º As companhias fechadas poderão optar por observar as normas sobre demonstrações financeiras expedidas pela Comissão de Valores Mobiliários para as companhias abertas. (Parágrafo acrescido pela Lei nº 11.638, de 28/12/2007)
 
-> **Como já foi cobrado (questão inédita)**
->
-> Nos termos da Lei nº 6.404/1976, a companhia deve observar as disposições da lei tributária, ou de legislação especial sobre a atividade que constitui seu objeto, que prescrevam métodos ou critérios contábeis diferentes ou determinem registros, lançamentos ou ajustes:
->
-> - A) exclusivamente em livros ou registros auxiliares, sem qualquer modificação da escrituração mercantil e das demonstrações reguladas pela Lei.
->
-> - B) diretamente na escrituração mercantil, alterando as demonstrações financeiras.
->
-> - C) nas demonstrações financeiras, desde que haja nota explicativa.
->
-> - D) somente após aprovação da Comissão de Valores Mobiliários.
->
-> - E) nos registros permanentes, em substituição aos princípios de contabilidade geralmente aceitos.
->
-> **Gabarito:** A
->
-> **Resolução**
->
-> ⚖️ **Art. 177** ▸ **§ 2º** · Lei 6.404/1976
->
-> 📌 Critérios da lei tributária ou de legislação especial ficam ==exclusivamente em livros ou registros auxiliares==, sem modificar a escrituração mercantil.
->
-> 🔑 escrituração mercantil · registros auxiliares · lei tributária · demonstrações financeiras
->
-> 🪤 Aceitar que o critério fiscal contamine a escrituração societária.
->
-> ⚠️ ERROS
->
-> - Letra B: Errada; a Lei determina que sejam feitos em registros auxiliares, sem alterar a escrituração mercantil.
->
-> - Letra C: Errada; o critério diferente não altera as demonstrações reguladas pela Lei; vai para registros auxiliares.
->
-> - Letra D: Errada; a regra independe de aprovação da CVM.
->
-> - Letra E: Errada; a escrituração mantém os princípios de contabilidade; os ajustes especiais ficam em registros auxiliares.
->
-> 💡 Fisco no auxiliar; contabilidade societária intacta.
->
+§ 7º (Revogado pela Medida Provisória nº 449, de 3/12/2008, convertida na Lei nº 11.941, de 27/5/2009)
 
-> **Pegadinha provável:** Aceitar que o critério fiscal contamine a escrituração societária.
 
 **Palavras-chave:** ordem cronológica · livro diário · encadernação · autenticação · registro público · duplicatas a pagar · despesas com juros · bancos
 
@@ -3052,16 +1972,6 @@ Quando o Livro Diário e o Livro Razão forem gerados por processo que utilize f
 > 🔑 fichas · folhas soltas · Balancetes Diários e Balanços · Diário · Razão
 >
 > 🪤 Trocar o nome do registro por livros fiscais ou societários de nomes parecidos.
->
-> ⚠️ ERROS
->
-> - Letra B: Errada; a ITG 2000 não indica o registro de inventário para esse caso.
->
-> - Letra C: Errada; o Livro Caixa não substitui Diário e Razão gerados por fichas.
->
-> - Letra D: Errada; a ITG 2000 não indica esse registro para essa hipótese.
->
-> - Letra E: Errada; livro de atas é societário, estranho à escrituração contábil descrita.
 >
 > 💡 Folhas soltas → Balancetes Diários e Balanços.
 >
@@ -3157,16 +2067,6 @@ O emissor de instrumento financeiro deve classificar o instrumento, ou parte de 
 >
 > 🪤 Resultado financeiro é efeito na demonstração do resultado, e não uma classe de instrumento.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; omite o passivo financeiro, classificação típica do emissor.
->
-> - Letra C: Errada; inclui o resultado financeiro e omite o passivo.
->
-> - Letra D: Errada; inclui o resultado financeiro e omite o ativo.
->
-> - Letra E: Errada; o resultado financeiro não é classificação de instrumento.
->
 > 💡 Classes: ativo, passivo ou patrimônio.
 >
 
@@ -3203,20 +2103,141 @@ O reconhecimento dos efeitos de operação comercial, decorrente de contrato com
 >
 > 🪤 A regra geral é receita financeira, mas muda quando o financiamento faz parte da atividade operacional.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; o financiamento é atividade da entidade, e não item eventual.
->
-> - Letra C: Errada; é a regra geral, afastada porque financiar vendas é segmento operacional.
->
-> - Letra D: Errada; a reversão de ajuste em ativo gera receita, e não despesa.
->
-> - Letra E: Errada; reversão de ajuste em ativo não é despesa.
->
 > 💡 Financiar é o negócio: juro vira receita operacional.
 >
 
 > **Pegadinha provável:** A regra geral é receita financeira, mas muda quando o financiamento faz parte da atividade operacional.
+
+**Art. 10 · NBC TG 50**
+
+O ==contrato de seguro== pode conter um ou mais componentes que estariam dentro do alcance de outra norma se fossem contratos separados. Por exemplo, o ==contrato de seguro== pode incluir componente de investimento ou componente de serviço que não seja ==contrato de seguro== (ou ambos). A entidade deve aplicar os itens 11 a 13 para identificar e contabilizar os componentes do contrato.
+
+
+> **Como já foi cobrado — FGV / 2025**
+>
+> Considere que uma seguradora ofereça um produto chamado “Vida Investimentos”. O contrato prevê o pagamento de um benefício no montante de R$ 1 milhão ao beneficiário, caso o segurado faleça durante o período de vigência do contrato. Adicionalmente à cobertura em caso de morte, vinte por cento dos prêmios pagos pelo segurado são direcionados para um fundo composto por ações e títulos de renda fixa, e o saldo acumulado nesse fundo poderá ser resgatado pelo segurado a partir de um determinado período ou, em caso de morte, utilizado para aumentar o benefício. Além disso, como forma de tornar o “Vida Investimentos” mais atrativo para seus clientes, a seguradora incluiu no contrato um serviço de consultoria para o planejamento financeiro pessoal, em que, periodicamente, o segurado receberá orientações sobre investimentos, aposentadoria e planejamento fiscal. De acordo com a NBC TG 50 - CONTRATOS DE SEGURO, itens 10 a 13, a entidade supervisionada deve
+>
+> - A) contabilizar esses componentes separadamente, utilizando (i) a NBC TG 50 - CONTRATOS DE SEGURO, para o componente de seguro, pois aqui há transferência de risco financeiro significativo em caso de morte do segurado; (ii) a NBC TG 48 - INSTRUMENTOS FINANCEIROS, para o fundo de investimento, já que não transfere risco significativo de seguro, se tratando claramente de um investimento; e (iii) a NBC TG 47 - RECEITA DE CONTRATO COM CLIENTE, já que esse serviço não se configura como investimento e nem como seguro.
+>
+> - B) contabilizar esse produto de acordo com a NBC TG 48 - INSTRUMENTOS FINANCEIROS, pois embora corresponda à definição de um contrato de seguro, o “Vida Investimentos” tem como finalidade principal a prestação de serviços de investimentos e planejamento financeiro pessoal.
+>
+> - C) contabilizar esses componentes separadamente, utilizando (i) a NBC TG 50 - CONTRATOS DE SEGURO, para o componente de seguro, pois aqui há transferência de risco financeiro significativo em caso de morte do segurado; e (ii) a NBC TG 48 - INSTRUMENTOS FINANCEIROS, para o fundo de investimento, já que não transfere risco significativo de seguro, se tratando claramente de um investimento. Nesse caso não se aplica a NBC TG 47 - RECEITA DE CONTRATO COM CLIENTE, pois, em essência, a consultoria é um custo de marketing.
+>
+> - D) contabilizar esse produto de acordo com a NBC TG 47 - RECEITA DE CONTRATO COM CLIENTE, pois embora corresponda à definição de um contrato de seguro, o “Vida Investimentos” têm como finalidade principal a prestação de serviços de investimentos e planejamento financeiro pessoal.
+>
+> - E) contabilizar esse produto de acordo com a NBC TG 39 - INSTRUMENTOS FINANCEIROS: APRESENTAÇÃO, pois embora corresponda à definição de um contrato de seguro, o “Vida Investimentos” também está sujeito às normas contábeis de instrumentos financeiros, devido ao fundo de investimento que faz parte do contrato.
+>
+> **Gabarito:** A
+>
+> **Resolução**
+>
+> ⚖️ **Itens 10 a 13** · NBC TG 50
+>
+> 📌 Os componentes são ==separados==: seguro, investimento como instrumento financeiro e consultoria como ==receita de cliente==, e não ~~tudo em uma só norma~~.
+>
+> 🔑 separadamente · fundo · consultoria · componente de seguro
+>
+> ⚠️ A alternativa fala em risco financeiro, mas o que caracteriza o seguro é o risco de seguro. A separação do investimento exige que ele seja distinto.
+>
+> 🪤 A consultoria não é custo de marketing: é serviço prometido ao cliente.
+>
+> 💡 Seguro: TG 50. Investimento distinto: TG 48. Serviço distinto: TG 47.
+>
+
+> **Pegadinha provável:** A consultoria não é custo de marketing: é serviço prometido ao cliente.
+
+**Art. 11 · NBC TG 50**
+
+A entidade deve:
+
+(a) aplicar a NBC TG 48 para determinar se existe derivativo embutido a ser separado e, se houver, como contabilizar esse derivativo;
+
+(b) separar do ==contrato de seguro== principal o componente de investimento se, e somente se, esse componente de investimento for distinto (ver itens B31 e B32). A entidade deve aplicar a NBC TG 48 para contabilizar o componente de investimento separado, a menos que se trate de um contrato de investimento com características de participação discricionária no alcance da NBC TG 50 (ver item 3(c)).
+
+
+> **Como já foi cobrado — FGV / 2025**
+>
+> Considere que uma seguradora ofereça um produto chamado “Vida Investimentos”. O contrato prevê o pagamento de um benefício no montante de R$ 1 milhão ao beneficiário, caso o segurado faleça durante o período de vigência do contrato. Adicionalmente à cobertura em caso de morte, vinte por cento dos prêmios pagos pelo segurado são direcionados para um fundo composto por ações e títulos de renda fixa, e o saldo acumulado nesse fundo poderá ser resgatado pelo segurado a partir de um determinado período ou, em caso de morte, utilizado para aumentar o benefício. Além disso, como forma de tornar o “Vida Investimentos” mais atrativo para seus clientes, a seguradora incluiu no contrato um serviço de consultoria para o planejamento financeiro pessoal, em que, periodicamente, o segurado receberá orientações sobre investimentos, aposentadoria e planejamento fiscal. De acordo com a NBC TG 50 - CONTRATOS DE SEGURO, itens 10 a 13, a entidade supervisionada deve
+>
+> - A) contabilizar esses componentes separadamente, utilizando (i) a NBC TG 50 - CONTRATOS DE SEGURO, para o componente de seguro, pois aqui há transferência de risco financeiro significativo em caso de morte do segurado; (ii) a NBC TG 48 - INSTRUMENTOS FINANCEIROS, para o fundo de investimento, já que não transfere risco significativo de seguro, se tratando claramente de um investimento; e (iii) a NBC TG 47 - RECEITA DE CONTRATO COM CLIENTE, já que esse serviço não se configura como investimento e nem como seguro.
+>
+> - B) contabilizar esse produto de acordo com a NBC TG 48 - INSTRUMENTOS FINANCEIROS, pois embora corresponda à definição de um contrato de seguro, o “Vida Investimentos” tem como finalidade principal a prestação de serviços de investimentos e planejamento financeiro pessoal.
+>
+> - C) contabilizar esses componentes separadamente, utilizando (i) a NBC TG 50 - CONTRATOS DE SEGURO, para o componente de seguro, pois aqui há transferência de risco financeiro significativo em caso de morte do segurado; e (ii) a NBC TG 48 - INSTRUMENTOS FINANCEIROS, para o fundo de investimento, já que não transfere risco significativo de seguro, se tratando claramente de um investimento. Nesse caso não se aplica a NBC TG 47 - RECEITA DE CONTRATO COM CLIENTE, pois, em essência, a consultoria é um custo de marketing.
+>
+> - D) contabilizar esse produto de acordo com a NBC TG 47 - RECEITA DE CONTRATO COM CLIENTE, pois embora corresponda à definição de um contrato de seguro, o “Vida Investimentos” têm como finalidade principal a prestação de serviços de investimentos e planejamento financeiro pessoal.
+>
+> - E) contabilizar esse produto de acordo com a NBC TG 39 - INSTRUMENTOS FINANCEIROS: APRESENTAÇÃO, pois embora corresponda à definição de um contrato de seguro, o “Vida Investimentos” também está sujeito às normas contábeis de instrumentos financeiros, devido ao fundo de investimento que faz parte do contrato.
+>
+> **Gabarito:** A
+>
+> **Resolução**
+>
+> ⚖️ **Itens 10 a 13** · NBC TG 50
+>
+> 📌 Os componentes são ==separados==: seguro, investimento como instrumento financeiro e consultoria como ==receita de cliente==, e não ~~tudo em uma só norma~~.
+>
+> 🔑 separadamente · fundo · consultoria · componente de seguro
+>
+> ⚠️ A alternativa fala em risco financeiro, mas o que caracteriza o seguro é o risco de seguro. A separação do investimento exige que ele seja distinto.
+>
+> 🪤 A consultoria não é custo de marketing: é serviço prometido ao cliente.
+>
+> 💡 Seguro: TG 50. Investimento distinto: TG 48. Serviço distinto: TG 47.
+>
+
+> **Pegadinha provável:** A consultoria não é custo de marketing: é serviço prometido ao cliente.
+
+**Art. 12 · NBC TG 50**
+
+Após aplicar o item 11 para separar quaisquer fluxos de caixa relativos a derivativos embutidos e componentes de investimento distintos, a entidade deve separar do ==contrato de seguro== principal qualquer promessa de transferir ao titular de apólice bens distintos ou serviços não relacionados a seguro, aplicando o item 7 da NBC TG 47. A entidade deve contabilizar essas promessas aplicando a NBC TG 47. Ao aplicar o item 7 da NBC TG 47 para separar a promessa, a entidade deve aplicar os itens B33 a B35 desta norma e, no reconhecimento inicial deve:
+
+(a) aplicar a NBC TG 47 para atribuir os fluxos de entrada de caixa entre o componente de seguro e quaisquer promessas de fornecer bens distintos ou serviços não relacionados a seguro; e
+
+(b) atribuir os fluxos de saída de caixa entre o componente de seguro e quaisquer bens prometidos ou serviços não relacionados a seguro contabilizados, aplicando a NBC TG 47 de modo que:
+
+(i) fluxos de saída de caixa que se relacionem diretamente a cada componente sejam atribuídos a esse componente; e
+
+(ii) quaisquer fluxos de saída de caixa remanescentes sejam atribuídos sistemática e racionalmente, refletindo os fluxos de saída de caixa que a entidade esperaria que ocorressem se esse componente fosse contrato separado.
+
+
+> **Como já foi cobrado — FGV / 2025**
+>
+> Considere que uma seguradora ofereça um produto chamado “Vida Investimentos”. O contrato prevê o pagamento de um benefício no montante de R$ 1 milhão ao beneficiário, caso o segurado faleça durante o período de vigência do contrato. Adicionalmente à cobertura em caso de morte, vinte por cento dos prêmios pagos pelo segurado são direcionados para um fundo composto por ações e títulos de renda fixa, e o saldo acumulado nesse fundo poderá ser resgatado pelo segurado a partir de um determinado período ou, em caso de morte, utilizado para aumentar o benefício. Além disso, como forma de tornar o “Vida Investimentos” mais atrativo para seus clientes, a seguradora incluiu no contrato um serviço de consultoria para o planejamento financeiro pessoal, em que, periodicamente, o segurado receberá orientações sobre investimentos, aposentadoria e planejamento fiscal. De acordo com a NBC TG 50 - CONTRATOS DE SEGURO, itens 10 a 13, a entidade supervisionada deve
+>
+> - A) contabilizar esses componentes separadamente, utilizando (i) a NBC TG 50 - CONTRATOS DE SEGURO, para o componente de seguro, pois aqui há transferência de risco financeiro significativo em caso de morte do segurado; (ii) a NBC TG 48 - INSTRUMENTOS FINANCEIROS, para o fundo de investimento, já que não transfere risco significativo de seguro, se tratando claramente de um investimento; e (iii) a NBC TG 47 - RECEITA DE CONTRATO COM CLIENTE, já que esse serviço não se configura como investimento e nem como seguro.
+>
+> - B) contabilizar esse produto de acordo com a NBC TG 48 - INSTRUMENTOS FINANCEIROS, pois embora corresponda à definição de um contrato de seguro, o “Vida Investimentos” tem como finalidade principal a prestação de serviços de investimentos e planejamento financeiro pessoal.
+>
+> - C) contabilizar esses componentes separadamente, utilizando (i) a NBC TG 50 - CONTRATOS DE SEGURO, para o componente de seguro, pois aqui há transferência de risco financeiro significativo em caso de morte do segurado; e (ii) a NBC TG 48 - INSTRUMENTOS FINANCEIROS, para o fundo de investimento, já que não transfere risco significativo de seguro, se tratando claramente de um investimento. Nesse caso não se aplica a NBC TG 47 - RECEITA DE CONTRATO COM CLIENTE, pois, em essência, a consultoria é um custo de marketing.
+>
+> - D) contabilizar esse produto de acordo com a NBC TG 47 - RECEITA DE CONTRATO COM CLIENTE, pois embora corresponda à definição de um contrato de seguro, o “Vida Investimentos” têm como finalidade principal a prestação de serviços de investimentos e planejamento financeiro pessoal.
+>
+> - E) contabilizar esse produto de acordo com a NBC TG 39 - INSTRUMENTOS FINANCEIROS: APRESENTAÇÃO, pois embora corresponda à definição de um contrato de seguro, o “Vida Investimentos” também está sujeito às normas contábeis de instrumentos financeiros, devido ao fundo de investimento que faz parte do contrato.
+>
+> **Gabarito:** A
+>
+> **Resolução**
+>
+> ⚖️ **Itens 10 a 13** · NBC TG 50
+>
+> 📌 Os componentes são ==separados==: seguro, investimento como instrumento financeiro e consultoria como ==receita de cliente==, e não ~~tudo em uma só norma~~.
+>
+> 🔑 separadamente · fundo · consultoria · componente de seguro
+>
+> ⚠️ A alternativa fala em risco financeiro, mas o que caracteriza o seguro é o risco de seguro. A separação do investimento exige que ele seja distinto.
+>
+> 🪤 A consultoria não é custo de marketing: é serviço prometido ao cliente.
+>
+> 💡 Seguro: TG 50. Investimento distinto: TG 48. Serviço distinto: TG 47.
+>
+
+> **Pegadinha provável:** A consultoria não é custo de marketing: é serviço prometido ao cliente.
+
+**Art. 13 · NBC TG 50**
+
+Após aplicar os itens 11 e 12, a entidade deve aplicar esta norma a todos os componentes remanescentes do ==contrato de seguro== principal. Doravante, todas as referências nesta norma a derivativos embutidos referem-se a derivativos que não foram separados do ==contrato de seguro== principal e todas as referências a componentes de investimento referemse a componentes de investimento que não foram separados do ==contrato de seguro== principal (exceto aquelas referências nos itens B31 e B32). Nível de agregação de contratos de seguro
+
 
 **Art. 11 · NBC TG 39**
 
@@ -3240,47 +2261,17 @@ Os termos seguintes são utilizados nesta Norma com os seguintes significados: I
 
 (a) uma obrigação contratual de:
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+(i) entregar caixa ou outro ativo financeiro a outra entidade; ou
 
+(ii) trocar ativos financeiros ou passivos financeiros com outra entidade sob condições que são potencialmente desfavoráveis para a entidade; ou
 
-> **Como já foi cobrado — FGV / 2024**
->
-> Analise os cenários a seguir. 1. O vendedor recebe ações da adquirente no valor de 50 se os lucros acumulados da adquirida durante um período de três anos forem de pelo menos 20. 2. O vendedor recebe 50 ações da adquirente se os lucros acumulados da adquirida durante um período de três anos forem de pelo menos 20. 3. O vendedor recebe 50 ações do adquirente se os lucros acumulados da adquirida durante um período de três anos forem de pelo menos 20, e 100 ações se os lucros forem de pelo menos 40. 4. O vendedor recebe uma ação do adquirente para cada 1 de lucro superior a 10. Considerando as informações apresentadas, o inspetor da CVM identificou que cada prestação contingente, em cada um dos cenários, será classificada, respectivamente, como:
->
-> - A) passivo, patrimônio líquido, passivo e passivo;
->
-> - B) patrimônio líquido, passivo, patrimônio líquido e patrimônio líquido;
->
-> - C) patrimônio líquido, patrimônio líquido, patrimônio líquido e patrimônio líquido;
->
-> - D) patrimônio líquido, patrimônio líquido, passivo e passivo;
->
-> - E) passivo, passivo, patrimônio líquido e patrimônio líquido.
->
-> **Gabarito:** A
->
-> **Resolução**
->
-> ⚖️ **Item 11** · NBC TG 39
->
-> 📌 Número ==fixo== de ações em condição única é patrimônio; quantidade ==variável== gera passivo, e não ~~patrimônio em todos~~.
->
-> 🔑 prestação contingente · ações · lucros acumulados · patrimônio líquido · passivo
->
-> 🪤 No terceiro cenário, as quantidades são fixas em cada faixa, mas o total a entregar varia.
->
-> ⚠️ ERROS
->
-> - Letra B: Errada; o primeiro cenário entrega quantidade variável de ações e é passivo.
->
-> - Letra C: Errada; apenas o segundo cenário atende à quantidade fixa.
->
-> - Letra D: Errada; o primeiro cenário tem valor fixo pago em ações, logo é passivo.
->
-> - Letra E: Errada; o segundo cenário é patrimônio e os dois últimos são passivo.
->
+(b) contrato que será ou poderá ser liquidado por instrumentos patrimoniais da própria entidade, e seja:
 
-> **Pegadinha provável:** No terceiro cenário, as quantidades são fixas em cada faixa, mas o total a entregar varia.
+(i) um não derivativo no qual a entidade é ou pode ser obrigada a entregar um número variável de instrumentos patrimoniais da entidade; ou
+
+(ii) um derivativo que será ou poderá ser liquidado de outra forma que não pela troca de um montante fixo em caixa, ou outro ativo financeiro, por um número fixo de instrumentos patrimoniais da própria entidade. Para esse propósito, os instrumentos patrimoniais da entidade não incluem instrumentos financeiros com opção de venda que são classificados como instrumentos patrimoniais de acordo com os itens 16A e 16B, instrumentos que imponham à entidade a obrigação de entregar à outra parte um pro rata de parte dos ativos líquidos da entidade apenas na liquidação e são classificados como instrumentos patrimoniais de acordo com os itens 16C e 16D, ou instrumentos que são contratos para futuro recebimento ou entrega de instrumentos patrimoniais da própria entidade. Como uma exceção, um instrumento que satisfaça a definição de passivo financeiro é classificado como instrumento patrimonial se tiver todas as características e reunir as condições dos itens 16A e 16B ou dos itens 16C e 16D. Instrumento patrimonial é qualquer contrato que evidencie uma participação nos ativos de uma entidade após a dedução de todos os seus passivos. ==Valor justo== é o preço que seria recebido pela venda de um ativo ou que seria pago pela transferência de um passivo em uma transação não forçada entre participantes do mercado na data de mensuração (ver NBC TG 46 – Mensuração do ==Valor Justo==). (Alterada pela NBC TG 39 (R1)) Instrumento com opção de venda é um instrumento financeiro que dá ao seu detentor o direito de retornar o instrumento ao emissor por caixa, ou outro ativo financeiro, ou retornar automaticamente ao emissor no caso de ==evento futuro incerto==, morte ou aposentadoria do detentor do instrumento.
+  - 
+
 
 **Art. 182 · Lei 6.404**
 
@@ -3304,49 +2295,6 @@ d) (Revogada pela Lei nº 11.638, de 28/12/2007)
 
 § 5º As ações em tesouraria deverão ser destacadas no balanço como dedução da conta do patrimônio líquido que registrar a origem dos recursos aplicados na sua aquisição.
 
-
-> **Como já foi cobrado — FGV / 2024**
->
-> Uma sociedade empresária possui participação acionária de 1% no capital social de um fornecedor, com o único objetivo de facilitar a compra de matéria prima. A flutuação no valor justo dessas ações deve ser apresentada na seguinte conta do balanço patrimonial:
->
-> - A) Reserva de lucros.
->
-> - B) Reserva de capital.
->
-> - C) Ações em Tesouraria.
->
-> - D) Reserva de Lucros a Realizar.
->
-> - E) Ajustes de avaliação patrimonial.
->
-> **Gabarito:** E
->
-> **Resolução**
->
-> ⚖️ **Art. 182** ▸ **§ 3º** · Lei 6.404/1976
->
-> 📌 A oscilação do valor justo da participação estratégica vai para ==Ajustes de avaliação patrimonial==, e não ~~para reservas~~.
->
-> 🔑 participação acionária · fornecedor · valor justo · Ajustes de avaliação patrimonial
->
-> ⚠️ A apresentação fora do resultado pressupõe a opção por outros resultados abrangentes no reconhecimento inicial.
->
-> 🪤 Reservas de lucros e de capital não recebem variação de valor justo.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; reserva de lucros recebe parcelas do lucro já apurado.
->
-> - Letra B: Errada; reserva de capital não registra variação de valor justo.
->
-> - Letra C: Errada; são ações da própria companhia readquiridas.
->
-> - Letra D: Errada; trata de lucros ainda não realizados financeiramente que já passaram pelo resultado.
->
-> 💡 Valor justo fora do resultado: AAP.
->
-
-> **Pegadinha provável:** Reservas de lucros e de capital não recebem variação de valor justo.
 
 **Palavras-chave:** valor justo · risco de seguro significativo · valor presente · custo amortizado · perda · outros resultados abrangentes · contrato de seguro · evento futuro incerto
 
@@ -3437,56 +2385,7 @@ Uma ==provisão== deve ser reconhecida quando:
 >
 > 🪤 Contas redutoras do ativo também são credoras, não só as de passivo.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; omite a perda do intangível e a provisão de garantia, também credoras.
->
-> - Letra B: Errada; omite a provisão de garantia, que é passivo.
->
-> - Letra C: Errada; omite a redutora do intangível.
->
-> - Letra D: Errada; omite a redutora do estoque.
->
 > 💡 Despesa debita; redutora ou passivo credita.
->
-
-> **Como já foi cobrado — FGV / 2026**
->
-> Em janeiro de 2026, uma sociedade empresária reconheceu uma provisão para reestruturação no passivo não circulante. Em relação a esta provisão, analise os seguintes fatos: I. É possível realizar uma estimativa confiável do valor da obrigação II. É possível que será necessária uma saída de recursos que incorporam benefícios econômicos para liquidar a obrigação. III. Espera-se que a obrigação seja extinta em 2026. Está correto o que se afirma em:
->
-> - A) I, apenas.
->
-> - B) I e II, apenas.
->
-> - C) I e III, apenas.
->
-> - D) II e III, apenas.
->
-> - E) I, II e III.
->
-> **Gabarito:** A
->
-> **Resolução**
->
-> ⚖️ **Item 14** · NBC TG 25
->
-> 📌 Só é compatível com a provisão registrada no não circulante a existência de ==estimativa confiável==, e não ~~saída apenas possível ou extinção no mesmo ano~~.
->
-> 🔑 estimativa confiável · provisão · possível · não circulante
->
-> 🪤 A saída precisa ser provável, e não apenas possível; obrigação a extinguir no próprio ano seria circulante.
->
-> ⚠️ ERROS
->
-> - Letra B: Errada; a saída apenas possível não permite reconhecer provisão.
->
-> - Letra C: Errada; extinção esperada no próprio ano não combina com passivo não circulante.
->
-> - Letra D: Errada; reúne os dois fatos incompatíveis e omite o correto.
->
-> - Letra E: Errada; apenas a estimativa confiável é compatível.
->
-> 💡 Provisão: obrigação presente, saída provável e estimativa confiável.
 >
 
 > **Pegadinha provável:** Contas redutoras do ativo também são credoras, não só as de passivo.
@@ -3522,54 +2421,7 @@ A entidade não deve reconhecer um ativo contingente.
 >
 > 🪤 A estimativa confiável do valor não basta para registrar um ativo apenas provável.
 >
-> ⚠️ ERROS
->
-> - Letra B: Errada; a entrada provável exige divulgação.
->
-> - Letra C: Errada; ativo contingente não é registrado, nem contra passivo.
->
-> - Letra D: Errada; a entidade é autora e espera ganho, não tem obrigação.
->
-> - Letra E: Errada; o reconhecimento exigiria ganho praticamente certo.
->
 > 💡 Passivo provável registra; ativo provável só divulga.
->
-
-> **Como já foi cobrado — FGV / 2025**
->
-> Uma sociedade empresária reconheceu um ativo contingente, cujo ganho era considerado possível, em seu ativo realizável a longo prazo por R$ 10.000, que era o seu valor estimado. O auditor afirmou que o procedimento estava incorreto, uma vez que o ativo contingente
->
-> - A) não deve ser reconhecido.
->
-> - B) deve ser reconhecido como receita.
->
-> - C) deve ser reconhecido como ativo circulante.
->
-> - D) não deve ser reconhecido pelo valor estimado.
->
-> - E) deve ser reconhecido apenas quando o ganho é provável.
->
-> **Gabarito:** A
->
-> **Resolução**
->
-> ⚖️ **Item 31** · NBC TG 25
->
-> 📌 Ativo contingente ==não é reconhecido== no balanço, qualquer que seja a ==estimativa==, e não ~~apenas reclassificado~~.
->
-> 🔑 ativo contingente · possível · reconhecido · valor estimado
->
-> 🪤 Mesmo com ganho provável haveria apenas divulgação, não registro.
->
-> ⚠️ ERROS
->
-> - Letra B: Errada; ganho contingente não gera receita.
->
-> - Letra C: Errada; o problema é o reconhecimento, não a classificação circulante.
->
-> - Letra D: Errada; nenhum outro valor tornaria o registro correto.
->
-> - Letra E: Errada; ganho provável só permite divulgação.
 >
 
 > **Pegadinha provável:** A estimativa confiável do valor não basta para registrar um ativo apenas provável.
@@ -3605,54 +2457,7 @@ Quando for ==provável== a entrada de benefícios econômicos, a entidade deve d
 >
 > 🪤 Falar em detalhar os ganhos sugere registro indevido; a divulgação é sucinta e sem antecipar receita.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; ativo contingente não é reconhecido, muito menos no circulante.
->
-> - Letra B: Errada; o prazo longo não autoriza reconhecer ganho apenas provável.
->
-> - Letra C: Errada; não há ativo a registrar nem passivo como contrapartida.
->
-> - Letra D: Errada; a norma pede descrição breve da natureza, não o detalhamento dos ganhos.
->
 > 💡 Ativo provável: só nota.
->
-
-> **Como já foi cobrado — FGV / 2025**
->
-> Em 31/12/2024, uma sociedade empresária divulgou, em notas explicativas, ativos e passivos contingentes. Esses, não foram reconhecidos no Balanço Patrimonial. De acordo com o PRONUNCIAMENTO TÉCNICO CPC 25- PROVISÕES, PASSIVOS CONTINGENTES E ATIVOS CONTINGENTES, pode-se concluir que a entrada de benefícios econômicos e a saída de recursos que incorporam benefícios econômicos eram, respectivamente,
->
-> - A) possível e possível.
->
-> - B) possível e provável.
->
-> - C) provável e provável.
->
-> - D) provável e possível.
->
-> - E) remoto e possível.
->
-> **Gabarito:** D
->
-> **Resolução**
->
-> ⚖️ **Item 89** · NBC TG 25
->
-> 📌 Ativo contingente é divulgado quando a entrada é ==provável==; passivo contingente, em regra quando a saída é possível: ==provável e possível==, e não ~~o inverso~~.
->
-> 🔑 ativos e passivos contingentes · notas explicativas · provável · possível
->
-> 🪤 A ordem pedida é primeiro a entrada e depois a saída.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; ativo contingente apenas possível não é divulgado.
->
-> - Letra B: Errada; troca as probabilidades, e saída provável exigiria provisão.
->
-> - Letra C: Errada; saída provável e estimável seria reconhecida no balanço.
->
-> - Letra E: Errada; entrada remota não é divulgada.
 >
 
 > **Pegadinha provável:** Falar em detalhar os ganhos sugere registro indevido; a divulgação é sucinta e sem antecipar receita.
@@ -3686,50 +2491,7 @@ A entidade não deve reconhecer um ==passivo contingente==.
 >
 > 🪤 A obra suspensa e os gastos já incorridos não transformam a perda possível em provável.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; a indenização é de perda possível e só se divulga.
->
-> - Letra B: Errada; gastos de obra já incorridos não são provisão.
->
-> - Letra C: Errada; soma gastos da obra com indenização de perda possível.
->
 > 💡 Possível não entra no balanço.
->
-
-> **Como já foi cobrado — FGV / 2026**
->
-> O Departamento jurídico da Empresa Ltda. apresentou parecer acerca dos seguintes casos que envolvem situações jurídicas e fiscais em andamento: CASO 1: Autuação Fiscal: Auto de infração recebido do fisco Federal. A probabilidade de perda é avaliada como PROVÁVEL, sendo possível fazer uma estimativa confiável do valor. CASO 2: Ação Cível: Processo movido por um cliente por danos morais. A probabilidade de perda é classificada como POSSÍVEL. CASO 3: Processo Trabalhista: Ação judicial movida por um empregado. Os advogados da empresa classificam a perda como REMOTA. De acordo com as informações do departamento jurídico da empresa e as determinações da NBC TG 25 (R2) – PROVISÕES, PASSIVOS CONTINGENTES E ATIVOS CONTINGENTES, assinale a opção correta a respeito da forma como a empresa deve proceder em relação ao reconhecimento contábil e à evidenciação em notas explicativas para os três casos apresentados.
->
-> - A) CASO 1: Reconhecer a provisão no Passivo e divulgar em notas explicativas; CASO 2: Não reconhecer no Passivo, apenas divulgar como passivo contingente em nota explicativa; CASO 3: Não reconhecer e nem divulgar em notas explicativas.
->
-> - B) CASO 1: Não reconhecer no Passivo, apenas divulgar como passivo contingente em nota explicativa; CASO 2: Reconhecer provisão no Passivo; CASO 3: Não reconhecer no Passivo, apenas divulgar como passivo contingente em nota explicativa.
->
-> - C) CASO 1: Não reconhecer e nem divulgar em notas explicativas; CASO 2: Não reconhecer no Passivo, apenas divulgar como passivo contingente em nota explicativa; CASO 3: Reconhecer provisão no Passivo.
->
-> - D) CASO 1: Reconhecer a provisão no Passivo; CASO 2: Não reconhecer e nem divulgar em notas explicativas; CASO 3: Não reconhecer e nem divulgar em notas explicativas.
->
-> **Gabarito:** A
->
-> **Resolução**
->
-> ⚖️ **Item 14, 27, 28 e 86** · NBC TG 25
->
-> 📌 Provável se ==provisiona e divulga==, possível só se divulga e remota não se registra nem se divulga, e não ~~o contrário~~.
->
-> 🔑 PROVÁVEL · POSSÍVEL · REMOTA · notas explicativas
->
-> 🪤 A provisão reconhecida também exige divulgação, detalhe que derruba a alternativa incompleta.
->
-> ⚠️ ERROS
->
-> - Letra B: Errada; a perda provável exige provisão, a possível não, e a remota não se divulga.
->
-> - Letra C: Errada; inverte o tratamento das causas provável e remota.
->
-> - Letra D: Errada; omite a nota da causa provisionada e a da causa possível.
->
-> 💡 Provável: balanço e nota. Possível: nota. Remota: nada.
 >
 
 > **Pegadinha provável:** A obra suspensa e os gastos já incorridos não transformam a perda possível em provável.
@@ -3765,56 +2527,7 @@ As provisões devem ser reavaliadas em cada data de balanço e ajustadas para re
 >
 > 🪤 Ganhar a causa não cria ativo nem reserva; apenas desfaz a obrigação registrada.
 >
-> ⚠️ ERROS
->
-> - Letra B: Errada; o processo gerava obrigação, e ativo contingente nem é registrado.
->
-> - Letra C: Errada; passivo contingente não é contabilizado, e a causa foi encerrada com êxito.
->
-> - Letra D: Errada; a baixa não transita diretamente para reserva.
->
-> - Letra E: Errada; ajuste de avaliação patrimonial não se relaciona com provisões judiciais.
->
 > 💡 Nasceu no resultado, volta pelo resultado.
->
-
-> **Como já foi cobrado — FGV / 2025**
->
-> Uma loja de eletrodomésticos oferece garantia de 3 meses no momento da venda de seus produtos. Em 2023, a loja reconheceu provisão para garantias de R$ 10.000, a partir da melhor estimativa dos custos para consertos dos produtos. Em 2024, a loja constatou que teve um aumento substancial nas vendas do período. Além disso, não teve despesas relacionadas à garantia dos produtos. Deste modo, a loja deve reconhecer, em 2024, em relação ao reconhecimento no exercício anterior
->
-> - A) despesa financeira.
->
-> - B) receita financeira.
->
-> - C) aumento no estoque.
->
-> - D) reversão da provisão.
->
-> - E) ajuste de exercícios anteriores.
->
-> **Gabarito:** D
->
-> **Resolução**
->
-> ⚖️ **Item 59** · NBC TG 25
->
-> 📌 Garantia vencida sem gastos exige a ==reversão da provisão== do exercício anterior, e não ~~ajuste de exercícios anteriores~~.
->
-> 🔑 garantia · provisão · 3 meses · reversão
->
-> 🪤 Mudança de estimativa afeta o resultado atual, não os lucros acumulados.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; a baixa da provisão não tem natureza financeira e não gera despesa.
->
-> - Letra B: Errada; o efeito é operacional, não financeiro.
->
-> - Letra C: Errada; a garantia não altera o custo do estoque.
->
-> - Letra E: Errada; não há erro anterior, apenas estimativa que não se confirmou.
->
-> 💡 Não vai mais sair recurso: reverte.
 >
 
 > **Pegadinha provável:** Ganhar a causa não cria ativo nem reserva; apenas desfaz a obrigação registrada.
@@ -3824,168 +2537,10 @@ As provisões devem ser reavaliadas em cada data de balanço e ajustadas para re
 São reconhecidas como ==provisão== apenas as obrigações que surgem de eventos passados que existam independentemente de ações futuras da entidade (isto é, a conduta futura dos seus negócios). São exemplos de tais obrigações as penalidades ou os custos de limpeza de danos ambientais ilegais, que em ambos os casos dariam origem na liquidação a uma saída de recursos que incorporam benefícios econômicos independentemente das ações futuras da entidade. De forma similar, a entidade reconhece uma ==provisão== para os custos de descontinuidade de poço de petróleo ou de central elétrica nuclear na medida em que a entidade é obrigada a retificar danos já causados. Por outro lado, devido a pressões comerciais ou exigências legais, a entidade pode pretender ou precisar efetuar gastos para operar de forma particular no futuro (por exemplo, montando filtros de fumaça em certo tipo de fábrica). Dado que a entidade pode evitar os gastos futuros pelas suas próprias ações, por exemplo, alterando o seu modo de operar, ela não tem nenhuma obrigação presente relativamente a esse gasto futuro e nenhuma ==provisão== é reconhecida.
 
 
-> **Como já foi cobrado — FGV / 2026**
->
-> Devido à previsão de chuvas intensas, as atividades de um aeroporto foram suspensas por 24 horas. Os gastos relacionados à suspensão das atividades trouxeram para o aeroporto gastos adicionais de R$500.000, com o pagamento de horas extras aos empregados. Estes são classificados nas demonstrações contábeis da entidade que administra o aeroporto como
->
-> - A) passivos contingentes, no Balanço Patrimonial.
->
-> - B) provisão para contingências, no Balanço Patrimonial.
->
-> - C) despesas comerciais, na Demonstração do Resultado.
->
-> - D) despesas financeiras, na Demonstração do Resultado.
->
-> - E) despesas operacionais, na Demonstração do Resultado.
->
-> **Gabarito:** E
->
-> **Resolução**
->
-> ⚖️ **Item 19** · NBC TG 25
->
-> 📌 Horas extras pagas por causa da suspensão das atividades são ==despesas operacionais== no resultado, e não ~~provisão ou passivo contingente~~.
->
-> 🔑 suspensão das atividades · horas extras · despesas operacionais · Demonstração do Resultado
->
-> 🪤 O evento inesperado não muda a natureza do gasto, que é da operação.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; são gastos efetivos, não obrigação contingente.
->
-> - Letra B: Errada; não há incerteza de prazo ou valor que justifique provisão.
->
-> - Letra C: Errada; não decorrem de esforço de venda.
->
-> - Letra D: Errada; não decorrem de juros nem de captação de recursos.
->
-> 💡 Gasto incorrido com pessoal da operação: despesa operacional.
->
-
-> **Como já foi cobrado — FGV / 2025**
->
-> Em 2024, uma sociedade empresária programou um treinamento para a sua equipe com o intuito de implementar as normas de sustentabilidade em sua estrutura. Em 2024 foram realizados treinamentos no valor de R$ 50.000, cujo pagamento estava previsto para 31/01/2025. Além disso, foram programados novos treinamentos a serem oferecidos em 2025, que custarão R$ 80.000. Assinale a opção que indica o saldo na conta “Provisão para Treinamento” no balanço patrimonial da sociedade empresária em 31/12/2024.
->
-> - A) Zero.
->
-> - B) R$ 30.000.
->
-> - C) R$ 50.000.
->
-> - D) R$ 80.000.
->
-> - E) R$ 130.000.
->
-> **Gabarito:** A
->
-> **Resolução**
->
-> ⚖️ **Item 19** · NBC TG 25
->
-> 📌 Treinamento futuro não gera obrigação presente, e o já realizado é conta a pagar: a provisão é ==zero==, e não ~~R$ 80.000~~.
->
-> 🔑 treinamento · Provisão para Treinamento · 2025 · 31/12/2024
->
-> 🪤 Os R$ 50.000 são passivo certo, mas não pertencem à conta de provisão.
->
-> ⚠️ ERROS
->
-> - Letra B: Errada; a diferença entre os dois treinamentos não representa obrigação.
->
-> - Letra C: Errada; o treinamento já realizado é conta a pagar, sem incerteza de valor ou prazo.
->
-> - Letra D: Errada; treinamento futuro não é obrigação presente.
->
-> - Letra E: Errada; soma uma conta a pagar com um gasto futuro.
->
-> 💡 Gasto para operar no futuro não se provisiona.
->
-
-> **Pegadinha provável:** O evento inesperado não muda a natureza do gasto, que é da operação.
-
 **Art. 28 · NBC TG 25**
 
 O ==passivo contingente== é divulgado, como exigido pelo item 86, a menos que seja ==remota== a possibilidade de uma saída de recursos que incorporam benefícios econômicos.
 
-
-> **Como já foi cobrado — FGV / 2024**
->
-> Um hospital público foi processado na justiça por um paciente, que alega não ter recebido o número de sessões de fisioterapia que julgava necessário. Os advogados do hospital avaliaram que a probabilidade de saída de recursos era remota. Nesse caso,
->
-> - A) deve haver reconhecimento de provisão e divulgação.
->
-> - B) deve haver reconhecimento de provisão, mas não divulgação.
->
-> - C) não deve haver reconhecimento de provisão, apenas divulgação.
->
-> - D) não deve haver reconhecimento de provisão e não é necessária divulgação.
->
-> **Gabarito:** D
->
-> **Resolução**
->
-> ⚖️ **Item 28** · NBC TG 25
->
-> 📌 Com probabilidade remota de saída de recursos, não há provisão ==nem divulgação==, e não ~~apenas nota explicativa~~.
->
-> 🔑 remota · provisão · divulgação · saída de recursos
->
-> 🪤 A divulgação sem provisão vale para a perda possível, não para a remota.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; a perda remota não gera provisão nem nota.
->
-> - Letra B: Errada; não se reconhece provisão quando a saída é remota.
->
-> - Letra C: Errada; a divulgação isolada cabe quando a saída é possível.
->
-> 💡 Provável provisiona, possível divulga, remota ignora.
->
-
-> **Como já foi cobrado — FGV / 2024**
->
-> Um cinema foi processado por um grupo de clientes por ter oferecido as suas sessões com o ar condicionado desligado. Não há reconhecimento do fato nas demonstrações contábeis do cinema, e nem divulgação em notas explicativas. Pode-se concluir, em relação ao processo, que os contadores julgam que a probabilidade de uma saída de recursos
->
-> - A) é remota e não é possível estimar confiavelmente a obrigação.
->
-> - B) é possível e não é possível estimar confiavelmente a obrigação.
->
-> - C) é provável e uma estimativa confiável da obrigação pode ser feita.
->
-> - D) é possível e uma estimativa confiável da obrigação pode ser feita.
->
-> - E) é provável e não é possível estimar confiavelmente a obrigação.
->
-> **Gabarito:** A
->
-> **Resolução**
->
-> ⚖️ **Item 28** · NBC TG 25
->
-> 📌 Sem reconhecimento e sem divulgação, conclui-se que a probabilidade de saída de recursos é ==remota==, e não ~~possível ou provável~~.
->
-> 🔑 reconhecimento · divulgação · remota · saída de recursos
->
-> ⚠️ A probabilidade remota basta para dispensar a divulgação, mesmo que a obrigação pudesse ser estimada.
->
-> 🪤 A impossibilidade de estimar, sozinha, não dispensa a nota quando a saída é possível ou provável.
->
-> ⚠️ ERROS
->
-> - Letra B: Errada; saída possível exige divulgação em nota.
->
-> - Letra C: Errada; saída provável com estimativa confiável exige provisão.
->
-> - Letra D: Errada; saída possível deve ser divulgada, mesmo sendo estimável.
->
-> - Letra E: Errada; saída provável sem estimativa confiável gera divulgação de passivo contingente.
->
-> 💡 Silêncio total = remota.
->
-
-> **Pegadinha provável:** A divulgação sem provisão vale para a perda possível, não para a remota.
 
 **Art. 86 · NBC TG 25**
 
@@ -3998,81 +2553,127 @@ A menos que seja ==remota== a possibilidade de ocorrer qualquer desembolso na li
 (c) a possibilidade de qualquer reembolso.
 
 
-> **Como já foi cobrado — FGV / 2026**
->
-> Uma sociedade empresária adquiriu um pacote de viagens para Fernando de Noronha para premiar os empregados que apresentaram os melhores resultados em 2024. O pacote foi adquirido de uma companhia de turismo especializada e utilizado em maio de 2025. No entanto, os empregados reclamaram que o tempo foi chuvoso durante todo o período da viagem. Deste modo, a sociedade empresária entrou na Justiça contra a companhia de turismo pedindo ressarcimento de seus gastos, já que não foram informados sobre a possibilidade de chuvas na época reservada. Os advogados da companhia de turismo julgaram que a probabilidade de uma saída de recursos ocasionada pela situação é remota. Nesse caso, a companhia de turismo deve
->
-> - A) reconhecer uma provisão, apenas.
->
-> - B) reconhecer um passivo contingente, apenas.
->
-> - C) reconhecer uma provisão e divulgar em notas explicativas.
->
-> - D) reconhecer um passivo contingente e divulgar em notas explicativas.
->
-> - E) não realizar reconhecimento e nem divulgação relacionados ao fato.
->
-> **Gabarito:** E
->
-> **Resolução**
->
-> ⚖️ **Item 86** · NBC TG 25
->
-> 📌 Quando a saída de recursos é ==remota==, a ré ==não reconhece nem divulga== nada, e não ~~registra passivo contingente~~.
->
-> 🔑 remota · reconhecimento · divulgação · companhia de turismo
->
-> 🪤 A análise é sob a ótica da companhia de turismo, ré na ação, e não da sociedade autora.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; provisão exige saída provável.
->
-> - Letra B: Errada; passivo contingente não se reconhece, e o remoto nem se divulga.
->
-> - Letra C: Errada; não cabem registro nem nota quando a chance é remota.
->
-> - Letra D: Errada; passivo contingente nunca é reconhecido no balanço.
->
-> 💡 Provável provisiona, possível divulga, remota ignora.
->
+**Art. 60 · NBC TG 25**
 
-> **Como já foi cobrado — FGV / 2025**
->
-> De acordo com a NBC TG 25 (R2) - PROVISÕES, PASSIVOS CONTINGENTES E ATIVOS CONTINGENTES, a entidade deve divulgar, em notas explicativas, para cada classe de passivo contingente na data do balanço, uma breve descrição da natureza do passivo contingente, a menos que a possibilidade de ocorrer qualquer desembolso na liquidação seja
->
-> - A) remota.
->
-> - B) possível.
->
-> - C) provável.
->
-> - D) possível e provável.
->
-> **Gabarito:** A
->
-> **Resolução**
->
-> ⚖️ **Item 86** · NBC TG 25
->
-> 📌 A divulgação do ==passivo contingente== só é dispensada quando a chance de desembolso é ==remota==, e não ~~possível~~.
->
-> 🔑 passivo contingente · notas explicativas · desembolso · remota
->
-> 🪤 Contingência possível é justamente a que exige nota explicativa.
->
-> ⚠️ ERROS
->
-> - Letra B: Errada; a saída possível é o caso típico de divulgação.
->
-> - Letra C: Errada; saída provável leva, em regra, a provisão e não dispensa informação.
->
-> - Letra D: Errada; nenhuma dessas duas classificações dispensa a informação.
->
-> 💡 Remota: nem registra, nem divulga.
->
+Quando for utilizado o desconto a valor presente, o valor contábil da ==provisão== aumenta a cada período para refletir a passagem do tempo. Esse aumento deve ser reconhecido como despesa financeira. Uso de ==provisão==
 
-> **Pegadinha provável:** A análise é sob a ótica da companhia de turismo, ré na ação, e não da sociedade autora.
+
+**Art. 29 · NBC TG 25**
+
+Quando a entidade for conjunta e solidariamente responsável por obrigação, a parte da obrigação que se espera que as outras partes liquidem é tratada como ==passivo contingente==. A entidade reconhece a ==provisão== para a parte da obrigação para a qual é ==provável== uma saída de recursos que incorporam benefícios econômicos, exceto em circunstâncias extremamente raras em que nenhuma estimativa suficientemente confiável possa ser feita.
+
+
+**Art. 61 · NBC TG 25**
+
+Uma ==provisão== deve ser usada somente para os desembolsos para os quais a ==provisão== foi originalmente reconhecida.
+
+
+**Art. 36 · NBC TG 25**
+
+O valor reconhecido como ==provisão== deve ser a melhor estimativa do desembolso exigido para liquidar a obrigação presente na data do balanço.
+
+
+**Art. 34 · NBC TG 25**
+
+O ativo contingente é divulgado, como exigido pelo item 89, quando for ==provável== a entrada de benefícios econômicos.
+
+
+**Art. 24 · NBC TG 25**
+
+Quando há várias obrigações semelhantes (por exemplo, garantias sobre produtos ou contratos semelhantes), a avaliação da probabilidade de que uma saída de recursos será exigida na liquidação deverá considerar o tipo de obrigação como um todo. Embora possa ser pequena a probabilidade de uma saída de recursos para qualquer item isoladamente, pode ser ==provável== que alguma saída de recursos ocorra para o tipo de obrigação. Se esse for o caso, uma ==provisão== é reconhecida (se os outros critérios para reconhecimento forem atendidos). Estimativa confiável da obrigação
+
+
+**Art. 26 · NBC TG 25**
+
+Nos casos extremamente raros em que nenhuma estimativa confiável possa ser feita, existe um passivo que não pode ser reconhecido. Esse passivo é divulgado como ==passivo contingente== (ver item 86). ==Passivo contingente==
+
+
+**Art. 39 · NBC TG 25**
+
+As incertezas que rodeiam o valor a ser reconhecido como ==provisão== são tratadas por vários meios de acordo com as circunstâncias. Quando a ==provisão== a ser mensurada envolve uma grande população de itens, a obrigação deve ser estimada ponderando-se todos os possíveis desfechos pelas suas probabilidades associadas. O nome para esse método estatístico de estimativa é “valor esperado”. Portanto, a ==provisão== será diferente dependendo de a probabilidade da perda de um dado valor ser, por exemplo, de 60 por cento ou de 90 por cento. Quando houver uma escala contínua de desfechos possíveis, e cada ponto nessa escala é tão provável como qualquer outro, é usado o ponto médio da escala. Exemplo A entidade vende bens com uma garantia segundo a qual os clientes estão cobertos pelo custo da reparação de qualquer defeito de fabricação que se tornar evidente dentro dos primeiros seis meses após a compra. Se forem detetados defeitos menores em todos os produtos vendidos, a entidade irá incorrer em custos de reparação de 1 milhão. Se forem detetados defeitos maiores em todos os produtos vendidos, a entidade irá incorrer em custos de reparação de 4 milhões. A experiência passada da entidade e as expectativas futuras indicam que, para o próximo ano, 75 por cento dos bens vendidos não terão defeito, 20 por cento dos bens vendidos terão defeitos menores e 5 por cento dos bens vendidos terão defeitos maiores. De acordo com o item 24, a entidade avalia a probabilidade de uma saída para as obrigações de garantias como um todo. O valor esperado do custo das reparações é: (75% x 0) + (20% x $ 1 milhão) + (5% x $ 4 milhões) = $ 400.000.
+
+
+**Art. 51 · NBC TG 25**
+
+Os ganhos da alienação esperada de ativos não devem ser levados em consideração ao mensurar a ==provisão==.
+
+
+**Art. 195 · Lei 6.404**
+
+**Art. 195.** A assembléia-geral poderá, por proposta dos órgãos da administração, destinar parte do lucro líquido à formação de reserva com a finalidade de compensar, em exercício futuro, a diminuição do lucro decorrente de perda julgada ==provável==, cujo valor possa ser estimado.
+
+§ 1º A proposta dos órgãos da administração deverá indicar a causa da perda prevista e justificar, com as razões de prudência que a recomendem, a constituição da reserva.
+
+§ 2º A reserva será revertida no exercício em que deixarem de existir as razões que justificaram a sua constituição ou em que ocorrer a perda.
+
+
+**Art. 45 · NBC TG 25**
+
+Quando o efeito do valor do dinheiro no tempo é material, o valor da ==provisão== deve ser o valor presente dos desembolsos que se espera que sejam exigidos para liquidar a obrigação.
+
+
+**Art. 70 · NBC TG 25**
+
+Exemplos de eventos que podem se enquadrar na definição de reestruturação são:
+
+(a) venda ou extinção de linha de negócios;
+
+(b) fechamento de locais de negócios de um país ou região ou a realocação das atividades de negócios de um país ou região para outro;
+
+(c) mudanças na estrutura da administração, por exemplo, eliminação de um nível de gerência; e
+
+(d) reorganizações fundamentais que tenham efeito material na natureza e no foco das operações da entidade.
+
+
+**Art. 35 · NBC TG 25**
+
+Os ativos contingentes são avaliados periodicamente para garantir que os desenvolvimentos sejam apropriadamente refletidos nas demonstrações contábeis. Se for praticamente certo que ocorrerá uma entrada de benefícios econômicos, o ativo e o correspondente ganho são reconhecidos nas demonstrações contábeis do período em que ocorrer a mudança de estimativa. Se a entrada de benefícios econômicos se tornar ==provável==, a entidade divulga o ativo contingente (ver item 89). Mensuração Melhor estimativa
+
+
+**Art. 23 · NBC TG 25**
+
+Para que um passivo se qualifique para reconhecimento, é necessário haver não somente uma obrigação presente, mas também a probabilidade de saída de recursos que incorporam benefícios econômicos para liquidar essa obrigação. Para a finalidade desta Norma, uma saída de recursos ou outro evento é considerado como ==provável== se o evento for mais ==provável== que sim do que não de ocorrer, isto é, se a probabilidade de que o evento ocorrerá for maior do que a probabilidade de isso não acontecer. Quando não for ==provável== que exista uma obrigação presente, a entidade divulga um passivo contingente, a menos que a possibilidade de saída de recursos que incorporam benefícios econômicos seja remota (ver item 86). A definição de provável nesta Norma de “mais provável que sim do que não de ocorrer” não necessariamente se aplica a outras normas.
+
+
+**Art. 40 · NBC TG 25**
+
+Quando uma única obrigação estiver sendo mensurada, o desfecho individual mais ==provável== pode ser a melhor estimativa do passivo. Porém, mesmo em tal caso, a entidade considera outras consequências possíveis. Quando outras consequências possíveis forem principalmente mais altas ou principalmente mais baixas do que a consequência mais ==provável==, a melhor estimativa será um valor mais alto ou mais baixo. Por exemplo, se a entidade tiver de reparar um defeito grave em uma fábrica importante que tenha construído para um cliente, o resultado individual mais ==provável== pode ser a reparação ter sucesso na primeira tentativa por um custo de $ 1.000, mas a provisão é feita por um valor maior se houver uma chance significativa de que outras tentativas serão necessárias.
+
+
+**Art. 18 · NBC TG 25**
+
+As demonstrações contábeis tratam da posição financeira da entidade no fim do seu período de ==divulgação== e não da sua ==possível== posição no futuro. Por isso, nenhuma ==provisão== é reconhecida para despesas que necessitam ser incorridas para operar no futuro. Os únicos passivos reconhecidos no balanço da entidade são os que já existem na data do balanço.
+
+
+**Art. 83 · NBC TG 25**
+
+Conforme exigido pelo item 51, os ganhos na alienação esperada de ativos não devem ser levados em consideração ao mensurar uma ==provisão== para reestruturação, mesmo que a venda de ativos seja vista como parte da reestruturação. ==Divulgação==
+
+
+**Art. 33 · NBC TG 25**
+
+Os ativos contingentes não são reconhecidos nas demonstrações contábeis, uma vez que pode tratar-se de resultado que nunca venha a ser realizado. Porém, quando a realização do ganho é praticamente certa, então o ativo relacionado não é um ativo contingente e o seu reconhecimento é adequado.
+
+
+**Art. 80 · NBC TG 25**
+
+A ==provisão== para reestruturação deve incluir somente os desembolsos diretos decorrentes da reestruturação, que simultaneamente sejam:
+
+(a) necessariamente ocasionados pela reestruturação; e
+
+(b) não associados às atividades em andamento da entidade.
+
+
+**Art. 81 · NBC TG 25**
+
+A ==provisão== para reestruturação não inclui custos como:
+
+(a) novo treinamento ou remanejamento da equipe permanente;
+
+(b) marketing; ou
+
+(c) investimento em novos sistemas e redes de distribuição. Esses desembolsos relacionam-se com a conduta futura da empresa e não são passivos de reestruturação na data do balanço. Tais desembolsos devem ser reconhecidos da mesma forma que o seriam se surgissem independentemente da reestruturação.
+
 
 **Palavras-chave:** provisão · provável · possível · remota · garantia · notas explicativas · divulgação · passivo contingente
 
@@ -4164,56 +2765,7 @@ Pelo método da ==equivalência patrimonial==, o investimento em ==coligada== ou
 >
 > 🪤 A conta não é sempre despesa: pode ser receita quando a investida tem lucro.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; a equivalência pode ser positiva ou negativa.
->
-> - Letra B: Errada; a apresentação entre as operacionais não invalida o registro negativo.
->
-> - Letra C: Errada; a parcela do prejuízo da investida passa pelo resultado.
->
-> - Letra E: Errada; a conta reflete o resultado da investida e pode ser receita.
->
 > 💡 Investida lucra, soma; investida perde, subtrai.
->
-
-> **Como já foi cobrado — FGV / 2026**
->
-> A Cia Alfa tinha participação de 100% na Cia Beta. Em 2026, a Cia Beta distribuiu dividendos sobre o lucro de 31/12/2025 à Cia Alfa, no valor de R$ 40.000. A Cia Alfa reconheceu, em seu Balanço Patrimonial, um aumento de R$ 40.000 em Disponibilidades. A contrapartida foi reconhecida em
->
-> - A) Reserva de Lucro, no Patrimônio Líquido.
->
-> - B) Reserva de Capital, no Patrimônio Líquido.
->
-> - C) Receita Financeira, na Demonstração do Resultado.
->
-> - D) Receita Operacional, na Demonstração do Resultado.
->
-> - E) Investimentos, no Balanço Patrimonial.
->
-> **Gabarito:** E
->
-> **Resolução**
->
-> ⚖️ **Item 10** · NBC TG 18
->
-> 📌 Na equivalência patrimonial, o dividendo recebido da controlada reduz a conta ==Investimentos==, e não ~~gera receita~~.
->
-> 🔑 dividendos · Disponibilidades · Investimentos · participação de 100%
->
-> 🪤 Tratar o dividendo como receita duplica o lucro já reconhecido pela equivalência.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; o recebimento não constitui reserva de lucros diretamente.
->
-> - Letra B: Errada; dividendo não é reserva de capital.
->
-> - Letra C: Errada; não é receita financeira na equivalência patrimonial.
->
-> - Letra D: Errada; o lucro já foi reconhecido antes, sem nova receita operacional.
->
-> 💡 Dividendo na equivalência: entra caixa, sai investimento.
 >
 
 > **Pegadinha provável:** A conta não é sempre despesa: pode ser receita quando a investida tem lucro.
@@ -4253,56 +2805,7 @@ O investimento em ==coligada== e em empreendimento controlado em conjunto deve s
 >
 > 🪤 A perda por recuperabilidade é permitida; o erro está somente na amortização.
 >
-> ⚠️ ERROS
->
-> - Letra B: Errada; o goodwill está sujeito ao teste de recuperabilidade e a perda é reconhecida.
->
-> - Letra C: Errada; a perda passa pelo resultado, não vai direto ao patrimônio líquido.
->
-> - Letra D: Errada; não há amortização em nenhuma conta, nem no patrimônio líquido.
->
-> - Letra E: Errada; a amortização é vedada em qualquer período, não há alternância.
->
 > 💡 Goodwill: testa, não amortiza.
->
-
-> **Como já foi cobrado — FGV / 2026**
->
-> Em 01/01/2026, a Cia Alfa realizou os seguintes investimentos: • Aquisição de 90% da Cia Beta por R$ 54.000. Na data, o valor patrimonial da Cia Beta era de R$ 50.000. • Aquisição de 100% da Cia Gama por R$ 80.000. Na data, o valor patrimonial da Cia Gama era de R$ 74.000. • O valor justo de cada empresa adquirida é considerado igual ao valor patrimonial. Na data da aquisição, o total da conta “Investimento”, apresentada no Balanço Individual da Cia Alfa, referente à participação societária nas Cias Beta e Gama era de
->
-> - A) R$ 128.000.
->
-> - B) R$ 119.000.
->
-> - C) R$ 130.000.
->
-> - D) R$ 134.000.
->
-> - E) R$ 125.000.
->
-> **Gabarito:** D
->
-> **Resolução**
->
-> ⚖️ **Item 32** · NBC TG 18
->
-> 📌 Na aquisição, o investimento aparece no balanço individual pelo ==custo total pago==, que inclui o ágio por expectativa de rentabilidade, e não ~~só o valor patrimonial~~.
->
-> 🔑 Investimento · Balanço Individual · valor patrimonial · valor justo
->
-> 🪤 Somar só a fatia do valor patrimonial ignora o ágio, que no balanço individual fica dentro de Investimentos.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; não reflete o total pago pelas duas participações.
->
-> - Letra B: Errada; soma as parcelas do valor patrimonial e exclui o ágio pago.
->
-> - Letra C: Errada; não corresponde à soma dos custos de aquisição.
->
-> - Letra E: Errada; fica abaixo do custo total e não inclui todo o ágio.
->
-> 💡 Sem ganho por compra vantajosa, investimento inicial = preço pago.
 >
 
 > **Pegadinha provável:** A perda por recuperabilidade é permitida; o erro está somente na amortização.
@@ -4340,54 +2843,7 @@ Os resultados decorrentes de transações ascendentes (upstream) e descendentes 
 >
 > 🪤 Reconhecer o lucro da venda interna infla o resultado, pois o veículo continua no grupo.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; a depreciação da investida ainda afeta a equivalência.
->
-> - Letra C: Errada; é o lucro contábil da investida, sem eliminar o ganho não realizado.
->
-> - Letra D: Errada; corresponde ao ganho na venda, que deve ser eliminado.
->
-> - Letra E: Errada; é o preço de venda, não o resultado de equivalência.
->
 > 💡 Venda interna sem saída do grupo: elimine o ganho.
->
-
-> **Como já foi cobrado — FGV / 2024**
->
-> Uma empresa S.A denominada A possui 20% da empresa S.A. denominada B e classificada como coligada. Durante 2024, a empresa A vendeu para a empresa B, por R$ 150 mil, mercadorias que custaram R$ 50 mil. Na data de encerramento das demonstrações contábeis em 2024, esse estoque entre empresas não havia sido vendido pela coligada para terceiros. Durante 2025, a coligada vendeu o estoque para terceiros. Considerando as informações apresentadas e 34% de tributos, a empresa investidora:
->
-> - A) reconheceu um lucro de R$ 30.000,00 em 2025;
->
-> - B) reconheceu um lucro de R$ 150.000,00 em 2025;
->
-> - C) excluiu um lucro não realizado de R$ 13.200,00 na DRE em 2024;
->
-> - D) excluiu um lucro não realizado de R$ 20.000,00 na DRE em 2024;
->
-> - E) excluiu das receitas R$ 20.000,00, R$ 10.000,00 dos custos e R$ 30.000,00 dos investimentos em coligada em 2024.
->
-> **Gabarito:** C
->
-> **Resolução**
->
-> ⚖️ **Item 28** · NBC TG 18
->
-> 📌 A investidora elimina ==sua participação== no lucro do estoque não vendido, líquida de tributos, excluindo ==R$ 13.200== em 2024, e não ~~R$ 20.000~~.
->
-> 🔑 coligada · lucro não realizado · 34% de tributos · estoque
->
-> 🪤 O valor de R$ 20.000 é a parcela antes dos tributos.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; o valor não corresponde à parcela realizada, líquida de tributos.
->
-> - Letra B: Errada; toma o preço total da venda como lucro.
->
-> - Letra D: Errada; aplica a participação, mas ignora os tributos.
->
-> - Letra E: Errada; os valores de receita, custo e investimento não refletem a participação com o efeito tributário.
 >
 
 > **Pegadinha provável:** Reconhecer o lucro da venda interna infla o resultado, pois o veículo continua no grupo.
@@ -4410,7 +2866,7 @@ c) no caso de companhia aberta, com observância das normas expedidas pela Comis
 
 § 1º Para efeito de determinar a relevância do investimento, nos casos deste artigo, serão computados como parte do custo de aquisição os saldos de créditos da companhia contra as coligadas e controladas.
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+§ 2º A sociedade ==coligada==, sempre que solicitada pela companhia, deverá elaborar e fornecer o balanço ou balancete de verificação previsto no número I.
 
 
 > **Como já foi cobrado — FGV / 2026**
@@ -4438,55 +2894,6 @@ c) no caso de companhia aberta, com observância das normas expedidas pela Comis
 > 🔑 participação de 100% · Demonstração do Resultado individual · equivalência patrimonial · resultado
 >
 > 🪤 Na demonstração individual não se somam receitas e despesas da controlada linha a linha; entra só a equivalência.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; considera só o resultado próprio da controladora e omite a equivalência.
->
-> - Letra C: Errada; não resulta do lucro próprio somado à equivalência; supera o lucro das duas empresas.
->
-> - Letra D: Errada; corresponde apenas à receita própria, sem deduzir custos e despesas.
->
-> - Letra E: Errada; é a soma das receitas, lógica de consolidação sem deduzir gastos.
->
-
-> **Como já foi cobrado — FGV / 2025**
->
-> A Cia W detém as seguintes participações em outras sociedades empresárias: Cia X: controlada com 100% de participação. Cia Y: controlada com 80% de participação. Cia Z: coligada com influência participativa. A Cia W deve avaliar por equivalência patrimonial a participação nas seguintes empresas:
->
-> - A) Cia X, somente.
->
-> - B) Cias X e Y, somente.
->
-> - C) Cias X e Z, somente.
->
-> - D) Cias Y e Z, somente.
->
-> - E) Cias X, Y e Z.
->
-> **Gabarito:** E
->
-> **Resolução**
->
-> ⚖️ **Art. 248** · Lei 6.404/1976
->
-> 📌 Nas demonstrações individuais, controladas e coligadas são avaliadas pela ==equivalência patrimonial==, e não ~~apenas as controladas~~.
->
-> 🔑 controlada · coligada · equivalência patrimonial · participação
->
-> 🪤 O percentual de participação na controlada não muda o método.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; exclui a outra controlada e a coligada.
->
-> - Letra B: Errada; exclui a coligada.
->
-> - Letra C: Errada; exclui a controlada com participação parcial.
->
-> - Letra D: Errada; exclui a controlada integral.
->
-> 💡 Controlada e coligada: equivalência.
 >
 
 > **Pegadinha provável:** Na demonstração individual não se somam receitas e despesas da controlada linha a linha; entra só a equivalência.
@@ -4528,217 +2935,18 @@ A existência de ==influência significativa== por investidor geralmente é evid
 >
 > 🔑 influência significativa · 20% ou mais · poder de voto · Conselho de Administração
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; deixa de fora a representação na administração, também correta.
->
-> - Letra B: Errada; inclui a vedação absoluta abaixo de 20%, que é falsa.
->
-> - Letra C: Errada; a afirmativa II é falsa, pois admite-se prova de influência.
->
 > 💡 20% é presunção relativa, para os dois lados.
 >
-
-> **Como já foi cobrado — FGV / 2025**
->
-> Influência significativa é o poder de participar das decisões sobre políticas financeiras e operacionais de uma investida, mas sem que haja o controle individual ou o conjunto dessas políticas. A NBC TG 18 (R4) - INVESTIMENTO EM COLIGADA determina que a existência de influência significativa por investidor geralmente é evidenciada por uma ou mais das seguintes formas, à exceção de uma. Assinale-a.
->
-> - A) Indicação de funcionários para a investida.
->
-> - B) Operações materiais entre o investidor e a investida.
->
-> - C) Intercâmbio de diretores ou gerentes.
->
-> - D) Fornecimento de informação técnica essencial.
->
-> **Gabarito:** A
->
-> **Resolução**
->
-> ⚖️ **Item 6** · NBC TG 18
->
-> 📌 A simples ==indicação de funcionários== não figura entre as evidências de influência significativa, e não ~~o intercâmbio de diretores ou gerentes~~.
->
-> 🔑 Influência significativa · funcionários · diretores ou gerentes · informação técnica
->
-> 🪤 Funcionários comuns não se confundem com diretores ou gerentes.
->
-> ⚠️ ERROS
->
-> - Letra B: Errada; operações materiais entre as partes são evidência prevista.
->
-> - Letra C: Errada; intercâmbio de diretores ou gerentes é evidência prevista.
->
-> - Letra D: Errada; fornecimento de informação técnica essencial é evidência prevista.
->
-> 💡 Evidência exige nível de decisão ou dependência relevante.
->
-
-> **Pegadinha provável:** Funcionários comuns não se confundem com diretores ou gerentes.
 
 **Art. 16 · NBC TG 18**
 
 A entidade com o controle conjunto, ou com ==influência significativa== sobre uma investida, deve contabilizar esse investimento utilizando o método da ==equivalência patrimonial==, a menos que o investimento se enquadre nas exceções previstas nos itens 17 a 19 desta Norma. Exceções à aplicação do método da ==equivalência patrimonial==
 
 
-> **Como já foi cobrado — FGV / 2026**
->
-> Em processo de dissolução societária, o perito contábil identifica que uma empresa detém 35% do capital votante de outra entidade e participa das decisões financeiras e operacionais relevantes. Em conformidade com a NBC TG 18 (R4) – INVESTIMENTO EM COLIGADA, EM CONTROLADA E EM EMPREENDIMENTO CONTROLADO EM CONJUNTO, nas demonstrações contábeis do investidor, esse investimento deve ser contabilizado pelo
->
-> - A) método do custo histórico.
->
-> - B) método da consolidação integral.
->
-> - C) método da equivalência patrimonial.
->
-> - D) valor justo por meio do resultado.
->
-> - E) método de mensuração pelo valor realizável.
->
-> **Gabarito:** C
->
-> **Resolução**
->
-> ⚖️ **Item 16** · NBC TG 18
->
-> 📌 Participação relevante no capital votante, com voz nas decisões financeiras e operacionais, é avaliada pela ==equivalência patrimonial==, e não ~~pelo custo~~.
->
-> 🔑 35% do capital votante · decisões financeiras e operacionais · equivalência patrimonial · NBC TG 18
->
-> 🪤 A consolidação integral pressupõe controle e não é o método do investimento nas contas do investidor.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; o custo não acompanha as variações do patrimônio da coligada.
->
-> - Letra B: Errada; consolidação exige controle, que o caso não indica.
->
-> - Letra D: Errada; valor justo pelo resultado é próprio de instrumentos sem influência significativa.
->
-> - Letra E: Errada; valor realizável não é método de avaliação desse investimento.
->
-> 💡 Influência significativa pede equivalência.
->
-
-> **Como já foi cobrado — FGV / 2024**
->
-> A empresa Q.Lote Ltda realizou investimentos em Coligada e identificou um ágio fundamentado em rentabilidade futura. Ao auditar os registros contábeis dessa operação, o auditor deve considerar que
->
-> - A) os valores apurados como goodwill devem ser devidamente amortizados.
->
-> - B) os investimentos em coligadas devem ser contabilizados pelo método de equivalência patrimonial.
->
-> - C) as diferenças entre o custo do investimento e o valor justo dos ativos e passivos líquidos não devem ser objeto de registro.
->
-> - D) o reconhecimento de receita com base no recebimento de dividendos é sempre uma mensuração adequada do resultado obtido por investidor sobre o investimento.
->
-> - E) o método de equivalência patrimonial deve ser adotado ainda que o investidor deixe de ter influência significativa sobre a coligada.
->
-> **Gabarito:** B
->
-> **Resolução**
->
-> ⚖️ **Item 16** · NBC TG 18
->
-> 📌 Investimento em coligada é contabilizado pela ==equivalência patrimonial==, e o ágio por rentabilidade futura ==não== é ~~amortizado~~.
->
-> 🔑 Coligada · equivalência patrimonial · rentabilidade futura · goodwill
->
-> 🪤 A amortização do goodwill é o distrator clássico, pois ela não é permitida.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; o goodwill não é amortizado.
->
-> - Letra C: Errada; as diferenças para o valor justo devem ser identificadas e controladas.
->
-> - Letra D: Errada; dividendos podem ter pouca relação com o desempenho da investida.
->
-> - Letra E: Errada; perdida a influência significativa, o método deixa de ser usado.
->
-> 💡 Coligada: equivalência enquanto houver influência significativa.
->
-
-> **Pegadinha provável:** A consolidação integral pressupõe controle e não é o método do investimento nas contas do investidor.
-
 **Art. 5 · NBC TG 18**
 
 Se o investidor mantém direta ou indiretamente (por meio de controladas, por exemplo), vinte por cento ou mais do poder de voto da investida, presume-se que ele tenha ==influência significativa==, a menos que possa ser claramente demonstrado o contrário. Por outro lado, se o investidor detém, direta ou indiretamente (por meio de controladas, por exemplo), menos de vinte por cento do poder de voto da investida, presume-se que ele não tenha ==influência significativa==, a menos que essa influência possa ser claramente demonstrada. A propriedade substancial ou majoritária da investida por outro investidor não necessariamente impede que um investidor tenha ==influência significativa== sobre ela.
 
-
-> **Como já foi cobrado — FGV / 2025**
->
-> A Holding Beta S/A detém 18% das ações ordinárias com direito a voto da Empresa Delta Ltda., uma companhia do setor químico. A Holding Beta não possui nenhum acordo formal de acionistas, porém tem direito contratual de indicar um membro no Conselho Administrativo da Empresa Delta, participa ativamente das decisões estratégicas da companhia, além de fornecer tecnologia exclusiva para processos produtivos essenciais da investida. Durante a instrução, o juiz determinou a prova pericial para apurar o valor justo da participação, e surgiu uma controvérsia sobre a existência de influência significativa da Holding Beta sobre a investida, considerando a NBC TG 18 - INVESTIMENTO EM COLIGADA E EM EMPREENDIMENTO CONTROLADO EM CONJUNTO. Com base no caso apresentado e conforme as diretrizes da NBC TG 18, o perito contábil certificará que a seguinte afirmativa caracteriza corretamente a relação entre a Holding Beta S/A e a Empresa Delta Ltda.:
->
-> - A) Não há influência significativa por não atingir 20% das ações.
->
-> - B) A influência significativa depende somente do percentual de ações.
->
-> - C) Há influência significativa, comprovada por participação no conselho.
->
-> - D) A influência significativa só ocorre com poder de voto acima de 50%.
->
-> - E) Não há influência significativa, pois não há controle acionário majoritário.
->
-> **Gabarito:** C
->
-> **Resolução**
->
-> ⚖️ **Itens 5 e 6** · NBC TG 18
->
-> 📌 Mesmo abaixo de 20% do voto, há influência significativa quando há ==assento no conselho==, participação nas decisões e fornecimento de tecnologia essencial.
->
-> 🔑 18% · Conselho Administrativo · influência significativa · tecnologia
->
-> 🪤 O percentual inferior a 20% apenas afasta a presunção, não a influência.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; o percentual menor não impede a comprovação da influência.
->
-> - Letra B: Errada; outras evidências, além do percentual, são consideradas.
->
-> - Letra D: Errada; poder majoritário relaciona-se a controle, não a influência significativa.
->
-> - Letra E: Errada; influência significativa dispensa o controle acionário.
->
-> 💡 Evidência concreta vence o percentual.
->
-
-> **Como já foi cobrado — FGV / 2026**
->
-> Para aplicação do método de equivalência patrimonial, quando se trata de investimentos em investidas com influência significativa, a NBC TG 18 (R4) – INVESTIMENTO EM COLIGADA E EM EMPREENDIMENTO CONTROLADO EM CONJUNTO traz algumas situações em que se poderia considerar que a investidora detém uma influência significativa. Analise as seguintes afirmativas acerca de influência significativa: I. Presume-se que a investidora tenha influência significativa sobre a investida se detiver, direta ou indiretamente, 20% ou mais do poder de voto da investida, a menos que possa ser claramente demonstrado o contrário. II. Caso a investidora detenha menos de 20% do poder de voto da investida, não é admissível supor influência significativa, em nenhuma hipótese. III. A representação, no Conselho de Administração ou na diretoria da investida pela investidora, pode ser uma evidência de influência significativa da entidade investidora na investida. Está correto o que se afirma em
->
-> - A) I, apenas.
->
-> - B) II e III, apenas.
->
-> - C) I, II e III.
->
-> - D) I e III, apenas.
->
-> **Gabarito:** D
->
-> **Resolução**
->
-> ⚖️ **Itens 5 e 6** · NBC TG 18
->
-> 📌 A influência significativa é presumida a partir de 20% do voto e pode decorrer de representação na administração, mesmo ==abaixo desse percentual==.
->
-> 🔑 influência significativa · 20% ou mais · poder de voto · Conselho de Administração
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; deixa de fora a representação na administração, também correta.
->
-> - Letra B: Errada; inclui a vedação absoluta abaixo de 20%, que é falsa.
->
-> - Letra C: Errada; a afirmativa II é falsa, pois admite-se prova de influência.
->
-> 💡 20% é presunção relativa, para os dois lados.
->
-
-> **Pegadinha provável:** O percentual inferior a 20% apenas afasta a presunção, não a influência.
 
 **Art. 32 · NBC TG 15**
 
@@ -4755,44 +2963,34 @@ O adquirente deve reconhecer o ágio por expectativa de rentabilidade futura (==
 (b) o valor líquido, na data da aquisição, dos ativos identificáveis adquiridos e dos passivos assumidos, mensurados de acordo com esta Norma.
 
 
-> **Como já foi cobrado — FGV / 2026**
->
-> Em 31/12/2025, a Cia Alfa apresentava os seguintes saldos em seu Balanço Patrimonial: Disponibilidades: R$10.000; Contas a pagar: R$20.000; Patrimônio Líquido: R$30.000; Terreno: R$40.000. Na data, a Cia Beta adquiriu 100% de participação na Cia Alfa. Na alocação do preço pago, a Cia Beta constatou que o valor justo do terreno era de R$42.000. Além disso, identificou o valor de mercado dos ativos intangíveis, de R$12.000 e um goodwill, de R$8.000. Assinale a opção que indica o valor pago pela Cia Beta pela aquisição da participação na Cia Alfa
->
-> - A) R$22.000.
->
-> - B) R$42.000.
->
-> - C) R$52.000.
->
-> - D) R$62.000.
->
-> - E) R$72.000.
->
-> **Gabarito:** C
->
-> **Resolução**
->
-> ⚖️ **Item 32** · NBC TG 15
->
-> 📌 O preço pago equivale ao ativo líquido a ==valor justo==, com os intangíveis identificados, mais o goodwill, e não ~~ao patrimônio líquido contábil~~.
->
-> 🔑 valor justo · terreno · ativos intangíveis · goodwill
->
-> 🪤 Partir do patrimônio contábil e esquecer a mais-valia do terreno ou os intangíveis leva a valor errado.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; fica abaixo até do patrimônio contábil e ignora os ajustes a valor justo.
->
-> - Letra B: Errada; não soma corretamente intangíveis, mais-valia e goodwill ao patrimônio.
->
-> - Letra D: Errada; supera o ativo líquido ajustado acrescido do goodwill.
->
-> - Letra E: Errada; não deduz as contas a pagar do total dos ativos.
->
+**Art. 179 · Lei 6.404**
 
-> **Pegadinha provável:** Partir do patrimônio contábil e esquecer a mais-valia do terreno ou os intangíveis leva a valor errado.
+**Art. 179.** As contas serão classificadas do seguinte modo:
+
+I - no ativo circulante: as disponibilidades, os direitos realizáveis no curso do exercício social subseqüente e as aplicações de recursos em despesas do exercício seguinte;
+
+II - no ativo realizável a longo prazo: os direitos realizáveis após o término do exercício seguinte, assim como os derivados de vendas, adiantamentos ou empréstimos a sociedades coligadas ou controladas (artigo 243), diretores, acionistas ou participantes no lucro da companhia, que não constituírem negócios usuais na exploração do objeto da companhia;
+
+III - em ==investimentos==: as participações permanentes em outras sociedades e os direitos de qualquer natureza, não classificáveis no ativo circulante, e que não se destinem à manutenção da atividade da companhia ou da empresa;
+
+IV - no ativo imobilizado: os direitos que tenham por objeto bens corpóreos destinados à manutenção das atividades da companhia ou da empresa ou exercidos com essa finalidade, inclusive os decorrentes de operações que transfiram à companhia os benefícios, riscos e controle desses bens; (Inciso com redação dada pela Lei nº 11.638, de 28/12/2007)
+
+V - (Revogado pela Medida Provisória nº 449, de 3/12/2008, convertida na Lei nº 11.941, de 27/5/2009)
+
+VI - no intangível: os direitos que tenham por objeto bens incorpóreos destinados à manutenção da companhia ou exercidos com essa finalidade, inclusive o fundo de comércio adquirido. (Inciso acrescido pela Lei nº 11.638, de 28/12/2007)
+
+Parágrafo único. Na companhia em que o ciclo operacional da empresa tiver duração maior que o exercício social, a classificação no circulante ou longo prazo terá por base o prazo desse ciclo.
+
+
+**Art. 39 · NBC TG 18**
+
+Após reduzir, até zero, o saldo contábil da participação do investidor, perdas adicionais devem ser consideradas, e um passivo deve ser reconhecido, somente na extensão em que o investidor tiver incorrido em obrigações legais ou construtivas (não formalizadas) ou tiver feito pagamentos em nome da investida. Se a investida subsequentemente apurar lucros, o investidor deve retomar o reconhecimento de sua participação nesses lucros somente após o ponto em que a parte que lhe cabe nesses lucros posteriores se igualar à sua participação nas perdas não reconhecidas. Perdas por redução ao valor recuperável
+
+
+**Art. 3 · NBC TG 18**
+
+Os termos a seguir são utilizados nesta Norma com os seguintes significados: ==Coligada== é a entidade sobre a qual o investidor tem ==influência significativa==. Demonstrações consolidadas são as demonstrações contábeis de um grupo econômico, em que ativos, passivos, patrimônio líquido, receitas, despesas e fluxos de caixa da controladora e de suas controladas são apresentados como se fossem uma única entidade econômica. Método da ==equivalência patrimonial== é o método de contabilização por meio do qual o investimento é inicialmente reconhecido pelo custo e, a partir daí, é ajustado para refletir a alteração pós-aquisição na participação do investidor sobre os ativos líquidos da investida. As receitas ou as despesas do investidor incluem sua participação nos lucros ou prejuízos da investida, e os outros resultados abrangentes do investidor incluem a sua participação em outros resultados abrangentes da investida. Negócio em conjunto é um negócio do qual duas ou mais partes têm controle conjunto. Controle conjunto é o compartilhamento, contratualmente convencionado, do controle de negócio, que existe somente quando decisões sobre as atividades relevantes exigem o consentimento unânime das partes que compartilham o controle. Empreendimento controlado em conjunto (joint venture) é um negócio conjunto por meio do qual as partes, que detêm o controle em conjunto do acordo contratual, têm direitos sobre os ativos líquidos desse acordo. Investidor conjunto (joint venturer) é uma parte de um empreendimento controlado em conjunto (joint venture) que tem o controle conjunto desse empreendimento. Influência significativa é o poder de participar das decisões sobre políticas financeiras e operacionais de uma investida, mas sem que haja o controle individual ou conjunto dessas políticas.
+
 
 **Palavras-chave:** equivalência patrimonial · investimentos · dividendos · lucro líquido · influência significativa · valor justo · goodwill · coligada
 
@@ -4892,56 +3090,7 @@ O adquirente deve reconhecer o ágio por expectativa de rentabilidade futura (==
 >
 > 🪤 Itens com valor próprio, como estoques e imobilizado, são mensurados separadamente e não explicam o goodwill.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; estoques são identificáveis e mensurados a valor justo à parte.
->
-> - Letra B: Errada; os investimentos são reconhecidos individualmente como ativos.
->
-> - Letra C: Errada; a qualidade dos recebíveis já se reflete no valor justo das contas de clientes.
->
-> - Letra E: Errada; a valorização do imobilizado é atribuída ao próprio ativo, como mais-valia.
->
 > 💡 Goodwill é o que sobra depois de identificar tudo.
->
-
-> **Como já foi cobrado — FGV / 2026**
->
-> Em 31/07/2026, a Cia ABC apresentava os seguintes saldos em seu Balanço Patrimonial: Terreno: R$ 50.000; Contas a pagar: R$ 20.000; Patrimônio Líquido: R$ 30.000. Em 01/08/2026, um investidor adquiriu 100% de participação na Cia ABC por R$ 67.000. Na data, no processo de alocação do preço de aquisição, foi verificado que o passivo tinha valor de mercado de R$ 18.000 e que o valor contábil do terreno representava o seu valor de mercado. Além disso, o investidor tem o entendimento que a Cia ABC possui grande capacidade de geração de lucros futuros. Na contabilização da aquisição, foi reconhecido um goodwill de
->
-> - A) R$ 17.000.
->
-> - B) R$ 19.000.
->
-> - C) R$ 32.000.
->
-> - D) R$ 35.000.
->
-> - E) R$ 37.000
->
-> **Gabarito:** D
->
-> **Resolução**
->
-> ⚖️ **Item 32** · NBC TG 15
->
-> 📌 O goodwill é o preço pago menos terreno e passivo a ==valor de mercado==, ou seja, ==R$ 35.000==, e não ~~a diferença para o patrimônio contábil~~.
->
-> 🔑 goodwill · valor de mercado · passivo · terreno
->
-> 🪤 O passivo deve ser ajustado de 20.000 para 18.000 antes de apurar o ativo líquido.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; subtrai o terreno do preço sem considerar o passivo assumido.
->
-> - Letra B: Errada; não corresponde ao preço menos o ativo líquido justo de 32.000.
->
-> - Letra C: Errada; 32.000 é o ativo líquido justo, não o goodwill.
->
-> - Letra E: Errada; usa o patrimônio contábil de 30.000, sem ajustar o passivo.
->
-> 💡 67.000 − (50.000 − 18.000).
 >
 
 > **Pegadinha provável:** Itens com valor próprio, como estoques e imobilizado, são mensurados separadamente e não explicam o goodwill.
@@ -4976,16 +3125,6 @@ Ocasionalmente, um adquirente pode realizar uma compra vantajosa, assim entendid
 > 🔑 compra vantajosa · 80% de participação · ganho · Demonstração do Resultado
 >
 > 🪤 R$70.000 ignora a parcela dos não controladores.
->
-> ⚠️ ERROS
->
-> - Letra B: Errada; compara o preço com o patrimônio líquido total, sem considerar os não controladores.
->
-> - Letra C: Errada; o ganho não é diferido como resultado de exercícios futuros.
->
-> - Letra D: Errada; o valor está certo, mas o ganho vai ao resultado.
->
-> - Letra E: Errada; erra o valor e o local de reconhecimento.
 >
 > 💡 Ganho = percentual × PL a valor justo − preço pago.
 >
@@ -5029,16 +3168,6 @@ Esta Norma é aplicável às operações ou a outros eventos que atendam à defi
 >
 > 🪤 Valor justo, valor contábil e valor de uso são distratores: o registro inicial é pelo **custo**.
 >
-> ⚠️ ERROS
->
-> - Letra B: Errada; a diferença para o valor justo não é ágio em compra de ativos.
->
-> - Letra C: Errada; o valor contábil do vendedor não gera ágio para o comprador.
->
-> - Letra D: Errada; o valor de uso não cria mais-valia no registro inicial.
->
-> - Letra E: Errada; o ativo é registrado pelo custo, não pelo valor de uso.
->
 > 💡 Não é negócio: não há goodwill; vale o preço pago.
 >
 
@@ -5072,14 +3201,6 @@ A perda por desvalorização reconhecida para o ágio por expectativa de rentabi
 > 🔑 goodwill · perda por desvalorização · revertida · gerado internamente
 >
 > 🪤 O goodwill de fato não é amortizado, mas essa não é a razão da proibição de reverter.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; a falta de amortização não justifica vedar a reversão.
->
-> - Letra B: Errada; plano de contas não determina o critério contábil.
->
-> - Letra C: Errada; o goodwill não gera fluxos de caixa de forma independente.
 >
 > 💡 Goodwill perdido não volta: o que voltasse seria goodwill criado em casa.
 >
@@ -5121,16 +3242,6 @@ Independentemente de existir, ou não, qualquer indicação de redução ao valo
 >
 > 🪤 A regra geral de testar apenas com indício não vale para esses dois ativos.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; o ágio é testado todo ano, mesmo sem indício.
->
-> - Letra B: Errada; a marca de vida útil indefinida é testada anualmente.
->
-> - Letra D: Errada; não há condição de tempo mínimo de reconhecimento para o intangível.
->
-> - Letra E: Errada; os dois ativos têm teste anual obrigatório.
->
 > 💡 Ágio e vida indefinida: teste todo ano.
 >
 
@@ -5141,94 +3252,10 @@ Independentemente de existir, ou não, qualquer indicação de redução ao valo
 A definição de ==ativo intangível== requer que ele seja identificável, para diferenciá-lo do ágio derivado da expectativa de rentabilidade futura (==goodwill==). O ágio derivado da expectativa de rentabilidade futura (==goodwill==) reconhecido em uma combinação de negócios é um ativo que representa benefícios econômicos futuros gerados por outros ativos adquiridos em uma combinação de negócios, que não são identificados individualmente e reconhecidos separadamente. Tais benefícios econômicos futuros podem advir da sinergia entre os ativos identificáveis adquiridos ou de ativos que, individualmente, não se qualificam para reconhecimento em separado nas demonstrações contábeis.
 
 
-> **Como já foi cobrado — FGV / 2026**
->
-> No estudo dos intangíveis, diferentes elementos agregam valor às organizações, como o capital intelectual, o fundo de comércio e o goodwill. Cada um deles apresenta características próprias, relacionadas a benefícios econômicos futuros e a fatores incorpóreos que contribuem para a competitividade das empresas. Considerando os conceitos apresentados, assinale a opção que corresponde corretamente ao goodwill.
->
-> - A) Valor decorrente da localização estratégica do estabelecimento e da carteira de clientes.
->
-> - B) Conjunto de capacidades técnicas e intelectuais dos empregados que gera vantagem competitiva.
->
-> - C) Soma dos bens incorpóreos essenciais ao funcionamento da empresa, como segurança e freguesia.
->
-> - D) Valor relacionado à reputação da marca e à sua capacidade de gerar lucros futuros.
->
-> - E) Benefício intangível que pode ser mensurado de forma objetiva no patrimônio da empresa.
->
-> **Gabarito:** D
->
-> **Resolução**
->
-> ⚖️ **Item 11** · NBC TG 04
->
-> 📌 O goodwill liga-se à reputação e à capacidade de gerar ==lucros futuros==, e não ~~a um benefício mensurável objetivamente~~.
->
-> 🔑 goodwill · reputação · lucros futuros · benefícios econômicos futuros
->
-> ⚠️ Em sentido técnico, o goodwill é residual e não se confunde com uma marca identificável isoladamente.
->
-> 🪤 Localização, clientela e capacidades dos empregados descrevem outros conceitos próximos.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; localização e clientela descrevem o fundo de comércio.
->
-> - Letra B: Errada; capacidades dos empregados caracterizam o capital intelectual.
->
-> - Letra C: Errada; goodwill não é a simples soma de bens incorpóreos.
->
-> - Letra E: Errada; sua mensuração isolada e objetiva não é possível.
->
-> 💡 Goodwill: expectativa de lucro futuro.
->
-
-> **Pegadinha provável:** Localização, clientela e capacidades dos empregados descrevem outros conceitos próximos.
-
 **Art. 48 · NBC TG 04**
 
 O ágio derivado da expectativa de rentabilidade futura (==goodwill==) ==gerado internamente== não deve ser reconhecido como ativo.
 
-
-> **Como já foi cobrado — FGV / 2026**
->
-> Em processo judicial de dissolução parcial de sociedade empresária limitada, o perito contábil foi incumbido de estimar o valor de mercado da participação societária do sócio retirante. Com base em avaliação fundamentada na metodologia de fluxo de caixa descontado, chegou-se a um valor econômico da entidade de R$ 2.200.000,00. O patrimônio líquido contábil apurado na data-base do laudo era de R$ 1.500.000,00, e os ativos intangíveis registrados no balanço totalizavam R$ 400.000,00, todos com documentação comprobatória válida. Considerando que a metodologia de tratamento do valor econômico e do patrimônio líquido contábil deve atender aos critérios estabelecidos na NBC TG 04 – ATIVO INTANGÍVEL, o valor não passível de reconhecimento contábil, por representar ágio por expectativa de rentabilidade futura gerado internamente, é de
->
-> - A) R$ 200.000,00.
->
-> - B) R$ 300.000,00.
->
-> - C) R$ 400.000,00.
->
-> - D) R$ 500.000,00.
->
-> - E) R$ 700.000,00.
->
-> **Gabarito:** E
->
-> **Resolução**
->
-> ⚖️ **Item 48** · NBC TG 04
->
-> 📌 O ágio gerado internamente é de ==R$ 700.000,00==, diferença entre valor econômico e patrimônio líquido, e não ~~se deduzem novamente os intangíveis~~.
->
-> 🔑 valor econômico · patrimônio líquido contábil · ativos intangíveis · gerado internamente
->
-> 🪤 Os intangíveis de R$ 400.000 já integram o patrimônio líquido e não devem ser descontados outra vez.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; não corresponde à diferença entre o valor econômico e o patrimônio líquido.
->
-> - Letra B: Errada; deduz os intangíveis em duplicidade.
->
-> - Letra C: Errada; é o total dos intangíveis já registrados.
->
-> - Letra D: Errada; valor sem base na comparação exigida.
->
-> 💡 Valor econômico menos patrimônio líquido; goodwill interno não se contabiliza.
->
-
-> **Pegadinha provável:** Os intangíveis de R$ 400.000 já integram o patrimônio líquido e não devem ser descontados outra vez.
 
 **Art. 32 · NBC TG 18**
 
@@ -5239,46 +3266,10 @@ O investimento em coligada e em empreendimento controlado em conjunto deve ser c
 (b) qualquer excedente da participação do investidor no ==valor justo== líquido dos ativos e passivos identificáveis da investida sobre o custo do investimento deve ser incluído como receita na determinação da participação do investidor nos resultados da investida no período em que o investimento for adquirido. Ajustes apropriados devem ser efetuados após a aquisição, nos resultados da investida, por parte do investidor, para considerar, por exemplo, a depreciação de ativos com base nos respectivos valores justos da data da aquisição. Da mesma forma, retificações na participação do investidor nos resultados da investida devem ser feitas, após a aquisição, por conta de perdas reconhecidas pela investida em decorrência da redução ao valor recuperável (impairment) de ativos, tais como, por exemplo, para o ágio fundamentado em rentabilidade futura (==goodwill==) ou para o ativo imobilizado.
 
 
-> **Como já foi cobrado — FGV / 2025**
->
-> Em 01/08/2025, a Cia X adquiriu 100% da Cia Y por R$ 80.000. No valor, estava incluído um ágio derivado da expectativa de rentabilidade futura (goodwill), de R$ 15.000. Após a compra, este foi reconhecido no Balanço Patrimonial individual, da Cia X, como
->
-> - A) Ativo Intangível.
->
-> - B) Investimentos.
->
-> - C) Ativo Imobilizado.
->
-> - D) Reserva de Capital.
->
-> - E) Ativo Realizável a Longo Prazo.
->
-> **Gabarito:** B
->
-> **Resolução**
->
-> ⚖️ **Item 32** ▸ **(a)** · NBC TG 18
->
-> 📌 No balanço individual da controladora, o goodwill de controlada integra os ==Investimentos==, e não o ~~Intangível~~.
->
-> 🔑 goodwill · Balanço Patrimonial individual · Investimentos · expectativa de rentabilidade futura
->
-> 🪤 A classificação no Intangível ocorre no balanço consolidado, não no individual.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; essa é a apresentação no balanço consolidado.
->
-> - Letra C: Errada; o goodwill não é bem corpóreo de uso.
->
-> - Letra D: Errada; reserva de capital é conta do patrimônio líquido, e o ágio pago é ativo.
->
-> - Letra E: Errada; não é direito realizável, mas parte do custo da participação.
->
-> 💡 Individual: investimento. Consolidado: intangível.
->
+**Art. 43 · NBC TG 03**
 
-> **Pegadinha provável:** A classificação no Intangível ocorre no balanço consolidado, não no individual.
+Transações de investimento e financiamento que não envolvem o uso de caixa ou equivalentes de caixa devem ser excluídas da demonstração dos fluxos de caixa. Tais transações devem ser divulgadas nas notas explicativas às demonstrações contábeis, de modo que forneçam todas as informações relevantes sobre essas atividades de investimento e de financiamento.
+
 
 **Palavras-chave:** goodwill · valor justo · consolidado · gerado internamente · marca · terreno · investimentos · ativo intangível
 
@@ -5360,52 +3351,7 @@ Esta Norma define ==valor recuperável== como o maior valor entre o ==valor just
 >
 > 🪤 Usar o valor em uso, menor, criaria uma perda indevida de R$ 10.000.
 >
-> ⚠️ ERROS
->
-> - Letra B: Errada; não há perda quando o valor recuperável supera o contábil.
->
-> - Letra C: Errada; é o excesso do valor justo, que não gera despesa.
->
-> - Letra D: Errada; usa o valor em uso, que é o menor dos dois.
->
-> - Letra E: Errada; é a diferença entre os dois valores estimados, sem efeito contábil.
->
 > 💡 Basta um dos dois valores superar o contábil para não haver perda.
->
-
-> **Como já foi cobrado — FGV / 2026**
->
-> A Cia. “C” S.A. possuía, em 31/12/X1, um ativo registrado em seu imobilizado mensurado como segue: Custo de aquisição: R$ 105.000,00; (–) Depreciação acumulada: R$ 20.000,00; (–) Perda por redução ao valor recuperável reconhecida em X0: R$ 10.000,00. Antes da elaboração das demonstrações contábeis, a empresa realizou o teste de recuperabilidade do ativo, apurando os seguintes valores: Valor justo líquido de despesas de venda: R$ 80.000,00; Valor em uso: R$ 90.000,00. Com base nos dados apresentados, é correto afirmar que
->
-> - A) o valor contábil líquido do ativo, antes do ajuste da perda, é de R$ 85.000,00.
->
-> - B) o valor recuperável do ativo, no momento da avaliação, é de R$ 80.000,00.
->
-> - C) o valor recuperável do ativo, no momento da avaliação, é de R$ 90.000,00.
->
-> - D) a perda estimada para esse ativo é de R$ 25.000,00.
->
-> **Gabarito:** C
->
-> **Resolução**
->
-> ⚖️ **Item 18** · NBC TG 01
->
-> 📌 O valor recuperável é ==R$ 90.000==, o maior entre valor em uso e valor justo líquido, e não ~~o menor~~.
->
-> 🔑 valor recuperável · Valor em uso · Valor justo líquido · Depreciação acumulada
->
-> 🪤 O valor contábil deve descontar também a perda anterior, resultando em R$ 75.000.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; o valor contábil desconta a depreciação e a perda anterior, ficando em R$ 75.000.
->
-> - Letra B: Errada; escolhe o menor valor, quando vale o maior.
->
-> - Letra D: Errada; não há nova perda, pois o recuperável supera o contábil.
->
-> 💡 Recuperável é sempre o maior.
 >
 
 > **Pegadinha provável:** Usar o valor em uso, menor, criaria uma perda indevida de R$ 10.000.
@@ -5441,56 +3387,7 @@ A perda por desvalorização do ativo deve ser reconhecida imediatamente na demo
 >
 > 🪤 O Ativo Imobilizado é reduzido por crédito, não por débito.
 >
-> ⚠️ ERROS
->
-> - Letra B: Errada; a perda não decorre de operação financeira.
->
-> - Letra C: Errada; terrenos de uso não são investimentos e a perda é despesa.
->
-> - Letra D: Errada; o imobilizado é creditado, não debitado.
->
-> - Letra E: Errada; a perda não altera obrigações.
->
 > 💡 Perda: débito na despesa, crédito na redutora do ativo.
->
-
-> **Como já foi cobrado — FGV / 2026**
->
-> Em 01/01/2023, uma entidade adquiriu câmeras de monitoramento para as suas instalações por R$ 10.000. A vida útil das câmeras foi estimada em 5 anos, e não foi considerado valor residual. Além disso, as câmeras eram depreciadas de acordo com o método da linha reta. As câmeras começaram a ser usadas imediatamente. No entanto, em 31/12/2025, a entidade considerou que os custos de manutenção eram maiores do que os benefícios gerados, e decidiu parar de usar as câmeras. Deste modo, foi estimado que, em 31/12/2025, não havia valor em uso, enquanto o seu valor justo líquido de despesas de venda era de R$ 3.500. Após realizado o teste de recuperabilidade das câmeras, a entidade deve
->
-> - A) manter o ativo pelo seu valor contábil.
->
-> - B) baixar todo o ativo, com contrapartida em passivo.
->
-> - C) baixar todo o ativo, com contrapartida no resultado.
->
-> - D) reconhecer a perda de recuperabilidade, com contrapartida no resultado.
->
-> - E) reconhecer a perda por recuperabilidade, com contrapatida no patrimônio líquido.
->
-> **Gabarito:** D
->
-> **Resolução**
->
-> ⚖️ **Item 60** · NBC TG 01
->
-> 📌 A entidade reconhece a perda até o valor justo líquido, com contrapartida no ==resultado==, e não ~~baixa todo o ativo~~.
->
-> 🔑 teste de recuperabilidade · valor contábil · valor justo líquido · resultado
->
-> 🪤 Parar de usar o ativo zera o valor em uso, mas ele ainda pode ser vendido.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; o valor contábil supera o valor recuperável.
->
-> - Letra B: Errada; o ativo ainda tem valor de venda e não surge passivo.
->
-> - Letra C: Errada; a baixa total ignora o valor justo líquido existente.
->
-> - Letra E: Errada; a perda de ativo ao custo não vai ao patrimônio líquido.
->
-> 💡 Contábil 4.000 − recuperável 3.500 = perda de 500.
 >
 
 > **Pegadinha provável:** O Ativo Imobilizado é reduzido por crédito, não por débito.
@@ -5526,56 +3423,7 @@ O aumento do ==valor contábil== de um ativo, exceto o ágio por expectativa de 
 >
 > 🪤 Comparar direto com R$ 7.800 ignora o teto de R$ 7.000.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; subtrai os valores recuperáveis de um ano e outro.
->
-> - Letra C: Errada; não considera o teto nem o saldo depreciado.
->
-> - Letra D: Errada; reverte toda a perda sem descontar o efeito na depreciação.
->
-> - Letra E: Errada; usa o valor recuperável sem respeitar o limite.
->
 > 💡 Teto 7.000 − contábil 6.222 = 778.
->
-
-> **Como já foi cobrado — FGV / 2025**
->
-> Em 01/01/2020, uma sociedade empresária adquiriu um terreno por R$ 80.000, reconhecido como ativo imobilizado. A sociedade empresária faz, anualmente, o teste de recuperabilidade de seus ativos. O valor recuperável obtido em cada ano foi o seguinte: • 31/12/2020: R$ 83.000 • 31/12/2021: R$ 77.000 • 31/12/2022: R$ 85.000 • 31/12/2023: R$ 82.000 • 31/12/2024: R$ 80.000 Em relação à despesa com à perda de recuperabilidade do terreno, pode-se afirmar que
->
-> - A) foi reconhecida receita de R$ 3.000 em 2020.
->
-> - B) foi reconhecida despesa de R$ 6.000 em 2021.
->
-> - C) foi reconhecida reversão da despesa de R$ 8.000 em 2022.
->
-> - D) não houve reconhecimento em 2023.
->
-> - E) foi reconhecida despesa de R$ 2.000 em 2024.
->
-> **Gabarito:** D
->
-> **Resolução**
->
-> ⚖️ **Item 117** · NBC TG 01
->
-> 📌 Em 2023 ==não houve reconhecimento==, pois o terreno já estava ao custo e a reversão não o supera, e não ~~se registra ganho~~.
->
-> 🔑 terreno · valor recuperável · perda de recuperabilidade · reconhecimento
->
-> 🪤 Comparar um ano com o anterior, em vez do valor contábil, cria despesas e reversões inexistentes.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; valor recuperável acima do custo não gera receita.
->
-> - Letra B: Errada; a despesa de 2021 foi a diferença entre o custo e R$ 77.000, ou seja, R$ 3.000.
->
-> - Letra C: Errada; a reversão se limita à perda anterior de R$ 3.000.
->
-> - Letra E: Errada; o recuperável iguala o valor contábil, sem perda.
->
-> 💡 Reversão tem teto: o valor que haveria sem a perda.
 >
 
 > **Pegadinha provável:** Comparar direto com R$ 7.800 ignora o teto de R$ 7.000.
@@ -5609,54 +3457,7 @@ Se, e somente se, o ==valor recuperável== de um ativo for inferior ao seu ==val
 >
 > 🪤 Usar o valor justo líquido, menor, superestima a perda.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; usa o menor valor como recuperável.
->
-> - Letra B: Errada; a comparação deve ser com o valor contábil, que é maior.
->
-> - Letra D: Errada; a prudência não autoriza desprezar o valor em uso maior.
->
 > 💡 150.000 − 145.000 = 5.000.
->
-
-> **Como já foi cobrado — FGV / 2026**
->
-> Em 01/01/2025, um escritório de contabilidade adquiriu computadores por R$60.000. Ele esperava utilizar os computadores por 5 anos e não considerava valor residual. Além disso, depreciava os seus ativos imobilizados pelo método da linha reta. Por ser uma compra de montante elevado, o escritório recebeu, gratuitamente, a licença para o sistema operacional para os computadores, que tinha valor contábil de R$4.000. Além disso, o escritório pagou, antecipadamente, R$1.000, referentes ao programa de anti virus anual. Em 31/12/2025, ao realizar o teste de recuperabilidade, o escritório estimou que o valor em uso dos computadores era de R$50.000. Já o valor valor justo líquido de despesas de venda era de R$47.000. Assinale a opção que indica o valor contábil dos computadores no Balanço Patrimonial em 31/12/2025, após a realização do teste de recuperabilidade
->
-> - A) R$47.000.
->
-> - B) R$48.000.
->
-> - C) R$50.000.
->
-> - D) R$51.200.
->
-> - E) R$52.000.
->
-> **Gabarito:** B
->
-> **Resolução**
->
-> ⚖️ **Item 59** · NBC TG 01
->
-> 📌 Os computadores ficam por ==R$ 48.000==, pois o valor recuperável supera o contábil, e não ~~se ajusta ao valor em uso~~.
->
-> 🔑 valor contábil · computadores · valor em uso · linha reta
->
-> 🪤 A licença recebida de graça e o antivírus antecipado não aumentam o custo dos computadores.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; o valor justo líquido é inferior ao valor em uso e não define o recuperável.
->
-> - Letra C: Errada; o valor recuperável não eleva o saldo contábil.
->
-> - Letra D: Errada; inclui no custo a licença recebida gratuitamente.
->
-> - Letra E: Errada; soma ao saldo a licença sem depreciar nem segregar.
->
-> 💡 Teste de recuperabilidade só reduz; nunca aumenta o custo depreciado.
 >
 
 > **Pegadinha provável:** Usar o valor justo líquido, menor, superestima a perda.
@@ -5692,16 +3493,6 @@ Se, e somente se, o ==valor recuperável== de um ativo for inferior ao seu ==val
 >
 > 🪤 A impossibilidade de medir o valor justo não o torna zero.
 >
-> ⚠️ ERROS
->
-> - Letra B: Errada; o teste pode ser feito com o valor em uso.
->
-> - Letra C: Errada; valor justo não mensurável não equivale a zero.
->
-> - Letra D: Errada; a perda de ativo ao custo vai ao resultado, não às mutações do patrimônio.
->
-> - Letra E: Errada; presume valor zero e usa a demonstração errada.
->
 > 💡 Faltou valor justo? Use o valor em uso.
 >
 
@@ -5712,140 +3503,105 @@ Se, e somente se, o ==valor recuperável== de um ativo for inferior ao seu ==val
 A perda por desvalorização reconhecida para o ágio por expectativa de rentabilidade futura (goodwill) não deve ser revertida em período subsequente.
 
 
-> **Como já foi cobrado — FGV / 2026**
->
-> Em 2025, a Cia Delta adquiriu 90% de participação na Cia Gama e reconheceu um ágio por expectativa de rentabilidade futura. Em relação ao ágio, analise os seguintes fatos contábeis: I. Reconhecimento de perda de recuperabilidade. II. Reconhecimento de reversão da perda de recuperabilidade. III. Reconhecimento de despesa de amortização. Poderá ocorrer, em relação ao ágio por expectativa de rentabilidade futura, o que se afirma em
->
-> - A) I, apenas.
->
-> - B) I e II, apenas.
->
-> - C) I e III, apenas.
->
-> - D) II e III, apenas.
->
-> - E) I, II e III.
->
-> **Gabarito:** A
->
-> **Resolução**
->
-> ⚖️ **Item 124** · NBC TG 01
->
-> 📌 O ágio por rentabilidade futura admite ==perda== por recuperabilidade, e não ~~reversão nem amortização~~.
->
-> 🔑 ágio · perda de recuperabilidade · reversão · amortização
->
-> 🪤 A reversão vale para outros ativos, mas é vedada para o ágio.
->
-> ⚠️ ERROS
->
-> - Letra B: Errada; a perda do ágio não pode ser revertida.
->
-> - Letra C: Errada; o ágio não é amortizado contabilmente.
->
-> - Letra D: Errada; reversão e amortização não se aplicam ao ágio.
->
-> - Letra E: Errada; apenas a perda é admitida.
->
-> 💡 Ágio: só cai, não volta e não amortiza.
->
-
-> **Pegadinha provável:** A reversão vale para outros ativos, mas é vedada para o ágio.
-
 **Art. 54 · NBC TG 01**
 
 Os fluxos de caixa futuros são estimados na moeda em que eles são gerados e, em seguida, descontados, usando-se uma taxa de desconto adequada para essa moeda. A entidade deve traduzir o valor presente usando a taxa de câmbio à vista na data do cálculo do ==valor em uso==. Taxa de desconto
 
-
-> **Como já foi cobrado — FGV / 2026**
->
-> Durante procedimentos periciais, um perito contábil foi designado para analisar as premissas utilizadas no teste de redução ao valor recuperável de ativos (impairment) realizado por uma empresa S.A. brasileira com atuação na América do Sul. A empresa, do ramo de combustíveis, realiza, ao menos anualmente, a revisão dos indicadores de impairment para ativos intangíveis com vida útil definida e ativo imobilizado, bem como o teste de impairment para ativos intangíveis com vida útil indefinida (ágio). Para a mensuração do valor recuperável, a Administração adota o método do valor em uso, baseado em projeções de fluxos de caixa futuros descontados das Unidades Geradoras de Caixa (UGCs), considerando um horizonte de cinco anos acrescido de perpetuidade e taxas de desconto (WACC) após impostos. No caso da UGC de Distribuição de Combustíveis do Chile, as principais premissas utilizadas foram: i) preços baseados na expectativa de mercado de atuação; ii) taxas de crescimento estimadas para o ramo de negócio; e iii) extrapolações de taxas de crescimento baseadas no Produto Interno Bruto (PIB) do Chile. Todo fluxo de caixa futuro foi descontado por taxas que refletem riscos específicos relacionados aos ativos relevantes em cada região. Na conversão dos fluxos de caixa em moeda estrangeira da UGC de Distribuição de Combustíveis do Chile para a moeda funcional da companhia, foi utilizada a taxa de câmbio média do período. Sabe-se que a economia do Chile não é hiperinflacionária. Considerando-se as informações apresentadas e os preceitos da NBC TG 01 (R4) - REDUÇÃO AO VALOR RECUPERÁVEL DE ATIVOS, o perito contábil identificou que a
->
-> - A) taxa de desconto é aquela determinada após os impostos.
->
-> - B) entidade deve traduzir o valor presente usando a taxa de câmbio à vista na data do cálculo do valor em uso.
->
-> - C) utilização da taxa média é permitida quando há volatilidade cambial significativa, independentemente da natureza do cálculo.
->
-> - D) taxa de desconto é independente da estrutura de capital da entidade e da forma como a entidade tenha financiado a aquisição do ativo.
->
-> - E) taxa de desconto utilizada deve refletir avaliações atuais de mercado sobre o valor do dinheiro no tempo e, como regra geral, o horizonte máximo de sete anos de projeções.
->
-> **Gabarito:** B
->
-> **Resolução**
->
-> ⚖️ **Item 54** · NBC TG 01
->
-> 📌 No valor em uso em moeda estrangeira, o valor presente é convertido pela taxa de câmbio ==à vista== na data do cálculo, e não ~~pela média~~.
->
-> 🔑 taxa de câmbio · valor em uso · fluxos de caixa · taxas de desconto
->
-> ⚠️ A independência entre a taxa de desconto e a estrutura de capital também consta da norma; prevalece a falha do caso, que é o câmbio.
->
-> 🪤 A alternativa sobre estrutura de capital parece correta, mas não aponta o problema revelado no caso.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; o valor em uso exige taxa antes dos impostos.
->
-> - Letra C: Errada; a volatilidade não autoriza a taxa média na conversão.
->
-> - Letra D: Errada; apesar de alinhada à orientação da norma, não trata da falha cambial do caso.
->
-> - Letra E: Errada; o horizonte geral de projeções é de cinco anos, não de sete.
->
-> 💡 Desconta na moeda de origem e converte à vista.
->
-
-> **Pegadinha provável:** A alternativa sobre estrutura de capital parece correta, mas não aponta o problema revelado no caso.
 
 **Art. 68 · NBC TG 27**
 
 Ganhos ou perdas decorrentes da baixa de um item do ativo imobilizado devem ser reconhecidos no resultado quando o item é baixado (a menos que a NBC TG 06 exija de outra forma em operação de venda e leaseback). Os ganhos não devem ser classificados como receita de venda.
 
 
-> **Como já foi cobrado — FGV / 2026**
->
-> Em 10/10/2025, uma entidade, que tinha como atividade fim a consultoria contábil, adquiriu um terreno por R$ 300.000. Em 31/12/2025, a entidade realizou um teste de recuperabilidade do terreno e estimou que o seu valor em uso era de R$ 280.000, enquanto o valor justo líquido das despesas de venda era de R$ 320.000. Em janeiro de 2026, a entidade vendeu o terreno por R$ 325.000. Em sua Demonstração do Resultado mensal, em 31/01/2026, a venda do terreno foi reconhecida como
->
-> - A) outras receitas de R$ 5.000.
->
-> - B) outras receitas de R$ 25.000.
->
-> - C) receita de vendas de R$ 5.000.
->
-> - D) receita de vendas de R$ 25.000.
->
-> - E) receita de vendas de R$ 45.000.
->
-> **Gabarito:** B
->
-> **Resolução**
->
-> ⚖️ **Item 68** · NBC TG 27
->
-> 📌 A venda do terreno de uso gera ==outras receitas== pelo ganho de R$ 25.000, e não ~~receita de vendas~~.
->
-> 🔑 terreno · consultoria contábil · teste de recuperabilidade · outras receitas
->
-> 🪤 O valor justo acima do custo não aumenta o terreno, que segue por R$ 300.000.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; calcula o ganho sobre o valor justo, que não foi contabilizado.
->
-> - Letra C: Errada; o terreno não era mercadoria e o ganho está mal calculado.
->
-> - Letra D: Errada; ganho na venda de imobilizado não é receita de vendas.
->
-> - Letra E: Errada; compara o preço com o valor em uso e classifica mal o resultado.
->
-> 💡 Ganho na baixa de imobilizado = preço − valor contábil.
->
+**Art. 10 · NBC TG 01**
 
-> **Pegadinha provável:** O valor justo acima do custo não aumenta o terreno, que segue por R$ 300.000.
+Independentemente de existir, ou não, qualquer indicação de redução ao ==valor recuperável==, a entidade deve:
+
+(a) testar, no mínimo anualmente, a redução ao ==valor recuperável== de um ativo intangível com vida útil indefinida ou de um ativo intangível ainda não disponível para uso, comparando o seu ==valor contábil== com seu ==valor recuperável==. Esse teste de redução ao valor recuperável pode ser executado a qualquer momento no período de um ano, desde que seja executado, todo ano, no mesmo período. Ativos intangíveis diferentes podem ter o valor recuperável testado em períodos diferentes. Entretanto, se tais ativos intangíveis foram inicialmente reconhecidos durante o ano corrente, devem ter a redução ao valor recuperável testada antes do fim do ano corrente; e
+
+(b) testar, anualmente, o ágio pago por expectativa de rentabilidade futura (goodwill) em combinação de negócios, de acordo com os itens 80 a 99.
+
+
+**Art. 9 · NBC TG 01**
+
+A entidade deve avaliar ao fim de cada período de reporte, se há alguma indicação de que um ativo possa ter sofrido desvalorização. Se houver alguma indicação, a entidade deve estimar o ==valor recuperável== do ativo.
+
+
+**Art. 30 · NBC TG 01**
+
+Os seguintes elementos devem ser refletidos no cálculo do ==valor em uso== do ativo:
+
+(a) estimativa dos fluxos de caixa futuros que a entidade espera obter com esse ativo;
+
+(b) expectativas acerca de possíveis variações no montante ou no período de ocorrência desses fluxos de caixa futuros;
+
+(c) valor do dinheiro no tempo, representado pela atual taxa de juros livre de risco;
+
+(d) preço pela assunção da incerteza inerente ao ativo (prêmio); e
+
+(e) outros fatores, tais como falta de liquidez, que participantes do mercado iriam considerar ao precificar os fluxos de caixa futuros esperados da entidade, advindos do ativo.
+
+
+**Art. 19 · NBC TG 01**
+
+Nem sempre é necessário determinar o ==valor justo líquido== de despesas de venda de um ativo e seu ==valor em uso==. Se qualquer um desses montantes exceder o ==valor contábil== do ativo, este não tem desvalorização e, portanto, não é necessário estimar o outro valor.
+
+
+**Art. 23 · NBC TG 27**
+
+O custo de um item de ativo imobilizado é equivalente ao preço à vista na data do reconhecimento. Se o prazo de pagamento excede os prazos normais de crédito, a diferença entre o preço equivalente à vista e o total dos pagamentos deve ser reconhecida como despesa com juros durante o período (ver a NBC TG 12 – Ajuste a Valor Presente, principalmente seu item 9, e a NBC TG 08 – Custos de Transação e Prêmios na Emissão de Títulos e Valores Mobiliários), a menos que seja passível de capitalização de acordo com a NBC TG 20.
+
+
+**Art. 15 · NBC TG 31**
+
+A entidade deve mensurar o ativo ou o grupo de ativos não circulantes classificado como mantido para venda pelo menor entre o seu ==valor contábil== e o ==valor justo== menos as despesas de venda.
+
+
+**Art. 107 · NBC TG 01**
+
+Se o ==valor recuperável== de um ativo individual não puder ser determinado (ver item 67),
+
+(a) a perda por desvalorização deve ser reconhecida para o ativo se o seu ==valor contábil== for maior do que o mais alto dos seguintes valores: seu ==valor justo líquido== de despesas de venda e os resultados dos procedimentos de alocação descritos nos itens 104 e 105; e
+
+(b) nenhuma perda por desvalorização deve ser reconhecida para o ativo se a unidade geradora de caixa à qual está relacionado não sofrer perda por desvalorização. Isso se aplica mesmo se o ==valor justo líquido== de despesas de venda do ativo for menor do que seu ==valor contábil==. Exemplo Uma máquina teve um dano físico, mas ainda está operando, embora não tão bem quanto anteriormente ao dano físico. O ==valor justo líquido== de despesas de venda da máquina é menor do que o seu valor contábil. A máquina não gera entradas de caixa independentes. O menor grupo de ativos identificável, que inclui a máquina e que gera entradas de caixa que são em grande parte independentes das entradas de caixa de outros ativos, é a linha de produção à qual a máquina pertence. O valor recuperável da linha de produção indica que a linha de produção tomada como um todo não sofreu desvalorização. Premissa 1: orçamentos ou previsões aprovados pela administração não demonstram a obrigação da administração de substituir a máquina. O valor recuperável da máquina sozinha não pode ser estimado, pois o valor em uso da máquina:
+
+(a) pode ser diferente de seu ==valor justo líquido== de despesas de venda; e
+
+(b) pode ser determinado somente para a unidade geradora de caixa à qual a máquina pertence (a linha de produção). A linha de produção não sofreu perda por desvalorização. Portanto, não há perda por desvalorização reconhecida para a máquina. Entretanto, a entidade pode necessitar reavaliar o período de depreciação ou o método de depreciação para a máquina. Talvez um período mais curto ou método mais rápido de depreciação seja exigido para refletir a vida útil remanescente da máquina ou as bases sobre as quais se esperam que os benefícios econômicos sejam usufruídos pela entidade. Premissa 2: os orçamentos ou previsões aprovados pela administração demonstram o compromisso da administração de substituir a máquina e vendê-la em futuro próximo. Os fluxos de caixa provenientes de uso contínuo da máquina até sua baixa são estimados como desprezíveis. O ==valor em uso== da máquina pode ser estimado como próximo de seu ==valor justo líquido== de despesas de venda. Portanto, o ==valor recuperável== da máquina pode ser determinado e nenhuma consideração deve ser dada à unidade geradora de caixa à qual a máquina pertence (a linha de produção). Em função de o valor justo líquido de despesas de venda da máquina ser menor do que seu valor contábil, a perda por desvalorização deve ser reconhecida para a máquina.
+
+
+**Art. 39 · NBC TG 01**
+
+As estimativas de fluxos de caixa futuros devem incluir:
+
+(a) projeções de entradas de caixa advindas do uso contínuo do ativo;
+
+(b) projeções de saídas de caixa que são necessariamente incorridas para gerar as entradas de caixa advindas do uso contínuo do ativo (incluindo as saídas de caixa para preparar o ativo para uso) e que podem ser diretamente atribuídas ou alocadas, em base consistente e razoável, ao ativo; e
+
+(c) se houver, fluxos de caixa líquidos a serem recebidos (ou pagos) quando da baixa do ativo ao término de sua vida útil.
+
+
+**Art. 14 · NBC TG 01**
+
+Evidência proveniente de relatório interno que indique que um ativo pode ter se desvalorizado inclui a existência de:
+
+(a) fluxos de caixa para adquirir o ativo ou necessidades de caixa subsequentes para operar ou mantê-lo, que sejam significativamente mais elevadas do que originalmente orçadas;
+
+(b) fluxos de caixa líquidos realizados ou lucros ou prejuízos operacionais gerados pelo ativo, que são significativamente piores do que aqueles orçados;
+
+(c) queda significativa nos fluxos de caixa líquidos orçados ou no lucro operacional, ou aumento significativo no prejuízo orçado, gerados pelo ativo; ou
+
+(d) prejuízos operacionais ou saídas de caixa líquidas advindos do ativo, quando os números do período atual são agregados com números orçados para o futuro.
+
+
+**Art. 6 · NBC TG 01**
+
+Os seguintes termos são utilizados nesta Norma com os significados específicos que se seguem: (Eliminada pela NBC TG 01 (R1)) ==Valor contábil== é o montante pelo qual o ativo está reconhecido no balanço depois da dedução de toda respectiva depreciação, amortização ou exaustão acumulada e ajuste para perdas. Unidade geradora de caixa é o menor grupo identificável de ativos que gera entradas de caixa, entradas essas que são em grande parte independentes das entradas de caixa de outros ativos ou outros grupos de ativos. Ativos corporativos são ativos, exceto ágio por expectativa de rentabilidade futura (goodwill), que contribuem, mesmo que indiretamente, para os fluxos de caixa futuros tanto da unidade geradora de caixa sob revisão quanto de outras unidades geradoras de caixa. Despesas de venda ou de baixa são despesas incrementais diretamente atribuíveis à venda ou à baixa de um ativo ou de uma unidade geradora de caixa, excluindo as despesas financeiras e de impostos sobre o resultado gerado. Valor depreciável, amortizável e exaurível é o custo de um ativo, ou outra base que substitua o custo nas demonstrações contábeis, menos seu valor residual. Depreciação, amortização e exaustão é a alocação sistemática do valor depreciável, amortizável e exaurível de ativos durante sua vida útil. ==Valor justo== é o preço que seria recebido pela venda de um ativo ou que seria pago pela transferência de um passivo em uma transação não forçada entre participantes do mercado na data de mensuração (ver NBC TG 46 – Mensuração do ==Valor Justo==). (Alterada pela NBC TG 01 (R1)) Perda por desvalorização é o montante pelo qual o valor contábil de um ativo ou de unidade geradora de caixa excede seu valor recuperável. Valor recuperável de um ativo ou de unidade geradora de caixa é o maior montante entre o seu valor justo líquido de despesa de venda e o seu valor em uso. Vida útil é:
+
+(a) o período de tempo durante o qual a entidade espera utilizar um ativo; ou
+
+(b) o número de unidades de produção ou de unidades semelhantes que a entidade espera obter do ativo. ==Valor em uso== é o valor presente de fluxos de caixa futuros esperados que devem advir de um ativo ou de unidade geradora de caixa. (Eliminada pela NBC TG 01 (R1)) Identificação de ativo que pode estar desvalorizado
+
 
 **Palavras-chave:** valor em uso · valor justo líquido · valor recuperável · terreno · teste de recuperabilidade · valor contábil · perda de recuperabilidade · valor justo
 
@@ -5942,56 +3698,7 @@ O custo de um item do ==ativo imobilizado== compreende:
 >
 > 🪤 Os móveis ficarão no imóvel, logo o custo de desmontagem não integra o ativo, e o preço de venda é o valor residual.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; não considera corretamente o custo total e o valor residual dos móveis.
->
-> - Letra B: Errada; não resulta do custo de R$ 13.200,00 menos seis meses de depreciação.
->
-> - Letra D: Errada; não reflete a depreciação de seis meses sobre o custo formado por compra, frete e montagem.
->
-> - Letra E: Errada; inclui indevidamente o custo de desmontagem no ativo.
->
 > 💡 Custo 13.200; residual 2.640; 66 meses dão 160 por mês; 6 meses = 960.
->
-
-> **Como já foi cobrado — FGV / 2026**
->
-> Em uma situação de divergência entre os sócios da entidade S.A. acerca da apuração de haveres, em especial quanto aos custos iniciais para uma máquina X, um contador foi contratado para realizar uma perícia extrajudicial cuja objeto era apurar o valor devido a cada sócio. A seguir, são apresentados os dados contábeis referentes aos gastos para a aquisição e a preparação do equipamento para uso. ∙ preço de aquisição da máquina: R$ 500.000,00; ∙ impostos de importação e tributos não recuperáveis: R$ 40.000,00; ∙ desconto comercial concedido pelo fornecedor: R$ 20.000,00; ∙ frete e manuseio para recebimento e instalação: R$ 25.000,00; ∙ preparação do local onde a máquina seria instalada: R$ 15.000,00; ∙ honorários profissionais relacionados à montagem: R$ 10.000,00; ∙ custos de testes de funcionamento, líquidos da venda de amostras produzidas: R$ 8.000,00; ∙ estimativa inicial dos custos de desmontagem e restauração do local ao final da vida útil: R$ 12.000,00; ∙ custos de abertura de nova instalação industrial: R$ 18.000,00; • gastos com propaganda para introdução de novo produto: R$ 22.000,00; ∙ treinamento de empregados decorrente da transferência das atividades para novo local: R$ 9.000,00; ∙ custos administrativos indiretos relacionados ao projeto: R$ 6.000,00. Considerando-se as informações apresentadas e os preceitos da NBC TG 27 – ATIVO IMOBILIZADO, o valor do custo inicial a ser reconhecido para a máquina era de
->
-> - A) R$ 480.000,00.
->
-> - B) R$ 590.000,00.
->
-> - C) R$ 608.000,00.
->
-> - D) R$ 612.000,00.
->
-> - E) R$ 645.000,00.
->
-> **Gabarito:** B
->
-> **Resolução**
->
-> ⚖️ **Item 16** · NBC TG 27
->
-> 📌 O custo inicial soma preço líquido, tributos não recuperáveis, preparação, montagem, testes e ==desmontagem estimada==, e não ~~propaganda, treinamento, abertura de instalação ou custos administrativos~~.
->
-> 🔑 custo inicial · desconto comercial · desmontagem · testes de funcionamento
->
-> 🪤 O desconto comercial deve ser subtraído, e vários gastos ligados ao projeto não entram no custo.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; fica abaixo do preço líquido somado aos gastos diretamente atribuíveis.
->
-> - Letra C: Errada; acrescenta indevidamente os custos de abertura da instalação.
->
-> - Letra D: Errada; acrescenta ao valor correto a propaganda, que é despesa.
->
-> - Letra E: Errada; inclui gastos vedados, como propaganda, treinamento e custos administrativos.
->
-> 💡 Entra o que coloca a máquina em condição de uso, mais a desmontagem.
 >
 
 > **Pegadinha provável:** Os móveis ficarão no imóvel, logo o custo de desmontagem não integra o ativo, e o preço de venda é o valor residual.
@@ -6027,56 +3734,7 @@ O ==valor residual== e a ==vida útil== de um ativo são revisados pelo menos ao
 >
 > 🪤 Os três anos são adicionais aos três que ainda restavam, totalizando seis.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; não resulta do saldo acrescido do gasto e depreciado pela nova vida remanescente.
->
-> - Letra B: Errada; desconsidera a correta formação do saldo após o gasto de 2025.
->
-> - Letra C: Errada; não considera o prazo remanescente de seis anos.
->
-> - Letra D: Errada; deprecia o novo saldo apenas pelos três anos adicionais.
->
 > 💡 48.000 + 12.000 = 60.000; ÷ 6 = 10.000 por ano.
->
-
-> **Como já foi cobrado — FGV / 2026**
->
-> Uma sociedade empresária possui vans que transportam os seus empregados diariamente. As vans foram adquiridas em 01/04/2023 por R$100.000, tinham vida útil estimada em cinco anos e eram depreciadas de acordo com o método da linha reta. Em 31/12/2024, a sociedade empresária verificou que devido a obras realizadas nas estradas, a vans poderiam ser utilizadas por mais quatro anos a partir desta data. Em 31/12/2025, a sociedade empresária apresentou as demonstrações contábeis anuais e a informação comparativa de 31/12/2024. Assinale a opção que indica a despesa de depreciação, na Demonstração do Resultado apresentada, de 31/12/2025 e 31/12/2024, comparativa, respectivamente,
->
-> - A) R$15.000 e R$15.000.
->
-> - B) R$15.000 e R$20.000.
->
-> - C) R$16.250 e R$16.250.
->
-> - D) R$16.250 e R$20.000.
->
-> - E) R$20.000 e R$20.000.
->
-> **Gabarito:** D
->
-> **Resolução**
->
-> ⚖️ **Item 51** · NBC TG 27
->
-> 📌 Mudança de vida útil é ==prospectiva==: altera o exercício seguinte e preserva o comparativo, e não ~~reapresenta o ano anterior~~.
->
-> 🔑 vans · vida útil · linha reta · comparativa
->
-> 🪤 A revisão ocorre no fim do ano, por isso o comparativo mantém a cota original anual completa.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; repete a cota proporcional do primeiro ano de uso.
->
-> - Letra B: Errada; o primeiro valor ignora o saldo dividido pelo novo prazo.
->
-> - Letra C: Errada; aplica a nova cota retroativamente ao comparativo.
->
-> - Letra E: Errada; ignora a revisão da vida útil no exercício seguinte.
->
-> 💡 Estimativa muda para frente.
 >
 
 > **Pegadinha provável:** Os três anos são adicionais aos três que ainda restavam, totalizando seis.
@@ -6089,7 +3747,15 @@ Os seguintes termos são usados nesta norma, com os significados especificados: 
 
 (b) é cultivada para produzir frutos por mais de um período; e
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+(c) tem uma probabilidade remota de ser vendida como produto agrícola, exceto para eventual venda como sucata. (Os itens 5A e 5B da NBC TG 29 foram elaborados com base na definição de planta portadora.) (Definição incluída pela NBC TG 27 (R3)) ==Valor contábil== é o valor pelo qual um ativo é reconhecido após a dedução da ==depreciação== e da perda por redução ao valor recuperável acumuladas. Custo é o montante de caixa ou equivalente de caixa pago ou o valor justo de qualquer outro recurso dado para adquirir um ativo na data da sua aquisição ou construção, ou ainda, se for o caso, o valor atribuído ao ativo quando inicialmente reconhecido de acordo com as disposições específicas de outras normas, como, por exemplo, a NBC TG 10 – Pagamento Baseado em Ações. Valor depreciável é o custo de um ativo ou outro valor que substitua o custo, menos o seu ==valor residual==. Depreciação é a alocação sistemática do valor depreciável de um ativo ao longo da sua vida útil. Valor específico para a entidade (valor em uso) é o valor presente dos fluxos de caixa que a entidade espera (i) obter com o uso contínuo de um ativo e com a alienação ao final da sua vida útil ou (ii) incorrer para a liquidação de um passivo. Valor justo é o preço que seria recebido pela venda de um ativo ou que seria pago pela transferência de um passivo em uma transação não forçada entre participantes do mercado na data de mensuração. (Alterada pela NBC TG 27 (R1)) Perda por redução ao valor recuperável é o valor pelo qual o valor contábil de um ativo ou de uma unidade geradora de caixa excede seu valor recuperável. Ativo imobilizado é o item tangível que:
+
+(a) é mantido para uso na produção ou fornecimento de mercadorias ou serviços, para aluguel a outros, ou para fins administrativos; e
+
+(b) se espera utilizar por mais de um período. (Parágrafo eliminado pela Revisão NBC 01) Valor recuperável é o maior valor entre o valor justo menos os custos de venda de um ativo e seu valor em uso. ==Valor residual== de um ativo é o valor estimado que a entidade obteria com a venda do ativo, após deduzir as despesas estimadas de venda, caso o ativo já tivesse a idade e a condição esperadas para o fim de sua ==vida útil==. ==Vida útil== é:
+
+(a) o período de tempo durante o qual a entidade espera utilizar o ativo; ou
+
+(b) o número de unidades de produção ou de unidades semelhantes que a entidade espera obter pela utilização do ativo. Reconhecimento
 
 
 > **Como já foi cobrado — FGV / 2026**
@@ -6118,56 +3784,7 @@ Os seguintes termos são usados nesta norma, com os significados especificados: 
 >
 > 🪤 Propriedade para investimento abrange apenas terrenos e edificações, nunca veículos.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; o bem em uso continua sujeito à depreciação.
->
-> - Letra B: Errada; a van é usada na atividade e não se transforma em realizável a longo prazo.
->
-> - Letra C: Errada; veículo não é propriedade para investimento.
->
-> - Letra E: Errada; apenas terrenos e edificações podem ser propriedade para investimento.
->
 > 💡 Usado para prestar serviço: imobilizado.
->
-
-> **Como já foi cobrado — FGV / 2026**
->
-> Uma concessionária de veículos vende veículos novos e usados. Além disso, deprecia os seus ativos imobilizados de acordo com a método da linha reta, utilizando para os veículos vida útil de cinco anos. Em 31/12/2024, ela apresentava os seguintes veículos em seu Balanço Patrimonial: • Veículos utilizados para testes de clientes: R$ 80.000. • Veículos utilizados por seus diretores: R$ 120.000 • Veículos usados à venda: R$ 400.000 • Veículos novos à venda: R$ 800.000 Assinale a opção que indica a despesa de depreciação em 31/12/2025
->
-> - A) R$ 16.000.
->
-> - B) R$ 24.000.
->
-> - C) R$ 40.000.
->
-> - D) R$ 120.000.
->
-> - E) R$ 280.000.
->
-> **Gabarito:** C
->
-> **Resolução**
->
-> ⚖️ **Item 6** · NBC TG 27
->
-> 📌 Depreciam-se apenas os veículos ==em uso== (testes e diretores), e não ~~os destinados à venda~~, que são estoques.
->
-> 🔑 veículos · depreciação · à venda · linha reta
->
-> 🪤 Veículo usado não é o mesmo que veículo em uso: o usado à venda é estoque.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; considera somente os veículos de teste.
->
-> - Letra B: Errada; considera somente os veículos dos diretores.
->
-> - Letra D: Errada; inclui estoques e não soma corretamente os veículos em uso.
->
-> - Letra E: Errada; deprecia também os veículos à venda.
->
-> 💡 À venda não deprecia.
 >
 
 > **Pegadinha provável:** Propriedade para investimento abrange apenas terrenos e edificações, nunca veículos.
@@ -6203,56 +3820,7 @@ A despesa de ==depreciação== de cada período deve ser reconhecida no resultad
 >
 > 🪤 O consumo dos produtos na construção não gera despesa imediata, apenas transfere o valor para o imobilizado.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; a compra apenas troca recursos por outro ativo, sem gerar despesa.
->
-> - Letra C: Errada; o consumo na construção é incorporado ao custo da máquina.
->
-> - Letra D: Errada; o valor se distribui por toda a vida útil, e não só em 2025.
->
-> - Letra E: Errada; a vida útil estimada pela entidade é de cinco anos, e não dez.
->
 > 💡 Material que vira ativo só vira despesa pela depreciação.
->
-
-> **Como já foi cobrado — FGV / 2025**
->
-> Uma empresa que presta serviços de perícia possui móveis e utensílios em seu escritório. A despesa de depreciação destes ativos é reconhecida na Demonstração do Resultado como despesa
->
-> - A) financeira.
->
-> - B) operacional.
->
-> - C) não financeira.
->
-> - D) de investimento.
->
-> - E) de financiamento.
->
-> **Gabarito:** B
->
-> **Resolução**
->
-> ⚖️ **Item 48** · NBC TG 27
->
-> 📌 A depreciação de móveis usados no escritório é uma despesa ==operacional==, e não ~~financeira~~.
->
-> 🔑 depreciação · móveis e utensílios · despesa · operacional
->
-> 🪤 Não caixa não é o mesmo que não financeira no sentido de classificação do resultado.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; não decorre de captação ou aplicação de recursos financeiros.
->
-> - Letra C: Errada; não é a classificação usada para a despesa na demonstração.
->
-> - Letra D: Errada; investimento é categoria de fluxo de caixa ligada à compra do bem.
->
-> - Letra E: Errada; financiamento se refere a fontes de recursos.
->
-> 💡 Bem usado na atividade gera despesa operacional.
 >
 
 > **Pegadinha provável:** O consumo dos produtos na construção não gera despesa imediata, apenas transfere o valor para o imobilizado.
@@ -6288,56 +3856,7 @@ Vários métodos de ==depreciação== podem ser utilizados para apropriar de for
 >
 > 🪤 A ordem importa: a pergunta segue a sequência 2024 e 2025.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; a depreciação por páginas varia diretamente com o volume, não é semifixa.
->
-> - Letra C: Errada; inverte a classificação dos dois anos.
->
-> - Letra D: Errada; a linha reta gera valor fixo e a produção gera valor variável, sem parcelas mistas.
->
-> - Letra E: Errada; nenhum dos dois métodos produz custo em degraus ou misto.
->
 > 💡 Tempo = fixo; produção = variável.
->
-
-> **Como já foi cobrado — FGV / 2025**
->
-> Em 01/04/2023, uma editora adquiriu uma máquina de encadernação para utilizar em seu material por R$ 1.800. Na data, foi estimado que a máquina iria encadernar 3.600 livros durante cinco anos, e seria doada a terceiros após isso. A estimativa de encadernação era a seguinte: 2023: 600 apostilas 2024: 800 apostilas 2025: 800 apostilas 2026: 700 apostilas 2027: 600 apostilas 2028: 100 apostilas Assinale a opção que indica o montante da depreciação acumulada da máquina em 31/12/2024, considerando que a editora utiliza o método das unidades produzidas, para depreciar os seus ativos imobilizados.
->
-> - A) R$ 400.
->
-> - B) R$ 630.
->
-> - C) R$ 700.
->
-> - D) R$ 720.
->
-> - E) R$ 1.029.
->
-> **Gabarito:** C
->
-> **Resolução**
->
-> ⚖️ **Item 62** · NBC TG 27
->
-> 📌 Nas unidades produzidas, a depreciação acumulada é proporcional à ==produção acumulada== sobre a produção total estimada, e não ~~ao tempo decorrido~~.
->
-> 🔑 unidades produzidas · depreciação acumulada · encadernação
->
-> 🪤 A data de compra em abril não gera proporção por meses neste método.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; considera apenas parte da produção acumulada até 2024.
->
-> - Letra B: Errada; não segue a proporção entre unidades produzidas e total estimado.
->
-> - Letra D: Errada; equivale a depreciar pelo tempo, em cinco anos lineares.
->
-> - Letra E: Errada; não corresponde à fração produzida nos dois primeiros anos.
->
-> 💡 Custo por unidade × unidades já produzidas.
 >
 
 > **Pegadinha provável:** A ordem importa: a pergunta segue a sequência 2024 e 2025.
@@ -6347,251 +3866,268 @@ Vários métodos de ==depreciação== podem ser utilizados para apropriar de for
 O valor amortizável de ativo intangível com ==vida útil== definida deve ser apropriado de forma sistemática ao longo da sua ==vida útil== estimada. A amortização deve ser iniciada a partir do momento em que o ativo estiver disponível para uso, ou seja, quando se encontrar no local e nas condições necessários para que possa funcionar da maneira pretendida pela administração. A amortização deve cessar na data em que o ativo é classificado como mantido para venda ou incluído em um grupo de ativos classificado como mantido para venda, de acordo com a NBC TG 31, ou, ainda, na data em que ele é baixado, o que ocorrer primeiro. O método de amortização utilizado reflete o padrão de consumo pela entidade dos benefícios econômicos futuros. Se não for possível determinar esse padrão com confiabilidade, deve ser utilizado o método linear. A despesa de amortização para cada período deve ser reconhecida no resultado, a não ser que outra norma contábil permita ou exija a sua inclusão no ==valor contábil== de outro ativo.
 
 
-> **Como já foi cobrado — FGV / 2026**
->
-> Em 01/06/2024, uma entidade do setor editorial adquiriu os direitos autorais de um livro de Contabilidade Tributária por R$ 36.000. A entidade estimava que os direitos autorais iriam gerar benefícios durante cinco anos, a partir da data da aquisição, e estimava valor residual de zero. Além disso, utilizava o método da linha reta para amortizar os seus ativos intangíveis. A amortização acumulada dos direitos autorais em 31/12/2025 foi de
->
-> - A) R$ 7.200.
->
-> - B) R$ 10.200.
->
-> - C) R$ 10.800.
->
-> - D) R$ 11.400.
->
-> - E) R$ 14.400.
->
-> **Gabarito:** D
->
-> **Resolução**
->
-> ⚖️ **Item 97** · NBC TG 04
->
-> 📌 A amortização acumulada é de ==R$ 11.400==, contada por ==19 meses== desde a aquisição, e não ~~por dois anos cheios~~.
->
-> 🔑 direitos autorais · amortização acumulada · linha reta · valor residual
->
-> 🪤 O primeiro ano tem apenas sete meses de amortização, de junho a dezembro.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; é a amortização de um único ano completo.
->
-> - Letra B: Errada; corresponde a 17 meses, menos que o período decorrido.
->
-> - Letra C: Errada; corresponde a 18 meses e deixa de contar um mês.
->
-> - Letra E: Errada; considera dois anos completos, embora 2024 tenha apenas sete meses.
->
-> 💡 36.000 ÷ 60 = 600 por mês; 600 × 19 = 11.400.
->
-
-> **Como já foi cobrado — FGV / 2024**
->
-> Em 01/01/2022, a Editora XYZ adquiriu, por R$540.000, os direitos autorais de um livro por seis anos, a partir dessa data. Em 31/12/2022, a Editora estimou que o valor recuperável dos direitos, a partir dessa data, era de R$470.000. Assinale a opção que indica a amortização acumulada dos direitos autorais em 31/12/2023, antes da realização do teste de recuperabilidade, considerando que a editora segue as normas contábeis de contabilidade brasileiras.
->
-> - A) R$94.000.
->
-> - B) R$180.000.
->
-> - C) R$184.000.
->
-> - D) R$188.000.
->
-> **Gabarito:** B
->
-> **Resolução**
->
-> ⚖️ **Item 97** · NBC TG 04
->
-> 📌 A amortização acumulada é ==R$ 180.000==, pois não houve perda em 2022 e a parcela anual segue ==linear==, e não ~~ajustada ao recuperável~~.
->
-> 🔑 amortização acumulada · direitos autorais · valor recuperável · teste de recuperabilidade
->
-> 🪤 O valor recuperável de R$ 470.000 supera o valor contábil de R$ 450.000, logo não altera nada.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; rateia o valor recuperável como se tivesse substituído o custo.
->
-> - Letra C: Errada; soma a parcela de 2022 a uma parcela recalculada sobre o valor recuperável, sem ter havido perda.
->
-> - Letra D: Errada; duplica uma parcela calculada sobre o valor recuperável.
->
-> 💡 540.000 ÷ 6 = 90.000 por ano.
->
-
-> **Pegadinha provável:** O primeiro ano tem apenas sete meses de amortização, de junho a dezembro.
-
 **Art. 55 · NBC TG 27**
 
 A ==depreciação== do ativo se inicia quando este está disponível para uso, ou seja, quando está no local e em condição de funcionamento na forma pretendida pela administração. A ==depreciação== de um ativo deve cessar na data em que o ativo é classificado como mantido para venda (ou incluído em um grupo de ativos classificado como mantido para venda de acordo com a NBC TG 31) ou, ainda, na data em que o ativo é baixado, o que ocorrer primeiro. Portanto, a ==depreciação== não cessa quando o ativo se torna ocioso ou é retirado do uso normal, a não ser que o ativo esteja totalmente depreciado. No entanto, de acordo com os métodos de depreciação pelo uso, a despesa de depreciação pode ser zero enquanto não houver produção.
 
-
-> **Como já foi cobrado — FGV / 2025**
->
-> Um perito em contabilidade, durante seus trabalhos, recebeu algumas informações de um ativo imobilizado pertencente a uma empresa S/A. O ativo foi construído em 10/10/2023, com os seguintes custos: • Materiais: R$ 600.000; • Mão de obra direta: R$ 400.000; • Custos de instalação e montagem: R$ 200.000; • Custos de abertura da nova instalação: R$ 100.000; • Custos administrativos: R$ 50.000. A vida útil estimada do ativo é de 10 anos, e o valor residual não é significativo. Em 01/03/2024, o ativo começou a funcionar da forma pretendida pela administração. Em 30/11/2024, o ativo foi classificado como mantido para venda. Considerando-se as informações apresentadas e os preceitos do CPC 27 – Ativo Imobilizado, a despesa de depreciação anual na Demonstração do Resultado do Exercício de 2024, pelo método linear, será de:
->
-> - A) R$ 90.000,00;
->
-> - B) R$ 93.750,00;
->
-> - C) R$ 97.500,00;
->
-> - D) R$ 100.000,00;
->
-> - E) R$ 101.250,00.
->
-> **Gabarito:** A
->
-> **Resolução**
->
-> ⚖️ **Item 55** · NBC TG 27
->
-> 📌 A depreciação de 2024 é de ==R$ 90.000,00==, contada de quando o ativo funciona até ser ==mantido para venda==, e não ~~até dezembro~~.
->
-> 🔑 mantido para venda · custos administrativos · método linear · vida útil
->
-> 🪤 Custos de abertura da instalação e administrativos ficam fora do custo do ativo.
->
-> ⚠️ ERROS
->
-> - Letra B: Errada; inclui os custos administrativos no custo do ativo, mantendo nove meses.
->
-> - Letra C: Errada; inclui os custos de abertura da instalação no custo.
->
-> - Letra D: Errada; considera dez meses e não encerra a depreciação na data da reclassificação.
->
-> - Letra E: Errada; não exclui os custos que não integram o ativo nem respeita o período correto.
->
-> 💡 1.200.000 ÷ 120 = 10.000 por mês; março a novembro = 9 meses.
->
-
-> **Como já foi cobrado — FGV / 2024**
->
-> Em 01/09/2021, uma clínica dentária adquiriu equipamentos para prestar os seus serviços por R$50.000 à vista. Os dentistas estimavam usar os equipamentos por 5 anos e vendê-los a uma clínica de menor porte por R$8.000. Assinale a opção que indica a depreciação acumulada dos equipamentos em 31/12/2022, considerando que é utilizado o método da linha reta.
->
-> - A) R$8.400.
->
-> - B) R$11.200.
->
-> - C) R$13.333.
->
-> - D) R$16.800.
->
-> - E) R$20.000.
->
-> **Gabarito:** B
->
-> **Resolução**
->
-> ⚖️ **Item 55** · NBC TG 27
->
-> 📌 A depreciação acumulada deduz o residual e conta os ==meses de uso== ==desde a aquisição em setembro==, e não ~~anos completos~~.
->
-> 🔑 depreciação acumulada · equipamentos · linha reta
->
-> 🪤 O primeiro ano é parcial e o seguinte é completo.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; é apenas a cota de um ano.
->
-> - Letra C: Errada; ignora o residual e calcula dezesseis meses sobre o custo.
->
-> - Letra D: Errada; considera dois anos completos.
->
-> - Letra E: Errada; considera dois anos e ignora o residual.
->
-> 💡 (Custo − residual) ÷ meses × meses de uso.
->
-
-> **Pegadinha provável:** Custos de abertura da instalação e administrativos ficam fora do custo do ativo.
 
 **Art. 68 · NBC TG 27**
 
 Ganhos ou perdas decorrentes da baixa de um item do ==ativo imobilizado== devem ser reconhecidos no resultado quando o item é baixado (a menos que a NBC TG 06 exija de outra forma em operação de venda e leaseback). Os ganhos não devem ser classificados como receita de venda.
 
 
-> **Como já foi cobrado — FGV / 2025**
->
-> Em 31/12/2023, uma sociedade empresária apresenta os seguintes saldos em seu Balanço Patrimonial: • Disponibilidades: R$ 30.000. • Veículos: R$ 50.000. • Depreciação acumulada dos veículos: -R$ 18.000. • Patrimônio Líquido: R$ 62.000. O veículo tinha vida útil estimada em três anos e valor residual de R$ 14.000. Em 01/10/2024, o veículo foi vendido, à vista, por R$ 35.000. Assinale a opção que indica o lucro apurado com a venda do veículo.
->
-> - A) R$ 7.500.
->
-> - B) R$ 8.000.
->
-> - C) R$ 12.000.
->
-> - D) R$ 13.000.
->
-> - E) R$ 21.500.
->
-> **Gabarito:** C
->
-> **Resolução**
->
-> ⚖️ **Item 68** · NBC TG 27
->
-> 📌 O lucro é o preço de venda menos o ==valor contábil==, depois de depreciar ==até a data da venda==, e não ~~o saldo do fim do ano anterior~~.
->
-> 🔑 lucro · depreciação acumulada · valor residual · vendido
->
-> 🪤 É preciso reconhecer a depreciação de 2024 antes de baixar o veículo.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; o valor não resulta do valor contábil na data da venda.
->
-> - Letra B: Errada; não considera corretamente a depreciação de nove meses sobre o valor depreciável.
->
-> - Letra D: Errada; supõe depreciação de 2024 maior que a de nove meses.
->
-> - Letra E: Errada; não corresponde à diferença entre o preço e o valor contábil.
->
-> 💡 Deprecie até a venda, depois compare com o preço.
->
+**Art. 12 · NBC TG 27**
 
-> **Como já foi cobrado — FGV / 2025**
->
-> Em 01/07/2021, um escritório de contabilidade adquiriu 10 computadores, para serem utilizados em sua atividade, pelo total de R$ 60.000. A vida útil foi estimada em 5 anos e, na data, não foi considerado valor residual. Em 31/12/2024, o escritório resolveu colocar à venda os computadores exclusivamente a seus empregados pelo preço unitário de R$ 2.500. Em janeiro de 2025, quatro computadores foram vendidos. Assinale a opção que indica a contabilização da venda dos computadores na Demonstração do Resultado do escritório, em 31/01/2025.
->
-> - A) Outras Receitas: R$ 400.
->
-> - B) Outras Receitas: R$ 2.800.
->
-> - C) Receita de Vendas: R$ 2.800.
->
-> - D) Dedução da Despesa de Salários: R$ 400.
->
-> - E) Dedução da Despesa de Salários: RS 2.800.
->
-> **Gabarito:** B
->
-> **Resolução**
->
-> ⚖️ **Item 68** · NBC TG 27
->
-> 📌 A venda de computadores usados na atividade gera ganho líquido em ==Outras Receitas==, pela diferença entre preço e ==valor contábil==, e não ~~Receita de Vendas~~.
->
-> 🔑 computadores · Outras Receitas · venda · empregados
->
-> 🪤 Vender a empregados não transforma o ganho em redução da despesa de salários.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; o valor não corresponde ao ganho dos quatro computadores vendidos.
->
-> - Letra C: Errada; a venda de imobilizado não é receita de vendas da atividade.
->
-> - Letra D: Errada; o ganho não reduz salários e o valor está incorreto.
->
-> - Letra E: Errada; o valor do ganho está certo, mas ele não deduz a despesa de salários.
->
-> 💡 Vendeu imobilizado: ganho = preço − valor contábil, fora da receita de vendas.
->
+Segundo o princípio de reconhecimento do item 7, a entidade não reconhece no ==valor contábil== de um item do ==ativo imobilizado== os custos da manutenção periódica do item. Pelo contrário, esses custos são reconhecidos no resultado quando incorridos. Os custos da manutenção periódica são principalmente os custos de mão-de-obra e de produtos consumíveis, e podem incluir o custo de pequenas peças. A finalidade desses gastos é muitas vezes descrita como sendo para “reparo e manutenção” de item do ==ativo imobilizado==.
 
-> **Pegadinha provável:** É preciso reconhecer a depreciação de 2024 antes de baixar o veículo.
+
+**Art. 57 · NBC TG 27**
+
+A ==vida útil== de um ativo é definida em termos da utilidade esperada do ativo para a entidade. A política de gestão de ativos da entidade pode considerar a alienação de ativos após um período determinado ou após o consumo de uma proporção específica de benefícios econômicos futuros incorporados no ativo. Por isso, a ==vida útil== de um ativo pode ser menor do que a sua vida econômica. A estimativa da ==vida útil== do ativo é uma questão de julgamento baseado na experiência da entidade com ativos semelhantes.
+
+
+**Art. 50 · NBC TG 27**
+
+O valor depreciável de um ativo deve ser apropriado de forma sistemática ao longo da sua ==vida útil== estimada.
+
+
+**Art. 58 · NBC TG 27**
+
+Terrenos e edifícios são ativos separáveis e são contabilizados separadamente, mesmo quando sejam adquiridos conjuntamente. Com algumas exceções, como as pedreiras e os locais usados como aterro, os terrenos têm ==vida útil== ilimitada e, portanto, não são depreciados. Os edifícios têm ==vida útil== limitada e, por isso, são ativos depreciáveis. O aumento de valor de um terreno no qual um edifício esteja construído não afeta o ==valor contábil== do edifício.
+
+
+**Art. 53 · NBC TG 27**
+
+O valor depreciável de um ativo é determinado após a dedução de seu ==valor residual==. Na prática, o ==valor residual== de um ativo frequentemente não é significativo e por isso imaterial para o cálculo do valor depreciável.
+
+
+**Art. 99 · NBC TG 04**
+
+A amortização deve normalmente ser reconhecida no resultado. No entanto, por vezes os benefícios econômicos futuros incorporados no ativo são absorvidos para a produção de outros ativos. Nesses casos, a amortização faz parte do custo de outro ativo, devendo ser incluída no seu ==valor contábil==. Por exemplo, a amortização de ativos intangíveis utilizados em processo de produção faz parte do ==valor contábil== dos estoques (ver NBC TG 16). ==Valor residual==
+
+
+**Art. 107 · NBC TG 04**
+
+Ativo intangível com ==vida útil== indefinida não deve ser amortizado.
+
+
+**Art. 29 · NBC TG 04**
+
+Exemplos de gastos que não fazem parte do custo de ativo intangível:
+
+(a) custos incorridos na introdução de novo produto ou serviço (incluindo propaganda e atividades promocionais);
+
+(b) custos da transferência das atividades para novo local ou para nova categoria de clientes (incluindo custos de treinamento); e
+
+(c) custos administrativos e outros custos indiretos.
+
+
+**Art. 15 · NBC TG 31**
+
+A entidade deve mensurar o ativo ou o grupo de ativos não circulantes classificado como mantido para venda pelo menor entre o seu ==valor contábil== e o valor justo menos as despesas de venda.
+
+
+**Art. 26 · NBC TG 27**
+
+O valor justo de um ativo é mensurável de forma confiável: (a) se a variabilidade da faixa de mensuração de valor justo razoável não for significativa ou (b) se as probabilidades de várias estimativas, dentro dessa faixa, puderem ser razoavelmente avaliadas e utilizadas na mensuração do valor justo. Caso a entidade seja capaz de mensurar com segurança tanto o valor justo do ativo recebido como do ativo cedido, então o valor justo do segundo é usado para mensurar o custo do ativo recebido, a não ser que o valor justo do primeiro seja mais evidente. (Alterado pela NBC TG 27 (R1))
+
+
+**Art. 8 · NBC TG 27**
+
+Sobressalentes, peças de reposição, ferramentas e equipamentos de uso interno são classificados como ==ativo imobilizado== quando a entidade espera usá-los por mais de um período. Da mesma forma, se puderem ser utilizados somente em conexão com itens do ==ativo imobilizado==, também são contabilizados como ==ativo imobilizado==.
+
+
+**Art. 176 · Lei 6.404**
+
+**Art. 176.** Ao fim de cada exercício social, a diretoria fará elaborar, com base na escrituração mercantil da companhia, as seguintes demonstrações financeiras, que deverão exprimir com clareza a situação do patrimônio da companhia e as mutações ocorridas no exercício:
+
+I - balanço patrimonial;
+
+II - demonstração dos lucros ou prejuízos acumulados;
+
+III - demonstração do resultado do exercício; e
+
+IV - demonstração dos fluxos de caixa; e (Inciso com redação dada pela Lei nº 11.638, de 28/12/2007)
+
+V - se companhia aberta, demonstração do valor adicionado. (Inciso acrescido pela Lei nº 11.638, de 28/12/2007)
+
+§ 1º As demonstrações de cada exercício serão publicadas com a indicação dos valores correspondentes das demonstrações do exercício anterior.
+
+§ 2º Nas demonstrações, as contas semelhantes poderão ser agrupadas; os pequenos saldos poderão ser agregados, desde que indicada a sua natureza e não ultrapassem 0,1 (um décimo) do valor do respectivo grupo de contas; mas é vedada a utilização de designações genéricas, como "diversas contas" ou "contas-correntes".
+
+§ 3º As demonstrações financeiras registrarão a destinação dos lucros segundo a proposta dos órgãos da administração, no pressuposto de sua aprovação pela assembléia-geral.
+
+§ 4º As demonstrações serão complementadas por notas explicativas e outros quadros analíticos ou demonstrações contábeis necessários para esclarecimento da situação patrimonial e dos resultados do exercício.
+
+§ 5º As notas explicativas devem:
+
+I - apresentar informações sobre a base de preparação das demonstrações financeiras e das práticas contábeis específicas selecionadas e aplicadas para negócios e eventos significativos;
+
+II - divulgar as informações exigidas pelas práticas contábeis adotadas no Brasil que não estejam apresentadas em nenhuma outra parte das demonstrações financeiras;
+
+III - fornecer informações adicionais não indicadas nas próprias demonstrações financeiras e consideradas necessárias para uma apresentação adequada; e
+
+IV - indicar:
+
+a) os principais critérios de avaliação dos elementos patrimoniais, especialmente estoques, dos cálculos de ==depreciação==, amortização e exaustão, de constituição de provisões para encargos ou riscos, e dos ajustes para atender a perdas prováveis na realização de elementos do ativo;
+
+b) os investimentos em outras sociedades, quando relevantes (art. 247, parágrafo único);
+
+c) o aumento de valor de elementos do ativo resultante de novas avaliações (art. 182, § 3º );
+
+d) os ônus reais constituídos sobre elementos do ativo, as garantias prestadas a terceiros e outras responsabilidades eventuais ou contingentes;
+
+e) a taxa de juros, as datas de vencimento e as garantias das obrigações a longo prazo;
+
+f) o número, espécies e classes das ações do capital social;
+
+g) as opções de compra de ações outorgadas e exercidas no exercício;
+
+h) os ajustes de exercícios anteriores (art. 186, § 1º); e
+
+i) os eventos subsequentes à data de encerramento do exercício que tenham, ou possam vir a ter, efeito relevante sobre a situação financeira e os resultados futuros da companhia. (Parágrafo com redação dada pela Lei nº 11.941, de 27/5/2009)
+
+§ 6º A companhia fechada com patrimônio líquido, na data do balanço, inferior a R$ 2.000.000,00 (dois milhões de reais) não será obrigada à elaboração e publicação da demonstração dos fluxos de caixa. (Parágrafo com redação dada pela Lei nº 11.638, de 28/12/2007)
+
+
+**Art. 61 · NBC TG 27**
+
+O método de ==depreciação== aplicado a um ativo deve ser revisado pelo menos ao final de cada exercício e, se houver alteração significativa no padrão de consumo previsto, o método de ==depreciação== deve ser alterado para refletir essa mudança. Tal mudança deve ser registrada como mudança na estimativa contábil, de acordo com a NBC TG 23.
+
+
+**Art. 18 · NBC TG 27**
+
+A entidade aplica a NBC TG 16 – Estoques aos custos das obrigações de desmontagem, remoção e restauração do local em que o item está localizado que sejam incorridos durante determinado período como consequência de ter usado o item para produzir estoque durante esse período. As obrigações decorrentes de custos contabilizados de acordo com a NBC TG 16 ou esta Norma são reconhecidas e mensuradas de acordo com a NBC TG 25 – Provisões, Passivos Contingentes e Ativos Contingentes.
+
+
+**Art. 71 · NBC TG 27**
+
+Os ganhos ou perdas decorrentes da baixa de um item do ==ativo imobilizado== devem ser determinados pela diferença entre o valor líquido da alienação, se houver, e o ==valor contábil== do item.
+
+
+**Art. 19 · NBC TG 27**
+
+Exemplos que não são custos de um item do ==ativo imobilizado== são:
+
+(a) custos de abertura de nova instalação;
+
+(b) custos incorridos na introdução de novo produto ou serviço (incluindo propaganda e atividades promocionais);
+
+(c) custos da transferência das atividades para novo local ou para nova categoria de clientes (incluindo custos de treinamento); e
+
+(d) custos administrativos e outros custos indiretos.
+
+
+**Art. 108 · NBC TG 04**
+
+De acordo com a NBC TG 01, a entidade deve testar a perda de valor dos ativos intangíveis com ==vida útil== indefinida, comparando o seu valor recuperável com o seu ==valor contábil==:
+
+(a) anualmente; e
+
+(b) sempre que existam indícios de que o ativo intangível pode ter perdido valor. Revisão da ==vida útil==
+
+
+**Art. 67 · NBC TG 04**
+
+Os seguintes itens não são componentes do custo de ativo intangível gerado internamente:
+
+(a) gastos com vendas, administrativos e outros gastos indiretos, exceto se tais gastos puderem ser atribuídos diretamente à preparação do ativo para uso;
+
+(b) ineficiências identificadas e prejuízos operacionais iniciais incorridos antes do ativo atingir o desempenho planejado; e
+
+(c) gastos com o treinamento de pessoal para operar o ativo. Exemplo do item 65 Uma entidade está desenvolvendo novo processo de produção. No exercício de 20X5, os gastos incorridos foram de $ 1.000, dos quais $ 900 foram incorridos antes de 1º de dezembro de 20X5 e $ 100 entre essa data e 31 de dezembro de 20X5. A entidade está apta a demonstrar que em 1º de dezembro de 20X5 o processo de produção atendia aos critérios para reconhecimento como ativo intangível. O valor recuperável do know-how incorporado no processo (inclusive futuras saídas de caixa para concluí-lo e deixá-lo pronto para uso) está estimado em $ 500. Ao final de 20X5, o processo de produção está reconhecido como ativo intangível ao custo de $ 100 (gasto incorrido desde a data em que os critérios de reconhecimento foram atendidos, ou seja, 1º de dezembro de 20X5). Os gastos de $ 900 incorridos antes de 1º de dezembro de 20X5 devem ser reconhecidos como despesa porque os critérios de reconhecimento só foram atendidos nessa data, não podendo ser incluídos no custo do processo de produção reconhecido na data do balanço. No exercício de 20X6, os gastos incorridos são de $ 2.000. Ao final de 20X6, o valor recuperável do know-how incorporado no processo (inclusive futuras saídas de caixa para concluí-lo e deixá-lo pronto para uso) está estimado em $1.900. Ao final de 20X6, o custo do processo de produção é de $ 2.100 (gastos de $ 100 reconhecidos no final de 20X5 mais $ 2.000 reconhecidos em 20X6). A entidade deve reconhecer uma perda de valor de $ 200 para ajustar o ==valor contábil== do processo antes dessa perda de valor ($ 2.100) ao seu valor recuperável ($ 1.900). Essa perda por redução no valor recuperável será revertida em um período posterior se os requerimentos de reversão de perda de valor, previstos na NBC TG 01, forem atendidos. Reconhecimento de despesa
+
+
+**Art. 104 · NBC TG 04**
+
+O período e o método de amortização de ativo intangível com ==vida útil== definida devem ser revisados pelo menos ao final de cada exercício. Caso a ==vida útil== prevista do ativo seja diferente de estimativas anteriores, o prazo de amortização deve ser devidamente alterado. Se houver alteração no padrão de consumo previsto, o método de amortização deve ser alterado para refletir essa mudança. Tais mudanças devem ser registradas como mudanças nas estimativas contábeis, de acordo com a NBC TG 23.
+
+
+**Art. 27 · NBC TG 31**
+
+A entidade deve mensurar o ativo não circulante (ou grupo de ativos) que deixar de ser classificado como mantido para venda ou como mantido para distribuição aos proprietários (ou deixar de ser incluído em grupo de ativos classificado como mantido para venda ou como mantido para distribuição aos proprietários) pelo valor mais baixo entre:
+
+(a) o seu ==valor contábil== antes de o ativo ou o grupo de ativos ser classificado como mantido para venda (ou como mantido para distribuição aos proprietários), ajustado por qualquer ==depreciação==, amortização ou reavaliação (se permitida legalmente) que teria sido reconhecida se o ativo ou o grupo de ativos não estivesse classificado como mantido para venda (ou como mantido para distribuição aos proprietários); e
+
+(b) o seu montante recuperável à data da decisão posterior de não vender ou distribuir aos proprietários (*). (Alterado pela NBC TG 31 (R3)) (*) Se o ativo não circulante fizer parte de unidade geradora de caixa, o seu montante recuperável é o ==valor contábil== que teria sido reconhecido após a alocação de qualquer perda por redução ao valor recuperável resultante dessa unidade geradora de caixa de acordo com a NBC TG 01 – Redução ao Valor Recuperável de Ativos.
+
+
+**Art. 30 · NBC TG 27**
+
+Após o reconhecimento como ativo, um item do ==ativo imobilizado== deve ser apresentado ao custo menos qualquer ==depreciação== e perda por redução ao valor recuperável acumuladas (NBC TG 01). Método da reavaliação
+
+
+**Art. 183 · Lei 6.404**
+
+**Art. 183.** No balanço, os elementos do ativo serão avaliados segundo os seguintes critérios:
+
+I - as aplicações em instrumentos financeiros, inclusive derivativos, e em direitos e títulos de créditos, classificados no ativo circulante ou no realizável a longo prazo: (“Caput” do inciso com redação dada pela Lei nº 11.638, de 28/12/2007)
+
+a) pelo seu valor justo, quando se tratar de aplicações destinadas à negociação ou disponíveis para venda; e (Alínea com redação dada pela Lei nº 11.941, de 27/5/2009)
+
+b) pelo valor de custo de aquisição ou valor de emissão, atualizado conforme disposições legais ou contratuais, ajustado ao valor provável de realização, quando este for inferior, no caso das demais aplicações e os direitos e títulos de crédito; (Alínea acrescida pela Lei nº 11.638, de 28/12/2007)
+
+II - os direitos que tiverem por objeto mercadorias e produtos do comércio da companhia, assim como matérias-primas, produtos em fabricação e bens em almoxarifado, pelo custo de aquisição ou produção, deduzido de provisão para ajustá-lo ao valor de mercado, quando este for inferior;
+
+III - os investimentos em participação no capital social de outras sociedades, ressalvado o disposto nos artigos 248 a 250, pelo custo de aquisição, deduzido de provisão para perdas prováveis na realização do seu valor, quando essa perda estiver comprovada como permanente, e que não será modificado em razão do recebimento, sem custo para a companhia, de ações ou quotas bonificadas;
+
+IV - os demais investimentos, pelo custo de aquisição, deduzido de provisão para atender às perdas prováveis na realização do seu valor, ou para redução do custo de aquisição ao valor de mercado, quando este for inferior;
+
+V - os direitos classificados no imobilizado, pelo custo de aquisição, deduzido do saldo da respectiva conta de ==depreciação==, amortização ou exaustão;
+
+VI - (Revogado pela Medida Provisória nº 449, de 3/12/2008, convertida na Lei nº 11.941, de 27/5/2009)
+
+VII - os direitos classificados no intangível, pelo custo incorrido na aquisição deduzido do saldo da respectiva conta de amortização; (Inciso acrescido pela Lei nº 11.638, de 28/12/2007)
+
+VIII - os elementos do ativo decorrentes de operações de longo prazo serão ajustados a valor presente, sendo os demais ajustados quando houver efeito relevante. (Inciso acrescido pela Lei nº 11.638, de 28/12/2007)
+
+§ 1º Para efeitos do disposto neste artigo, considera-se valor justo: ("Caput" do parágrafo com redação dada pela Lei nº 11.941, de 27/5/2009)
+
+a) das matérias-primas e dos bens em almoxarifado, o preço pelo qual possam ser repostos, mediante compra no mercado;
+
+b) dos bens ou direitos destinados à venda, o preço líquido de realização mediante venda no mercado, deduzidos os impostos e demais despesas necessárias para a venda, e a margem de lucro;
+
+c) dos investimentos, o valor líquido pelo qual possam ser alienados a terceiros.
+
+d) dos instrumentos financeiros, o valor que pode se obter em um mercado ativo, decorrente de transação não compulsória realizada entre partes independentes; e, na ausência de um mercado ativo para um determinado instrumento financeiro: (“Caput” da alínea acrescida pela Lei nº 11.638, de 28/12/2007)
+
+1) o valor que se pode obter em um mercado ativo com a negociação de outro instrumento financeiro de natureza, prazo e risco similares; (Item acrescido pela Lei nº 11.638, de 28/12/2007)
+
+2) o valor presente líquido dos fluxos de caixa futuros para instrumentos financeiros de natureza, prazo e risco similares; ou (Item acrescido pela Lei nº 11.638, de 28/12/2007)
+
+3) o valor obtido por meio de modelos matemático-estatísticos de precificação de instrumentos financeiros. (Item acrescido pela Lei nº 11.638, de 28/12/2007)
+
+§ 2º A diminuição do valor dos elementos dos ativos imobilizado e intangível será registrada periodicamente nas contas de: ("Caput" do parágrafo com redação dada pela Lei nº 11.941, de 27/5/2009)
+
+a) ==depreciação==, quando corresponder à perda do valor dos direitos que têm por objeto bens físicos sujeitos a desgaste ou perda de utilidade por uso, ação da natureza ou obsolescência;
+
+b) amortização, quando corresponder à perda do valor do capital aplicado na aquisição de direitos da propriedade industrial ou comercial e quaisquer outros com existência ou exercício de duração limitada, ou cujo objeto sejam bens de utilização por prazo legal ou contratualmente limitado;
+
+c) exaustão, quando corresponder à perda do valor, decorrente da sua exploração, de direitos cujo objeto sejam recursos minerais ou florestais, ou bens aplicados nessa exploração.
+
+§ 3º A companhia deverá efetuar, periodicamente, análise sobre a recuperação dos valores registrados no imobilizado e no intangível, a fim de que sejam: ("Caput" do parágrafo com redação dada pela Lei nº 11.941, de 27/5/2009)
+
+I - registradas as perdas de valor do capital aplicado quando houver decisão de interromper os empreendimentos ou atividades a que se destinavam ou quando comprovado que não poderão produzir resultados suficientes para recuperação desse valor; ou (Inciso acrescido pela Lei nº 11.638, de 28/12/2007)
+
+II - revisados e ajustados os critérios utilizados para determinação da ==vida útil== econômica estimada e para cálculo da ==depreciação==, exaustão e amortização. (Inciso acrescido pela Lei nº 11.638, de 28/12/2007)
+
+§ 4° Os estoques de mercadorias fungíveis destinadas à venda poderão ser avaliados pelo valor de mercado, quando esse for o costume mercantil aceito pela técnica contábil.
+
+
+**Art. 54 · NBC TG 27**
+
+O ==valor residual== de um ativo pode aumentar. A despesa de ==depreciação== será zero enquanto o ==valor residual== subsequente for igual ou superior ao seu valor contábil.
+
+
+**Art. 43 · NBC TG 27**
+
+Cada componente de um item do ==ativo imobilizado== com custo significativo em relação ao custo total do item deve ser depreciado separadamente. (Alterado pela Revisão NBC 01)
+
+
+**Art. 18 · NBC TG 01**
+
+Esta Norma define valor recuperável como o maior valor entre o valor justo líquido de despesas de venda de um ativo ou de unidade geradora de caixa e o seu valor em uso. Os itens 19 a 57 estabelecem as exigências para mensuração do valor recuperável. Essas exigências usam o termo “um ativo”, muito embora se apliquem igualmente a um ativo individual ou a uma unidade geradora de caixa.
+
 
 **Palavras-chave:** linha reta · vida útil · valor residual · valor contábil · depreciação · depreciação acumulada · ativo imobilizado · frete
 
@@ -6681,54 +4217,7 @@ O custo de um item do ==ativo imobilizado== compreende:
 >
 > 🪤 A soma de todos os gastos aparece como alternativa, mas o treinamento é despesa.
 >
-> ⚠️ ERROS
->
-> - Letra B: Errada; inclui o treinamento dos funcionários, que é despesa.
->
-> - Letra C: Errada; considera só o preço de compra e ignora os gastos diretamente atribuíveis.
->
-> - Letra D: Errada; omite a preparação do local e os testes.
->
 > 💡 Treinamento nunca entra no imobilizado.
->
-
-> **Como já foi cobrado — FGV / 2025**
->
-> Em junho de 2025, um escritório contábil adquiriu computadores nos Estados Unidos para serem utilizados em suas atividades operacionais no Brasil, por um valor equivalente a R$ 30.000, na data. Os impostos de importação foram de R$ 4.500. Se os mesmos computadores fossem adquiridos no Brasil, o preço seria de R$ 45.000. Os computadores foram avaliados, na data da compra, por
->
-> - A) R$ 25.500.
->
-> - B) R$ 30.000.
->
-> - C) R$ 34.500.
->
-> - D) R$ 40.500.
->
-> - E) R$ 45.000.
->
-> **Gabarito:** C
->
-> **Resolução**
->
-> ⚖️ **Item 16** · NBC TG 27
->
-> 📌 O custo dos computadores importados soma preço de compra e ==impostos de importação==, totalizando ==R$ 34.500==, e não o ~~preço no mercado nacional~~.
->
-> 🔑 impostos de importação · computadores · atividades operacionais · R$ 34.500
->
-> 🪤 O preço que o bem teria no Brasil é informação irrelevante para o custo histórico.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; subtrai os impostos do preço, quando eles devem ser somados.
->
-> - Letra B: Errada; ignora os impostos de importação, que integram o custo.
->
-> - Letra D: Errada; o valor não resulta do preço pago somado aos tributos de importação.
->
-> - Letra E: Errada; usa o preço no mercado nacional, que não foi a transação realizada.
->
-> 💡 Custo = preço pago + tributos não recuperáveis.
 >
 
 > **Pegadinha provável:** A soma de todos os gastos aparece como alternativa, mas o treinamento é despesa.
@@ -6741,7 +4230,15 @@ Os seguintes termos são usados nesta norma, com os significados especificados: 
 
 (b) é cultivada para produzir frutos por mais de um período; e
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+(c) tem uma probabilidade remota de ser vendida como produto agrícola, exceto para eventual venda como sucata. (Os itens 5A e 5B da NBC TG 29 foram elaborados com base na definição de planta portadora.) (Definição incluída pela NBC TG 27 (R3)) Valor contábil é o valor pelo qual um ativo é reconhecido após a dedução da depreciação e da perda por redução ao valor recuperável acumuladas. Custo é o montante de caixa ou equivalente de caixa pago ou o valor justo de qualquer outro recurso dado para adquirir um ativo na data da sua aquisição ou construção, ou ainda, se for o caso, o valor atribuído ao ativo quando inicialmente reconhecido de acordo com as disposições específicas de outras normas, como, por exemplo, a NBC TG 10 – Pagamento Baseado em Ações. Valor depreciável é o custo de um ativo ou outro valor que substitua o custo, menos o seu valor residual. Depreciação é a alocação sistemática do valor depreciável de um ativo ao longo da sua vida útil. Valor específico para a entidade (valor em uso) é o valor presente dos fluxos de caixa que a entidade espera (i) obter com o uso contínuo de um ativo e com a alienação ao final da sua vida útil ou (ii) incorrer para a liquidação de um passivo. Valor justo é o preço que seria recebido pela venda de um ativo ou que seria pago pela transferência de um passivo em uma transação não forçada entre participantes do mercado na data de mensuração. (Alterada pela NBC TG 27 (R1)) Perda por redução ao valor recuperável é o valor pelo qual o valor contábil de um ativo ou de uma unidade geradora de caixa excede seu valor recuperável. ==Ativo imobilizado== é o item tangível que:
+
+(a) é mantido para uso na produção ou fornecimento de mercadorias ou serviços, para aluguel a outros, ou para fins administrativos; e
+
+(b) se espera utilizar por mais de um período. (Parágrafo eliminado pela Revisão NBC 01) Valor recuperável é o maior valor entre o valor justo menos os custos de venda de um ativo e seu valor em uso. Valor residual de um ativo é o valor estimado que a entidade obteria com a venda do ativo, após deduzir as despesas estimadas de venda, caso o ativo já tivesse a idade e a condição esperadas para o fim de sua vida útil. Vida útil é:
+
+(a) o período de tempo durante o qual a entidade espera utilizar o ativo; ou
+
+(b) o número de unidades de produção ou de unidades semelhantes que a entidade espera obter pela utilização do ativo. Reconhecimento
 
 
 > **Como já foi cobrado — FGV / 2025**
@@ -6770,52 +4267,7 @@ Os seguintes termos são usados nesta norma, com os significados especificados: 
 >
 > 🪤 Aluguel de carros não leva a investimentos, pois a regra de propriedade para investimento vale para imóveis.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; os carros de aluguel não são ativo circulante.
->
-> - Letra B: Errada; os carros para venda são estoque.
->
-> - Letra C: Errada; carros alugados não são investimento.
->
-> - Letra D: Errada; troca a classificação dos dois grupos.
->
 > 💡 Vender é estoque; alugar carro é imobilizado.
->
-
-> **Como já foi cobrado — FGV / 2024**
->
-> Um hospital localizado no Centro da cidade adquiriu um terreno ao lado de seu prédio para a construção de um estacionamento para ser utilizado, exclusivamente, pelos pacientes, de modo a oferecer melhor atendimento. No Balanço Patrimonial do hospital, o terreno deve ser classificado como
->
-> - A) Ativo Imobilizado.
->
-> - B) Ativo Realizável a Longo Prazo.
->
-> - C) Propriedade para investimento.
->
-> - D) Ativo não circulante mantido para a venda.
->
-> **Gabarito:** A
->
-> **Resolução**
->
-> ⚖️ **Item 6** · NBC TG 27
->
-> 📌 Terreno usado como estacionamento para os pacientes atende à própria atividade do hospital: é ==Ativo Imobilizado== e não ~~Propriedade para investimento~~.
->
-> 🔑 terreno · estacionamento · pacientes · Ativo Imobilizado
->
-> 🪤 Ser um terreno separado, ao lado do prédio, não o torna investimento: o que vale é o **uso** na atividade.
->
-> ⚠️ ERROS
->
-> - Letra B: Errada; não é direito a receber no longo prazo, e sim bem físico em uso.
->
-> - Letra C: Errada; o terreno não se destina a renda de aluguel nem a valorização.
->
-> - Letra D: Errada; não há intenção de vender o terreno.
->
-> 💡 Usa na operação: imobilizado. Aluga ou espera valorizar: propriedade para investimento.
 >
 
 > **Pegadinha provável:** Aluguel de carros não leva a investimentos, pois a regra de propriedade para investimento vale para imóveis.
@@ -6865,56 +4317,7 @@ Parágrafo único. Na companhia em que o ciclo operacional da empresa tiver dura
 >
 > 🪤 O pagamento futuro não impede o reconhecimento, e o imóvel alugado a terceiros fica fora do imobilizado.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; considera só o escritório e ignora o imóvel de atendimento.
->
-> - Letra B: Errada; considera só o imóvel de atendimento e ignora o escritório.
->
-> - Letra C: Errada; soma o imóvel de aluguel ao escritório e exclui o de atendimento.
->
-> - Letra E: Errada; inclui o imóvel alugado a terceiros, que é investimento.
->
 > 💡 Para usar é imobilizado; para alugar é investimento.
->
-
-> **Como já foi cobrado — FGV / 2025**
->
-> Uma sociedade empresária do setor de engenharia tem uma biblioteca, que é utilizada por seus empregados para obter informações técnicas. Os livros da biblioteca são classificados no balanço patrimonial da sociedade empresária como
->
-> - A) ativo intangível.
->
-> - B) Investimentos.
->
-> - C) ativo Imobilizado.
->
-> - D) ativo circulante.
->
-> - E) ativo realizável a longo prazo.
->
-> **Gabarito:** C
->
-> **Resolução**
->
-> ⚖️ **Art. 179** ▸ **IV** · Lei 6.404/1976
->
-> 📌 Livros de biblioteca usados pelos empregados são bens corpóreos de uso duradouro na atividade, portanto ==ativo imobilizado==, e não ~~intangível~~.
->
-> 🔑 biblioteca · livros · empregados · ativo Imobilizado
->
-> 🪤 O conteúdo informativo sugere intangível, mas o livro é um bem físico.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; os livros têm substância física.
->
-> - Letra B: Errada; não são mantidos para renda ou valorização.
->
-> - Letra D: Errada; não se destinam à venda nem ao consumo no curto prazo.
->
-> - Letra E: Errada; não representam direito realizável, e sim bem de uso.
->
-> 💡 Tem corpo e é usado no trabalho: imobilizado.
 >
 
 > **Pegadinha provável:** O pagamento futuro não impede o reconhecimento, e o imóvel alugado a terceiros fica fora do imobilizado.
@@ -6958,52 +4361,7 @@ Exemplos que não são custos de um item do ==ativo imobilizado== são:
 >
 > 🪤 Os gastos com a nova instalação e a mudança parecem ligados ao imóvel, mas são despesas do período.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; não há desconto ou dedução que reduza o preço pago.
->
-> - Letra C: Errada; soma os custos de abertura da nova instalação.
->
-> - Letra D: Errada; soma os custos de transferência das atividades.
->
-> - Letra E: Errada; soma abertura e transferência, ambas despesas.
->
 > 💡 Abrir e mudar é despesa, não é custo do bem.
->
-
-> **Como já foi cobrado — FGV / 2024**
->
-> Para ser reconhecido, um ativo imobilizado precisa atender à definição de ativo imobilizado, ter relevância e representação fidedigna, apresentar um potencial de entrada de recursos econômicos com o uso ou a venda do ativo, e que possa ser mensurado com base em estimativas confiáveis. São considerados custos diretamente atribuíveis ao Ativo Imobilizado para sua mensuração no reconhecimento inicial pelo custo histórico, os listados a seguir, à exceção de um. Assinale-o.
->
-> - A) Custos de abertura de nova instalação.
->
-> - B) Honorários profissionais.
->
-> - C) Custos de frete e manuseio.
->
-> - D) Custos de preparação do local.
->
-> **Gabarito:** A
->
-> **Resolução**
->
-> ⚖️ **Item 19** · NBC TG 27
->
-> 📌 Custos de ==abertura de nova instalação== não compõem o imobilizado, e não se confundem com ~~frete ou preparação do local~~.
->
-> 🔑 abertura de nova instalação · custos diretamente atribuíveis · Honorários profissionais · preparação do local
->
-> 🪤 A questão pede a exceção, e os demais gastos são exemplos de custos atribuíveis.
->
-> ⚠️ ERROS
->
-> - Letra B: Errada; honorários profissionais são custo diretamente atribuível.
->
-> - Letra C: Errada; frete e manuseio integram o custo inicial.
->
-> - Letra D: Errada; preparação do local integra o custo inicial.
->
-> 💡 Inaugurar é despesa.
 >
 
 > **Pegadinha provável:** Os gastos com a nova instalação e a mudança parecem ligados ao imóvel, mas são despesas do período.
@@ -7039,56 +4397,7 @@ O custo de um item de ==ativo imobilizado== é equivalente ao preço à vista na
 >
 > 🪤 O preço de referência e a soma das parcelas incluem valores que não são custo do ativo.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; corresponde a parte do preço e não ao custo do terreno.
->
-> - Letra B: Errada; considera apenas uma das parcelas.
->
-> - Letra D: Errada; registra o total a prazo, que embute encargo financeiro.
->
-> - Letra E: Errada; não decorre de nenhum valor da operação.
->
 > 💡 Comprou a prazo, registre pelo valor à vista; a diferença é juro.
->
-
-> **Como já foi cobrado — FGV / 2024**
->
-> Em 31/12/2022, um restaurante adquiriu refrigeradores para a sua cozinha por R$120.000. O pagamento foi feito mediante 12 parcelas mensais de R$10.000. Se os refrigeradores fossem adquiridos à vista, através de transferência bancária, o preço seria de R$110.000. O reconhecimento no balanço patrimonial gerado pela transação na data da compra é de
->
-> - A) aumento de R$120.000 no ativo total.
->
-> - B) aumento de R$120.000 no passivo total.
->
-> - C) diminuição de R$10.000 no patrimônio líquido.
->
-> - D) aumento de R$120.000 no ativo imobilizado.
->
-> - E) aumento de R$110.000 no passivo circulante.
->
-> **Gabarito:** E
->
-> **Resolução**
->
-> ⚖️ **Item 23** · NBC TG 27
->
-> 📌 Compra a prazo é registrada pelo ==preço à vista==, com aumento de ==R$110.000== no passivo circulante, e não pelo ~~total das parcelas~~.
->
-> 🔑 à vista · parcelas mensais · passivo circulante · refrigeradores
->
-> 🪤 A diferença para o total a prazo são juros, reconhecidos como despesa ao longo do tempo.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; o ativo aumenta pelo preço à vista, e não pelo total das parcelas.
->
-> - Letra B: Errada; o passivo inicial é reconhecido líquido dos juros a transcorrer.
->
-> - Letra C: Errada; os juros não são despesa na data da compra.
->
-> - Letra D: Errada; o imobilizado é mensurado pelo preço à vista.
->
-> 💡 Prazo embute juros: tire-os.
 >
 
 > **Pegadinha provável:** O preço de referência e a soma das parcelas incluem valores que não são custo do ativo.
@@ -7097,86 +4406,6 @@ O custo de um item de ==ativo imobilizado== é equivalente ao preço à vista na
 
 Ganhos ou perdas decorrentes da baixa de um item do ==ativo imobilizado== devem ser reconhecidos no ==resultado== quando o item é baixado (a menos que a NBC TG 06 exija de outra forma em operação de venda e leaseback). Os ganhos não devem ser classificados como receita de venda.
 
-
-> **Como já foi cobrado — FGV / 2025**
->
-> Uma entidade deprecia os seus ativos imobilizados com base no método da linha reta. Em 01/01/2022, a entidade adquiriu de terceiros um veículo usado, fabricado em 2020, por R$40.000 para ser utilizado no deslocamento de seus empregados. Na data, a entidade esperava utilizar o veículo por cinco anos e vende-lo por R$10.000. Em 31/01/2024, a entidade vendeu o veículo por R$35.000. Assinale a opção que indica o resultado obtido com a venda.
->
-> - A) R$3.929,00.
->
-> - B) R$7.500,00.
->
-> - C) R$11.667,00.
->
-> - D) R$13.929,00.
->
-> - E) R$17.500,00.
->
-> **Gabarito:** B
->
-> **Resolução**
->
-> ⚖️ **Item 68** · NBC TG 27
->
-> 📌 O resultado é a venda menos o ==valor contábil==, após depreciar linearmente a base sem o residual por vinte e cinco meses, e não ~~pelo custo original~~.
->
-> 🔑 linha reta · veículo usado · vende-lo · resultado obtido
->
-> 🪤 A depreciação inclui janeiro de 2024 e parte da compra pela entidade, não do ano de fabricação.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; não decorre da depreciação linear com o residual informado.
->
-> - Letra C: Errada; não corresponde ao valor contábil calculado pela vida útil esperada pela entidade.
->
-> - Letra D: Errada; usa uma base de depreciação diferente da prevista pela entidade.
->
-> - Letra E: Errada; não apura o valor contábil corretamente na data da venda.
->
-> 💡 Ganho é preço menos contábil; conte os meses.
->
-
-> **Como já foi cobrado — FGV / 2024**
->
-> Em 02/01/2023, uma sociedade empresária contratou um pintor renomado para pintar um quadro de seu presidente, para colocar em sua sala. O custo do quadro foi de R$50.000. Em 31/12/2023, o presidente deixou a empresa e se mudou para outro país, de modo que o quadro foi retirado. Na data, a sociedade empresária constatou que não havia mercado para a venda do quadro. Assinale a opção que indica o procedimento contábil da sociedade empresária em suas demonstrações contábeis:
->
-> - A) baixar o ativo, com contrapartida no resultado.
->
-> - B) baixar o ativo, com contrapartida em ajustes de avaliação patrimonial.
->
-> - C) reclassificar o ativo, de imobilizado para investimentos.
->
-> - D) reclassificar o ativo, de imobilizado para realizável a longo prazo.
->
-> - E) aumentar a vida útil estimada e diminuir o valor residual do ativo.
->
-> **Gabarito:** A
->
-> **Resolução**
->
-> ⚖️ **Item 67 e 68** · NBC TG 27
->
-> 📌 Quadro sem uso e sem mercado não gera benefícios futuros e deve ser ==baixado== contra o ==resultado==, e não ~~reclassificado~~.
->
-> 🔑 quadro · não havia mercado · baixar o ativo · resultado
->
-> 🪤 Reclassificar não resolve, pois o bem deixou de atender à definição de ativo.
->
-> ⚠️ ERROS
->
-> - Letra B: Errada; ajustes de avaliação patrimonial não recebem baixa de imobilizado.
->
-> - Letra C: Errada; sem mercado nem renda, o quadro não é investimento.
->
-> - Letra D: Errada; o quadro não é direito realizável.
->
-> - Letra E: Errada; não há uso futuro que justifique alterar estimativas.
->
-> 💡 Sem uso e sem venda: baixa.
->
-
-> **Pegadinha provável:** A depreciação inclui janeiro de 2024 e parte da compra pela entidade, não do ano de fabricação.
 
 **Art. 74 · NBC TG 27**
 
@@ -7190,47 +4419,6 @@ As demonstrações contábeis também devem divulgar:
 
 (d) se não for divulgada separadamente no corpo da demonstração do ==resultado==, o valor das indenizações de terceiros por itens do ==ativo imobilizado== que tenham sido desvalorizados, perdidos ou abandonados, incluído no ==resultado==.
 
-
-> **Como já foi cobrado — FGV / 2026**
->
-> De acordo com a NBC TG 27 (R4)– Ativo Imobilizado, as demonstrações contábeis devem divulgar, entre outros pontos, o valor das indenizações de terceiros por itens do ativo imobilizado que tenham sido desvalorizados, perdidos ou abandonados, incluído no resultado, caso a informação não tenha sido divulgada separadamente, no corpo da(o)
->
-> - A) Balanço Patrimonial.
->
-> - B) Demonstração do Resultado.
->
-> - C) Demonstração do Valor Adicionado.
->
-> - D) Demonstração de Lucros ou Prejuízos Acumulados.
->
-> - E) Demonstração das Mutações do Patrimônio Líquido.
->
-> **Gabarito:** B
->
-> **Resolução**
->
-> ⚖️ **Item 74** ▸ **(d)** · NBC TG 27
->
-> 📌 A indenização de terceiros incluída no resultado é divulgada à parte quando não aparece separada na ==Demonstração do Resultado==, e não no ~~Balanço Patrimonial~~.
->
-> 🔑 indenizações de terceiros · ativo imobilizado · resultado · Demonstração do Resultado
->
-> 🪤 O enunciado fala em valor incluído no resultado, mas as alternativas oferecem outras demonstrações que não o detalham.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; o balanço mostra posições patrimoniais, não os ganhos incluídos no resultado.
->
-> - Letra C: Errada; essa demonstração evidencia a geração e a distribuição de riqueza.
->
-> - Letra D: Errada; trata da movimentação dos lucros ou prejuízos acumulados.
->
-> - Letra E: Errada; trata das variações do patrimônio líquido, não da abertura de itens do resultado.
->
-> 💡 Entrou no resultado, procure na demonstração do resultado.
->
-
-> **Pegadinha provável:** O enunciado fala em valor incluído no resultado, mas as alternativas oferecem outras demonstrações que não o detalham.
 
 **Art. 7 · NBC TG 20**
 
@@ -7249,48 +4437,100 @@ Dependendo das circunstâncias, um ou mais dos seguintes ativos podem ser consid
 (f) plantas portadoras. (Incluída pela NBC TG 20 (R1)) Ativos financeiros e estoques que são manufaturados, ou produzidos, ao longo de um curto período de tempo, não são ativos qualificáveis. Ativos que estão prontos para seu uso ou venda pretendida quando adquiridos não são ativos qualificáveis. Reconhecimento
 
 
-> **Como já foi cobrado — FGV / 2026**
->
-> Em 2025, uma sociedade empresária adquiriu três ativos, do seguinte modo: • Um computador por R$20.000. Para o pagamento, foi resgatado um investimento. Os custos com o resgate do investimento foram de R$1.000. • Um automóvel por R$40.000. Para o pagamento, foi solicitado um empréstimo bancário. Os custos do empréstimo que foram atribuídos diretamente à aquisição foram de R$5.000. • Uma máquina por R$50.000. Para o pagamento, os sócios da sociedade empresária aumentaram o seu capital social. Os custos vinculados com o aumento do capital foram de R$2.000. Os três ativos foram classificados como imobilizado no Balanço Patrimonial da sociedade empresária. Assinale a opção que indica o custo inicial do computador, do automóvel e da máquina, respectivamente:
->
-> - A) R$20.000; R$40.000; R$50.000.
->
-> - B) R$20.000; R$40.000; R$52.000.
->
-> - C) R$20.000; R$45.000; R$50.000.
->
-> - D) R$21.000; R$45.000; R$50.000.
->
-> - E) R$21.000; R$45.000; R$52.000.
->
-> **Gabarito:** C
->
-> **Resolução**
->
-> ⚖️ **Item 7** · NBC TG 20
->
-> 📌 Pela resposta adotada, o custo do empréstimo atribuído ao automóvel ==integra o custo==, e não os gastos com ~~resgate de investimento ou aumento de capital~~.
->
-> 🔑 custos do empréstimo · resgate do investimento · aumento do capital · imobilizado
->
-> ⚠️ Conferir o gabarito: automóvel adquirido pronto para uso não é ativo qualificável, o que impede capitalizar o custo do empréstimo.
->
-> 🪤 Os gastos para obter dinheiro próprio, por resgate ou por capital, não compõem o custo do bem.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; deixa o automóvel sem o custo do empréstimo que a resposta adotada capitaliza.
->
-> - Letra B: Errada; soma à máquina o gasto com aumento de capital e omite o empréstimo no automóvel.
->
-> - Letra D: Errada; inclui no computador o custo de resgate do investimento.
->
-> - Letra E: Errada; inclui o resgate no computador e o gasto de capital na máquina.
->
-> 💡 Resgate e emissão de capital ficam fora do custo do bem.
->
+**Art. 7 · NBC TG 27**
 
-> **Pegadinha provável:** Os gastos para obter dinheiro próprio, por resgate ou por capital, não compõem o custo do bem.
+O custo de um item de ==ativo imobilizado== deve ser reconhecido como ativo se, e apenas se:
+
+(a) for provável que futuros benefícios econômicos associados ao item fluirão para a entidade; e
+
+(b) o custo do item puder ser mensurado confiavelmente.
+
+
+**Art. 9 · NBC TG 28**
+
+Seguem-se exemplos de itens que não são propriedades para investimento, estando, por isso, fora do alcance desta norma:
+
+(a) propriedade destinada à venda no decurso ordinário das atividades ou em vias de construção ou desenvolvimento para tal venda (ver NBC TG 16 – Estoques), como, por exemplo, propriedade adquirida exclusivamente com vista à alienação subsequente no futuro próximo ou para desenvolvimento e revenda; (Eliminada pela NBC TG 28 (R4))
+
+(c) propriedade ocupada pelo proprietário (ver NBC TG 27 e NBC TG 06), incluindo (entre outras coisas) propriedade mantida para uso futuro como propriedade ocupada pelo proprietário, propriedade mantida para desenvolvimento futuro e uso subsequente como propriedade ocupada pelo proprietário, propriedade ocupada por empregados (paguem ou não aluguéis a taxas de mercado) e propriedade ocupada pelo proprietário ao aguardo de alienação; (Alterada pela Revisão NBC 01)
+
+(d) eliminada;
+
+(e) propriedade que é arrendada a outra entidade sob arrendamento financeiro.
+
+
+**Art. 12 · NBC TG 27**
+
+Segundo o princípio de reconhecimento do item 7, a entidade não reconhece no valor contábil de um item do ==ativo imobilizado== os custos da manutenção periódica do item. Pelo contrário, esses custos são reconhecidos no ==resultado== quando incorridos. Os custos da manutenção periódica são principalmente os custos de mão-de-obra e de produtos consumíveis, e podem incluir o custo de pequenas peças. A finalidade desses gastos é muitas vezes descrita como sendo para “reparo e manutenção” de item do ==ativo imobilizado==.
+
+
+**Art. 5 · NBC TG 20**
+
+Esta norma utiliza os seguintes termos com os significados especificados: Custos de empréstimos são juros e outros custos que a entidade incorre em conexão com o empréstimo de recursos. (Redação dada pela Resolução CFC nº. 1.359/11) Ativo qualificável é um ativo que, necessariamente, demanda um período de tempo substancial para ficar pronto para seu uso ou venda pretendida.
+
+
+**Art. 11 · NBC TG 27**
+
+Itens do ==ativo imobilizado== podem ser adquiridos por razões de segurança ou ambientais. A aquisição de tal ==ativo imobilizado==, embora não aumentando diretamente os futuros benefícios econômicos de qualquer item específico já existente do ==ativo imobilizado==, pode ser necessária para que a entidade obtenha os benefícios econômicos futuros dos seus outros ativos. Esses itens do ativo imobilizado qualificam-se para o reconhecimento como ativo porque permitem à entidade obter benefícios econômicos futuros dos ativos relacionados acima dos benefícios que obteria caso não tivesse adquirido esses itens. Por exemplo, uma indústria química pode instalar novos processos químicos de manuseamento a fim de atender às exigências ambientais para a produção e armazenamento de produtos químicos perigosos; os melhoramentos e as benfeitorias nas instalações são reconhecidos como ativo porque, sem eles, a entidade não estaria em condições de fabricar e vender tais produtos químicos. Entretanto, o valor contábil resultante desse ativo e dos ativos relacionados deve ter a redução ao valor recuperável revisada de acordo com a NBC TG 01
+
+– Redução ao Valor Recuperável de Ativos. Custos subsequentes
+
+
+**Art. 4 · NBC TG 04**
+
+Alguns ativos intangíveis podem estar contidos em elementos que possuem substância física, como um disco (como no caso de software), documentação jurídica (no caso de licença ou patente) ou em um filme. Para saber se um ativo que contém elementos intangíveis e tangíveis deve ser tratado como ==ativo imobilizado== de acordo com a NBC TG 27
+
+– ==Ativo Imobilizado== ou como ativo intangível, nos termos da presente Norma, a entidade avalia qual elemento é mais significativo. Por exemplo, um software de uma máquinaferramenta controlada por computador que não funciona sem esse software específico é parte integrante do referido equipamento, devendo ser tratado como ==ativo imobilizado==. O mesmo se aplica ao sistema operacional de um computador. Quando o software não é parte integrante do respectivo hardware, ele deve ser tratado como ativo intangível.
+
+
+**Art. 30 · NBC TG 27**
+
+Após o reconhecimento como ativo, um item do ==ativo imobilizado== deve ser apresentado ao custo menos qualquer depreciação e perda por redução ao valor recuperável acumuladas (NBC TG 01). Método da reavaliação
+
+
+**Art. 67 · NBC TG 27**
+
+O valor contábil de um item do ==ativo imobilizado== deve ser baixado:
+
+(a) por ocasião de sua alienação; ou
+
+(b) quando não há expectativa de benefícios econômicos futuros com a sua utilização ou alienação.
+
+
+**Art. 53 · NBC TG 27**
+
+O valor depreciável de um ativo é determinado após a dedução de seu valor residual. Na prática, o valor residual de um ativo frequentemente não é significativo e por isso imaterial para o cálculo do valor depreciável.
+
+
+**Art. 79 · NBC TG 27**
+
+Os usuários das demonstrações contábeis também podem entender que as informações seguintes são relevantes para as suas necessidades:
+
+(a) o valor contábil do ==ativo imobilizado== que esteja temporariamente ocioso;
+
+(b) o valor contábil bruto de qualquer ==ativo imobilizado== totalmente depreciado que ainda esteja em operação;
+
+(c) o valor contábil de ativos imobilizados retirados de uso ativo e não classificados como mantidos para venda de acordo com a NBC TG 31; e
+
+(d) o valor justo do ==ativo imobilizado== quando este for materialmente diferente do valor contábil apurado pelo método do custo. Por isso, as entidades são encorajadas a divulgar esses valores. Disposição transitória
+
+
+**Art. 17 · NBC TG 27**
+
+Exemplos de custos diretamente atribuíveis são:
+
+(a) custos de benefícios aos empregados (tal como definidos na NBC TG 33 – Benefícios a Empregados) decorrentes diretamente da construção ou aquisição de item do ==ativo imobilizado==;
+
+(b) custos de preparação do local;
+
+(c) custos de ==frete== e de manuseio (para recebimento e ==instalação==);
+
+(d) custos de ==instalação== e montagem;
+
+(e) custos com ==testes== para verificar se o ativo está funcionando corretamente, após dedução das receitas líquidas provenientes da venda de qualquer item produzido enquanto se coloca o ativo nesse local e condição (tais como amostras produzidas quando se testa o equipamento); e
+
+(f) honorários profissionais.
+
 
 **Palavras-chave:** ativo imobilizado · imobilizado · terreno · testes · instalação · balanço patrimonial · frete · resultado
 
@@ -7400,56 +4640,7 @@ II - por valor superior ao nominal, desde que observe as regras expedidas pela C
 >
 > 🪤 Prejuízos e perda de valor parecem riscos graves, mas só antecipariam o vencimento se previstos no título.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; prejuízo passado não é hipótese legal de vencimento das perpétuas.
->
-> - Letra B: Errada; prejuízos sucessivos só valeriam se previstos no título, o que não se informa.
->
-> - Letra C: Errada; mudar a atividade não é hipótese legal de vencimento.
->
-> - Letra E: Errada; a queda do valor de mercado não torna a debênture vencida.
->
 > 💡 Perpétua vence por calote de juros, dissolução ou condição do título.
->
-
-> **Como já foi cobrado — FGV / 2025**
->
-> Uma sociedade empresária emitiu debêntures, sem data de vencimento, denominadas debêntures perpétuas. Além disso, não havia condições previstas sobre o vencimento no contrato. Em relação a essas debêntures, analise os itens a seguir. I. Dissolução da companhia. II. Mudança de setor de atividade. III. Inadimplência da obrigação de pagar juros. O vencimento das debêntures poderá acontecer nos seguintes casos:
->
-> - A) I, somente.
->
-> - B) I e II, somente.
->
-> - C) I e III, somente.
->
-> - D) II e III, somente.
->
-> - E) I, II e III.
->
-> **Gabarito:** C
->
-> **Resolução**
->
-> ⚖️ **Art. 55** ▸ **§ 4º** · Lei 6.404/1976
->
-> 📌 Sem outras condições no contrato, a debênture perpétua vence por ==dissolução da companhia== ou falta de pagamento de juros, e não por ~~mudança de setor~~.
->
-> 🔑 debêntures perpétuas · Dissolução · Inadimplência · juros
->
-> 🪤 Mudança de setor só provocaria o vencimento se estivesse prevista no título.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; omite a inadimplência dos juros.
->
-> - Letra B: Errada; inclui mudança de setor, não prevista, e omite os juros.
->
-> - Letra D: Errada; inclui mudança de setor e omite a dissolução.
->
-> - Letra E: Errada; a mudança de setor não antecipa o vencimento sem previsão no título.
->
-> 💡 Perpétua: dissolveu ou não pagou juros, venceu.
 >
 
 > **Pegadinha provável:** Prejuízos e perda de valor parecem riscos graves, mas só antecipariam o vencimento se previstos no título.
@@ -7495,16 +4686,6 @@ O ==passivo== deve ser classificado como circulante quando satisfizer qualquer d
 >
 > 🪤 A participação nos lucros e o antigo tratamento como reserva de capital podem levar ao patrimônio líquido.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; o prêmio recebido não é um direito da emissora.
->
-> - Letra C: Errada; o prêmio de debêntures deixou de ser reserva de capital.
->
-> - Letra D: Errada; não há ativo de longo prazo a reconhecer pelo prêmio.
->
-> - Letra E: Errada; o resgate em dez meses torna a obrigação de curto prazo.
->
 > 💡 Prêmio de debênture: nasce no passivo e segue o prazo do título.
 >
 
@@ -7526,7 +4707,7 @@ Quando um emitente aplicar as definições do item 11 para determinar se um inst
 
 (i) um não derivativo que não inclui obrigação contratual para o emitente de entregar número variável de seus próprios instrumentos patrimoniais; ou
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+(ii) um derivativo que será liquidado somente pelo emitente por meio da troca de montante fixo de caixa ou outro ativo financeiro por número fixo de seus instrumentos patrimoniais. Para este efeito, os instrumentos patrimoniais do emitente não incluem instrumentos que têm todas as características e satisfazem as condições descritas nos itens 16A e 16B ou itens 16C e 16D, ou instrumentos que são contratos para futuro recebimento ou entrega de instrumentos patrimoniais do emitente. Uma obrigação contratual, incluindo aquela advinda de instrumento financeiro derivativo, que resultará ou poderá resultar em entrega ou recebimento futuro dos instrumentos patrimoniais do próprio emitente, mas não satisfazem às condições (a) e (b) acima, não é um instrumento patrimonial. Como exceção, um instrumento que satisfaça a definição de ==passivo== financeiro é classificado como instrumento patrimonial se tiver todas as características e reunir as condições dos itens 16A e 16B ou itens 16C e 16D. Instrumentos com opção de venda
 
 
 > **Como já foi cobrado — FGV / 2025**
@@ -7556,16 +4737,6 @@ Quando um emitente aplicar as definições do item 11 para determinar se um inst
 > ⚠️ Se houver pagamento obrigatório de juros ou principal em caixa, essa parcela é passivo.
 >
 > 🪤 Nem toda debênture é passivo: sem obrigação de entregar caixa e com número fixo de ações, é instrumento patrimonial.
->
-> ⚠️ ERROS
->
-> - Letra B: Errada; o prazo da conversão não define a classificação.
->
-> - Letra C: Errada; com conversão obrigatória em número fixo de ações, não há entrega de caixa.
->
-> - Letra D: Errada; a decisão pela conversão reforça a natureza patrimonial, não a afasta.
->
-> - Letra E: Errada; o debenturista é credor, e a debênture não é obrigação com sócios.
 >
 
 > **Pegadinha provável:** Nem toda debênture é passivo: sem obrigação de entregar caixa e com número fixo de ações, é instrumento patrimonial.
@@ -7621,16 +4792,6 @@ d) (Revogada pela Lei nº 11.638, de 28/12/2007)
 >
 > 🪤 Creditar o ágio como capital social é o erro mais sutil: o capital recebe só o valor nominal.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; lança custos como despesa imediata, ignora que reduzem o caixa e leva o ágio ao capital social.
->
-> - Letra B: Errada; o caixa das debêntures ignora o custo, e o ágio não compõe o capital social.
->
-> - Letra C: Errada; o custo de transação não vai direto ao resultado, e o ágio é reserva de capital.
->
-> - Letra E: Errada; o ágio na emissão de ações foi creditado como capital social, em vez de reserva de capital.
->
 > 💡 Ágio de ação: reserva de capital. Custo de dívida: apropria no tempo.
 >
 
@@ -7683,16 +4844,6 @@ b) criar ações preferenciais ou modificar as vantagens das existentes, em prej
 >
 > 🪤 Pensar que a preferência alcança quem administra ou trabalha na companhia.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; o cargo de diretor não dá preferência.
->
-> - Letra B: Errada; o vínculo de emprego não dá preferência.
->
-> - Letra D: Errada; o Governo não tem essa prerrogativa pela simples emissão.
->
-> - Letra E: Errada; a preferência protege justamente quem já participa da companhia.
->
 > 💡 Pode virar ação: preferência de quem já é acionista, para evitar diluição.
 >
 
@@ -7702,47 +4853,6 @@ b) criar ações preferenciais ou modificar as vantagens das existentes, em prej
 
 **Art. 56.** A debênture poderá assegurar ao seu titular ==juros==, fixos ou variáveis, participação no lucro da companhia e ==prêmio== de reembolso.
 
-
-> **Como já foi cobrado — FGV / 2025**
->
-> Em 2024, a Cia ABC emitiu debêntures. Em relação a eles, analise as afirmações a seguir: I. Juros, fixos ou variáveis. II. Participação no lucro da Cia ABC III. Prêmio de reembolso As debêntures podem assegurar ao seu titular o que se afirma em
->
-> - A) I, somente.
->
-> - B) I e II, somente.
->
-> - C) I e III, somente.
->
-> - D) II e III, somente.
->
-> - E) I, II e III.
->
-> **Gabarito:** E
->
-> **Resolução**
->
-> ⚖️ **Art. 56** · Lei 6.404/1976
->
-> 📌 Debêntures podem assegurar juros, participação no lucro e prêmio de reembolso, ou seja, ==os três itens==, e não ~~somente juros~~.
->
-> 🔑 debêntures · Juros · Participação no lucro · Prêmio de reembolso
->
-> 🪤 A participação no lucro parece exclusiva de acionista, mas também pode ser dada ao debenturista.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; exclui a participação no lucro e o prêmio de reembolso, também permitidos.
->
-> - Letra B: Errada; deixa de fora o prêmio de reembolso.
->
-> - Letra C: Errada; deixa de fora a participação no lucro.
->
-> - Letra D: Errada; deixa de fora os juros.
->
-> 💡 Debênture pode pagar JPP: juros, participação e prêmio.
->
-
-> **Pegadinha provável:** A participação no lucro parece exclusiva de acionista, mas também pode ser dada ao debenturista.
 
 **Palavras-chave:** debêntures · prêmio · juros · debêntures perpétuas · despesas financeiras · dez meses · passivo circulante · passivo
 
@@ -7833,56 +4943,7 @@ b) criar ações preferenciais ou modificar as vantagens das existentes, em prej
 >
 > 🪤 Imaginar direito certo e exigível; ele é eventual, dependente de lucros.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; o direito não é a dividendo fixo sobre capital, mas participação eventual nos lucros anuais.
->
-> - Letra B: Errada; o crédito é eventual, não certo e exigível em qualquer hipótese.
->
-> - Letra C: Errada; a lei veda conferir às partes beneficiárias direito privativo de acionista, como o voto.
->
-> - Letra E: Errada; os títulos são estranhos ao capital e não dão direito à parcela do patrimônio em igualdade com acionistas.
->
 > 💡 Crédito eventual sobre lucros: sem lucro, sem pagamento.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Nos termos da Lei das Sociedades por Ações, as partes beneficiárias são
->
-> - A) valores mobiliários que representam fração do capital social e têm valor nominal.
->
-> - B) títulos negociáveis, sem valor nominal e estranhos ao capital social, que a companhia pode criar a qualquer tempo.
->
-> - C) títulos com valor nominal, que integram o capital social e conferem direito de voto.
->
-> - D) títulos que só podem ser criados no ato de constituição da companhia.
->
-> - E) certificados de depósito de ações emitidos por instituição financeira.
->
-> **Gabarito:** B
->
-> **Resolução**
->
-> ⚖️ **Art. 46** · Lei 6.404/1976
->
-> 📌 Partes beneficiárias são ==títulos negociáveis, sem valor nominal e estranhos ao capital social==, criáveis a qualquer tempo.
->
-> 🔑 parte beneficiária · sem valor nominal · estranhos ao capital social · a qualquer tempo
->
-> 🪤 Tratá-las como ações ou como parcela do capital.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; fração do capital com valor nominal descreve as ações, não as partes beneficiárias.
->
-> - Letra C: Errada; as partes beneficiárias são estranhas ao capital social e sem valor nominal.
->
-> - Letra D: Errada; a companhia pode criá-las a qualquer tempo, não só na constituição.
->
-> - Letra E: Errada; certificado de depósito de ações é título distinto das partes beneficiárias.
->
-> 💡 Parte beneficiária = fora do capital, sem valor nominal.
 >
 
 > **Pegadinha provável:** Imaginar direito certo e exigível; ele é eventual, dependente de lucros.
@@ -7919,16 +4980,6 @@ Parágrafo único. É vedado às companhias abertas emitir partes beneficiárias
 > 🔑 companhia aberta · vedação de emissão · remuneração de serviços
 >
 > 🪤 Condicionar a emissão a aprovação, classe única ou autorização da CVM; a lei veda, e ponto.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; a aprovação em assembleia não afasta a vedação às companhias abertas.
->
-> - Letra B: Errada; classe única não torna a emissão permitida a companhia aberta.
->
-> - Letra C: Errada; a gratuidade não afasta a vedação.
->
-> - Letra D: Errada; autorização da CVM não está prevista como exceção à vedação.
 >
 > 💡 Companhia aberta não emite parte beneficiária.
 >
@@ -7972,16 +5023,6 @@ Parágrafo único. É vedado às companhias abertas emitir partes beneficiárias
 >
 > 🪤 Achar que o estatuto fixa prazo livremente ou inverter o limite entre gratuitas e onerosas.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; o estatuto fixa o prazo, mas as gratuitas têm teto de 10 anos.
->
-> - Letra B: Errada; o estatuto deve fixar o prazo de duração das partes beneficiárias.
->
-> - Letra D: Errada; o limite legal é de 10 anos, não de 5.
->
-> - Letra E: Errada; o limite de 10 anos vale para as atribuídas gratuitamente, não para as alienadas.
->
 > 💡 Gratuita: máximo de 10 anos (exceto beneficentes dos empregados).
 >
 
@@ -8003,7 +5044,7 @@ Quando um emitente aplicar as definições do item 11 para determinar se um inst
 
 (i) um não derivativo que não inclui obrigação contratual para o emitente de entregar número variável de seus próprios instrumentos patrimoniais; ou
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+(ii) um derivativo que será liquidado somente pelo emitente por meio da troca de montante fixo de caixa ou outro ativo financeiro por número fixo de seus instrumentos patrimoniais. Para este efeito, os instrumentos patrimoniais do emitente não incluem instrumentos que têm todas as características e satisfazem as condições descritas nos itens 16A e 16B ou itens 16C e 16D, ou instrumentos que são contratos para futuro recebimento ou entrega de instrumentos patrimoniais do emitente. Uma obrigação contratual, incluindo aquela advinda de instrumento financeiro derivativo, que resultará ou poderá resultar em entrega ou recebimento futuro dos instrumentos patrimoniais do próprio emitente, mas não satisfazem às condições (a) e (b) acima, não é um instrumento patrimonial. Como exceção, um instrumento que satisfaça a definição de passivo financeiro é classificado como instrumento patrimonial se tiver todas as características e reunir as condições dos itens 16A e 16B ou itens 16C e 16D. Instrumentos com opção de venda
 
 
 > **Como já foi cobrado (questão inédita)**
@@ -8031,16 +5072,6 @@ Quando um emitente aplicar as definições do item 11 para determinar se um inst
 > 🔑 essência sobre a forma · obrigação contratual · entrega de caixa · passivo financeiro
 >
 > 🪤 Classificar pela denominação ou pela forma jurídica do título.
->
-> ⚠️ ERROS
->
-> - Letra B: Errada; a denominação do título não define a classificação, que depende da essência contratual.
->
-> - Letra C: Errada; a ausência de valor nominal não afasta a obrigação contratual de entregar caixa.
->
-> - Letra D: Errada; a obrigação de resgatar é passivo para a emissora, não ativo.
->
-> - Letra E: Errada; a obrigação é contratual e determinável, não contingente.
 >
 > 💡 Obrigação de pagar caixa = passivo, não PL.
 >
@@ -8096,16 +5127,6 @@ d) (Revogada pela Lei nº 11.638, de 28/12/2007)
 >
 > 🪤 Lançar o valor no capital social ou no resultado.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; as partes beneficiárias são estranhas ao capital social e o produto não o aumenta.
->
-> - Letra B: Errada; o produto da alienação não é receita operacional.
->
-> - Letra C: Errada; reserva de lucros decorre da apropriação de lucros, não da alienação de títulos.
->
-> - Letra E: Errada; ajuste de avaliação patrimonial refere-se a valor justo de ativos e passivos.
->
 > 💡 Vendeu parte beneficiária? Reserva de capital.
 >
 
@@ -8118,47 +5139,6 @@ d) (Revogada pela Lei nº 11.638, de 28/12/2007)
 Parágrafo único. Aplica-se ao pagamento das participações dos administradores e das partes beneficiárias o disposto nos parágrafos do artigo 201.
 
 
-> **Como já foi cobrado (questão inédita)**
->
-> O estatuto de uma companhia prevê participações de 10% para empregados, 10% para administradores e 10% para partes beneficiárias. O lucro apurado antes das participações é de 1.000.000. Sabendo que as participações são determinadas sucessivamente nessa ordem, com base nos lucros que remanescem após a dedução da anterior, o valor da participação das partes beneficiárias, em reais, é de
->
-> - A) 100.000.
->
-> - B) 81.000.
->
-> - C) 90.000.
->
-> - D) 72.900.
->
-> - E) 271.000.
->
-> **Gabarito:** B
->
-> **Resolução**
->
-> ⚖️ **Art. 190** · Lei 6.404/1976
->
-> 📌 As participações são calculadas ==sucessivamente sobre o lucro remanescente==: empregados 100.000; administradores 10% × 900.000 = 90.000; partes beneficiárias 10% × 810.000 = 81.000.
->
-> 🔑 participações estatutárias · ordem sucessiva · lucro remanescente · empregados, administradores, partes beneficiárias
->
-> 🪤 Calcular as três participações sobre o mesmo lucro de 1.000.000.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; 100.000 é 10% do lucro total, sem deduzir as participações anteriores.
->
-> - Letra C: Errada; 90.000 é a participação dos administradores, não a das partes beneficiárias.
->
-> - Letra D: Errada; 72.900 seria 10% após mais uma dedução de 10%, além das duas anteriores.
->
-> - Letra E: Errada; 271.000 é a soma das três participações, não a das partes beneficiárias.
->
-> 💡 Cascata: 1.000.000 → 100.000 → 90.000 → 81.000.
->
-
-> **Pegadinha provável:** Calcular as três participações sobre o mesmo lucro de 1.000.000.
-
 **Art. 51 · Lei 6.404**
 
 **Art. 51.** A reforma do estatuto que modificar ou reduzir as vantagens conferidas às partes beneficiárias só terá eficácia quando aprovada pela metade, no mínimo, dos seus titulares, reunidos em assembléia-geral especial.
@@ -8169,47 +5149,6 @@ Parágrafo único. Aplica-se ao pagamento das participações dos administradore
 
 § 3º A emissão de partes beneficiárias poderá ser feita com a nomeação de agente fiduciário dos seus titulares, observado, no que couber, o disposto nos artigos 66 a 71.
 
-
-> **Como já foi cobrado (questão inédita)**
->
-> Uma reforma estatutária pretende reduzir as vantagens conferidas às partes beneficiárias de uma companhia. Segundo a Lei 6.404/1976, essa reforma só terá eficácia se for aprovada
->
-> - A) pela maioria absoluta dos acionistas com direito a voto, sem participação dos titulares das partes.
->
-> - B) por dois terços dos titulares das partes beneficiárias.
->
-> - C) por unanimidade dos titulares das partes beneficiárias.
->
-> - D) pelo conselho de administração, ouvida a CVM.
->
-> - E) pela metade, no mínimo, dos seus titulares, reunidos em assembleia geral especial.
->
-> **Gabarito:** E
->
-> **Resolução**
->
-> ⚖️ **Art. 51** · Lei 6.404/1976
->
-> 📌 Reforma que modifique ou reduza vantagens só vale com aprovação ==da metade, no mínimo, dos titulares== em assembleia geral especial.
->
-> 🔑 reforma do estatuto · assembleia geral especial · metade dos titulares · vantagens das partes
->
-> 🪤 Pensar que basta a vontade dos acionistas.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; é necessária a aprovação dos titulares das partes em assembleia especial.
->
-> - Letra B: Errada; o quórum legal é de metade, no mínimo, dos titulares, não dois terços.
->
-> - Letra C: Errada; a lei exige metade, no mínimo, não unanimidade.
->
-> - Letra D: Errada; a lei exige assembleia especial dos titulares, não deliberação do conselho.
->
-> 💡 Mexeu nas vantagens? Assembleia especial dos titulares.
->
-
-> **Pegadinha provável:** Pensar que basta a vontade dos acionistas.
 
 **Palavras-chave:** parte beneficiária · sem valor nominal · estranhos ao capital social · a qualquer tempo · crédito eventual · participação nos lucros anuais · titular de parte beneficiária · limite de um décimo
 
@@ -8308,58 +5247,7 @@ O ==passivo== deve ser classificado como circulante quando satisfizer qualquer d
 >
 > 🪤 A assinatura do contrato não gera passivo pelas parcelas ainda não recebidas.
 >
-> ⚠️ ERROS
->
-> - Letra B: Errada; a segunda parcela ainda não havia sido recebida.
->
-> - Letra C: Errada; reconhece valores apenas contratados.
->
-> - Letra D: Errada; o vencimento supera doze meses e só há 100.000 recebidos.
->
-> - Letra E: Errada; inclui parcelas não recebidas e classifica parte no circulante sem vencimento próximo.
->
 > 💡 Sem dinheiro recebido, sem dívida.
->
-
-> **Como já foi cobrado — FGV / 2024**
->
-> Em 01/03/2024, uma consultoria de marketing recém constituída tomou um empréstimo bancário de R$120.000 para iniciar as suas operações. De acordo com o contrato, os juros mensais são de R$6.000 ao ano. O principal e os juros deverão ser pagos em 01/03/2027. Assinale a opção que indica o passivo da consultoria com o banco reconhecido no balanço patrimonial em 01/03/2024.
->
-> - A) Passivo não circulante: R$120.000.
->
-> - B) Passivo não circulante: R$336.000.
->
-> - C) Passivo circulante: R$30.000 e Passivo não circulante: R$90.000.
->
-> - D) Passivo circulante: R$30.000 e Passivo não circulante: R$306.000.
->
-> - E) Passivo circulante: R$90.000 e Passivo não circulante: R$246.000.
->
-> **Gabarito:** A
->
-> **Resolução**
->
-> ⚖️ **Item 69** · NBC TG 26
->
-> 📌 Na captação, o passivo é apenas o principal, ==R$120.000 no não circulante==, e não inclui ~~juros futuros~~.
->
-> 🔑 empréstimo bancário · juros · Passivo não circulante · principal
->
-> ⚠️ A redação mistura juros mensais e anuais, o que não afeta o saldo na data da captação.
->
-> 🪤 Juros ainda não transcorridos não entram no saldo inicial.
->
-> ⚠️ ERROS
->
-> - Letra B: Errada; inclui juros que ainda não transcorreram.
->
-> - Letra C: Errada; o principal só vence em 2027, sem parcelas no curto prazo.
->
-> - Letra D: Errada; antecipa juros futuros e cria parcela circulante inexistente.
->
-> - Letra E: Errada; soma juros futuros e divide uma dívida de pagamento único.
->
-> 💡 No dia zero, dívida é o que entrou no caixa.
 >
 
 > **Pegadinha provável:** A assinatura do contrato não gera passivo pelas parcelas ainda não recebidas.
@@ -8409,56 +5297,7 @@ Parágrafo único. Na companhia em que o ciclo operacional da empresa tiver dura
 >
 > 🪤 O prazo inferior a um ano não basta, porque empréstimo não usual a acionista vai para o longo prazo.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; o percentual de participação não define a classificação do empréstimo.
->
-> - Letra B: Errada; a antiguidade do investimento não influencia a classificação.
->
-> - Letra C: Errada; o vínculo de trabalho não torna o empréstimo uma operação usual.
->
-> - Letra E: Errada; a taxa de juros cobrada não determina o grupo do ativo.
->
 > 💡 Sócio, diretor, coligada ou controlada fora do usual: longo prazo.
->
-
-> **Como já foi cobrado — FGV / 2024**
->
-> A Cia X vende material cirúrgico. Em 10/08/2023, a Cia X emprestou R$20.000 à Cia Y, que é sua coligada, para pagamento em 10/02/2024. Assinale a opção que indica a classificação do empréstimo no balanço patrimonial individual de 31/12/2023 da Cia X e da Cia Y, respectivamente.
->
-> - A) Despesa e receita.
->
-> - B) Ativo circulante e passivo circulante.
->
-> - C) Ativo circulante e passivo não circulante.
->
-> - D) Ativo realizável a longo prazo e passivo circulante.
->
-> - E) Ativo realizável a longo prazo e passivo não circulante.
->
-> **Gabarito:** D
->
-> **Resolução**
->
-> ⚖️ **Art. 179** ▸ **II** · Lei 6.404/1976
->
-> 📌 Empréstimo a coligada, fora do negócio usual, fica no ==realizável a longo prazo== da credora e no passivo circulante da devedora, e não no ~~ativo circulante~~.
->
-> 🔑 coligada · empréstimo · balanço patrimonial · realizável a longo prazo
->
-> 🪤 O prazo curto atrai para o ativo circulante, mas na credora a relação de coligação prevalece sobre o prazo.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; empréstimo gera direito e obrigação, sem despesa nem receita no principal.
->
-> - Letra B: Errada; na credora, o crédito com coligada fora do negócio usual não é circulante.
->
-> - Letra C: Errada; a credora não usa o circulante e a dívida vence em menos de doze meses.
->
-> - Letra E: Errada; a devedora paga em fevereiro de 2024, logo a dívida é de curto prazo.
->
-> 💡 Emprestou para coligada fora do negócio: longo prazo, mesmo vencendo logo.
 >
 
 > **Pegadinha provável:** O prazo inferior a um ano não basta, porque empréstimo não usual a acionista vai para o longo prazo.
@@ -8494,56 +5333,7 @@ Um ativo normalmente está pronto para seu uso ou venda pretendida quando a ==co
 >
 > 🪤 Os quatro edifícios em decoração já estão substancialmente prontos.
 >
-> ⚠️ ERROS
->
-> - Letra B: Errada; só um edifício ainda exige obra relevante.
->
-> - Letra C: Errada; inclui edifícios substancialmente concluídos, em mera decoração.
->
-> - Letra D: Errada; considera não concluídos edifícios prontos que ainda não funcionam ou estão em decoração.
->
-> - Letra E: Errada; a capitalização cessa por partes utilizáveis, sem esperar o conjunto.
->
 > 💡 Só falta enfeitar? Cessa a capitalização.
->
-
-> **Como já foi cobrado — FGV / 2025**
->
-> Uma sociedade empresária atua no setor imobiliário, com a construção e venda de imóveis. Em 2022, a sociedade empresária recebeu um empréstimo bancário de cinco anos para a construção de um imóvel. Essa, capitalizava, mensalmente, os custos do empréstimo. A construção física do imóvel finalizou em abril de 2025. Em maio, ele foi decorado sob as especificações do comprador. Esse, aprovou a decoração em junho e finalizou o pagamento integral do imóvel em julho. A mudança do comprador para o imóvel foi realizada em agosto. A entidade deve cessar a capitalização dos custos de empréstimos no seguinte mês:
->
-> - A) abril.
->
-> - B) maio.
->
-> - C) junho.
->
-> - D) julho.
->
-> - E) agosto.
->
-> **Gabarito:** A
->
-> **Resolução**
->
-> ⚖️ **Item 23** · NBC TG 20
->
-> 📌 A capitalização cessa em ==abril==, com a construção física concluída, e não na ~~decoração, pagamento ou mudança~~.
->
-> 🔑 capitalização · construção física · decorado · abril
->
-> 🪤 A decoração sob especificação do comprador é ajuste menor.
->
-> ⚠️ ERROS
->
-> - Letra B: Errada; a decoração sob encomenda não prolonga a capitalização.
->
-> - Letra C: Errada; a aprovação do comprador não é o marco de conclusão.
->
-> - Letra D: Errada; o pagamento do imóvel não define a cessação.
->
-> - Letra E: Errada; a mudança do comprador é posterior à conclusão da obra.
->
-> 💡 Obra pronta encerra a capitalização.
 >
 
 > **Pegadinha provável:** Os quatro edifícios em decoração já estão substancialmente prontos.
@@ -8572,7 +5362,19 @@ Além dos itens requeridos em outras normas, a demonstração do resultado do pe
 
 (ea) um único valor para o total de operações descontinuadas (ver a NBC TG 31);
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+(f) em atendimento à legislação societária brasileira vigente na data da emissão desta Norma, a demonstração do resultado deve incluir ainda as seguintes rubricas:
+
+(i) custo dos produtos, das mercadorias e dos serviços vendidos;
+
+(ii) lucro bruto;
+
+(iii) despesas com vendas, gerais, administrativas e outras despesas e receitas operacionais;
+
+(iv) resultado antes das receitas e despesas financeiras;
+
+(v) resultado antes dos tributos sobre o lucro;
+
+(vi) resultado líquido do período. (Alterado pela NBC TG 26 (R2)) (d)
 
 
 > **Como já foi cobrado — FGV / 2026**
@@ -8601,56 +5403,7 @@ Além dos itens requeridos em outras normas, a demonstração do resultado do pe
 >
 > 🪤 A origem na venda de estoque induz a ajustar a receita, mas o desconto é operação de crédito.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; não se trata de perda, mas de encargo por antecipação de recursos.
->
-> - Letra C: Errada; o encargo tem natureza financeira, e não operacional.
->
-> - Letra D: Errada; o desconto bancário não altera o preço da venda.
->
-> - Letra E: Errada; a venda permanece válida e sua receita não é estornada.
->
 > 💡 Desconto de duplicata = juros.
->
-
-> **Como já foi cobrado — FGV / 2024**
->
-> Em janeiro de 2020, uma sociedade empresária contraiu um empréstimo bancário de R$80.000 para pagamento em 5 anos, com o objetivo de adquirir computadores para atendimento a clientes. Os juros periódicos incorridos são acrescidos ao principal. Assinale a opção que indica a apresentação dos juros do empréstimo na Demonstração do Resultado do Exercício da sociedade empresária.
->
-> - A) Outras despesas.
->
-> - B) Despesas financeiras.
->
-> - C) Despesas operacionais.
->
-> - D) Ajustes de conversão do período.
->
-> - E) Não há contabilização na Demonstração do Resultado.
->
-> **Gabarito:** B
->
-> **Resolução**
->
-> ⚖️ **Item 82** ▸ **(b)** · NBC TG 26
->
-> 📌 Os juros do empréstimo são apresentados como ==Despesas financeiras==, ainda que somados ao principal, e não como ~~despesas operacionais~~.
->
-> 🔑 juros · empréstimo bancário · Despesas financeiras · principal
->
-> 🪤 A falta de pagamento periódico não impede a apropriação da despesa por competência.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; juros de empréstimo têm natureza financeira específica.
->
-> - Letra C: Errada; são encargos de financiamento, não gastos da operação.
->
-> - Letra D: Errada; não há conversão de moeda estrangeira.
->
-> - Letra E: Errada; os juros incorridos vão ao resultado por competência, pois computadores não exigem capitalização.
->
-> 💡 Juro de dívida é despesa financeira.
 >
 
 > **Pegadinha provável:** A origem na venda de estoque induz a ajustar a receita, mas o desconto é operação de crédito.
@@ -8686,16 +5439,6 @@ Os seguintes termos são usados nesta Norma, com os significados abaixo especifi
 >
 > 🪤 Depósito judicial relacionado a contingência continua sendo ativo, e não passivo nem redutora do passivo.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; aplicações de liquidez imediata e risco insignificante são equivalentes de caixa.
->
-> - Letra B: Errada; atendem a compromissos de curto prazo e cabem em caixa e equivalentes.
->
-> - Letra C: Errada; o depósito judicial é ativo e não reduz passivo de empréstimos.
->
-> - Letra D: Errada; o depósito é um direito da companhia, e não um passivo contingente.
->
 > 💡 Dinheiro preso na Justiça não é caixa.
 >
 
@@ -8706,138 +5449,35 @@ Os seguintes termos são usados nesta Norma, com os significados abaixo especifi
 Se a entidade tiver a expectativa, e tiver poder discricionário, para refinanciar ou substituir (roll over) uma obrigação por pelo menos doze meses após a data do balanço segundo dispositivo contratual do ==empréstimo== existente, deve classificar a obrigação como não circulante, mesmo que de outra forma fosse devida dentro de período mais curto. Contudo, quando o refinanciamento ou substituição (roll over) da obrigação não depender somente da entidade (por exemplo, se não houver um acordo de refinanciamento), o simples potencial de refinanciamento não é considerado suficiente para a classificação como não circulante e, portanto, a obrigação é classificada como circulante. (Redação alterada pela Resolução CFC n.º 1.376/11)
 
 
-> **Como já foi cobrado — FGV / 2026**
->
-> Uma sociedade empresária apresentava os seguintes saldos em seu Balanço Patrimonial, em 31/12/2025: • Fornecedores (120 dias): R$ 70.000; • Salários a pagar (30 dias): R$ 80.000; • Empréstimo (180 dias): R$ 90.000; • Disponibilidades: R$ 180.000; • Contas a pagar (390 dias): R$ 260.000; • Patrimônio Líquido: R$ 300.000; • Terrenos: R$ 620.000. Na data do Balanço Patrimonial, a sociedade empresária tinha o direito para repactuar o empréstimo por 720 dias adicionais, além do prazo previsto, segundo dispositivo contratual estabelecido por ambas as partes. Em 31/12/2025, as obrigações de curto prazo representavam a seguinte porcentagem do total das obrigações com terceiros:
->
-> - A) 0,19.
->
-> - B) 0,23.
->
-> - C) 0,30.
->
-> - D) 0,43.
->
-> - E) 0,92.
->
-> **Gabarito:** C
->
-> **Resolução**
->
-> ⚖️ **Item 73** · NBC TG 26
->
-> 📌 São circulantes apenas fornecedores e salários, ==30% das obrigações== com terceiros, e não entra o ~~empréstimo prorrogável~~.
->
-> 🔑 direito para repactuar · Empréstimo · curto prazo · obrigações com terceiros
->
-> 🪤 O direito de adiar a liquidação leva o empréstimo de 180 dias para o não circulante.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; não corresponde à razão entre 150.000 e 500.000.
->
-> - Letra B: Errada; não resulta da soma correta de fornecedores e salários sobre as obrigações.
->
-> - Letra D: Errada; não reflete a reclassificação do empréstimo, que levaria o circulante a 150.000.
->
-> - Letra E: Errada; trata como curto prazo quase todas as obrigações, inclusive a de 390 dias.
->
-> 💡 150 ÷ 500.
->
-
-> **Pegadinha provável:** O direito de adiar a liquidação leva o empréstimo de 180 dias para o não circulante.
-
 **Art. 22 · NBC TG 20**
 
 A entidade deve cessar a ==capitalização== dos custos de empréstimos quando substancialmente todas as atividades necessárias ao preparo do ativo qualificável para seu uso ou venda pretendida estiverem concluídas. (Redação alterada pela Resolução CFC nº. 1.359/11)
 
-
-> **Como já foi cobrado — FGV / 2026**
->
-> Em 01/01/2024, uma entidade recebeu um empréstimo bancário de R$ 400.000,00, com prazo de 36 meses, com o propósito de desenvolver um software para ser utilizado internamente, em seu negócio. O software começou a ser desenvolvido em fevereiro de 2024 e os gastos atendiam os critérios de reconhecimento do ativo, de acordo com a NBC TG 04 (R4) – Ativo Intangível. Em 31/07/2025, todas as atividades necessárias para o desenvolvimento do software estavam concluídas. Em agosto, foram realizados trabalhos administrativos de rotina relacionados ao software e, em setembro, treinamento com os funcionários, de modo que ele começou a ser utilizado em 01/10/2025. Considerando que os encargos financeiros mensais eram fixos, de R$ 400,00, assinale a opção que indica o valor reconhecido como despesa financeira, em 31/12/2025, na Demonstração do Resultado.
->
-> - A) R$ 1.200,00.
->
-> - B) R$ 1.600,00.
->
-> - C) R$ 2.000,00.
->
-> - D) R$ 2.400,00.
->
-> - E) R$ 2.800,00.
->
-> **Gabarito:** C
->
-> **Resolução**
->
-> ⚖️ **Item 22** · NBC TG 20
->
-> 📌 Vão a resultado em 2025 os encargos de agosto a dezembro, ==R$ 2.000,00==, pois a capitalização cessa na conclusão e não ~~no início do uso~~.
->
-> 🔑 encargos financeiros · concluídas · software · despesa financeira
->
-> 🪤 Trabalhos administrativos e treinamento não prolongam a capitalização.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; considera só três meses, a partir do início do uso.
->
-> - Letra B: Errada; considera quatro meses, excluindo um mês posterior à conclusão.
->
-> - Letra D: Errada; considera seis meses, incluindo julho, ainda capitalizável.
->
-> - Letra E: Errada; considera sete meses, antecipando o fim da capitalização.
->
-> 💡 Ativo pronto, juros na despesa.
->
-
-> **Pegadinha provável:** Trabalhos administrativos e treinamento não prolongam a capitalização.
 
 **Art. 16 · NBC TG 02**
 
 A característica essencial de item monetário é o direito a receber (ou a obrigação de entregar) um número fixo ou determinável de unidades de moeda. Alguns exemplos incluem: passivos de planos de pensão ou outros benefícios a empregados a serem pagos com caixa; provisões que devem ser liquidadas em caixa; passivos de arrendamento; e dividendos a serem distribuídos com caixa, que são reconhecidos como passivos. Da mesma forma, o contrato que preveja o direito a receber (ou a obrigação de entregar) um número variável de instrumentos patrimoniais da própria entidade ou uma quantidade variável de ativos, cujo valor justo a ser recebido (ou a ser entregue) iguala-se ao número fixo ou determinável de unidades de moeda, é considerado item monetário. Por outro lado, a característica essencial de item não monetário é a ausência do direito a receber (ou da obrigação de entregar) um número fixo ou determinável de unidades de moeda. Alguns exemplos incluem: adiantamento a fornecedores de mercadorias; adiantamento a prestadores de serviços; goodwill; ativos intangíveis; estoques; imobilizado; ativo de direito de uso; e provisões a serem liquidadas mediante a entrega de ativo não monetário. (Alterado pela Revisão NBC 01) Resumo da abordagem requerida por esta Norma
 
 
-> **Como já foi cobrado — FGV / 2026**
->
-> Uma entidade vende máquinas para clientes no exterior. Em 01/12/2025, a entidade recebeu US$ 5,000 de um cliente pela compra de uma máquina, que deveria ser entregue em 180 dias. Na data, o dólar era cotado a R$ 5,34. Considerando que a cotação do dólar, em 31/12/2025, era de R$ 5,50, no Balanço Patrimonial anual da entidade, em 31/12/2025, a conta Adiantamentos de Clientes foi reconhecida por
->
-> - A) R$ 26.700, em Passivo Circulante.
->
-> - B) R$ 26.700, em Passivo não Circulante.
->
-> - C) R$ 27.100, em Passivo Circulante.
->
-> - D) R$ 27.500, em Passivo Circulante.
->
-> - E) R$ 27.500, em Passivo não Circulante.
->
-> **Gabarito:** A
->
-> **Resolução**
->
-> ⚖️ **Item 16** · NBC TG 02
->
-> 📌 O adiantamento de cliente é item não monetário, mantido pelo ==câmbio da data do recebimento== no circulante, e não ~~atualizado no balanço~~.
->
-> 🔑 Adiantamentos de Clientes · dólar · Passivo Circulante · cotado
->
-> 🪤 A cotação de fim de ano é distrator, porque a obrigação é entregar a máquina.
->
-> ⚠️ ERROS
->
-> - Letra B: Errada; a entrega em 180 dias é obrigação de curto prazo.
->
-> - Letra C: Errada; o valor não corresponde à cotação da data do recebimento.
->
-> - Letra D: Errada; atualiza item não monetário pela cotação de fim de ano.
->
-> - Letra E: Errada; usa a cotação errada e o grupo errado.
->
-> 💡 Deve bem, não moeda: câmbio histórico.
->
+**Art. 5 · NBC TG 20**
 
-> **Pegadinha provável:** A cotação de fim de ano é distrator, porque a obrigação é entregar a máquina.
+Esta norma utiliza os seguintes termos com os significados especificados: Custos de empréstimos são juros e outros custos que a entidade incorre em conexão com o ==empréstimo== de recursos. (Redação dada pela Resolução CFC nº. 1.359/11) Ativo qualificável é um ativo que, necessariamente, demanda um período de tempo substancial para ficar pronto para seu uso ou venda pretendida.
+
+
+**Art. 8 · NBC TG 20**
+
+A entidade deve capitalizar os custos de ==empréstimo== que são diretamente atribuíveis à aquisição, à ==construção== ou à produção de ativo qualificável como parte do custo do ativo. A entidade deve reconhecer os outros custos de empréstimos como despesa no período em que são incorridos.
+
+
+**Art. 23 · NBC TG 27**
+
+O custo de um item de ativo imobilizado é equivalente ao preço à vista na data do reconhecimento. Se o prazo de pagamento excede os prazos normais de crédito, a diferença entre o preço equivalente à vista e o total dos pagamentos deve ser reconhecida como despesa com juros durante o período (ver a NBC TG 12 – Ajuste a Valor Presente, principalmente seu item 9, e a NBC TG 08 – Custos de Transação e Prêmios na Emissão de Títulos e Valores Mobiliários), a menos que seja passível de ==capitalização== de acordo com a NBC TG 20.
+
+
+**Art. 19 · NBC TG 20**
+
+As atividades necessárias ao preparo do ativo para seu uso ou venda pretendida abrangem mais do que a ==construção== física do ativo. Elas incluem trabalho técnico e administrativo anterior ao início da ==construção== física, tais como atividades associadas à obtenção de permissões para o início da ==construção== física. Entretanto, tais atividades excluem a de manter um ativo quando nenhuma produção ou nenhum desenvolvimento que altere as condições do ativo estiverem sendo efetuados. Por exemplo, custos de empréstimos incorridos enquanto um terreno está em preparação devem ser capitalizados durante o período em que tais atividades relacionadas ao desenvolvimento estiverem sendo executadas. Entretanto, custos de empréstimos incorridos enquanto o terreno adquirido para fins de construção for mantido sem nenhuma atividade de preparação associada não se qualificam para capitalização. (Redação alterada pela Resolução CFC nº. 1.359/11) Suspensão da capitalização
+
 
 **Palavras-chave:** empréstimo · passivo · construção · despesa financeira · passivo não circulante · realizável a longo prazo · capitalização · passivo circulante
 
@@ -8936,56 +5576,7 @@ Parágrafo único. Na companhia em que o ciclo operacional da empresa tiver dura
 >
 > 🪤 Sai o total do caixa, mas metade volta ao próprio circulante como seguro a apropriar.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; o pagamento antecipado é ativo e não reduz o patrimônio líquido.
->
-> - Letra B: Errada; não há dívida nem despesa no momento do pagamento.
->
-> - Letra D: Errada; o seguro foi pago, logo não nasce passivo.
->
-> - Letra E: Errada; só a parcela que excede doze meses vai para o longo prazo.
->
 > 💡 Até 12 meses no circulante; o resto no longo prazo.
->
-
-> **Como já foi cobrado — FGV / 2026**
->
-> Em 01/07/2025, uma entidade adquiriu uma licença de antivírus com validade de dois anos, para ser utilizada em 30 computadores. O preço individual da licença é de R$ 600,00. No entanto, como a compra foi realizada para um grupo, o valor cobrado foi de R$ 540,00. O valor integral foi pago, antecipadamente, na data da compra e a licença começou a ser utilizada no mesmo dia. No Balanço Patrimonial da entidade, em 31/12/2025, a licença era classificada como despesa antecipada, do seguinte modo:
->
-> - A) R$ 4.050 em ativo circulante e R$ 8.100 em ativo realizável a longo prazo.
->
-> - B) R$ 4.500 em ativo circulante e R$ 9.000 em ativo realizável a longo prazo.
->
-> - C) R$ 8.100 em ativo circulante e R$ 4.050 em ativo realizável a longo prazo.
->
-> - D) R$ 9.000 em ativo circulante e R$ 4.500 em ativo realizável a longo prazo.
->
-> - E) R$ 13.500 em ativo realizável a longo prazo.
->
-> **Gabarito:** C
->
-> **Resolução**
->
-> ⚖️ **Art. 179** ▸ **I** e **II** · Lei 6.404/1976
->
-> 📌 Do saldo não consumido da licença, doze meses ficam no circulante e os ==seis meses excedentes== no realizável a longo prazo, sem manter o ~~valor integral~~.
->
-> 🔑 despesa antecipada · ativo circulante · realizável a longo prazo · dois anos
->
-> 🪤 É preciso usar o preço com desconto e baixar os meses já usados antes de segregar.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; inverte os valores de curto e de longo prazo.
->
-> - Letra B: Errada; usa o preço cheio e ainda inverte a segregação.
->
-> - Letra D: Errada; usa o preço individual sem o desconto obtido.
->
-> - Letra E: Errada; há parcela a consumir nos doze meses seguintes, que pertence ao circulante.
->
-> 💡 Total ÷ 24; tire o usado; 12 no curto, resto no longo.
 >
 
 > **Pegadinha provável:** Sai o total do caixa, mas metade volta ao próprio circulante como seguro a apropriar.
@@ -9023,52 +5614,7 @@ Se o cliente pagar a contraprestação ou a entidade tiver direito ao valor da c
 >
 > 🪤 Entrada de caixa não significa receita: o serviço ainda não foi prestado.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; receita antecipada é obrigação, não ativo.
->
-> - Letra C: Errada; o serviço será prestado em até doze meses.
->
-> - Letra D: Errada; o serviço ainda não foi prestado, então não há receita no resultado.
->
-> - Letra E: Errada; a receita só é reconhecida à medida que o serviço é executado.
->
 > 💡 Recebeu e não entregou: deve.
->
-
-> **Como já foi cobrado — FGV / 2024**
->
-> Uma sociedade empresária apresentava, em seu balanço patrimonial, o saldo de R$50.000 na conta “Receitas antecipadas”. Essa conta é classificada como
->
-> - A) Ativo.
->
-> - B) Passivo.
->
-> - C) Redutora do Ativo.
->
-> - D) Patrimônio Líquido.
->
-> **Gabarito:** B
->
-> **Resolução**
->
-> ⚖️ **Item 106** · NBC TG 47
->
-> 📌 Receitas antecipadas representam obrigação de entregar bens ou serviços e integram o ==Passivo==, e não o ~~resultado nem o patrimônio líquido~~.
->
-> 🔑 Receitas antecipadas · Passivo · balanço patrimonial
->
-> 🪤 O nome com a palavra receitas induz a tratar o saldo como ganho já realizado.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; o ativo registra o caixa recebido, não a obrigação correspondente.
->
-> - Letra C: Errada; a conta não retifica nenhum ativo.
->
-> - Letra D: Errada; o valor ainda não foi auferido e não pertence aos sócios.
->
-> 💡 Receita antecipada é dívida.
 >
 
 > **Pegadinha provável:** Entrada de caixa não significa receita: o serviço ainda não foi prestado.
@@ -9104,56 +5650,7 @@ Se o cliente pagar a contraprestação ou a entidade tiver direito ao valor da c
 >
 > 🪤 A entrada de caixa não é receita enquanto o serviço não for prestado.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; os móveis ainda não foram adquiridos no recebimento.
->
-> - Letra C: Errada; os serviços começam em fevereiro do mesmo ano, no curto prazo.
->
-> - Letra D: Errada; não há rendimento financeiro, e sim adiantamento de cliente.
->
-> - Letra E: Errada; o serviço ainda não foi prestado.
->
 > 💡 Dinheiro antes do serviço = dívida.
->
-
-> **Como já foi cobrado — FGV / 2025**
->
-> A Cia Beta possui uma sala comercial, que aluga a terceiros. Em 01/06/2024, a Cia Beta acordou com a Cia Gama o aluguel da sala comercial por dois anos, tendo recebido, antecipadamente, R$ 120.000, correspondente a todo o valor do aluguel. A Cia Gama passou a ocupar o imóvel em 01/07/2024, mês do início da vigência do contrato. Assinale a opção que indica a classificação do aluguel recebido no Balanço Patrimonial da Cia Beta, em 31/12/2024.
->
-> - A) Passivo Circulante: R$ 24.000; Passivo não Circulante: RS 60.000.
->
-> - B) Passivo Circulante: R$ 30.000; Passivo não Circulante: RS 60.000.
->
-> - C) Passivo Circulante: R$ 60.000; Passivo não Circulante: RS 24.000.
->
-> - D) Passivo Circulante: R$ 60.000; Passivo não Circulante: RS 30.000.
->
-> - E) Passivo não Circulante: R$ 90.000.
->
-> **Gabarito:** D
->
-> **Resolução**
->
-> ⚖️ **Art. 180** · Lei 6.404/1976
->
-> 📌 Do aluguel ainda não auferido, doze meses ficam no ==Passivo Circulante== e o restante no não circulante, excluído o ~~período já transcorrido~~.
->
-> 🔑 aluguel · antecipadamente · Passivo Circulante · vigência
->
-> 🪤 A apropriação começa na vigência do contrato, e não no recebimento.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; os valores não refletem a cota mensal multiplicada pelos meses restantes.
->
-> - Letra B: Errada; o curto prazo deve abranger doze meses de aluguel.
->
-> - Letra C: Errada; o longo prazo tem seis meses restantes, e o valor indicado não corresponde a eles.
->
-> - Letra E: Errada; o total restante está correto, mas parte dele vence no curto prazo.
->
-> 💡 Mensal × meses restantes; separe 12.
 >
 
 > **Pegadinha provável:** A entrada de caixa não é receita enquanto o serviço não for prestado.
@@ -9188,16 +5685,6 @@ A entidade deve elaborar as suas demonstrações contábeis, exceto para a demon
 > 🔑 seguro · vigência · Regime de Competência · mensalmente
 >
 > 🪤 As parcelas pagas em fevereiro e março não definem o momento da despesa.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; em janeiro a vigência nem havia começado.
->
-> - Letra B: Errada; o pagamento de parcela não gera despesa antes da vigência.
->
-> - Letra C: Errada; a parcela paga fica no ativo e só a cota mensal vira despesa.
->
-> - Letra E: Errada; maio está dentro da vigência e recebe a cota mensal.
 >
 > 💡 Prêmio ÷ meses de vigência.
 >
@@ -9240,16 +5727,6 @@ A questão mais relevante para a aplicação do conceito de valor presente, nos 
 > 🔑 adiantou o pagamento · receita financeira · Fornecedores
 >
 > 🪤 A dívida veio da operação, mas o abatimento decorre da antecipação do dinheiro.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; o desconto por antecipação tem classificação financeira específica.
->
-> - Letra C: Errada; o ganho não decorre da atividade operacional.
->
-> - Letra D: Errada; a diferença é ganho do período, e não um bem ou direito.
->
-> - Letra E: Errada; não surge direito de longo prazo com a quitação da dívida.
 >
 > 💡 Pagou antes e ganhou desconto = receita financeira.
 >
@@ -9340,14 +5817,6 @@ A entidade deve reconhecer o custo esperado de benefícios de curto prazo aos em
 >
 > 🪤 O pagamento ocorre depois, mas o direito se forma a cada mês trabalhado.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; concentrar tudo em um mês posterior viola a competência.
->
-> - Letra B: Errada; o direito é formado em 2023, ano do trabalho prestado.
->
-> - Letra D: Errada; o gozo das férias não determina o reconhecimento da despesa.
->
 > 💡 Trabalhou 1 mês, provisiona 1/12.
 >
 
@@ -9385,14 +5854,6 @@ Quando o ==empregado== tiver prestado serviços à entidade durante o período c
 > 🔑 13o salário · abril · 20% · folha de pagamento
 >
 > 🪤 Calcular apenas um dozeavo da nova folha ignora o ajuste da provisão já constituída.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; corresponde a um dozeavo da folha antiga, sem o reajuste.
->
-> - Letra B: Errada; considera só a parcela de abril e omite o complemento de janeiro a março.
->
-> - Letra C: Errada; não corresponde à parcela do mês somada ao complemento integral.
 >
 > 💡 Reajuste no 13º: mês atual + diferença retroativa.
 >
@@ -9436,16 +5897,6 @@ Remensurações do valor líquido de passivo (==ativo==) de benefício definido 
 >
 > 🪤 A variação bruta dos ativos inclui dinheiro novo e saídas que não são rendimento.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; o valor não resulta da variação dos ativos ajustada por contribuições e pagamentos.
->
-> - Letra C: Errada; o valor não exclui corretamente os fluxos do plano.
->
-> - Letra D: Errada; não representa o rendimento dos ativos, pois o ajuste dos fluxos está incorreto.
->
-> - Letra E: Errada; é a variação bruta dos ativos, sem os ajustes.
->
 > 💡 Retorno = final − inicial − contribuições + pagamentos.
 >
 
@@ -9487,16 +5938,6 @@ A entidade deve reconhecer os componentes de custo de benefício definido, excet
 > 🔑 outros resultados abrangentes · ativos do plano · taxa de desconto · benefício definido
 >
 > 🪤 O retorno total vai aparecer nas contas, mas só o excedente aos juros é remensuração.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; é apenas a variação do valor justo, sem ajustar contribuições e pagamentos.
->
-> - Letra B: Errada; não há perda, pois o retorno superou os juros calculados.
->
-> - Letra C: Errada; o valor indicado é o excedente aos juros, e não o retorno real total.
->
-> - Letra D: Errada; o retorno total não vai integralmente ao resultado, apenas os juros.
 >
 > 💡 Juros → resultado; excedente → ORA.
 >
@@ -9541,16 +5982,6 @@ Benefícios de curto prazo aos empregados incluem itens como, por exemplo, os se
 > 🔑 Dividendos · benefícios a empregados · curto prazo · exceção
 >
 > 🪤 A palavra lucros aproxima dividendos da participação nos lucros, que é benefício de empregado.
->
-> ⚠️ ERROS
->
-> - Letra B: Errada; é benefício de curto prazo pago a empregados.
->
-> - Letra C: Errada; as ausências remuneradas estão entre os benefícios de curto prazo.
->
-> - Letra D: Errada; são o exemplo básico de benefício de curto prazo.
->
-> - Letra E: Errada; são benefícios não monetários concedidos a empregados.
 >
 > 💡 Dividendo é do dono; PLR é do empregado.
 >
@@ -9644,56 +6075,7 @@ O custo dos ==estoques==, que não sejam os tratados nos itens 23 e 24, deve ser
 >
 > 🪤 Marcar o lote mais antigo como saldo inverte a lógica do método.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; avalia o saldo pelo preço da primeira compra, lógica do UEPS.
->
-> - Letra B: Errada; usa o preço da segunda compra, cujas unidades já foram vendidas.
->
-> - Letra C: Errada; usa o preço da terceira compra, já baixada.
->
-> - Letra D: Errada; usa o preço da penúltima compra, também já baixada.
->
 > 💡 PEPS: saem os velhos, ficam os novos.
->
-
-> **Como já foi cobrado — FGV / 2026**
->
-> Uma sociedade empresária vende máquinas de fotocópias para escritórios. Em 31/12/2025, não havia máquinas em estoque. Em janeiro de 2026, foram realizadas as seguintes compras: • 05/01: 5 unidades por R$7.000, cada. • 12/01: 3 unidades por R$7.200, cada. • 18/01: 7 unidades por R$7.500, cada. Em 23/01 foram vendidas 8 máquinas por R$9.000, cada. Assinale a opção que indica o estoque final da sociedade empresária em 31/01/2026, considerando que ela utiliza o custo médio ponderado móvel para avaliar os seus estoques.
->
-> - A) R$50.633,33.
->
-> - B) R$50.913,33.
->
-> - C) R$52.500,00.
->
-> - D) R$57.866,67.
->
-> - E) R$58.186,67.
->
-> **Gabarito:** B
->
-> **Resolução**
->
-> ⚖️ **Item 25** · NBC TG 16
->
-> 📌 Pelo ==custo médio==, as sete máquinas restantes são avaliadas pela média das três compras, somando ==R$50.913,33==, e não ~~R$52.500,00~~ pelo último preço.
->
-> 🔑 custo médio ponderado móvel · estoque final · máquinas · compras
->
-> 🪤 Avaliar as sobras pelo preço da última compra é raciocínio de PEPS.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; não corresponde a sete unidades pela média ponderada das compras.
->
-> - Letra C: Errada; avalia as sete máquinas a R$7.500, preço da última compra.
->
-> - Letra D: Errada; não corresponde ao saldo de sete unidades pela média.
->
-> - Letra E: Errada; corresponde às oito unidades vendidas, isto é, ao custo da venda.
->
-> 💡 Sem venda entre as compras, uma única média resolve.
 >
 
 > **Pegadinha provável:** Marcar o lote mais antigo como saldo inverte a lógica do método.
@@ -9729,58 +6111,7 @@ O custo de aquisição dos ==estoques== compreende o preço de compra, os impost
 >
 > 🪤 Esquecer o frete no custo das mesas compradas infla o lucro.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; subestima o lucro, pois o custo das 12 mesas é de R$6.400.
->
-> - Letra B: Errada; não decorre da baixa por camadas com o frete incluído na segunda compra.
->
-> - Letra D: Errada; não corresponde à diferença entre a receita de R$9.600 e o custo PEPS.
->
-> - Letra E: Errada; não incorpora corretamente o frete e a ordem das camadas ao custo.
->
 > 💡 Frete na compra pago pelo comprador: soma no estoque.
->
-
-> **Como já foi cobrado — FGV / 2026**
->
-> Uma sociedade empresária apresentava os seguintes saldos em seu Balanço Patrimonial, em 31/12/2024: Disponibilidades: R$50.000; Terreno: R$70.000; Capital Social: R$120.000. Em janeiro de 2025, foi adquirido R$80.000 em estoque para revenda, com pagamento previsto para 120 dias. A alíquota incidente de ICMS era de 12%. Um perito contábil, ao analisar a situação, certificou a correta contabilização pela sociedade empresária do valor do estoque no Balanço Patrimonial, após a compra de
->
-> - A) zero.
->
-> - B) R$9.600.
->
-> - C) R$70.400.
->
-> - D) R$80.000.
->
-> - E) R$89.600.
->
-> **Gabarito:** C
->
-> **Resolução**
->
-> ⚖️ **Item 11** · NBC TG 16
->
-> 📌 Estoque comprado a prazo entra no ativo ==sem o imposto recuperável==: o ICMS é destacado e a mercadoria fica registrada por ==R$70.400==, e não ~~R$80.000~~.
->
-> 🔑 estoque para revenda · ICMS · 120 dias · Balanço Patrimonial
->
-> ⚠️ A solução presume ICMS recuperável, pois a mercadoria é para revenda.
->
-> 🪤 O prazo de pagamento não impede o registro do estoque na compra, e o valor cheio da nota ainda inclui o imposto a recuperar.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; a mercadoria comprada a prazo já integra o estoque, mesmo sem pagamento.
->
-> - Letra B: Errada; esse é o ICMS a recuperar, não o estoque.
->
-> - Letra D: Errada; mantém no estoque o imposto recuperável.
->
-> - Letra E: Errada; soma o ICMS ao valor da compra, quando ele deve ser retirado.
->
-> 💡 Imposto que volta não é custo.
 >
 
 > **Pegadinha provável:** Esquecer o frete no custo das mesas compradas infla o lucro.
@@ -9818,58 +6149,7 @@ Os ==estoques== objeto desta Norma devem ser mensurados pelo valor de custo ou p
 >
 > 🪤 Esperar a venda ou o efeito no caixa contraria o reconhecimento imediato da perda.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; a perda deve ser reconhecida quando identificada, antes da venda.
->
-> - Letra B: Errada; não se eleva o estoque acima do custo.
->
-> - Letra D: Errada; o estoque continua ativo, reduzindo-se apenas o valor perdido.
->
-> - Letra E: Errada; o reconhecimento da perda não depende do caixa.
->
 > 💡 Estoque: custo ou realizável líquido, o menor.
->
-
-> **Como já foi cobrado — FGV / 2026**
->
-> Os estoques são mensurados inicialmente pelo custo de aquisição. Contudo, quando o valor de mercado torna-se inferior a esse custo, a contabilidade determina o reconhecimento da perda, de modo que o ativo não seja apresentado por valor superior ao efetivamente recuperável. Com base nesse critério, o procedimento a ser adotado, quando o valor de mercado do estoque for inferior a seu custo de aquisição, é
->
-> - A) constituir provisão para perdas correspondente à diferença entre o custo e o valor de mercado, reduzindo o estoque ao seu montante recuperável.
->
-> - B) aguardar a efetiva alienação do estoque para, somente então, registrar a diferença entre o custo de aquisição e o valor obtido na venda.
->
-> - C) ajustar o valor contábil do estoque para cima sempre que o valor de mercado superar o custo registrado, reconhecendo o ganho no resultado.
->
-> - D) baixar integralmente o estoque a débito de despesa operacional no momento em que a queda do valor de mercado for constatada.
->
-> - E) manter o estoque pelo custo histórico enquanto não houver desembolso efetivo, pois perdas não realizadas financeiramente não afetam o resultado contábil.
->
-> **Gabarito:** A
->
-> **Resolução**
->
-> ⚖️ **Item 9** · NBC TG 16
->
-> 📌 Quando o valor de mercado fica abaixo do custo, constitui-se ==provisão para perdas== pela diferença, ==reduzindo o estoque==, e não ~~se aguarda a venda~~.
->
-> 🔑 custo de aquisição · valor de mercado · perda · recuperável
->
-> ⚠️ A norma usa o valor realizável líquido como referência; "provisão" corresponde a um ajuste redutor do estoque.
->
-> 🪤 A perda é reconhecida antes da venda, e alta de mercado acima do custo não gera ganho.
->
-> ⚠️ ERROS
->
-> - Letra B: Errada; a perda é reconhecida quando constatada, sem esperar a venda.
->
-> - Letra C: Errada; o estoque não é ajustado acima do custo.
->
-> - Letra D: Errada; baixa-se apenas a diferença, não o estoque inteiro.
->
-> - Letra E: Errada; a competência exige reconhecer a perda mesmo sem desembolso.
->
-> 💡 Custo ou realizável líquido: vale o menor.
 >
 
 > **Pegadinha provável:** Esperar a venda ou o efeito no caixa contraria o reconhecimento imediato da perda.
@@ -9903,54 +6183,7 @@ Quando os ==estoques== são vendidos, o custo escriturado desses itens deve ser 
 >
 > 🪤 Sinistro não é venda nem perda normal de produção, e a despesa exige a baixa correspondente no ativo.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; não houve venda, logo a perda não é custo da mercadoria vendida.
->
-> - Letra B: Errada; os bens inutilizados precisam ser baixados do estoque.
->
-> - Letra C: Errada; perda por enchente é anormal e não se dilui no custo das unidades.
->
 > 💡 Sinistro: despesa e baixa.
->
-
-> **Como já foi cobrado — FGV / 2026**
->
-> Em 31/12/2025, uma entidade apresentava os seguintes saldos em seu Balanço Patrimonial: Fornecedores: R$ 5.000; Estoques: R$ 25.000; Disponibilidades: R$ 55.000; Patrimônio Líquido: R$ 75.000. Em janeiro, a entidade adquiriu R$ 30.000 em estoques. Já em 31/01/2026, os saldos eram os seguintes: Estoques: R$ 40.000; Disponibilidades: R$ 45.000; Patrimônio Líquido: R$ 85.000. Pode-se então constatar que, em janeiro, o custo das mercadorias vendidas, na Demonstração do Resultado mensal da entidade foi de
->
-> - A) R$ 10.000.
->
-> - B) R$ 15.000.
->
-> - C) R$ 20.000.
->
-> - D) R$ 45.000.
->
-> - E) R$ 50.000.
->
-> **Gabarito:** B
->
-> **Resolução**
->
-> ⚖️ **Item 34** · NBC TG 16
->
-> 📌 O custo das mercadorias vendidas é o ==estoque inicial mais compras menos estoque final==, e não a ~~variação das disponibilidades~~ ou do patrimônio líquido.
->
-> 🔑 Estoques · custo das mercadorias vendidas · adquiriu · saldos
->
-> 🪤 Os saldos de caixa, fornecedores e patrimônio líquido são desnecessários ao cálculo.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; reflete a variação de caixa ou de patrimônio líquido, não o custo vendido.
->
-> - Letra C: Errada; não resulta da movimentação dos estoques.
->
-> - Letra D: Errada; repete o saldo final de disponibilidades.
->
-> - Letra E: Errada; não deduz corretamente o estoque final das mercadorias disponíveis.
->
-> 💡 CMV = EI + C − EF.
 >
 
 > **Pegadinha provável:** Sinistro não é venda nem perda normal de produção, e a despesa exige a baixa correspondente no ativo.
@@ -9992,56 +6225,7 @@ Os seguintes termos são usados nesta Norma, com os significados especificados: 
 >
 > 🪤 Os gastos de venda são unitários, mas o custo para concluir já é informado pelo total das unidades.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; é o custo incorrido até a data, não o valor realizável líquido.
->
-> - Letra B: Errada; é a soma do custo incorrido com o custo para concluir.
->
-> - Letra D: Errada; deduz os gastos de venda, mas ignora o custo para concluir.
->
-> - Letra E: Errada; é a venda bruta, sem deduzir gastos de venda nem de conclusão.
->
 > 💡 VRL = preço − gastos de venda − custo para acabar.
->
-
-> **Como já foi cobrado — FGV / 2025**
->
-> Uma entidade de incorporação imobiliária constrói unidades residenciais destinadas, exclusivamente, à venda a terceiros. No Balanço Patrimonial da entidade, as unidades residenciais são reconhecidas como
->
-> - A) estoque.
->
-> - B) ativo imobilizado.
->
-> - C) patrimônio líquido.
->
-> - D) propriedade para investimento.
->
-> - E) ativo não circulante mantido para venda.
->
-> **Gabarito:** A
->
-> **Resolução**
->
-> ⚖️ **Item 6** · NBC TG 16
->
-> 📌 Imóvel construído exclusivamente para venda no curso normal do negócio é ==estoque== da incorporadora, e não ~~imobilizado ou investimento~~.
->
-> 🔑 incorporação imobiliária · unidades residenciais · venda · estoque
->
-> 🪤 O fato de ser imóvel induz a marcar imobilizado ou propriedade para investimento, mas o que vale é a destinação.
->
-> ⚠️ ERROS
->
-> - Letra B: Errada; imobilizado é bem de uso, não destinado à venda.
->
-> - Letra C: Errada; as unidades são ativo, não patrimônio líquido.
->
-> - Letra D: Errada; propriedade para investimento visa aluguel ou valorização.
->
-> - Letra E: Errada; essa classe abrange ativo não circulante cujo valor será recuperado por venda, não a produção para venda habitual.
->
-> 💡 Feito para vender no dia a dia é estoque.
 >
 
 > **Pegadinha provável:** Os gastos de venda são unitários, mas o custo para concluir já é informado pelo total das unidades.
@@ -10059,172 +6243,10 @@ Exemplos de itens não-incluídos no custo dos ==estoques== e reconhecidos como 
 (d) despesas de comercialização, incluindo a venda e a entrega dos bens e serviços aos clientes.
 
 
-> **Como já foi cobrado — FGV / 2025**
->
-> Em 15/03/2025, um supermercado adquiriu mercadorias para revenda por R$ 20.000. O frete para a entrega foi de R$ 1.000, o seguro para o transporte de R$ 2.000 e os gastos com atividades promocionais de R$ 2.500. Ainda, o supermercado incorreu em gastos administrativos de R$ 1.500. Na data, o supermercado reconheceu, despesas de:
->
-> - A) R$ 1.500.
->
-> - B) R$ 3.000.
->
-> - C) R$ 4.000.
->
-> - D) R$ 5.500.
->
-> - E) R$ 7.000.
->
-> **Gabarito:** C
->
-> **Resolução**
->
-> ⚖️ **Item 16** · NBC TG 16
->
-> 📌 Frete e seguro compõem o estoque, enquanto ==promoção e administração== são despesas do período, somando ==R$ 4.000==, e não ~~os gastos de transporte~~.
->
-> 🔑 despesas · frete · seguro · gastos administrativos
->
-> 🪤 A pergunta pede as despesas, não o custo do estoque.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; omite os gastos promocionais.
->
-> - Letra B: Errada; soma frete e seguro, que são custo do estoque.
->
-> - Letra D: Errada; inclui o seguro, além da promoção e da administração, ou mistura custo e despesa.
->
-> - Letra E: Errada; trata todos os gastos acessórios como despesa, inclusive frete e seguro.
->
-> 💡 Até chegar é custo; vender e administrar é despesa.
->
-
-> **Como já foi cobrado — FGV / 2025**
->
-> Em 01/03/2025, uma livraria não tinha livros de contabilidade em seu estoque. Na data, ela adquiriu 40 exemplares do livro “Contabilidade” por R$ 3.200. Um funcionário foi buscar o livro no fornecedor por transporte de aplicativo, tendo pago R$ 80 pela corrida. Quando chegou na livraria, os livros foram expostos na vitrine por um vitrinista contratado especificamente para essa função, cujos honorários foram de R$ 200. Em março, 30 exemplares do livro foram vendidos pelo preço de R$ 120 cada. Assinale a opção que indica o lucro bruto da livraria com a venda dos livros.
->
-> - A) R$ 940.
->
-> - B) R$ 990.
->
-> - C) R$ 1.000.
->
-> - D) R$ 1.140.
->
-> - E) R$ 1.200.
->
-> **Gabarito:** D
->
-> **Resolução**
->
-> ⚖️ **Item 16** · NBC TG 16
->
-> 📌 Lucro bruto é a receita menos o custo das unidades vendidas, com o ==transporte no custo== e o vitrinista na despesa, totalizando ==R$ 1.140==, e não ~~um custo com a vitrine~~.
->
-> 🔑 lucro bruto · estoque · transporte · vitrinista
->
-> 🪤 Incluir os honorários do vitrinista no estoque distorce o custo, pois é gasto de venda.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; não corresponde à receita menos o custo proporcional das unidades vendidas.
->
-> - Letra B: Errada; não resulta da apropriação apenas do transporte proporcional ao custo.
->
-> - Letra C: Errada; não decorre do custo unitário com transporte incluído.
->
-> - Letra E: Errada; ignora o transporte no custo das mercadorias vendidas.
->
-> 💡 Trazer é custo; expor é despesa.
->
-
-> **Pegadinha provável:** A pergunta pede as despesas, não o custo do estoque.
-
 **Art. 18 · NBC TG 16**
 
 A entidade geralmente compra ==estoques== com condição para pagamento a prazo. A negociação pode efetivamente conter um elemento de financiamento, como, por exemplo, uma diferença entre o preço de aquisição em condição normal de pagamento e o valor pago; essa diferença deve ser reconhecida como despesa de juros durante o período do financiamento. Custos de ==estoque== de prestador de serviços (Eliminado pela NBC TG 16 (R2)) Custo do produto agrícola colhido proveniente de ativo biológico
 
-
-> **Como já foi cobrado — FGV / 2025**
->
-> Em 01/12/2024, uma loja adquiriu estoque para revenda por R$ 30.000, com pagamento previsto para quatorze meses. Caso a compra tivesse sido feita à vista, a loja teria pago R$ 28.000. A alíquota do ICMS incidente sobre a compra é de 18%. Qualquer montante relacionado ao ICMS será compensado no curto prazo. Assinale a opção que indica o valor contabilizado como estoque no momento da compra.
->
-> - A) R$ 22.600.
->
-> - B) R$ 22.960.
->
-> - C) R$ 24.600.
->
-> - D) R$ 28.000.
->
-> - E) R$ 30.000.
->
-> **Gabarito:** A
->
-> **Resolução**
->
-> ⚖️ **Item 11** e **Item 18** · NBC TG 16
->
-> 📌 O estoque é registrado pelo ==preço à vista== menos o ICMS recuperável, e não pelo ~~preço a prazo~~; a diferença de prazo é despesa financeira.
->
-> 🔑 à vista · ICMS · estoque · compensado
->
-> 🪤 O ICMS incide sobre o valor da nota a prazo, e não sobre o preço à vista.
->
-> ⚠️ ERROS
->
-> - Letra B: Errada; calcula o ICMS sobre o preço à vista.
->
-> - Letra C: Errada; parte do preço a prazo, sem separar o encargo financeiro.
->
-> - Letra D: Errada; não retira o ICMS recuperável.
->
-> - Letra E: Errada; mantém o encargo do prazo e o imposto recuperável.
->
-> 💡 Preço à vista menos o imposto da nota.
->
-
-> **Como já foi cobrado — FGV / 2025**
->
-> Uma sociedade empresária comprava estoques de matéria-prima com condição para pagamento a prazo. Em 01/12/2024, a empresa adquiriu R$ 23.000 em estoque para pagamento em 180 dias. O valor é considerado relevante para a empresa. Caso o pagamento fosse realizado à vista, o valor da compra seria de R$ 21.000. No momento da compra, a empresa reconheceu as seguintes modificações em seus elementos patrimoniais:
->
-> - A) aumento de R$ 21.000 no ativo e de R$ 21.000 no patrimônio líquido.
->
-> - B) aumento de R$ 21.000 no ativo e no passivo.
->
-> - C) aumento de R$ 23.000 no ativo e no passivo.
->
-> - D) aumento de R$ 23.000 no ativo, de R$ 21.000 no passivo e de R$ 2.000 no patrimônio líquido.
->
-> - E) aumento de R$ 21.000 no ativo e de R$ 23.000 no passivo e diminuição de R$ 2.000 no patrimônio líquido.
->
-> **Gabarito:** B
->
-> **Resolução**
->
-> ⚖️ **Item 18** · NBC TG 16
->
-> 📌 Compra a prazo relevante é registrada pelo ==preço à vista==, com aumento de ==R$ 21.000 no ativo e no passivo==, e não ~~pelo total a prazo~~.
->
-> 🔑 pagamento a prazo · à vista · ativo · passivo
->
-> ⚠️ A diferença para o valor a prazo é reconhecida como despesa financeira ao longo do prazo.
->
-> 🪤 O passivo bruto pode ser de R$ 23.000, mas o ajuste a valor presente o reduz para o preço à vista.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; a compra a prazo gera passivo, não aumento do patrimônio líquido.
->
-> - Letra C: Errada; inclui os juros embutidos no estoque e no passivo líquido.
->
-> - Letra D: Errada; juros a transcorrer não geram ganho no patrimônio líquido.
->
-> - Letra E: Errada; os juros não são despesa na data da compra.
->
-> 💡 Juros embutidos não são custo do estoque.
->
-
-> **Pegadinha provável:** O ICMS incide sobre o valor da nota a prazo, e não sobre o preço à vista.
 
 **Art. 36 · NBC TG 16**
 
@@ -10247,79 +6269,63 @@ As demonstrações contábeis devem divulgar:
 (h) o montante escriturado de ==estoques== dados como penhor de garantia a passivos.
 
 
-> **Como já foi cobrado — FGV / 2025**
->
-> Analise os fatos a seguir, relacionados ao estoque de uma entidade. I. O valor de estoques escriturado pelo valor justo menos os custos de venda. II. O valor de estoques reconhecido como despesa durante o período. III. O montante escriturado de estoques dados como penhor de garantia a passivos. De acordo com o CPC 16 (R1)– Estoques, as demonstrações contábeis devem divulgar o que se afirma em
->
-> - A) I, apenas.
->
-> - B) I e II, apenas.
->
-> - C) I e III, apenas.
->
-> - D) II e III, apenas.
->
-> - E) I, II e III.
->
-> **Gabarito:** E
->
-> **Resolução**
->
-> ⚖️ **Item 36** · NBC TG 16
->
-> 📌 A divulgação abrange estoques a valor justo menos custos de venda, valor reconhecido como despesa e ==estoques dados em garantia==, ou seja, ==as três informações==, e não ~~apenas parte delas~~.
->
-> 🔑 divulgar · valor justo · despesa · penhor
->
-> 🪤 A primeira afirmativa parece exceção ao custo, mas também consta da lista de divulgação.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; omite a despesa do período e a garantia.
->
-> - Letra B: Errada; omite os estoques dados em garantia.
->
-> - Letra C: Errada; omite o valor reconhecido como despesa.
->
-> - Letra D: Errada; omite o valor escriturado a valor justo menos custos de venda.
->
-> 💡 Despesa, valor justo e garantia: divulga tudo.
->
+**Art. 19 · LC 87**
 
-> **Como já foi cobrado — FGV / 2024**
->
-> Avalie se as divulgações relacionadas aos estoques de uma sociedade empresária devem incluir: I. valor de estoques reconhecido como despesa durante o período; II. valor de estoques escriturados pelo valor justo menos os custos de venda; III. valor total escriturado em estoques e o valor registrado em outras contas apropriadas para a entidade. De acordo com a NBC TG 16 (R2) – ESTOQUES, está correto o que se afirma em
->
-> - A) I e II, somente.
->
-> - B) I e III, somente.
->
-> - C) II e III, somente.
->
-> - D) I, II e III.
->
-> **Gabarito:** D
->
-> **Resolução**
->
-> ⚖️ **Item 36** · NBC TG 16
->
-> 📌 As divulgações de estoques incluem a despesa do período, o total escriturado e o montante a ==valor justo menos os custos de venda==, e não ~~apenas dois~~ deles.
->
-> 🔑 divulgações · despesa · valor justo menos os custos de venda · valor total escriturado
->
-> 🪤 O valor justo menos custos de venda parece estranho ao estoque, mas há entidades que o usam, como corretores de commodities.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; omite o valor total escriturado e sua composição.
->
-> - Letra B: Errada; omite os estoques a valor justo menos custos de venda.
->
-> - Letra C: Errada; omite o valor reconhecido como despesa no período.
->
+**Art. 19.** O imposto é não-cumulativo, compensando-se o que for devido em cada operação relativa à circulação de mercadorias ou prestação de serviços de transporte interestadual e intermunicipal e de comunicação com o montante cobrado nas anteriores pelo mesmo ou por outro Estado.
 
-> **Pegadinha provável:** A primeira afirmativa parece exceção ao custo, mas também consta da lista de divulgação.
+
+**Art. 12 · NBC TG 16**
+
+Os custos de transformação de ==estoques== incluem os custos diretamente relacionados com as unidades produzidas ou com as linhas de produção, como pode ser o caso da mão de obra direta. Também incluem a alocação sistemática de custos indiretos de produção, fixos e variáveis, que sejam incorridos para transformar os materiais em produtos acabados. Os custos indiretos de produção fixos são aqueles que permanecem relativamente constantes independentemente do volume de produção, tais como a depreciação e a manutenção de edifícios e instalações fabris, máquinas, equipamentos e ativos de direito de uso utilizados no processo de produção e o custo de gestão e de administração da fábrica. Os custos indiretos de produção variáveis são aqueles que variam diretamente, ou quase diretamente, com o volume de produção, tais como materiais indiretos e certos tipos de mão de obra indireta. (Alterado pela Revisão NBC 01)
+
+
+**Art. 23 · NBC TG 16**
+
+O custo dos ==estoques== de itens que não são normalmente intercambiáveis e de bens ou serviços produzidos e segregados para projetos específicos deve ser atribuído pelo uso da identificação específica dos seus custos individuais.
+
+
+**Art. 10 · NBC TG 16**
+
+O valor de custo do ==estoque== deve incluir todos os custos de aquisição e de transformação, bem como outros custos incorridos para trazer os ==estoques== à sua condição e localização atuais. Custos de aquisição
+
+
+**Art. 22 · NBC TG 16**
+
+O método de varejo é muitas vezes usado no setor de varejo para mensurar ==estoques== de grande quantidade de itens que mudam rapidamente, itens que têm margens semelhantes e para os quais não é praticável usar outros métodos de custeio. O custo do ==estoque== deve ser determinado pela redução do seu preço de venda na percentagem apropriada da margem bruta. A percentagem usada deve levar em consideração o ==estoque== que tenha tido seu preço de venda reduzido abaixo do preço de venda original. É usada muitas vezes uma percentagem média para cada departamento de varejo. Critérios de valoração de estoque
+
+
+**Art. 8 · LC 87**
+
+**Art. 8º** A base de cálculo, para fins de substituição tributária, será:
+
+I - em relação às operações ou prestações antecedentes ou concomitantes, o valor da operação ou prestação praticado pelo contribuinte substituído;
+
+II - em relação às operações ou prestações subseqüentes, obtida pelo somatório das parcelas seguintes:
+
+a) o valor da operação ou prestação própria realizada pelo substituto tributário ou pelo substituído intermediário;
+
+b) o montante dos valores de seguro, de ==frete== e de outros encargos cobrados ou transferíveis aos adquirentes ou tomadores de serviço;
+
+c) a margem de valor agregado, inclusive lucro, relativa às operações ou prestações subseqüentes.
+
+§ 1º Na hipótese de responsabilidade tributária em relação às operações ou prestações antecedentes, o imposto devido pelas referidas operações ou prestações será pago pelo responsável, quando:
+
+I – da entrada ou recebimento da mercadoria, do bem ou do serviço; (Redação dada pela Lcp 114, de 16.12.2002)
+
+II - da saída subseqüente por ele promovida, ainda que isenta ou não tributada;
+
+III - ocorrer qualquer saída ou evento que impossibilite a ocorrência do fato determinante do pagamento do imposto.
+
+§ 2º Tratando-se de mercadoria ou serviço cujo preço final a consumidor, único ou máximo, seja fixado por órgão público competente, a base de cálculo do imposto, para fins de substituição tributária, é o referido preço por ele estabelecido.
+
+§ 3º Existindo preço final a consumidor sugerido pelo fabricante ou importador, poderá a lei estabelecer como base de cálculo este preço.
+
+§ 4º A margem a que se refere a alínea c do inciso II do caput será estabelecida com base em preços usualmente praticados no mercado considerado, obtidos por levantamento, ainda que por amostragem ou através de informações e outros elementos fornecidos por entidades representativas dos respectivos setores, adotando-se a média ponderada dos preços coletados, devendo os critérios para sua fixação ser previstos em lei.
+
+§ 5º O imposto a ser pago por substituição tributária, na hipótese do inciso II do caput, corresponderá à diferença entre o valor resultante da aplicação da alíquota prevista para as operações ou prestações internas do Estado de destino sobre a respectiva base de cálculo e o valor do imposto devido pela operação ou prestação própria do substituto.
+
+§ 6o Em substituição ao disposto no inciso II do caput, a base de cálculo em relação às operações ou prestações subseqüentes poderá ser o preço a consumidor final usualmente praticado no mercado considerado, relativamente ao serviço, à mercadoria ou sua similar, em condições de livre concorrência, adotando-se para sua apuração as regras estabelecidas no § 4o deste artigo. (Redação dada pela Lcp 114, de 16.12.2002)
+
 
 **Palavras-chave:** estoque · peps · custo das mercadorias vendidas · custo médio ponderado móvel · balanço patrimonial · frete · lucro bruto · estoques
 
@@ -10406,54 +6412,7 @@ Se o arrendatário decidir não aplicar os requisitos dos itens 22 a 49 a arrend
 >
 > 🪤 O modelo geral com direito de uso e passivo parece correto, mas a isenção o afasta.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; a despesa acompanha o prazo, sem antecipação integral no início.
->
-> - Letra B: Errada; o contrato isento não é capitalizado como imobilizado.
->
-> - Letra D: Errada; esse é o modelo geral, afastado pela isenção escolhida.
->
 > 💡 Isenção: aluguel vai para despesa ao longo do prazo.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Uma entidade optou por não aplicar os requisitos de reconhecimento do arrendatário a um arrendamento de curto prazo de equipamento (10 meses, sem opção de compra). Os pagamentos totalizam 12.000: 1.000 por mês nos 5 primeiros meses e 1.400 por mês nos 5 últimos. Sobre o tratamento contábil dessa operação, é correto afirmar que a entidade
->
-> - A) reconhece ativo de direito de uso e passivo de arrendamento por 12.000.
->
-> - B) reconhece despesa conforme os pagamentos: 1.000 por mês e depois 1.400 por mês.
->
-> - C) reconhece apenas um ativo de direito de uso, sem passivo.
->
-> - D) reconhece despesa de 1.200 por mês, em base linear ao longo do prazo do arrendamento, ou em outra base sistemática que melhor represente o benefício.
->
-> - E) reconhece passivo pelo valor presente, sem ativo de direito de uso.
->
-> **Gabarito:** D
->
-> **Resolução**
->
-> ⚖️ **Item 6** · NBC TG 06
->
-> 📌 Na opção para arrendamento de curto prazo, os pagamentos são ==despesa em base linear== (ou outra base sistemática): 12.000 ÷ 10 = 1.200 por mês.
->
-> 🔑 arrendamento de curto prazo · 12 meses ou menos · despesa linear · base sistemática
->
-> 🪤 Reconhecer a despesa pelo desembolso mensal em vez da base linear.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; a opção afasta o reconhecimento de ativo de direito de uso e de passivo.
->
-> - Letra B: Errada; o reconhecimento pelo desembolso não é a base linear nem se apresenta como base que melhor represente o benefício.
->
-> - Letra C: Errada; com a opção não há reconhecimento de ativo de direito de uso.
->
-> - Letra E: Errada; com a opção não há passivo de arrendamento a valor presente.
->
-> 💡 Curto prazo com opção: despesa linear, sem ROU nem passivo.
 >
 
 > **Pegadinha provável:** O modelo geral com direito de uso e passivo parece correto, mas a isenção o afasta.
@@ -10501,16 +6460,6 @@ O que se segue são exemplos de propriedades para investimento:
 >
 > 🪤 O uso do prédio pela escola e a divisão por andares não alteram quem é o proprietário nem exigem separar o valor.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; os valores derivam do aluguel e não do valor contábil do prédio.
->
-> - Letra B: Errada; divide o prédio conforme o uso da arrendatária, o que não afeta a arrendadora.
->
-> - Letra C: Errada; usa o total dos aluguéis do contrato como valor do ativo.
->
-> - Letra E: Errada; a resposta adotada mantém o prédio no imobilizado, ponto que merece conferência.
->
 > 💡 No arrendamento operacional o bem continua no balanço do arrendador.
 >
 
@@ -10546,16 +6495,6 @@ Na data de início, o arrendatário deve mensurar o passivo de arrendamento ao v
 > 🔑 valor presente · taxa implícita · passivo de arrendamento · pagamentos fixos
 >
 > 🪤 Registrar o passivo pela soma nominal dos pagamentos.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; 30.000 é a soma nominal, sem desconto a valor presente.
->
-> - Letra C: Errada; 27.355 corresponderia a pagamentos antecipados (primeiro pagamento na data de início).
->
-> - Letra D: Errada; 22.000 não decorre do desconto dos pagamentos à taxa implícita de 10%.
->
-> - Letra E: Errada; 33.100 é o valor futuro dos pagamentos, não o presente.
 >
 > 💡 Passivo = VP dos pagamentos futuros, descontado pela taxa.
 >
@@ -10601,16 +6540,6 @@ O custo do ativo de direito de uso deve compreender:
 >
 > 🪤 Esquecer o pagamento feito na data de início ou os custos diretos iniciais.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; 17.355 é só o passivo inicial, sem o pagamento antecipado e os custos diretos.
->
-> - Letra B: Errada; 27.355 omite os custos diretos iniciais de 1.500.
->
-> - Letra C: Errada; 31.500 soma pagamentos nominais e custos diretos, sem desconto a valor presente.
->
-> - Letra D: Errada; 18.855 omite o pagamento efetuado na data de início.
->
 > 💡 ROU = passivo + pago no início + custos diretos.
 >
 
@@ -10647,16 +6576,6 @@ Se o arrendamento transferir a propriedade do ativo subjacente ao arrendatário 
 >
 > 🪤 Depreciar pela vida útil de 15 anos do bem arrendado.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; 3.000 resulta de 45.000 ÷ 15, usando a vida útil do bem em vez do prazo do arrendamento.
->
-> - Letra B: Errada; 4.500 corresponde a 45.000 ÷ 10, prazo que não consta do contrato.
->
-> - Letra D: Errada; 15.000 corresponde a 45.000 ÷ 3, prazo que não consta do contrato.
->
-> - Letra E: Errada; 22.500 corresponde a 45.000 ÷ 2, prazo que não consta do contrato.
->
 > 💡 Sem transferência: o que acabar primeiro (prazo ou vida útil).
 >
 
@@ -10673,47 +6592,6 @@ Após a data de início, o arrendatário deve mensurar o passivo de arrendamento
 (c) remensurando o valor contábil para refletir qualquer reavaliação ou modificações do arrendamento, especificadas nos itens 39 a 46, ou para refletir pagamentos fixos na essência revisados (ver item B42).
 
 
-> **Como já foi cobrado (questão inédita)**
->
-> Considere o passivo de arrendamento de 24.869 reconhecido em 01/01/20X1, à taxa implícita de 10% ao ano, com pagamento de 10.000 ao final de 20X1. Após os juros do período e o pagamento, na data-base de 31/12/20X1, a despesa de juros reconhecida em 20X1 e o saldo do passivo, em reais, são, respectivamente,
->
-> - A) 2.487 e 17.356.
->
-> - B) 2.487 e 14.869.
->
-> - C) zero e 14.869.
->
-> - D) 2.487 e 27.356.
->
-> - E) 2.487 e 12.513.
->
-> **Gabarito:** A
->
-> **Resolução**
->
-> ⚖️ **Item 36** · NBC TG 06
->
-> 📌 O passivo é ==aumentado pelos juros e reduzido pelos pagamentos==: 24.869 + 2.487 − 10.000 = 17.356.
->
-> 🔑 juros sobre o passivo · taxa implícita · pagamentos efetuados · saldo do passivo
->
-> 🪤 Deduzir o pagamento sem somar os juros, ou deduzir os juros do saldo.
->
-> ⚠️ ERROS
->
-> - Letra B: Errada; 14.869 deduz o pagamento sem somar os juros do período.
->
-> - Letra C: Errada; os juros do período são reconhecidos (2.487), e o pagamento não é tratado como despesa integral.
->
-> - Letra D: Errada; 27.356 soma os juros mas não deduz o pagamento efetuado.
->
-> - Letra E: Errada; 12.513 deduz os juros em vez de somá-los ao saldo.
->
-> 💡 Saldo final = saldo inicial + juros − pagamento.
->
-
-> **Pegadinha provável:** Deduzir o pagamento sem somar os juros, ou deduzir os juros do saldo.
-
 **Art. 63 · NBC TG 06**
 
 O fato de o arrendamento ser arrendamento financeiro ou ==arrendamento operacional== depende da essência da transação, em vez da forma do contrato. A seguir, exemplos de situações que, individualmente ou em combinação, normalmente levariam o arredamento a ser classificado como arrendamento financeiro:
@@ -10729,47 +6607,6 @@ O fato de o arrendamento ser arrendamento financeiro ou ==arrendamento operacion
 (e) o ativo subjacente é de natureza tão especializada que somente o arrendatário pode usá-lo sem modificações importantes.
 
 
-> **Como já foi cobrado (questão inédita)**
->
-> Na ótica do arrendador, o arrendamento é classificado como financeiro quando transfere substancialmente todos os riscos e benefícios da propriedade do ativo subjacente. Entre as situações a seguir, a que, normalmente, leva a essa classificação é aquela em que
->
-> - A) o prazo do arrendamento equivale a 20% da vida econômica do ativo subjacente.
->
-> - B) o arrendador mantém a propriedade e o arrendatário tem opção de compra pelo valor justo na data de exercício.
->
-> - C) o prazo do arrendamento é equivalente à maior parte da vida econômica do ativo subjacente, mesmo que a propriedade não seja transferida.
->
-> - D) o valor presente dos recebimentos equivale a cerca de 30% do valor justo do ativo.
->
-> - E) o contrato é renovável mensalmente, sem opção de compra.
->
-> **Gabarito:** C
->
-> **Resolução**
->
-> ⚖️ **Item 63** · NBC TG 06
->
-> 📌 Indicador de arrendamento financeiro: ==prazo equivalente à maior parte da vida econômica==, mesmo sem transferência de propriedade.
->
-> 🔑 arrendamento financeiro · riscos e benefícios · vida econômica · valor presente dos recebimentos
->
-> 🪤 Exigir transferência da propriedade como único critério de arrendamento financeiro.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; prazo de 20% da vida econômica não é a maior parte dela.
->
-> - Letra B: Errada; opção de compra pelo valor justo não torna razoavelmente certo seu exercício e não indica transferência substancial de riscos e benefícios.
->
-> - Letra D: Errada; o indicador é valor presente dos recebimentos equivalente substancialmente à totalidade do valor justo, e não 30%.
->
-> - Letra E: Errada; contrato renovável mensalmente sem opção de compra não transfere substancialmente riscos e benefícios.
->
-> 💡 Maior parte da vida econômica = financeiro.
->
-
-> **Pegadinha provável:** Exigir transferência da propriedade como único critério de arrendamento financeiro.
-
 **Art. 38 · NBC TG 06**
 
 Após a data de início, o arrendatário deve reconhecer no resultado, salvo se os custos forem incluídos no valor contábil de outro ativo mediante utilização de outras normas aplicáveis:
@@ -10779,46 +6616,10 @@ Após a data de início, o arrendatário deve reconhecer no resultado, salvo se 
 (b) pagamentos variáveis de arrendamento não incluídos na mensuração do passivo de arrendamento no período em que ocorre o evento ou a condição que gera esses pagamentos. Reavaliação do passivo de arrendamento
 
 
-> **Como já foi cobrado (questão inédita)**
->
-> Uma loja celebrou arrendamento por 5 anos, com aluguel fixo de 8.000 por mês e, adicionalmente, 2% do faturamento mensal da loja. No mês, o faturamento foi de 400.000, o que gerou parcela variável de 8.000. O tratamento contábil dessa parcela variável, que não depende de índice ou taxa, é
->
-> - A) incluí-la no passivo, pelo valor presente do faturamento estimado para todo o prazo.
->
-> - B) capitalizá-la no ativo de direito de uso.
->
-> - C) reconhecê-la diretamente no patrimônio líquido.
->
-> - D) reconhecê-la como redução do ativo de direito de uso.
->
-> - E) não incluí-la no passivo de arrendamento e reconhecê-la no resultado do período em que ocorre o evento que a gera.
->
-> **Gabarito:** E
->
-> **Resolução**
->
-> ⚖️ **Item 38** · NBC TG 06
->
-> 📌 Pagamento variável que ==não depende de índice ou taxa== fica fora do passivo e vai ao resultado no período do evento (item 38).
->
-> 🔑 pagamento variável · percentual do faturamento · fora do passivo · resultado do período
->
-> 🪤 Incluir no passivo todo pagamento do contrato, inclusive o variável por faturamento.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; pagamento variável que não depende de índice ou taxa não entra no passivo.
->
-> - Letra B: Errada; a parcela variável do período não se capitaliza no direito de uso.
->
-> - Letra C: Errada; a parcela é reconhecida no resultado, não direto no patrimônio líquido.
->
-> - Letra D: Errada; a parcela variável não reduz o ativo de direito de uso.
->
-> 💡 Variável sem índice: despesa do mês, fora do passivo.
->
+**Art. 39 · NBC TG 06**
 
-> **Pegadinha provável:** Incluir no passivo todo pagamento do contrato, inclusive o variável por faturamento.
+Após a data de início, o arrendatário deve aplicar os itens 40 a 43 para remensurar o passivo de arrendamento para refletir as alterações nos pagamentos do arrendamento. O arrendatário deve reconhecer o valor da remensuração do passivo de arrendamento como ajuste ao ativo de direito de uso. Contudo, se o valor contábil do ativo de direito de uso for reduzido a zero e houver uma redução adicional na mensuração do passivo de arrendamento, o arrendatário deve reconhecer qualquer valor remanescente da remensuração no resultado.
+
 
 **Palavras-chave:** taxa implícita · arrendamento operacional · arrendadora · ativo imobilizado · propriedade para investimentos · baixo valor · isenção · despesa
 
@@ -10921,55 +6722,6 @@ O que se segue são exemplos de propriedades para investimento:
 >
 > 🪤 O andar de uso indeterminado entra na conta junto com os de valorização e de arrendamento.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; considera só os andares para valorização.
->
-> - Letra B: Errada; considera só três andares e deixa de fora os de arrendamento.
->
-> - Letra D: Errada; corresponde aos oito andares de uso próprio, que são imobilizado.
->
-> - Letra E: Errada; inclui os andares usados na prestação de serviços.
->
-
-> **Como já foi cobrado — FGV / 2026**
->
-> Um perito contábil foi contratado para avaliar a classificação de ativos de uma empresa que controla diversos bens imóveis. Nesse contexto, ele está analisando as seguintes informações: I. terrenos mantidos para valorização de capital a longo prazo, em vez de venda a curto prazo no curso normal dos negócios; II. terrenos mantidos para uso futuro ainda não determinado; III. um prédio de propriedade da entidade e alugado sob um ou mais contratos de arrendamento operacional; IV. um prédio que está vago, mas que está sendo alugado sob um ou mais contratos de arrendamento operacional; V. propriedade que está sendo construída ou desenvolvida para uso futuro como propriedade de investimento. Considerando-se as informações apresentadas e os preceitos da NBC TG 28 – PROPRIEDADES PARA INVESTIMENTO, os seguintes itens são considerados propriedades para investimento:
->
-> - A) III e IV, apenas.
->
-> - B) I, III e V, apenas.
->
-> - C) II, III e IV, apenas.
->
-> - D) I, II, III e V, apenas.
->
-> - E) I, II, III, IV e V.
->
-> **Gabarito:** E
->
-> **Resolução**
->
-> ⚖️ **Item 8** · NBC TG 28
->
-> 📌 ==Todas== as situações listadas são ==propriedades para investimento==, inclusive o prédio vago destinado a arrendamento, e não ~~apenas os alugados~~.
->
-> 🔑 valorização de capital · uso futuro · arrendamento operacional · construída · propriedades para investimento
->
-> 🪤 Prédio vago e imóvel em construção para investimento também se enquadram.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; exclui os terrenos e o imóvel em construção, que se enquadram.
->
-> - Letra B: Errada; exclui o terreno de uso indeterminado e o prédio vago destinado a arrendamento.
->
-> - Letra C: Errada; exclui o terreno para valorização e o imóvel em construção.
->
-> - Letra D: Errada; exclui o prédio vago mantido para arrendamento.
->
-> 💡 Aluguel, valorização ou uso indefinido: investimento.
->
 
 > **Pegadinha provável:** O andar de uso indeterminado entra na conta junto com os de valorização e de arrendamento.
 
@@ -11014,58 +6766,7 @@ A entidade deve transferir a propriedade para, ou de, ==propriedade para investi
 >
 > 🪤 Não é preciso esperar a ocupação da sede: o início das obras para uso próprio já muda a classificação.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; terreno não é intangível.
->
-> - Letra B: Errada; no primeiro ano o terreno não era usado pela entidade.
->
-> - Letra C: Errada; inverte a ordem das classificações.
->
-> - Letra E: Errada; ignora a mudança de uso com o início das obras.
->
 > 💡 Obra para uso próprio: vai para o imobilizado.
->
-
-> **Como já foi cobrado — FGV / 2025**
->
-> Um perito contábil foi contratado para analisar a reclassificação de ativos imobiliários nas demonstrações financeiras de uma empresa S.A., cujo objeto social abrange tanto a locação quanto a compra e venda de imóveis. Durante a análise documental e reuniões com a administração, o perito identificou que um imóvel da empresa, avaliado pelo método de custo e classificado como propriedade para investimento, permaneceu por 16 anos no ativo não circulante e, durante esse período, foi alugado. No entanto, com o intuito de angariar caixa, a empresa decidiu vender o imóvel classificado como propriedade para investimento, contratando arquitetos, engenheiros e iniciando a reforma do imóvel. Diante desse cenário e considerando as diretrizes da NBC TG 28 – PROPRIEDADE PARA INVESTIMENTO, a empresa deve
->
-> - A) continuar a tratar o imóvel como ativo imobilizado até que seja desreconhecida, mensurando-a pelo custo.
->
-> - B) continuar a tratar o imóvel como propriedade para investimento até que seja desreconhecida, mensurando-a pelo custo.
->
-> - C) transferir de propriedade para investimento para estoque e manter o valor contábil da propriedade transferida.
->
-> - D) transferir de propriedade para investimento para estoque e alterar o valor contábil da propriedade transferida para valor justo.
->
-> - E) transferir de propriedade para investimento para ativo imobilizado e alterar o valor contábil para o valor justo.
->
-> **Gabarito:** C
->
-> **Resolução**
->
-> ⚖️ **Item 57** e **Item 59** · NBC TG 28
->
-> 📌 Iniciado o desenvolvimento com vista à venda, o imóvel vai para ==estoque== pelo ==valor contábil==, sem remensuração a ~~valor justo~~, pois era medido ao custo.
->
-> 🔑 método de custo · reforma · estoque · valor contábil
->
-> ⚠️ Sem o início de desenvolvimento, a mera decisão de vender não transfere o imóvel para estoque.
->
-> 🪤 A alternativa de manter como propriedade para investimento vale para venda sem obras, o que não é o caso.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; o imóvel nunca foi imobilizado, pois não era usado pela empresa.
->
-> - Letra B: Errada; o início da reforma para venda obriga a transferência.
->
-> - Letra D: Errada; no modelo do custo a transferência não altera o valor contábil.
->
-> - Letra E: Errada; não há intenção de uso próprio nem remensuração.
->
-> 💡 Reformou para vender: vira estoque.
 >
 
 > **Pegadinha provável:** Não é preciso esperar a ocupação da sede: o início das obras para uso próprio já muda a classificação.
@@ -11101,56 +6802,7 @@ Para que a venda seja altamente provável, o nível hierárquico de gestão apro
 >
 > 🪤 A expectativa de venda em 90 dias não basta sem o compromisso da gestão.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; a máquina é usada na produção, não é participação nem investimento.
->
-> - Letra C: Errada; a máquina é bem corpóreo.
->
-> - Letra D: Errada; não é direito a receber de longo prazo.
->
-> - Letra E: Errada; falta o compromisso da gestão com o plano de venda.
->
 > 💡 Proposta do contador não é plano aprovado.
->
-
-> **Como já foi cobrado — FGV / 2025**
->
-> Para que uma entidade classifique um imóvel como Ativo Não Circulante Mantido para Venda, o nível hierárquico de gestão apropriado deve
->
-> - A) ter finalizado o negócio.
->
-> - B) ter localizado um comprador.
->
-> - C) ter recebido uma proposta razoável.
->
-> - D) estar comprometido com o plano de venda do ativo.
->
-> - E) estar disposta a esvaziar o ativo, assim que encontrar um novo imóvel.
->
-> **Gabarito:** D
->
-> **Resolução**
->
-> ⚖️ **Item 8** · NBC TG 31
->
-> 📌 A gestão deve estar ==comprometida com o plano de venda== do ativo, e não ter ~~finalizado o negócio~~.
->
-> 🔑 nível hierárquico de gestão · comprometido · plano de venda · Mantido para Venda
->
-> 🪤 Localizar comprador é o que o programa busca, não uma condição já cumprida.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; com o negócio finalizado há baixa do ativo, não classificação.
->
-> - Letra B: Errada; basta ter iniciado programa para localizar comprador.
->
-> - Letra C: Errada; o recebimento de proposta não é requisito.
->
-> - Letra E: Errada; condicionar a saída a um novo imóvel impede a disponibilidade imediata.
->
-> 💡 Classifica antes de vender: basta compromisso e venda altamente provável.
 >
 
 > **Pegadinha provável:** A expectativa de venda em 90 dias não basta sem o compromisso da gestão.
@@ -11186,53 +6838,6 @@ O ganho ou a perda proveniente de alteração no ==valor justo== de ==propriedad
 >
 > 🪤 O ganho de 2025 parte do valor justo anterior, de R$ 830.000, e não do custo.
 >
-> ⚠️ ERROS
->
-> - Letra B: Errada; compara o valor justo de 2025 com o custo de aquisição.
->
-> - Letra C: Errada; R$ 40.000 ignora o imposto e a mensuração já feita em 2024.
->
-> - Letra D: Errada; a variação de propriedade para investimento passa pelo resultado.
->
-> - Letra E: Errada; erra o valor e o local de reconhecimento.
->
-
-> **Como já foi cobrado — FGV / 2024**
->
-> Uma sociedade empresária avalia os seus ativos classificados como Propriedade para Investimento pelo valor justo. Em 31/12/2022, o valor justo desses ativos era de R$500.000. Já em 31/12/2023, era de R$520.000. Assinale a opção que indica a contrapartida do aumento do ativo nas demonstrações contábeis da sociedade empresária em 31/12/2023.
->
-> - A) Ajustes de exercícios anteriores.
->
-> - B) Ajustes de avaliação patrimonial.
->
-> - C) Reserva de capital.
->
-> - D) Reserva de reavaliação.
->
-> - E) Resultado.
->
-> **Gabarito:** E
->
-> **Resolução**
->
-> ⚖️ **Item 35** · NBC TG 28
->
-> 📌 A variação do valor justo de propriedade para investimento vai para o ==resultado== e não para ~~ajustes de avaliação patrimonial~~.
->
-> 🔑 Propriedade para Investimento · valor justo · aumento · Resultado
->
-> 🪤 Ajustes de avaliação patrimonial confundem porque outros ativos a valor justo passam por eles.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; não há erro nem mudança de política.
->
-> - Letra B: Errada; a variação posterior desse ativo não passa pelo patrimônio líquido.
->
-> - Letra C: Errada; reserva de capital não recebe ganhos de avaliação.
->
-> - Letra D: Errada; a reavaliação não é admitida e não se aplica ao caso.
->
 
 > **Pegadinha provável:** O ganho de 2025 parte do valor justo anterior, de R$ 830.000, e não do custo.
 
@@ -11267,52 +6872,7 @@ A ==propriedade para investimento== deve ser inicialmente mensurada pelo seu cus
 >
 > 🪤 O valor justo é opção de mensuração apenas depois do reconhecimento inicial.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; é alternativa de mensuração posterior, não a base do registro inicial.
->
-> - Letra B: Errada; valor em uso serve ao teste de recuperabilidade.
->
-> - Letra C: Errada; valor realizável líquido é critério de estoques.
->
-> - Letra E: Errada; custo de reposição não é base de reconhecimento desse ativo.
->
 > 💡 Entra pelo custo; depois, a entidade escolhe o modelo.
->
-
-> **Como já foi cobrado — FGV / 2025**
->
-> A NBC TG 28 (R4) - PROPRIEDADES PARA INVESTIMENTO trata de definição, classificação e mensuração de propriedades para investimento. Sobre esse item, analise as seguintes afirmativas: I. Propriedade para Investimento é classificada dentro do subgrupo investimento no ativo circulante. II. Propriedade para investimento é um terreno, edifício ou veículo mantido pela entidade para auferir aluguel ou valorização do capital. III. Propriedade para investimento no momento da aquisição deve ser mensurada pelo seu custo. Está correto o que se afirma em
->
-> - A) II e III, apenas.
->
-> - B) III, apenas.
->
-> - C) I, II e III.
->
-> - D) II, apenas.
->
-> **Gabarito:** B
->
-> **Resolução**
->
-> ⚖️ **Item 5** e **Item 20** · NBC TG 28
->
-> 📌 Apenas a afirmativa do ==custo== na aquisição é correta; o grupo é do ativo não circulante e ==veículo== não é propriedade para investimento.
->
-> 🔑 Propriedade para Investimento · ativo circulante · veículo · custo
->
-> 🪤 A afirmativa II copia quase toda a definição e inclui indevidamente o veículo.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; a afirmativa II inclui veículo, que não se enquadra.
->
-> - Letra C: Errada; a I coloca o grupo no circulante e a II inclui veículo.
->
-> - Letra D: Errada; a II é falsa e a III, verdadeira, foi omitida.
->
-> 💡 Propriedade para investimento é só terreno ou edifício.
 >
 
 > **Pegadinha provável:** O valor justo é opção de mensuração apenas depois do reconhecimento inicial.
@@ -11326,255 +6886,159 @@ Os termos que se seguem são usados nesta Norma com os significados especificado
 (b) venda no curso ordinário do negócio. Propriedade ocupada pelo proprietário é a propriedade mantida (pelo proprietário ou pelo arrendatário como ativo de direito de uso) para uso na produção ou fornecimento de bens ou serviços ou para finalidades administrativas. (Alterada pela Revisão NBC 01) Classificação de propriedade como ==propriedade para investimento== ou propriedade ocupada pelo proprietário (Incluído pela NBC TG 28 (R2))
 
 
-> **Como já foi cobrado — FGV / 2025**
->
-> Em 01/01/2023, o governador de um Estado anunciou que iria iniciar a construção de um metrô em sua capital. Um escritório de direito adquiriu, por R$ 500.000, terrenos localizados perto dos locais onde seriam as principais estações do metrô, com o objetivo de valorização. No balanço patrimonial do escritório, os terrenos são classificados como:
->
-> - A) Ativo Intangível.
->
-> - B) Ativo Imobilizado.
->
-> - C) Ativo Circulante.
->
-> - D) Ativo Realizável a Longo Prazo.
->
-> - E) Propriedade para Investimento.
->
-> **Gabarito:** E
->
-> **Resolução**
->
-> ⚖️ **Item 5** · NBC TG 28
->
-> 📌 Terreno comprado com objetivo de valorização é ==Propriedade para Investimento== e não ~~Imobilizado~~, pois não se destina ao uso do escritório.
->
-> 🔑 terrenos · valorização · escritório · Propriedade para Investimento
->
-> 🪤 O Realizável a Longo Prazo atrai pela ideia de ganho futuro, mas o terreno mantido para valorização tem classificação própria.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; terreno é bem corpóreo.
->
-> - Letra B: Errada; não há uso nas atividades do escritório.
->
-> - Letra C: Errada; não há expectativa de realização no curto prazo como item operacional.
->
-> - Letra D: Errada; o grupo reúne direitos realizáveis, não imóveis para valorização.
->
-> 💡 Alugar ou valorizar: propriedade para investimento. Usar: imobilizado.
->
-
-> **Como já foi cobrado — FGV / 2025**
->
-> A NBC TG 28 (R4) - PROPRIEDADES PARA INVESTIMENTO trata de definição, classificação e mensuração de propriedades para investimento. Sobre esse item, analise as seguintes afirmativas: I. Propriedade para Investimento é classificada dentro do subgrupo investimento no ativo circulante. II. Propriedade para investimento é um terreno, edifício ou veículo mantido pela entidade para auferir aluguel ou valorização do capital. III. Propriedade para investimento no momento da aquisição deve ser mensurada pelo seu custo. Está correto o que se afirma em
->
-> - A) II e III, apenas.
->
-> - B) III, apenas.
->
-> - C) I, II e III.
->
-> - D) II, apenas.
->
-> **Gabarito:** B
->
-> **Resolução**
->
-> ⚖️ **Item 5** e **Item 20** · NBC TG 28
->
-> 📌 Apenas a afirmativa do ==custo== na aquisição é correta; o grupo é do ativo não circulante e ==veículo== não é propriedade para investimento.
->
-> 🔑 Propriedade para Investimento · ativo circulante · veículo · custo
->
-> 🪤 A afirmativa II copia quase toda a definição e inclui indevidamente o veículo.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; a afirmativa II inclui veículo, que não se enquadra.
->
-> - Letra C: Errada; a I coloca o grupo no circulante e a II inclui veículo.
->
-> - Letra D: Errada; a II é falsa e a III, verdadeira, foi omitida.
->
-> 💡 Propriedade para investimento é só terreno ou edifício.
->
-
-> **Pegadinha provável:** O Realizável a Longo Prazo atrai pela ideia de ganho futuro, mas o terreno mantido para valorização tem classificação própria.
-
 **Art. 30 · NBC TG 28**
 
 Com as exceções indicadas no item 32A, a entidade deve escolher como sua política contábil o método do ==valor justo==, descrito nos itens 33 a 55, ou o método do custo, descrito no item 56, e deve aplicar essa política a todas as suas propriedades para investimento. (Alterado pela Revisão NBC 01)
 
-
-> **Como já foi cobrado — FGV / 2024**
->
-> Em 31/12/2023, uma sociedade empresária fez o teste de recuperabilidade de seus ativos e constatou que não havia perda por recuperabilidade. Um ativo que pode ser mensurado pelo valor justo no balanço patrimonial da sociedade empresária é
->
-> - A) marca em Intangível.
->
-> - B) imóvel em imobilizado.
->
-> - C) estoque em circulante.
->
-> - D) terreno em Propriedade para investimento.
->
-> - E) direitos autorais em intangível.
->
-> **Gabarito:** D
->
-> **Resolução**
->
-> ⚖️ **Item 30** · NBC TG 28
->
-> 📌 Entre os itens, o que admite mensuração a valor justo no balanço é o terreno em ==Propriedade para investimento== e não o ~~imobilizado~~.
->
-> 🔑 valor justo · terreno · Propriedade para investimento · recuperabilidade
->
-> 🪤 O teste de recuperabilidade sem perda não autoriza elevar outros ativos ao valor justo.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; marca não é reavaliada a valor justo.
->
-> - Letra B: Errada; no Brasil o imobilizado segue o custo, pois a reavaliação é vedada.
->
-> - Letra C: Errada; o estoque segue o menor entre custo e valor realizável líquido, em regra.
->
-> - Letra E: Errada; direitos autorais seguem o custo no contexto brasileiro.
->
-> 💡 Imóvel a valor justo no Brasil: só o de investimento.
->
-
-> **Como já foi cobrado — FGV / 2024**
->
-> A companhia pode ter imóveis que sejam mantidos para fins de locação ou arrendamento ou para fins de valorização da propriedade, tendo em vista uma futura venda a terceiros, ou ambos os objetivos. A propriedade (terreno ou edifício) pode ser mantida pelo proprietário ou pelo arrendatário para auferir aluguel ou para valorização do capital ou para ambos. Dessa forma, a empresa pode escolher mensurar como política contábil de suas propriedades para investimento o método do valor:
->
-> - A) justo ou método do custo e deve aplicar a política de custo para os edifícios e valor justo para os terrenos;
->
-> - B) justo ou método do custo e deve aplicar a política escolhida a todas as suas propriedades para investimento;
->
-> - C) em uso e método do custo corrente e deve aplicar a política de valor em uso para os edifícios e custo corrente para os terrenos;
->
-> - D) de cumprimento ou método do custo e deve aplicar a política de custo para os edifícios e valor de cumprimento para os terrenos;
->
-> - E) de mercado ou método do custo corrente e deve aplicar a política escolhida a todas as suas propriedades para investimento.
->
-> **Gabarito:** B
->
-> **Resolução**
->
-> ⚖️ **Item 30** · NBC TG 28
->
-> 📌 A entidade escolhe entre valor justo e custo e aplica a política a ==todas== as propriedades para investimento, e não ~~uma por tipo de imóvel~~.
->
-> 🔑 política contábil · propriedades para investimento · método do custo · valor
->
-> ⚠️ Há exceção específica para propriedades que lastreiam passivos com retorno ligado ao valor justo.
->
-> 🪤 Separar um critério para terrenos e outro para edifícios não é permitido.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; não se admite um modelo para edifícios e outro para terrenos.
->
-> - Letra C: Errada; valor em uso e custo corrente não são os modelos previstos.
->
-> - Letra D: Errada; valor de cumprimento é base ligada a passivos.
->
-> - Letra E: Errada; custo corrente não é o modelo previsto para essa escolha.
->
-> 💡 Um modelo para todas.
->
-
-> **Pegadinha provável:** O teste de recuperabilidade sem perda não autoriza elevar outros ativos ao valor justo.
 
 **Art. 61 · NBC TG 28**
 
 Se o imóvel ocupado pelo proprietário se tornar ==propriedade para investimento== que seja contabilizada pelo ==valor justo==, a entidade deve aplicar a NBC TG 27 para propriedade própria e a NBC TG 06 para propriedade mantida por arrendatário como ativo de direito de uso até a data da alteração do uso. A entidade deve tratar qualquer diferença nessa data entre o valor contábil do imóvel, de acordo com a NBC TG 27 ou com a NBC TG 06 e o seu ==valor justo==, conforme descrito no item 62. (Alterado pela Revisão NBC 01)
 
 
-> **Como já foi cobrado — FGV / 2024**
->
-> Em 31/12/2022 uma sociedade empresária, que trabalhava com perícia contábil, adquiriu um terreno para ser utilizado como estacionamento por seus empregados por R$80.000. A sociedade empresária tinha a intenção de vender o terreno a terceiros após 8 anos. Em 01/01/2024, a sociedade empresária passou a destinar o terreno ao aluguel a terceiros. Na data, o valor justo estimado do terreno era de R$90.000. Considerando que a sociedade empresária reconhece os ativos classificados como propriedade para investimento por seu valor justo, a mudança na utilização do terreno gera, diretamente, um aumento
->
-> - A) de R$10.000 na receita.
->
-> - B) de R$20.000 na receita.
->
-> - C) de R$10.000 no patrimônio líquido.
->
-> - D) de R$20.000 no patrimônio líquido.
->
-> - E) de R$20.000 no passivo.
->
-> **Gabarito:** C
->
-> **Resolução**
->
-> ⚖️ **Item 61** · NBC TG 28
->
-> 📌 Na passagem de uso próprio para aluguel, a diferença entre valor justo e valor contábil aumenta o ==patrimônio líquido== e não a ~~receita~~.
->
-> 🔑 estacionamento · aluguel · valor justo · patrimônio líquido
->
-> 🪤 Tratar o ganho da transferência como receita confunde com a variação posterior do valor justo, que vai ao resultado.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; o ganho na transferência não é receita.
->
-> - Letra B: Errada; o valor não corresponde à diferença e não é receita.
->
-> - Letra D: Errada; a diferença é menor que a indicada.
->
-> - Letra E: Errada; não surge obrigação com terceiros.
->
-> 💡 Na transferência: patrimônio líquido. Depois: resultado.
->
+**Art. 7 · NBC TG 31**
 
-> **Como já foi cobrado — FGV / 2024**
->
-> Em 01/01/2023, uma sociedade empresária adquiriu um imóvel para ser ocupado por seus proprietários por R$600.000, pagos à vista. A vida útil do imóvel foi estimada em dez anos e a sociedade empresária depreciava os seus ativos imobilizados de acordo com o método da linha reta. Em 31/12/2023, a sociedade empresária constatou que o valor recuperável do imóvel era de R$580.000. Em 01/01/2024, o imóvel foi transferido para Propriedade para Investimento e avaliado pelo valor justo, que foi estimado em R$610.000. No momento da transferência do ativo para Propriedade para Investimento, a diferença entre o valor justo e o valor líquido de depreciação deve ser contabilizado como
->
-> - A) receita de R$70.000.
->
-> - B) ajustes de avaliação patrimonial de R$70.000.
->
-> - C) receita de R$60.000 e ajustes de avaliação patrimonial de R$10.000.
->
-> - D) reversão da despesa de R$40.000 e ajustes de avaliação patrimonial de R$30.000.
->
-> - E) reversão da despesa de R$60.000 e ajustes de avaliação patrimonial de R$10.000.
->
-> **Gabarito:** B
->
-> **Resolução**
->
-> ⚖️ **Item 61** · NBC TG 28
->
-> 📌 Ao transferir imóvel ocupado para propriedade para investimento, o aumento ao valor justo vai para ==ajustes de avaliação patrimonial==, e não para ~~receita~~.
->
-> 🔑 transferido · valor justo · depreciação · ajustes de avaliação patrimonial
->
-> ⚠️ Só a parcela que revertesse perda por redução ao valor recuperável antes reconhecida iria ao resultado.
->
-> 🪤 O valor recuperável supera o valor líquido de depreciação, logo não houve perda a reverter.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; o ganho na transferência não transita pelo resultado.
->
-> - Letra C: Errada; não há parcela de receita a reconhecer.
->
-> - Letra D: Errada; não houve despesa de perda anterior a reverter.
->
-> - Letra E: Errada; a depreciação não se reverte e não houve perda por recuperabilidade.
->
-> 💡 Do uso para investimento: ganho no patrimônio líquido.
->
+Para que esse seja o caso, o ativo ou o grupo de ativos mantido para venda deve estar disponível para venda imediata em suas condições atuais, sujeito apenas aos termos que sejam habituais e costumeiros para venda de tais ativos mantidos para venda. Com isso, a sua venda deve ser altamente provável.
 
-> **Pegadinha provável:** Tratar o ganho da transferência como receita confunde com a variação posterior do valor justo, que vai ao resultado.
+
+**Art. 25 · NBC TG 31**
+
+A entidade não deve depreciar (ou amortizar) o ativo não circulante enquanto estiver classificado como mantido para venda ou enquanto fizer parte de grupo de ativos classificado como mantido para venda. Os juros e os outros gastos atribuíveis aos passivos de grupo de ativos classificado como mantido para venda devem continuar a ser reconhecidos. Alteração em plano de venda ou em plano de distribuição aos proprietários (Alterado pela NBC TG 31 (R3))
+
+
+**Art. 15 · NBC TG 31**
+
+A entidade deve mensurar o ativo ou o grupo de ativos não circulantes classificado como mantido para venda pelo menor entre o seu valor contábil e o ==valor justo== menos as despesas de venda.
+
+
+**Art. 11 · NBC TG 28**
+
+Em alguns casos, a entidade proporciona serviços de apoio aos ocupantes da propriedade que ela mantenha. A entidade trata tal propriedade como ==propriedade para investimento== se os serviços forem insignificantes em relação ao acordo como um todo. Um exemplo é quando o proprietário de edifício de escritórios proporciona serviços de segurança e de manutenção aos arrendatários que ocupam o edifício.
+
+
+**Art. 59 · NBC TG 28**
+
+Os itens 60 a 65 aplicam-se aos aspectos de reconhecimento e mensuração resultantes quando a entidade usa o método do ==valor justo== para propriedades para investimento. Quando a entidade usar o método do custo, as transferências entre propriedades para investimento, propriedades ocupadas pelo proprietário e estoque não alteram o valor contábil da propriedade transferida e não alteram o custo dessa propriedade para finalidades de mensuração ou divulgação.
+
+
+**Art. 179 · Lei 6.404**
+
+**Art. 179.** As contas serão classificadas do seguinte modo:
+
+I - no ativo circulante: as disponibilidades, os direitos realizáveis no curso do exercício social subseqüente e as aplicações de recursos em despesas do exercício seguinte;
+
+II - no ativo realizável a longo prazo: os direitos realizáveis após o término do exercício seguinte, assim como os derivados de vendas, adiantamentos ou empréstimos a sociedades coligadas ou controladas (artigo 243), diretores, acionistas ou participantes no lucro da companhia, que não constituírem negócios usuais na exploração do objeto da companhia;
+
+III - em investimentos: as participações permanentes em outras sociedades e os direitos de qualquer natureza, não classificáveis no ativo circulante, e que não se destinem à manutenção da atividade da companhia ou da empresa;
+
+IV - no ==ativo imobilizado==: os direitos que tenham por objeto bens corpóreos destinados à manutenção das atividades da companhia ou da empresa ou exercidos com essa finalidade, inclusive os decorrentes de operações que transfiram à companhia os benefícios, riscos e controle desses bens; (Inciso com redação dada pela Lei nº 11.638, de 28/12/2007)
+
+V - (Revogado pela Medida Provisória nº 449, de 3/12/2008, convertida na Lei nº 11.941, de 27/5/2009)
+
+VI - no intangível: os direitos que tenham por objeto bens incorpóreos destinados à manutenção da companhia ou exercidos com essa finalidade, inclusive o fundo de comércio adquirido. (Inciso acrescido pela Lei nº 11.638, de 28/12/2007)
+
+Parágrafo único. Na companhia em que o ciclo operacional da empresa tiver duração maior que o exercício social, a classificação no circulante ou longo prazo terá por base o prazo desse ciclo.
+
+
+**Art. 60 · NBC TG 28**
+
+Para a transferência de ==propriedade para investimento== contabilizada pelo ==valor justo== para propriedade ocupada pelo proprietário ou para estoque, o custo considerado da propriedade para subsequente contabilização, de acordo com a NBC TG 27, a NBC TG 06 ou a NBC TG 16, deve ser o seu ==valor justo== na data da alteração de uso. (Alterado pela Revisão NBC 01)
+
+
+**Art. 79 · NBC TG 28**
+
+Além das divulgações exigidas pelo item 75, a entidade que aplique o método do custo do item 56 deve divulgar:
+
+(a) os métodos de depreciação usados;
+
+(b) as vidas úteis ou as taxas de depreciação usadas;
+
+(c) o valor contábil bruto e a depreciação acumulada (agregada com as perdas por impairment acumuladas) no início e no fim do período;
+
+(d) a conciliação do valor contábil da ==propriedade para investimento== no início e no fim do período, mostrando o seguinte:
+
+(i) adições, divulgando separadamente as adições que resultem de aquisições e as que resultem de dispêndio subseqüente reconhecido como ativo;
+
+(ii) adições que resultem de aquisições por intermédio de combinação de negócios;
+
+(iii) ativos classificados como detidos para venda ou incluídos em grupo para alienação classificado como detido para venda de acordo com a NBC TG 31 e outras alienações;
+
+(iv) depreciação;
+
+(v) a quantia de perdas por impairment reconhecida e a quantia de perdas por impairment revertida durante o período de acordo com a NBC TG 01;
+
+(vi) diferenças cambiais líquidas resultantes da conversão das demonstrações contábeis para outra moeda de apresentação, e da conversão de unidade operacional estrangeira para a moeda de apresentação da entidade que relata;
+
+(vii) transferências para e de estoques e propriedade ocupada pelo proprietário; e
+
+(viii) outras alterações; e
+
+(e) o ==valor justo== das propriedades para investimento. Nos casos excepcionais descritos no item 53, quando a entidade não puder mensurar o ==valor justo== da ==propriedade para investimento== com confiabilidade, ela deve divulgar: (Alterada pela NBC TG 28 (R1))
+
+(i) descrição da ==propriedade para investimento==;
+
+(ii) explanação da razão pela qual o ==valor justo== não pode ser mensurado com confiabilidade; e
+
+(iii) se possível, o intervalo de estimativas dentro do qual seja altamente provável que o ==valor justo== venha a recair. Disposições transitórias Método do ==valor justo==
+
+
+**Art. 75 · NBC TG 28**
+
+A entidade deve divulgar:
+
+(a) se aplica o método do ==valor justo== ou o método do custo; (b) (Eliminada pela Revisão NBC 01)
+
+(c) quando a classificação for difícil (ver item 14), os critérios que usa para distinguir propriedades para investimento de propriedades ocupadas pelo proprietário e de propriedades mantidas para venda no curso ordinário dos negócios; (Eliminada pela NBC TG 28 (R1))
+
+(e) as quantias reconhecidas no ==resultado== para:
+
+(i) lucros de rendas de ==propriedade para investimento==;
+
+(ii) gastos operacionais diretos (incluindo reparos e manutenção) provenientes de propriedades para investimento que tenham gerado rendas durante o período;
+
+(iii) gastos operacionais diretos (incluindo reparos e manutenção) provenientes de propriedades para investimento que não tenham gerado rendas durante o período; e
+
+(iv) a alteração cumulativa no ==valor justo== reconhecido nos resultados com a venda de ==propriedade para investimento== de um conjunto de ativos em que se usa o método do custo para um conjunto em que se usa o método do ==valor justo== (ver item 32C).
+
+(f) a existência e quantias de restrições sobre a capacidade de realização de propriedades para investimento ou a remessa de lucros e recebimentos de alienação;
+
+(g) obrigações contratuais para comprar, construir ou desenvolver propriedades para investimento ou para reparos, manutenção ou aumentos. Método do ==valor justo==
+
+
+**Art. 10 · NBC TG 28**
+
+Algumas propriedades compreendem uma parte que é mantida para obter rendimentos ou para ==valorização== de capital e outra parte que é mantida para uso na produção ou fornecimento de bens ou serviços ou para finalidades administrativas. Se essas partes puderem ser vendidas separadamente (ou arrendadas separadamente sob arrendamento financeiro), a entidade contabiliza as partes separadamente. Se as partes não puderem ser vendidas separadamente, a propriedade só é ==propriedade para investimento== se uma parte insignificante for mantida para uso na produção ou fornecimento de bens ou serviços ou para finalidades administrativas.
+
+
+**Art. 32 · NBC TG 28**
+
+Esta Norma exige que todas as entidades mensurem o ==valor justo== de propriedades para investimento para a finalidade de mensuração (se a entidade usar o método do ==valor justo==) ou de divulgação (se usar o método do custo). Incentiva-se a entidade, mas não se exige dela, a mensurar o ==valor justo== das propriedades para investimento tendo por base a avaliação de avaliador independente que tenha qualificação profissional relevante e reconhecida e que tenha experiência recente no local e na categoria da propriedade para investimento que esteja sendo avaliada. (Alterado pela NBC TG 28 (R1))
+
+
+**Art. 32 · NBC TG 31**
+
+Uma operação descontinuada é um componente da entidade que foi baixado ou está classificado como mantido para venda e
+
+(a) representa uma importante linha separada de negócios ou área geográfica de operações;
+
+(b) é parte integrante de um único plano coordenado para venda de uma importante linha separada de negócios ou área geográfica de operações; ou
+
+(c) é uma controlada adquirida exclusivamente com o objetivo da revenda.
+
+
+**Art. 27 · NBC TG 31**
+
+A entidade deve mensurar o ativo não circulante (ou grupo de ativos) que deixar de ser classificado como mantido para venda ou como mantido para distribuição aos proprietários (ou deixar de ser incluído em grupo de ativos classificado como mantido para venda ou como mantido para distribuição aos proprietários) pelo valor mais baixo entre:
+
+(a) o seu valor contábil antes de o ativo ou o grupo de ativos ser classificado como mantido para venda (ou como mantido para distribuição aos proprietários), ajustado por qualquer depreciação, amortização ou reavaliação (se permitida legalmente) que teria sido reconhecida se o ativo ou o grupo de ativos não estivesse classificado como mantido para venda (ou como mantido para distribuição aos proprietários); e
+
+(b) o seu montante recuperável à data da decisão posterior de não vender ou distribuir aos proprietários (*). (Alterado pela NBC TG 31 (R3)) (*) Se o ativo não circulante fizer parte de unidade geradora de caixa, o seu montante recuperável é o valor contábil que teria sido reconhecido após a alocação de qualquer perda por redução ao valor recuperável resultante dessa unidade geradora de caixa de acordo com a NBC TG 01 – Redução ao Valor Recuperável de Ativos.
+
+
+**Art. 17 · NBC TG 31**
+
+Quando se espera que a venda ocorra após um ano, a entidade deve mensurar as despesas de venda pelo valor presente. Qualquer aumento no valor presente das despesas de venda que resulte da passagem do tempo deve ser apresentado nos resultados como despesa financeira, aplicando-se no que couber as disposições da NBC TG 12 – Ajuste a Valor Presente.
+
 
 **Palavras-chave:** valor justo · propriedade para investimento · terreno · aluguel · resultado · valorização · ativo imobilizado · mantido para a venda
 
@@ -11660,56 +7124,7 @@ Marcas, títulos de publicações, listas de clientes e outros itens similares, 
 >
 > 🪤 A expectativa de benefícios e o acesso exclusivo não bastam para reconhecer o ativo.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; o benefício esperado não mede o custo de item gerado internamente.
->
-> - Letra B: Errada; a lista não tem substância física.
->
-> - Letra C: Errada; não há direito a receber.
->
-> - Letra D: Errada; distribui como recebível um benefício apenas estimado.
->
 > 💡 Marca, título de publicação e lista de clientes gerados internamente: nunca ativam.
->
-
-> **Como já foi cobrado — FGV / 2025**
->
-> Uma empresa de perícia contábil, com grande prestígio no mercado, reconhece, entre os seus ativos intangíveis, a sua lista de clientes, que foi gerada internamente pelo departamento de marketing, por seu valor justo. De acordo com o CPC 04 (R1)- Ativo Intangível, o posicionamento da empresa está
->
-> - A) correto, desde que o valor justo seja menor do que o valor de formação.
->
-> - B) correto, uma vez que a lista de clientes gera expectativa de benefícios econômicos futuros.
->
-> - C) correto, desde que seja efetuado, no mínimo anualmente, teste de recuperabilidade para verificar a capacidade de recuperação do montante investido.
->
-> - D) incorreto, uma vez que a lista deve ser mensurada pelo valor de formação, e não pelo valor justo.
->
-> - E) incorreto, uma vez que os gastos incorridos não podem ser separados dos custos relacionados ao desenvolvimento do negócio como um todo.
->
-> **Gabarito:** E
->
-> **Resolução**
->
-> ⚖️ **Item 63** · NBC TG 04
->
-> 📌 Lista de clientes gerada internamente não pode ser reconhecida, pois seus gastos ==não se separam== dos do negócio como um todo, e não por ~~erro de mensuração~~.
->
-> 🔑 lista de clientes · gerada internamente · valor justo · negócio
->
-> 🪤 Trocar o valor justo pelo custo de formação não resolve: o erro está em reconhecer o ativo.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; o ativo não pode ser reconhecido, qualquer que seja a relação entre os valores.
->
-> - Letra B: Errada; a expectativa de benefícios não basta para lista gerada internamente.
->
-> - Letra C: Errada; o teste de recuperabilidade não legitima reconhecimento indevido.
->
-> - Letra D: Errada; o custo de formação também não pode ser ativado.
->
-> 💡 Lista de clientes: só ativa se adquirida.
 >
 
 > **Pegadinha provável:** A expectativa de benefícios e o acesso exclusivo não bastam para reconhecer o ativo.
@@ -11747,56 +7162,7 @@ Alguns ativos intangíveis podem estar contidos em elementos que possuem substâ
 >
 > 🪤 O prazo de três anos com apropriação mensal lembra despesa antecipada e induz a dividir entre circulante e longo prazo.
 >
-> ⚠️ ERROS
->
-> - Letra B: Errada; a licença é ativo de uso por três anos, não item realizável no curto prazo.
->
-> - Letra C: Errada; não é um direito a receber, e sim um ativo sem substância física.
->
-> - Letra D: Errada; trata a licença como despesa antecipada.
->
-> - Letra E: Errada; além de tratar como despesa antecipada, inverte a proporção dos prazos.
->
 > 💡 Software independente do equipamento: intangível. Essencial à máquina: imobilizado.
->
-
-> **Como já foi cobrado — FGV / 2026**
->
-> Uma entidade adquiriu um radar de controle aéreo por R$ 15.000.000. O montante inclui antenas, equipamentos físicos e softwares. Os softwares não são parte integrante do equipamento e podem ser utilizados para outras finalidades. Além disso, representam a parte mais valiosa do ativo adquirido. Assinale a opção que indica o tratamento contábil aplicado, considerando que é possível atribuir um valor para cada integrante do radar de controle aéreo adquirido.
->
-> - A) Todo o ativo deve ser classificado como intangível.
->
-> - B) Todo o ativo deve ser classificado como imobilizado.
->
-> - C) Todo o ativo deve ser classificado como investimento.
->
-> - D) As antenas e os equipamentos físicos devem ser classificados como imobilizado e os softwares como intangível.
->
-> - E) As antenas e os equipamentos físicos devem ser classificados como imobilizado e os softwares como despesa.
->
-> **Gabarito:** D
->
-> **Resolução**
->
-> ⚖️ **Item 4** · NBC TG 04
->
-> 📌 Softwares que não integram o equipamento são intangível, e antenas e equipamentos físicos são ==imobilizado==, não ~~um único ativo~~.
->
-> 🔑 radar · softwares · imobilizado · intangível
->
-> 🪤 O fato de o software ser a parte mais valiosa não transforma todo o radar em intangível.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; antenas e equipamentos têm substância física e são imobilizado.
->
-> - Letra B: Errada; o software não integra o equipamento e deve ser separado.
->
-> - Letra C: Errada; o radar é usado na atividade, não mantido como investimento.
->
-> - Letra E: Errada; o software adquirido atende à definição de ativo, não sendo despesa.
->
-> 💡 Software separável: intangível. Software que faz a máquina funcionar: imobilizado.
 >
 
 > **Pegadinha provável:** O prazo de três anos com apropriação mensal lembra despesa antecipada e induz a dividir entre circulante e longo prazo.
@@ -11832,56 +7198,7 @@ Nenhum ==ativo intangível== resultante de pesquisa (ou da fase de pesquisa de p
 >
 > 🪤 A constatação de insucesso em dezembro não muda nada: o gasto nunca chegou a ser ativo.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; a fase de pesquisa não permite demonstrar benefícios futuros.
->
-> - Letra C: Errada; a despesa é reconhecida quando o gasto ocorre, não quando se conhece o resultado.
->
-> - Letra D: Errada; pressupõe ativação inicial seguida de baixa, o que é vedado para pesquisa.
->
-> - Letra E: Errada; o insucesso não gera ativo em dezembro.
->
 > 💡 Pesquisa é sempre despesa, dê certo ou não.
->
-
-> **Como já foi cobrado — FGV / 2026**
->
-> A identificação e o correto tratamento contábil dos ativos intangíveis são fundamentais para a adequada mensuração do patrimônio e do resultado das entidades. A respeito do assunto, avalie as afirmativas a seguir: I. Ativos intangíveis derivam de direitos que representam a expectativa de recebimento de caixa futuro. II. Os gastos com pesquisa devem ser reconhecidos como despesa quando incorridos. III. Os custos da fase de pesquisa podem ser capitalizados como ativo intangível caso o projeto demonstre viabilidade econômica. IV. A entidade deve revisar periodicamente a vida útil e o valor residual dos ativos intangíveis. V. O teste de recuperabilidade (impairment) deve ser realizado anualmente para ativos intangíveis de vida útil definida e indefinida. Considerando-se os preceitos do CPC 04 (R1) – ATIVO INTANGÍVEL, estão corretas as afirmativas
->
-> - A) II e IV, apenas.
->
-> - B) I, II e IV, apenas.
->
-> - C) II, III e V, apenas.
->
-> - D) I, III e V, apenas.
->
-> - E) I, II, III, IV e V.
->
-> **Gabarito:** A
->
-> **Resolução**
->
-> ⚖️ **Item 54** · NBC TG 04
->
-> 📌 Estão corretas apenas as ideias de que ==pesquisa é despesa== e de que vida útil e valor residual são revisados, e não ~~teste anual para todos os intangíveis~~.
->
-> 🔑 pesquisa · vida útil · valor residual · impairment
->
-> 🪤 O teste anual obrigatório não alcança, como regra, o intangível de vida útil definida já em uso, que é testado quando há indício.
->
-> ⚠️ ERROS
->
-> - Letra B: Errada; inclui a afirmativa I, que descreve direito a receber caixa e não intangível.
->
-> - Letra C: Errada; inclui a capitalização de pesquisa e o teste anual generalizado, ambos incorretos.
->
-> - Letra D: Errada; reúne três afirmativas incorretas.
->
-> - Letra E: Errada; há afirmativas incorretas: I, III e V.
->
-> 💡 Teste anual: vida indefinida, ativo ainda não disponível e goodwill.
 >
 
 > **Pegadinha provável:** A constatação de insucesso em dezembro não muda nada: o gasto nunca chegou a ser ativo.
@@ -11917,56 +7234,7 @@ O valor amortizável de ==ativo intangível== com ==vida útil== definida deve s
 >
 > 🪤 Presumir valor residual zero contraria a despesa informada, que seria de R$10.000.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; sem valor residual a despesa anual seria de R$10.000.
->
-> - Letra B: Errada; levaria a despesa anual maior que a informada.
->
-> - Letra C: Errada; confunde o valor residual com a despesa anual.
->
-> - Letra D: Errada; confunde o valor residual com a despesa anual calculada sem residual.
->
 > 💡 Residual = custo − (despesa anual × vida útil): 60.000 − 8.000 × 6.
->
-
-> **Como já foi cobrado — FGV / 2025**
->
-> Em 01/01/2025, uma instituição financeira adquiriu, por R$ 600.000, o direito sobre a folha de pagamento dos funcionários de uma entidade pública por 3 anos. O banco deve reconhecer uma despesa de R$ 200.000 ao ano por conta da
->
-> - A) exaustão.
->
-> - B) amortização.
->
-> - C) depreciação.
->
-> - D) provisão para perda.
->
-> - E) perda de recuperabilidade.
->
-> **Gabarito:** B
->
-> **Resolução**
->
-> ⚖️ **Item 97** · NBC TG 04
->
-> 📌 O direito sobre a folha de pagamento por prazo determinado é intangível, apropriado ao resultado por ==amortização== e não por ~~depreciação~~.
->
-> 🔑 folha de pagamento · direito · amortização · 3 anos
->
-> 🪤 A depreciação é só de bens tangíveis, mesmo que o cálculo linear seja igual.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; exaustão se aplica a recursos naturais.
->
-> - Letra C: Errada; depreciação se aplica a bens tangíveis.
->
-> - Letra D: Errada; não há estimativa de perda, e sim consumo do direito no tempo.
->
-> - Letra E: Errada; não há valor contábil acima do recuperável.
->
-> 💡 Intangível amortiza; tangível deprecia; recurso natural exaure.
 >
 
 > **Pegadinha provável:** Presumir valor residual zero contraria a despesa informada, que seria de R$10.000.
@@ -12008,54 +7276,7 @@ São exemplos de atividades de pesquisa:
 >
 > 🪤 A seleção final de alternativas para materiais e processos parece desenvolvimento, mas ainda é **pesquisa**.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; há gasto de desenvolvimento ativável e vida útil definida.
->
-> - Letra C: Errada; inclui indevidamente a seleção de alternativas, que é pesquisa.
->
-> - Letra D: Errada; ativa todos os gastos, inclusive os de pesquisa.
->
 > 💡 Alternativas possíveis: pesquisa. Protótipo e alternativa escolhida: desenvolvimento.
->
-
-> **Como já foi cobrado — FGV / 2024**
->
-> Uma sociedade empresária iniciou, em 2023, a formação de um ativo intangível, que deverá ser registrado como patente. Nesse ano, ela reconheceu os seguintes gastos relacionados a ele: • com atividades destinadas à obtenção de novo conhecimento: R$8.000. • com a busca, avaliação e seleção final das aplicações dos resultados de pesquisa: R$12.000. • com a formulação, projeto, avaliação e seleção final de alternativas possíveis para processos aperfeiçoados: R$15.000. No ano de 2023, a sociedade empresária reconheceu, como ativo intangível gerado internamente, o montante de
->
-> - A) zero.
->
-> - B) R$15.000.
->
-> - C) R$20.000.
->
-> - D) R$23.000.
->
-> - E) R$27.000.
->
-> **Gabarito:** A
->
-> **Resolução**
->
-> ⚖️ **Item 56** · NBC TG 04
->
-> 📌 Todos os gastos descritos são da fase de ==pesquisa== e vão ao resultado; nada é ativado, e não ~~a parcela das alternativas de processos~~.
->
-> 🔑 patente · novo conhecimento · seleção final · ativo intangível
->
-> 🪤 Os termos projeto e seleção final parecem desenvolvimento, mas tratando de alternativas ainda são pesquisa.
->
-> ⚠️ ERROS
->
-> - Letra B: Errada; a avaliação de alternativas para processos é atividade de pesquisa.
->
-> - Letra C: Errada; soma gastos de pesquisa, que não são ativáveis.
->
-> - Letra D: Errada; não há parcela ativável a partir da soma desses gastos.
->
-> - Letra E: Errada; a seleção de aplicações da pesquisa também é pesquisa.
->
-> 💡 Buscar e escolher alternativas é pesquisar.
 >
 
 > **Pegadinha provável:** A seleção final de alternativas para materiais e processos parece desenvolvimento, mas ainda é pesquisa.
@@ -12073,259 +7294,140 @@ Em alguns casos são incorridos gastos para gerar benefícios econômicos futuro
 (d) gastos com remanejamento ou reorganização, total ou parcial, da entidade.
 
 
-> **Como já foi cobrado — FGV / 2026**
->
-> Em 2026, uma entidade contratou uma empresa de publicidade para melhorar a sua imagem no mercado. Os honorários pagos pelos serviços foram de R$ 50.000. Foi estimado, na data, que o retorno com esses gastos seria de R$ 80.000, em dois anos, por meio da obtenção de novos clientes para os serviços prestados pela entidade. De acordo com o Pronunciamento Técnico CPC 04 (R1)- Ativo Intangível, a entidade deve reconhecer, no Balanço Patrimonial,
->
-> - A) um ativo intangível de vida útil definida de R$ 50.000.
->
-> - B) um ativo intangível de vida útil indefinida de R$ 50.000.
->
-> - C) um ativo intangível de vida útil definida de R$ 80.000.
->
-> - D) um ativo intangível de vida útil indefinida de R$ 80.000.
->
-> - E) não deve haver reconhecimento de ativo intangível.
->
-> **Gabarito:** E
->
-> **Resolução**
->
-> ⚖️ **Item 69** · NBC TG 04
->
-> 📌 Gasto com publicidade para melhorar a imagem é despesa: ==não deve haver reconhecimento== de ativo e não ~~intangível de R$ 50.000~~.
->
-> 🔑 publicidade · imagem · honorários · reconhecimento
->
-> 🪤 O retorno estimado maior que o gasto não autoriza ativar publicidade.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; o valor pago é despesa de publicidade.
->
-> - Letra B: Errada; não há ativo, portanto não há vida útil a classificar.
->
-> - Letra C: Errada; o retorno esperado não é base de registro e não há ativo.
->
-> - Letra D: Errada; registra retorno estimado como ativo.
->
-> 💡 Publicidade e promoção: resultado.
->
-
-> **Como já foi cobrado — FGV / 2025**
->
-> Em março de 2025, um escritório de contabilidade ofereceu a seus empregados um treinamento técnico de duas semanas sobre reforma tributária. O treinamento custou R$15.000 e foi estimado, na data, que poderia trazer R$35.000 de faturamento adicional, no segundo semestre. Em maio de 2025, o escritório refez as suas estimativas e calculou que o faturamento adicional seria de R$25.000. Assinale a opção que indica o montante que deve ser reconhecido no ativo decorrente do treinamento.
->
-> - A) zero.
->
-> - B) R$10.000.
->
-> - C) R$15.000
->
-> - D) R$20.000
->
-> - E) R$25.000
->
-> **Gabarito:** A
->
-> **Resolução**
->
-> ⚖️ **Item 69** · NBC TG 04
->
-> 📌 Gasto com treinamento é reconhecido como ==despesa==, pois a empresa não controla os benefícios; nada vai ao ativo, e não ~~o faturamento esperado~~.
->
-> 🔑 treinamento · faturamento adicional · ativo · despesa
->
-> 🪤 A estimativa de faturamento é distração: ela não transforma treinamento em ativo.
->
-> ⚠️ ERROS
->
-> - Letra B: Errada; a diferença entre as estimativas de faturamento não representa ativo.
->
-> - Letra C: Errada; o custo do treinamento é despesa, pois não há controle sobre os benefícios.
->
-> - Letra D: Errada; o ganho líquido esperado não é base de reconhecimento.
->
-> - Letra E: Errada; receita futura estimada não se registra no ativo.
->
-> 💡 Treinou, gastou: resultado.
->
-
-> **Pegadinha provável:** O retorno estimado maior que o gasto não autoriza ativar publicidade.
-
 **Art. 104 · NBC TG 04**
 
 O período e o método de amortização de ==ativo intangível== com ==vida útil== definida devem ser revisados pelo menos ao final de cada exercício. Caso a ==vida útil== prevista do ativo seja diferente de estimativas anteriores, o prazo de amortização deve ser devidamente alterado. Se houver alteração no padrão de consumo previsto, o método de amortização deve ser alterado para refletir essa mudança. Tais mudanças devem ser registradas como mudanças nas estimativas contábeis, de acordo com a NBC TG 23.
 
-
-> **Como já foi cobrado — FGV / 2025**
->
-> Em 01/03/2023, uma entidade adquiriu os direitos autorais de um livro por R$18.000. Os direitos tinham vida útil de 10 anos e a entidade amortizava os seus ativos intangíveis de acordo com o método da linha reta. Em 31/12/2023, a entidade constatou que os direitos autorais poderiam trazer benefícios por mais quatro anos, apenas. Assinale a opção que indica o valor contábil dos direitos autorais no balanço patrimonial da entidade em 31/12/2024.
->
-> - A) R$10.800
->
-> - B) R$11.400
->
-> - C) R$12.150
->
-> - D) R$12.375
->
-> - E) R$12.488
->
-> **Gabarito:** D
->
-> **Resolução**
->
-> ⚖️ **Item 104** · NBC TG 04
->
-> 📌 A nova vida útil é aplicada prospectivamente sobre o saldo de 31/12/2023, resultando em ==R$12.375== ao fim de 2024, e não ~~R$10.800~~.
->
-> 🔑 direitos autorais · vida útil · linha reta · valor contábil
->
-> 🪤 Não se recalcula o passado: a mudança de estimativa vale só daqui para a frente.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; não corresponde à amortização prospectiva do saldo em quatro anos.
->
-> - Letra B: Errada; não resulta do saldo de R$16.500 dividido pelo novo prazo.
->
-> - Letra C: Errada; não considera corretamente os dez meses de amortização em 2023.
->
-> - Letra E: Errada; não decorre do cálculo linear mensal do período.
->
-> 💡 18.000 − 1.500 = 16.500; 16.500 ÷ 4 = 4.125; 16.500 − 4.125 = 12.375.
->
-
-> **Como já foi cobrado — FGV / 2024**
->
-> Analise as três situações a seguir. 1. Uma empresa S.A. detém uma patente registrada em 1º de janeiro de 2024. Essa patente possui um valor contábil de R$ 288.000 e uma vida útil de 8 anos. Durante 2024, a empresa incorreu em custos de pesquisa de R$ 96.000 e moveu uma ação por violação de patente contra um concorrente. Em 1º de dezembro de 2024, a empresa recebeu a boa notícia de que sua patente era válida e que seu concorrente não poderia utilizá-la. A empresa incorreu em despesas de R$ 85.000 para defender a patente em 2024. 2. Uma empresa S.A. denominada C possui dois recursos principais: um software customizado que desenvolveu internamente e para os quais está registrada uma patente e o know-how do pessoal que opera o software. Os funcionários que o operam são obrigados a avisar com um mês de antecedência sobre sua demissão. 3. Uma empresa S.A. comprou uma patente por R$ 1.500.000 em 1º de janeiro de 2024. A patente está sendo amortizada ao longo de sua vida restante de 10 anos. Em 1º de janeiro de 2026, a empresa determinou que os benefícios econômicos da patente fossem de somente 6 anos a partir da data de aquisição. Considerando as informações apresentadas e os preceitos do CPC 04, o analista da CVM identificou que:
->
-> - A) na situação 1, o valor contábil da patente em 31 de dezembro 2024 é de R$ 336.000;
->
-> - B) na situação 1, a amortização acumulada da patente em 31 de dezembro 2024 é de R$ 36.000;
->
-> - C) na situação 2, a empresa C controla os dois recursos;
->
-> - D) na situação 2, o know-how atende à definição de ativo intangível;
->
-> - E) na situação 3, a nova amortização anual da patente será de R$ 300.000.
->
-> **Gabarito:** E
->
-> **Resolução**
->
-> ⚖️ **Item 104** · NBC TG 04
->
-> 📌 Revista a vida útil, o valor contábil remanescente é amortizado pelos anos restantes, gerando ==nova amortização== maior, e não ~~a anterior~~.
->
-> 🔑 patente · vida útil · amortização anual · valor contábil
->
-> ⚠️ Conferir o gabarito: na situação 1, a amortização linear de um ano também resulta no valor da alternativa B.
->
-> 🪤 Os seis anos contam desde a aquisição, então restam apenas quatro na data da revisão.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; a patente é amortizada no ano, e pesquisa e defesa judicial não aumentam seu valor.
->
-> - Letra B: Errada; rejeitada pelo gabarito, embora a amortização linear de um ano chegue a esse valor.
->
-> - Letra C: Errada; o conhecimento dos funcionários não é controlado, pois eles podem sair.
->
-> - Letra D: Errada; falta controle sobre o know-how do pessoal.
->
-> 💡 Mudou estimativa: saldo dividido pelo que falta.
->
-
-> **Pegadinha provável:** Não se recalcula o passado: a mudança de estimativa vale só daqui para a frente.
 
 **Art. 15 · NBC TG 04**
 
 A entidade pode dispor de equipe de pessoal especializado e ser capaz de identificar habilidades adicionais que gerarão benefícios econômicos futuros a partir do treinamento. A entidade pode também esperar que esse pessoal continue a disponibilizar as suas habilidades. Entretanto, o controle da entidade sobre os eventuais benefícios econômicos futuros gerados pelo pessoal especializado e pelo treinamento é insuficiente para que esses itens se enquadrem na definição de ==ativo intangível==. Por razão semelhante, raramente um talento gerencial ou técnico específico atende à definição de ==ativo intangível==, a não ser que esteja protegido por direitos legais sobre a sua utilização e obtenção dos benefícios econômicos futuros, além de se enquadrar nos outros aspectos da definição.
 
 
-> **Como já foi cobrado — FGV / 2025**
->
-> De acordo com o Pronunciamento Técnico CPC 04 (R1)- Ativo Intangível, os itens a seguir podem ser exemplos de ativo intangível, apresentado no Balanço Patrimonial, com exceção de um. Assinale-o.
->
-> - A) Patentes.
->
-> - B) Softwares.
->
-> - C) Direitos autorais.
->
-> - D) Licenças de pesca.
->
-> - E) Treinamento de empregados.
->
-> **Gabarito:** E
->
-> **Resolução**
->
-> ⚖️ **Item 15** · NBC TG 04
->
-> 📌 Treinamento de empregados não é ativo intangível, pois a entidade ==não controla== os benefícios, ao contrário de ~~patentes~~ e outros direitos.
->
-> 🔑 Treinamento de empregados · ativo intangível · exceção · Patentes
->
-> 🪤 A pergunta pede a **exceção**; o treinamento gera benefício, mas vai para despesa.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; patentes são direitos identificáveis e controlados.
->
-> - Letra B: Errada; softwares são exemplo típico de intangível.
->
-> - Letra C: Errada; direitos autorais são protegidos legalmente e controláveis.
->
-> - Letra D: Errada; licenças de pesca são direitos controlados pela entidade.
->
-> 💡 Gente treinada pode ir embora: sem controle, sem ativo.
->
+**Art. 107 · NBC TG 04**
 
-> **Como já foi cobrado — FGV / 2025**
->
-> A empresa Delta Indústria Ltda. celebrou, em 2022, um contrato de aquisição de uma licença exclusiva para uso de um software sofisticado, essencial para a automação de seu processo produtivo. O contrato tem validade de 10 anos e inclui cláusulas que restringem a transferência do software a terceiros. Além disso, a empresa investiu, entre 2022 e 2023, em treinamento intensivo de sua equipe técnica para maximizar o uso do software e desenvolveu internamente uma metodologia de gestão baseada nesse conhecimento adquirido. Em 2024, durante uma ação judicial que envolve avaliação patrimonial da Delta, o perito contábil é chamado para avaliar a correta aplicação da NBC TG 04 (R4) sobre os investimentos feitos pela empresa. Com base na norma, considerando os elementos apresentados, deve(m) ser reconhecido(s) como ativo intangível no balanço patrimonial da Gama Indústria Ltda.
->
-> - A) somente o treinamento da equipe.
->
-> - B) apenas a participação de mercado adquirida.
->
-> - C) o treinamento e a metodologia desenvolvida internamente.
->
-> - D) a licença de software, por ser identificável e gerar expectativa de benefícios futuros.
->
-> - E) o treinamento, a metodologia e a licença, pois todos geram benefícios econômicos futuros.
->
-> **Gabarito:** D
->
-> **Resolução**
->
-> ⚖️ **Item 15** · NBC TG 04
->
-> 📌 A licença exclusiva é identificável e controlada, com benefícios futuros: é o ==intangível== a reconhecer, e não o ~~treinamento da equipe~~.
->
-> 🔑 licença · identificável · treinamento · metodologia
->
-> ⚠️ O enunciado alterna os nomes Delta e Gama; trate como a mesma empresa.
->
-> 🪤 Gerar benefício não basta: a entidade precisa **controlar** o recurso, o que não ocorre com a equipe treinada.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; a entidade não controla os benefícios da equipe treinada.
->
-> - Letra B: Errada; não houve aquisição de participação de mercado no caso.
->
-> - Letra C: Errada; o treinamento é despesa e a metodologia interna não demonstra atender aos critérios.
->
-> - Letra E: Errada; gerar benefícios não basta sem controle e mensuração confiável.
->
-> 💡 Treinamento: despesa. Licença adquirida: intangível.
->
+==Ativo intangível== com ==vida útil== indefinida não deve ser amortizado.
 
-> **Pegadinha provável:** A pergunta pede a exceção; o treinamento gera benefício, mas vai para despesa.
+
+**Art. 59 · NBC TG 01**
+
+Se, e somente se, o valor recuperável de um ativo for inferior ao seu ==valor contábil==, o ==valor contábil== do ativo deve ser reduzido ao seu valor recuperável. Essa redução representa uma perda por desvalorização do ativo.
+
+
+**Art. 21 · NBC TG 04**
+
+Um ==ativo intangível== deve ser reconhecido apenas se:
+
+(a) for provável que os benefícios econômicos futuros esperados atribuíveis ao ativo serão gerados em favor da entidade; e
+
+(b) o custo do ativo possa ser mensurado com confiabilidade.
+
+
+**Art. 25 · NBC TG 04**
+
+Normalmente, o preço que a entidade paga para adquirir separadamente um ==ativo intangível== reflete sua expectativa sobre a probabilidade de os benefícios econômicos futuros esperados, incorporados no ativo, serem gerados a seu favor. Em outras palavras, a entidade espera que haverá benefícios econômicos a seu favor, mesmo que haja incerteza em relação à época e ao valor desses benefícios econômicos. Portanto, a condição de probabilidade a que se refere o item 21(a) é sempre considerada atendida para ativos intangíveis adquiridos separadamente.
+
+
+**Art. 89 · NBC TG 04**
+
+A contabilização de ==ativo intangível== baseia-se na sua ==vida útil==. Um ==ativo intangível== com vida útil definida deve ser amortizado (ver itens 97 a 106), enquanto a de um ativo intangível com vida útil indefinida não deve ser amortizado (ver itens 107 a 110). Os exemplos incluídos nesta Norma ilustram a determinação da vida útil de diferentes ativos intangíveis e a sua posterior contabilização com base na determinação da vida útil.
+
+
+**Art. 59 · NBC TG 04**
+
+São exemplos de atividades de desenvolvimento:
+
+(a) projeto, construção e teste de protótipos e modelos pré-produção ou pré-utilização;
+
+(b) projeto de ferramentas, gabaritos, moldes e matrizes que envolvam nova tecnologia;
+
+(c) projeto, construção e operação de fábrica-piloto, desde que já não esteja em escala economicamente viável para produção comercial; e
+
+(d) projeto, construção e teste da alternativa escolhida de materiais, dispositivos, produtos, processos, sistemas e serviços novos ou aperfeiçoados.
+
+
+**Art. 100 · NBC TG 04**
+
+Deve-se presumir que o ==valor residual== de ==ativo intangível== com ==vida útil== definida é zero, a não ser que:
+
+(a) haja compromisso de terceiros para comprar o ativo ao final da sua ==vida útil==; ou
+
+(b) exista mercado ativo (como definido na NBC TG 46) para ele e: (Alterada pela NBC TG 04 (R1))
+
+(i) o ==valor residual== possa ser determinado em relação a esse mercado; e
+
+(ii) seja provável que esse mercado continuará a existir ao final da ==vida útil== do ativo.
+
+
+**Art. 74 · NBC TG 04**
+
+Após o seu reconhecimento inicial, um ==ativo intangível== deve ser apresentado ao custo, menos a eventual amortização acumulada e a perda acumulada (NBC TG 01). Método de reavaliação
+
+
+**Art. 27 · NBC TG 04**
+
+O custo de ==ativo intangível== adquirido separadamente inclui:
+
+(a) seu preço de compra, acrescido de impostos de importação e impostos não recuperáveis sobre a compra, depois de deduzidos os descontos comerciais e abatimentos; e
+
+(b) qualquer custo diretamente atribuível à preparação do ativo para a finalidade proposta.
+
+
+**Art. 94 · NBC TG 04**
+
+A ==vida útil== de ==ativo intangível== resultante de direitos contratuais ou outros direitos legais não deve exceder a vigência desses direitos, podendo ser menor dependendo do período durante o qual a entidade espera utilizar o ativo. Caso os direitos contratuais ou outros direitos legais sejam outorgados por um prazo limitado renovável, a ==vida útil== do ativo intangível só deve incluir o prazo de renovação, se existirem evidências que suportem a renovação pela entidade sem custo significativo. A vida útil de um direito readquirido reconhecido como ativo intangível em uma combinação de negócios é o período contratual remanescente do contrato em que o direito foi concedido e não incluirá períodos de renovação.
+
+
+**Art. 53 · NBC TG 04**
+
+Caso a entidade não consiga diferenciar a fase de pesquisa da fase de desenvolvimento de projeto interno de criação de ==ativo intangível==, o gasto com o projeto deve ser tratado como incorrido apenas na fase de pesquisa. Fase de pesquisa
+
+
+**Art. 57 · NBC TG 04**
+
+Um ==ativo intangível== resultante de desenvolvimento (ou da fase de desenvolvimento de projeto interno) deve ser reconhecido somente se a entidade puder demonstrar todos os aspectos a seguir enumerados:
+
+(a) viabilidade técnica para concluir o ==ativo intangível== de forma que ele seja disponibilizado para uso ou venda;
+
+(b) intenção de concluir o ==ativo intangível== e de usá-lo ou vendê-lo;
+
+(c) capacidade para usar ou vender o ==ativo intangível==;
+
+(d) forma como o ==ativo intangível== deve gerar benefícios econômicos futuros. Entre outros aspectos, a entidade deve demonstrar a existência de mercado para os produtos do ==ativo intangível== ou para o próprio ==ativo intangível== ou, caso este se destine ao uso interno, a sua utilidade;
+
+(e) disponibilidade de recursos técnicos, financeiros e outros recursos adequados para concluir seu desenvolvimento e usar ou vender o ==ativo intangível==; e
+
+(f) capacidade de mensurar com confiabilidade os gastos atribuíveis ao ==ativo intangível== durante seu desenvolvimento.
+
+
+**Art. 112 · NBC TG 04**
+
+O ==ativo intangível== deve ser baixado:
+
+(a) por ocasião de sua alienação; ou
+
+(b) quando não são esperados benefícios econômicos futuros com a sua utilização ou alienação.
+
+
+**Art. 8 · NBC TG 04**
+
+Os termos abaixo são utilizados na presente Norma com os seguintes significados:
+
+(c) (Eliminada pela NBC TG 04 (R1)) (Eliminada pela NBC TG 04 (R1)) (Eliminada pela NBC TG 04 (R1)) Amortização é a alocação sistemática do valor amortizável de ==ativo intangível== ao longo da sua ==vida útil==. Ativo1 é um recurso:
+
+(a) controlado pela entidade como resultado de eventos passados; e
+
+(b) do qual se espera que resultem benefícios econômicos futuros para a entidade. ==Valor contábil== é o valor pelo qual um ativo é reconhecido no balanço patrimonial após a dedução da amortização acumulada e da perda por desvalorização. Custo é o montante de caixa ou equivalente de caixa pago ou o valor justo de qualquer outra contraprestação dada para adquirir um ativo na data da sua aquisição ou construção, ou ainda, se for o caso, o valor atribuído ao ativo quando inicialmente reconhecido de acordo com as disposições específicas de outra norma como, por exemplo, a NBC TG 10 – Pagamento Baseado em Ações. Valor amortizável é o custo de um ativo ou outro valor que substitua o custo, menos o seu ==valor residual==. Desenvolvimento é a aplicação dos resultados da pesquisa ou de outros conhecimentos em um plano ou projeto visando à produção de materiais, dispositivos, produtos, processos, sistemas ou serviços novos ou substancialmente aprimorados, antes do início da sua produção comercial ou do seu uso. Valor específico para a entidade é o valor presente dos fluxos de caixa que uma entidade espera (i) obter com o uso contínuo de um ativo e com a alienação ao final da sua ==vida útil== ou (ii) incorrer para a liquidação de um passivo. Valor justo é o preço que seria recebido pela venda de um ativo ou que seria pago pela transferência de um passivo em uma transação não forçada entre participantes do mercado na data de mensuração. (Ver NBC TG 46 – Mensuração do Valor Justo.) (Alterada pela NBC TG 04 (R1)) Perda por desvalorização é o valor pelo qual o valor contábil de um ativo ou de uma unidade geradora de caixa excede seu valor recuperável (NBC TG 01 – Redução ao Valor Recuperável de Ativos). Ativo intangível é um ativo não monetário identificável sem substância física. 1 A definição de ativo nesta Norma não foi revisada após a revisão da definição de ativo na NBC TG ESTRUTURA CONCEITUAL – Estrutura Conceitual para Relatório Financeiro. (Incluída pela Revisão NBC 04) Ativo monetário é aquele representado por dinheiro ou por direitos a serem recebidos em uma quantia fixa ou determinável de dinheiro. Pesquisa é a investigação original e planejada realizada com a expectativa de adquirir novo conhecimento e entendimento científico ou técnico. Valor residual de um ativo intangível é o valor estimado que uma entidade obteria com a venda do ativo, após deduzir as despesas estimadas de venda, caso o ativo já tivesse a idade e a condição esperadas para o fim de sua vida útil. Vida útil é:
+
+(a) o período de tempo no qual a entidade espera utilizar um ativo; ou
+
+(b) o número de unidades de produção ou de unidades semelhantes que a entidade espera obter pela utilização do ativo. ==Ativo intangível==
+
+
+**Art. 71 · NBC TG 04**
+
+Gastos com um item intangível reconhecidos inicialmente como ==despesa== não devem ser reconhecidos como parte do custo de ==ativo intangível== em data subsequente. Mensuração após reconhecimento
+
 
 **Palavras-chave:** ativo intangível · vida útil · marca · linha reta · valor residual · despesa · lista de clientes · valor contábil
 
@@ -12412,56 +7514,7 @@ Do resultado do exercício deduzem-se, antes de qualquer participação, os ==pr
 >
 > 🪤 A sazonalidade pode sugerir reserva estatutária, mas a finalidade descrita é cobrir perda futura.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; a reserva legal protege o capital, não perdas esperadas específicas.
->
-> - Letra B: Errada; depende de finalidade definida no estatuto, não citada no caso.
->
-> - Letra D: Errada; trata de lucros ainda não realizados financeiramente.
->
-> - Letra E: Errada; destina-se a investimentos previstos em orçamento de capital.
->
 > 💡 Perda futura provável: contingências.
->
-
-> **Como já foi cobrado — FGV / 2026**
->
-> Em 31/12/2024, uma sociedade empresária apresentava saldo de R$ 18.000 em sua reserva para contingências. A reserva foi constituída em 2024, quando foi previsto, com confiabilidade, que um desastre natural na região causaria uma diminuição no lucro em 2025. Em 2025, a previsão se concretizou e o desastre natural ocorreu. No entanto, não há previsão de nova ocorrência de desastres naturais na região. Deste modo, em 2025, a entidade reverteu a reserva para contingências, com contrapartida
->
-> - A) no ativo.
->
-> - B) no passivo.
->
-> - C) no resultado.
->
-> - D) em lucros acumulados.
->
-> - E) na reserva de ágio para aumento de capital.
->
-> **Gabarito:** D
->
-> **Resolução**
->
-> ⚖️ **Art. 195** ▸ **§ 2º** · Lei 6.404/1976
->
-> 📌 A reserva para contingências é revertida para ==lucros acumulados== quando a perda prevista ocorre ou deixam de existir as razões que a justificaram.
->
-> 🔑 reserva para contingências · reverteu · lucros acumulados · desastre natural
->
-> 🪤 A reversão não passa pelo resultado, pois o valor já foi lucro antes.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; a reversão não movimenta bens ou direitos.
->
-> - Letra B: Errada; não surge obrigação com a reversão.
->
-> - Letra C: Errada; a reversão de reserva não é receita.
->
-> - Letra E: Errada; ágio é reserva de capital e não recebe reversão de lucros.
->
-> 💡 Saiu do lucro, volta para lucros acumulados.
 >
 
 > **Pegadinha provável:** A sazonalidade pode sugerir reserva estatutária, mas a finalidade descrita é cobrir perda futura.
@@ -12505,56 +7558,7 @@ II - o lucro, rendimento ou ganho líquidos em operações ou contabilização d
 >
 > 🪤 Excluir também o ganho na venda do imobilizado reduz indevidamente a parcela realizada.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; exclui também o ganho na venda do imobilizado, que é realizado.
->
-> - Letra B: Errada; exclui parcelas além das não realizadas.
->
-> - Letra D: Errada; exclui só a equivalência patrimonial.
->
-> - Letra E: Errada; não exclui a equivalência patrimonial, principal parcela não realizada.
->
 > 💡 Realizado = lucro − equivalência − ganhos que só viram caixa depois do exercício seguinte.
->
-
-> **Como já foi cobrado — FGV / 2025**
->
-> A Cia. X tinha, como único ativo, a participação de 100% na Cia. Y. A Cia. X avaliava o investimento na Cia. Y pelo método da equivalência patrimonial. Em 2023, a Cia. Y apurou resultado líquido positivo de R$ 10.000. A Cia. X optou por destinar o valor do Resultado de Equivalência Patrimonial para a formação da Reserva de Lucros a Realizar. Em 2024, foi verificado que o valor do resultado da Cia. X, do ano de 2023, foi realizado, uma vez que a Cia. Y pagou dividendos no valor correspondente ao lucro de 2023. Assinale a opção correta sobre o impacto da reversão da reserva na Demonstração do Resultado da Cia. X, em 31/12/2024.
->
-> - A) Não há impacto.
->
-> - B) Receita financeira.
->
-> - C) Reversão em receita financeira.
->
-> - D) Receita de equivalência patrimonial.
->
-> - E) Reversão em receita de equivalência patrimonial.
->
-> **Gabarito:** A
->
-> **Resolução**
->
-> ⚖️ **Art. 197** · Lei 6.404/1976
->
-> 📌 A reversão da reserva de lucros a realizar ocorre dentro do patrimônio líquido e ==não afeta o resultado==, pois a receita já foi reconhecida.
->
-> 🔑 Reserva de Lucros a Realizar · reversão · Demonstração do Resultado · equivalência patrimonial
->
-> 🪤 O recebimento dos dividendos não gera nova receita na equivalência patrimonial; apenas reduz o investimento.
->
-> ⚠️ ERROS
->
-> - Letra B: Errada; reverter reserva não gera receita financeira.
->
-> - Letra C: Errada; a reversão não transita por conta de receita.
->
-> - Letra D: Errada; a receita de equivalência foi reconhecida em 2023.
->
-> - Letra E: Errada; a reversão ocorre em contas do patrimônio líquido.
->
-> 💡 Reserva não passa pela DRE, nem na ida nem na volta.
 >
 
 > **Pegadinha provável:** Excluir também o ganho na venda do imobilizado reduz indevidamente a parcela realizada.
@@ -12592,54 +7596,7 @@ Parágrafo único. o prejuízo do exercício será obrigatoriamente absorvido pe
 >
 > 🪤 A reserva legal atrai o candidato, mas ela é reserva de lucros e já está no saldo consumido.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; é reserva de lucros e já compõe o saldo absorvido.
->
-> - Letra C: Errada; é espécie de reserva de lucros, já consumida.
->
-> - Letra D: Errada; é reserva de lucros, incluída no total utilizado.
->
-> - Letra E: Errada; também é reserva de lucros e já foi absorvida.
->
 > 💡 Ordem: lucros acumulados → reservas de lucros (legal por último) → capital.
->
-
-> **Como já foi cobrado — FGV / 2024**
->
-> Em 31/12/2023, uma sociedade empresária reconheceu prejuízo de R$ 18.000. Antes da apuração do resultado, a empresa apresentava em seu patrimônio líquido, reservas de capital e de lucro de, respectivamente, R$ 16.000 e R$ 12.000. No patrimônio líquido da sociedade empresária, em 31/12/2023, deve-se reconhecer
->
-> - A) reserva de capital de R$ 10.000.
->
-> - B) reserva de lucros de R$ 10.000.
->
-> - C) reserva de lucros de R$ 12.000 e prejuízo de R$ 2.000.
->
-> - D) reserva de capital de R$ 16.000 e prejuízo de R$ 6.000.
->
-> - E) reserva de capital de R$ 16.000, reserva de lucros de R$ 12.000 e prejuízo de R$ 18.000.
->
-> **Gabarito:** A
->
-> **Resolução**
->
-> ⚖️ **Art. 189** ▸ **parágrafo único** · **Art. 200** ▸ **I** · Lei 6.404/1976
->
-> 📌 O prejuízo consome primeiro as reservas de lucros e só o excedente atinge a reserva de capital, que fica em ==R$ 10.000==, e não ~~restando prejuízo acumulado~~.
->
-> 🔑 prejuízo · reservas de capital · lucro · patrimônio líquido
->
-> 🪤 Manter reservas e prejuízo lado a lado ignora a absorção obrigatória.
->
-> ⚠️ ERROS
->
-> - Letra B: Errada; as reservas de lucros são consumidas primeiro e se esgotam.
->
-> - Letra C: Errada; o prejuízo não pode permanecer com reservas de lucros intactas.
->
-> - Letra D: Errada; ignora que as reservas de lucros absorvem o prejuízo antes.
->
-> - Letra E: Errada; apresenta os saldos sem qualquer compensação do prejuízo.
 >
 
 > **Pegadinha provável:** A reserva legal atrai o candidato, mas ela é reserva de lucros e já está no saldo consumido.
@@ -12660,7 +7617,19 @@ III - os lucros registrados na ==reserva de lucros a realizar==, quando realizad
 
 § 1º O estatuto poderá estabelecer o dividendo como porcentagem do lucro ou do capital social, ou fixar outros critérios para determiná-lo, desde que sejam regulados com precisão e minúcia e não sujeitem os acionistas minoritários ao arbítrio dos órgãos de administração ou da maioria.
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+§ 2º Quando o estatuto for omisso e a assembléia-geral deliberar alterá-lo para introduzir norma sobre a matéria, o dividendo obrigatório não poderá ser inferior a 25% (vinte e cinco por cento) do lucro líquido ajustado nos termos do inciso I deste artigo. (Parágrafo com redação dada pela Lei nº 10.303, de 31/10/2001)
+
+§ 3º A assembléia-geral pode, desde que não haja oposição de qualquer acionista presente, deliberar a distribuição de dividendo inferior ao obrigatório, nos termos deste artigo, ou a retenção de todo o lucro líquido, nas seguintes sociedades: ("Caput" do parágrafo com redação dada pela Lei nº 10.303, de 31/10/2001)
+
+I - companhias abertas exclusivamente para a captação de recursos por debêntures não conversíveis em ações; (Inciso acrescido pela Lei nº 10.303, de 31/10/2001)
+
+II - companhias fechadas, exceto nas controladas por companhias abertas que não se enquadrem na condição prevista no inciso I. (Inciso acrescido pela Lei nº 10.303, de 31/10/2001)
+
+§ 4º O dividendo previsto neste artigo não será obrigatório no exercício social em que os órgãos da administração informarem à assembléia-geral ordinária ser ele incompatível com a situação financeira da companhia. O conselho fiscal, se em funcionamento, deverá dar parecer sobre essa informação e, na companhia aberta, seus administradores encaminharão à Comissão de Valores Mobiliários, dentro de 5 (cinco) dias da realização da assembléia-geral, exposição justificativa da informação transmitida à assembléia.
+
+§ 5º Os lucros que deixarem de ser distribuídos nos termos do § 4º serão registrados como ==reserva== especial e, se não absorvidos por prejuízos em exercícios subseqüentes, deverão ser pagos como dividendo assim que o permitir a situação financeira da companhia.
+
+§ 6º Os lucros não destinados nos termos dos arts. 193 a 197 deverão ser distribuídos como ==dividendos==. (Parágrafo acrescido pela Lei nº 10.303, de 31/10/2001)
 
 
 > **Como já foi cobrado — FGV / 2026**
@@ -12689,58 +7658,7 @@ III - os lucros registrados na ==reserva de lucros a realizar==, quando realizad
 >
 > 🪤 A reserva legal é calculada sobre o lucro do exercício, não sobre reversões.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; a reserva legal se forma com parcela do lucro do exercício, não com a reversão.
->
-> - Letra C: Errada; reservas de capital não recebem lucros.
->
-> - Letra D: Errada; o valor realizado não é destinado automaticamente ao que prevê o estatuto.
->
-> - Letra E: Errada; essa conta registra variações de valor justo, não lucros realizados.
->
 > 💡 Reserva revertida volta para lucros acumulados.
->
-
-> **Como já foi cobrado — FGV / 2025**
->
-> A Companhia Mercúrio S.A., sociedade anônima de capital fechado, apresentou, no exercício social de 2024, lucro líquido de R$ 12 milhões. O estatuto social prevê distribuição mínima de 25% do lucro como dividendo obrigatório. Contudo, no encerramento do exercício, a administração constatou forte restrição de caixa devido a inadimplência significativa de clientes e a necessidade urgente de liquidez para honrar empréstimos de curto prazo. A administração propôs então, à Assembleia Geral Ordinária (AGO), a não distribuição dos dividendos obrigatórios, justificando a incompatibilidade com a situação financeira da companhia. A AGO acatou a proposta e decidiu constituir uma reserva específica para o valor dos dividendos não pagos. Considerando as disposições legais e as normas contábeis vigentes, o procedimento correto quanto ao tratamento contábil e societário dessa decisão, que será certificado pelo perito contábil, é
->
-> - A) registrar o valor retido em conta de passivo circulante, como dividendos a pagar.
->
-> - B) reverter o valor para ajuste de capital, aumentando o capital social da companhia.
->
-> - C) transferir o valor retido diretamente para reserva legal, conforme exigência da Lei no 6.404/76.
->
-> - D) constituir reserva especial no patrimônio líquido até a situação financeira permitir o pagamento.
->
-> - E) cancelar definitivamente o direito aos dividendos obrigatórios, absorvendo o valor como lucro líquido disponível.
->
-> **Gabarito:** D
->
-> **Resolução**
->
-> ⚖️ **Art. 202** ▸ **§ 4º e § 5º** · Lei 6.404/1976
->
-> 📌 Dividendo obrigatório incompatível com a situação financeira é registrado em ==reserva especial== e pago quando a situação permitir, e não ~~cancelado~~.
->
-> 🔑 dividendo obrigatório · situação financeira · reserva especial · pagamento
->
-> ⚠️ Se a reserva especial for absorvida por prejuízos posteriores, o valor absorvido deixa de ser pago como dividendo.
->
-> 🪤 Reter o dividendo não elimina o direito do acionista nem cria, de imediato, um passivo.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; o valor não distribuído por incompatibilidade financeira fica no patrimônio líquido.
->
-> - Letra B: Errada; a lei não manda capitalizar o dividendo retido.
->
-> - Letra C: Errada; a reserva legal tem cálculo e finalidade próprios.
->
-> - Letra E: Errada; o direito dos acionistas é apenas adiado.
->
-> 💡 Sem caixa: reserva especial, paga depois.
 >
 
 > **Pegadinha provável:** A reserva legal é calculada sobre o lucro do exercício, não sobre reversões.
@@ -12786,56 +7704,7 @@ III - as transferências para reservas, os ==dividendos==, a parcela dos lucros 
 >
 > 🪤 O tratamento fiscal dos juros como despesa não vale para a apresentação contábil.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; a distribuição sai do patrimônio e não aumenta o capital.
->
-> - Letra B: Errada; obrigação de pagar sócios não é aplicação financeira no ativo.
->
-> - Letra C: Errada; a remuneração dos sócios não é despesa operacional.
->
-> - Letra D: Errada; a distribuição não é despesa financeira do resultado.
->
 > 💡 Remunerar sócio não é despesa.
->
-
-> **Como já foi cobrado — FGV / 2025**
->
-> Em 31/12/2024, a Cia WWW reconheceu lucro líquido de R$ 200.000 em sua Demonstração do Resultado. A empresa distribuiu e pagou 25% desse lucro a seus acionistas, a título de dividendos, e reinvestiu o restante na própria empresa. Assinale a opção que indica o aumento do patrimônio líquido no balanço patrimonial da Cia WWW em 31/12/2024.
->
-> - A) zero.
->
-> - B) R$ 50.000.
->
-> - C) R$ 150.000.
->
-> - D) R$ 200.000.
->
-> - E) R$ 250.000.
->
-> **Gabarito:** C
->
-> **Resolução**
->
-> ⚖️ **Art. 186** ▸ **III** · Lei 6.404/1976
->
-> 📌 O patrimônio líquido aumenta pelo lucro menos os ==dividendos distribuídos==, ou seja, apenas pela parcela retida.
->
-> 🔑 lucro líquido · dividendos · patrimônio líquido · reinvestiu
->
-> 🪤 Considerar o lucro inteiro ignora que os dividendos pagos saíram do patrimônio.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; a parcela do lucro retida aumenta o patrimônio líquido.
->
-> - Letra B: Errada; esse é o valor dos dividendos pagos.
->
-> - Letra D: Errada; desconsidera a saída dos dividendos.
->
-> - Letra E: Errada; soma os dividendos ao lucro em vez de deduzi-los.
->
-> 💡 Variação do PL pelo lucro = lucro − dividendos.
 >
 
 > **Pegadinha provável:** O tratamento fiscal dos juros como despesa não vale para a apresentação contábil.
@@ -12848,88 +7717,6 @@ III - as transferências para reservas, os ==dividendos==, a parcela dos lucros 
 
 § 2º A ==reserva== legal tem por fim assegurar a integridade do capital social e somente poderá ser utilizada para compensar prejuízos ou aumentar o capital.
 
-
-> **Como já foi cobrado — FGV / 2024**
->
-> Uma sociedade empresária não constituiu reserva legal em 2023. Assinale a opção que indica um possível motivo para o fato, de acordo com a Lei nº 6.404/76 e alterações.
->
-> - A) A empresa tem a intenção de distribuir integralmente o lucro do período.
->
-> - B) O lucro da empresa no período foi 20% abaixo do projetado.
->
-> - C) O saldo dessa reserva é maior do que o saldo da reserva de lucros a realizar.
->
-> - D) O saldo dessa reserva acrescido do montante das reservas de capital excede 30% do capital social.
->
-> - E) O saldo dessa reserva menos o saldo da reserva de contingências corresponde a 25% da reserva de capital.
->
-> **Gabarito:** D
->
-> **Resolução**
->
-> ⚖️ **Art. 193** ▸ **§ 1º** · Lei 6.404/1976
->
-> 📌 A reserva legal pode deixar de ser constituída quando seu saldo, somado às reservas de capital, ==exceder 30%== do capital social, e não por ~~intenção de distribuir o lucro~~.
->
-> 🔑 reserva legal · reservas de capital · 30% do capital social
->
-> 🪤 A dispensa soma a reserva legal com as reservas de capital, e não com as reservas de lucros.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; a vontade de distribuir o lucro não afasta uma reserva obrigatória.
->
-> - Letra B: Errada; lucro abaixo do projetado não dispensa a constituição se houve lucro.
->
-> - Letra C: Errada; a reserva de lucros a realizar não serve de parâmetro para a dispensa.
->
-> - Letra E: Errada; não existe essa relação com a reserva de contingências nem esse percentual.
->
-> 💡 Legal: obrigatória até 20%; facultativa quando, com as de capital, passa de 30%.
->
-
-> **Como já foi cobrado — FGV / 2024**
->
-> Em uma empresa S/A, a diferença entre o valor dos ativos e o dos passivos representa o Patrimônio Líquido no Balanço Patrimonial, ou seja, pode-se dizer que é o valor contábil pertencente aos acionistas ou sócios. Nesse sentido, o Patrimônio Líquido (PL) é subdividido em diversas contas em que:
->
-> - A) a conta de Ajuste de Avaliação Patrimonial é considerada uma Reserva de Lucros;
->
-> - B) a reserva legal tem como finalidade garantir a integridade do capital social e é a única de constituição obrigatória;
->
-> - C) a conta “ações em tesouraria” representa as ações da empresa adquiridas por ela mesma e que aumentam o PL;
->
-> - D) a reserva de contingências tem como finalidade compensar, em exercício passado, a diminuição do lucro decorrente de perda julgada provável;
->
-> - E) a constituição da reserva de lucros a realizar é obrigatória naquele exercício em que o montante do dividendo obrigatório ultrapassar a parcela realizada do lucro líquido.
->
-> **Gabarito:** B
->
-> **Resolução**
->
-> ⚖️ **Art. 193** ▸ **§ 2º** · Lei 6.404/1976
->
-> 📌 A reserva legal visa assegurar a ==integridade do capital== social e tem constituição obrigatória, e não ~~aumenta o PL com ações em tesouraria~~.
->
-> 🔑 reserva legal · integridade do capital · obrigatória · Patrimônio Líquido
->
-> ⚠️ A constituição da reserva legal tem limite e dispensa previstos em lei.
->
-> 🪤 A reserva de lucros a realizar é facultativa, embora a alternativa sobre ela pareça reproduzir a lei.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; o ajuste de avaliação patrimonial é conta própria do patrimônio líquido, não reserva de lucros.
->
-> - Letra C: Errada; ações em tesouraria reduzem o patrimônio líquido.
->
-> - Letra D: Errada; a compensação se dá em exercício futuro.
->
-> - Letra E: Errada; a constituição dessa reserva é facultativa.
->
-> 💡 Legal protege o capital: só aumenta capital ou absorve prejuízo.
->
-
-> **Pegadinha provável:** A dispensa soma a reserva legal com as reservas de capital, e não com as reservas de lucros.
 
 **Art. 200 · Lei 6.404**
 
@@ -12947,84 +7734,6 @@ V - pagamento de dividendo a ações preferenciais, quando essa vantagem lhes fo
 
 Parágrafo único. A ==reserva== constituída com o produto da venda de partes beneficiárias poderá ser destinada ao resgate desses títulos.
 
-
-> **Como já foi cobrado — FGV / 2025**
->
-> Em 31/12/2024, uma sociedade empresária apresentou prejuízo de R$ 50.000. O saldo total existente nas reservas de lucros era de R$ 30.000. Após a absorção do prejuízo pelas reservas de lucros, é utilizado o saldo da reserva
->
-> - A) legal.
->
-> - B) de capital.
->
-> - C) estatutária.
->
-> - D) de lucros a realizar.
->
-> - E) para contingências.
->
-> **Gabarito:** B
->
-> **Resolução**
->
-> ⚖️ **Art. 189** e **Art. 200** ▸ **I** · Lei 6.404/1976
->
-> 📌 Esgotadas as reservas de lucros, o prejuízo restante pode ser absorvido pela ==reserva== ==de capital==, e não pela ~~reserva legal~~, que já integra as reservas de lucros.
->
-> 🔑 prejuízo · reservas de lucros · de capital · absorção
->
-> 🪤 A reserva legal atrai o candidato, mas ela é reserva de lucros e já está no saldo consumido.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; é reserva de lucros e já compõe o saldo absorvido.
->
-> - Letra C: Errada; é espécie de reserva de lucros, já consumida.
->
-> - Letra D: Errada; é reserva de lucros, incluída no total utilizado.
->
-> - Letra E: Errada; também é reserva de lucros e já foi absorvida.
->
-> 💡 Ordem: lucros acumulados → reservas de lucros (legal por último) → capital.
->
-
-> **Como já foi cobrado — FGV / 2024**
->
-> Em 31/12/2023, uma sociedade empresária reconheceu prejuízo de R$ 18.000. Antes da apuração do resultado, a empresa apresentava em seu patrimônio líquido, reservas de capital e de lucro de, respectivamente, R$ 16.000 e R$ 12.000. No patrimônio líquido da sociedade empresária, em 31/12/2023, deve-se reconhecer
->
-> - A) reserva de capital de R$ 10.000.
->
-> - B) reserva de lucros de R$ 10.000.
->
-> - C) reserva de lucros de R$ 12.000 e prejuízo de R$ 2.000.
->
-> - D) reserva de capital de R$ 16.000 e prejuízo de R$ 6.000.
->
-> - E) reserva de capital de R$ 16.000, reserva de lucros de R$ 12.000 e prejuízo de R$ 18.000.
->
-> **Gabarito:** A
->
-> **Resolução**
->
-> ⚖️ **Art. 189** ▸ **parágrafo único** · **Art. 200** ▸ **I** · Lei 6.404/1976
->
-> 📌 O prejuízo consome primeiro as reservas de lucros e só o excedente atinge a reserva de capital, que fica em ==R$ 10.000==, e não ~~restando prejuízo acumulado~~.
->
-> 🔑 prejuízo · reservas de capital · lucro · patrimônio líquido
->
-> 🪤 Manter reservas e prejuízo lado a lado ignora a absorção obrigatória.
->
-> ⚠️ ERROS
->
-> - Letra B: Errada; as reservas de lucros são consumidas primeiro e se esgotam.
->
-> - Letra C: Errada; o prejuízo não pode permanecer com reservas de lucros intactas.
->
-> - Letra D: Errada; ignora que as reservas de lucros absorvem o prejuízo antes.
->
-> - Letra E: Errada; apresenta os saldos sem qualquer compensação do prejuízo.
->
-
-> **Pegadinha provável:** A reserva legal atrai o candidato, mas ela é reserva de lucros e já está no saldo consumido.
 
 **Art. 182 · Lei 6.404**
 
@@ -13049,46 +7758,15 @@ d) (Revogada pela Lei nº 11.638, de 28/12/2007)
 § 5º As ações em tesouraria deverão ser destacadas no balanço como dedução da conta do ==patrimônio líquido== que registrar a origem dos recursos aplicados na sua aquisição.
 
 
-> **Como já foi cobrado — FGV / 2024**
->
-> Com relação ao patrimônio líquido, avalie se as afirmativas a seguir são verdadeiras (V) ou falsas (F). ( ) As reservas de lucros representam lucros obtidos e reconhecidos pela empresa, retidos com finalidade específica. ( ) As reservas de capital representam valores recebidos que não transitaram pelo resultado do exercício, em obediência ao regime de competência, mas que irão transitar no futuro. ( ) Os ajustes de avaliação patrimonial representam as contrapartidas de aumentos ou diminuições de valor atribuído a elementos do ativo e do passivo, em decorrência de sua avaliação a valor justo, que não podem transitar pelo resultado. As afirmativas são, respectivamente,
->
-> - A) V – V – F.
->
-> - B) V – F – V.
->
-> - C) F – V – V.
->
-> - D) V – F – F.
->
-> - E) F – F – V.
->
-> **Gabarito:** D
->
-> **Resolução**
->
-> ⚖️ **Art. 182** ▸ **§ 3º** · Lei 6.404/1976
->
-> 📌 Reservas de capital não transitam pelo resultado, e os ajustes de avaliação patrimonial ficam no patrimônio líquido ==até serem levados ao resultado== pela competência.
->
-> 🔑 reservas de lucros · reservas de capital · ajustes de avaliação patrimonial · resultado
->
-> 🪤 As afirmativas falsas começam com conceito correto e erram apenas no final.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; a segunda afirmativa é falsa.
->
-> - Letra B: Errada; a terceira afirmativa é falsa.
->
-> - Letra C: Errada; a primeira é verdadeira, e as demais são falsas.
->
-> - Letra E: Errada; a primeira é verdadeira, e a terceira é falsa.
->
-> 💡 Reserva de capital não passa pela DRE; ajuste patrimonial pode passar depois.
->
+**Art. 198 · Lei 6.404**
 
-> **Pegadinha provável:** As afirmativas falsas começam com conceito correto e erram apenas no final.
+**Art. 198.** A destinação dos lucros para constituição das reservas de que trata o artigo 194 e a retenção nos termos do artigo 196 não poderão ser aprovadas, em cada exercício, em prejuízo da distribuição do dividendo obrigatório (artigo 202).
+
+
+**Art. 34 · NBC TG 32**
+
+Um ativo fiscal diferido deve ser reconhecido para o registro de prejuízos fiscais não utilizados e créditos fiscais não utilizados na medida em que seja provável que estarão disponíveis lucros tributáveis futuros contra os quais os prejuízos fiscais não utilizados e créditos fiscais não utilizados possam ser utilizados.
+
 
 **Palavras-chave:** reserva de lucros a realizar · contingências · reserva · dividendos · patrimônio líquido · reservas de capital · reverteu · lucros acumulados
 
@@ -13171,16 +7849,6 @@ Valor justo é o preço que seria recebido pela venda de um ativo ou pago pela t
 >
 > 🪤 A banca troca a mensuração baseada em mercado (preço de saída) por mensuração específica da entidade (valor em uso) ou por custo histórico.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; custo histórico atualizado é base de custo, não preço de saída de mercado.
->
-> - Letra B: Errada; fluxos pelo uso específico da entidade caracterizam valor em uso, mensuração específica da entidade, e não valor justo.
->
-> - Letra D: Errada; o preço de aquisição passada não reflete as condições atuais de mercado exigidas na data de mensuração.
->
-> - Letra E: Errada; o valor justo pressupõe transação não forçada e o preço não é ajustado por custos de transação.
->
 > 💡 Valor justo = preço de SAÍDA, de mercado, na data de hoje.
 >
 
@@ -13216,16 +7884,6 @@ O preço no ==mercado principal== (ou mais vantajoso) utilizado para mensurar o 
 > 🔑 custos de transação · mercado principal · preço cotado · não ajustar
 >
 > 🪤 Descontar a corretagem do preço cotado parece prudente, mas a norma proíbe o ajuste: custo de transação é característica da transação, não do ativo.
->
-> ⚠️ ERROS
->
-> - Letra B: Errada; a dedução da corretagem do preço cotado é vedada na mensuração do valor justo.
->
-> - Letra C: Errada; acrescer o custo de transação também ajustaria indevidamente o preço.
->
-> - Letra D: Errada; não há média entre preço bruto e líquido; o preço de mercado é usado sem ajuste.
->
-> - Letra E: Errada; a regra de não ajustar vale tanto para o mercado principal quanto para o mais vantajoso.
 >
 > 💡 Preço de bolsa entra "cru"; corretagem vai para outra norma.
 >
@@ -13269,16 +7927,6 @@ O melhor uso possível de um ativo não financeiro leva em conta o uso do ativo 
 >
 > 🪤 A banca omite um dos três requisitos cumulativos, especialmente a viabilidade financeira ou a restrição legal.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; o uso atual da entidade não define o melhor uso, que é visto pelos participantes do mercado.
->
-> - Letra B: Errada; a viabilidade financeira também é requisito.
->
-> - Letra C: Errada; as características físicas também são consideradas.
->
-> - Letra D: Errada; restrições legais, como o zoneamento, devem ser consideradas pelos participantes do mercado.
->
 > 💡 Físico + legal + financeiro: os três juntos.
 >
 
@@ -13314,16 +7962,6 @@ Informações de Nível 1 são preços cotados (não ajustados) em mercados ativ
 > 🔑 Nível 1 · mercado ativo · ativo idêntico · preço não ajustado
 >
 > 🪤 Preço de ativo similar ou de mercado não ativo parece "cotado", mas é Nível 2.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; cotação de ativo similar ou em mercado não ativo é informação de Nível 2.
->
-> - Letra C: Errada; premissas próprias da administração são dados não observáveis, de Nível 3.
->
-> - Letra D: Errada; taxa observável nos intervalos usuais de cotação é informação de Nível 2.
->
-> - Letra E: Errada; dado não observável significativo caracteriza Nível 3.
 >
 > 💡 N1 idêntico e cotado; N2 observável indireto; N3 não observável.
 >
@@ -13361,16 +7999,6 @@ Informações de Nível 2 são informações que são observáveis para o ativo 
 >
 > 🪤 A banca induz a pensar que qualquer ajuste leva ao Nível 3; só o ajuste com dados não observáveis significativos o faz.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; o Nível 1 exige preço cotado para ativo idêntico.
->
-> - Letra B: Errada; o ajuste com dado observável não leva ao Nível 3; só o uso de dados não observáveis significativos o faz.
->
-> - Letra C: Errada; o ativo não é idêntico, o que afasta o Nível 1 mesmo com ajuste imaterial.
->
-> - Letra E: Errada; a ausência de mercado ativo próprio não basta para o Nível 3 quando há insumos observáveis.
->
 > 💡 Similar e observável = Nível 2.
 >
 
@@ -13381,92 +8009,10 @@ Informações de Nível 2 são informações que são observáveis para o ativo 
 Em alguns casos, as informações utilizadas para mensurar o ==valor justo== de ativo ou de passivo podem ser classificadas em diferentes níveis da hierarquia de ==valor justo==. Nesses casos, a mensuração do ==valor justo== é classificada integralmente no mesmo nível da hierarquia de valor justo que a informação de nível mais baixo que for significativa para a mensuração como um todo. Avaliar a importância de uma informação específica para a mensuração como um todo requer julgamento, levando-se em conta fatores específicos do ativo ou passivo. Ajustes para chegar a mensurações baseadas no valor justo, tais como os custos para vender ao mensurar o valor justo menos os custos para vender, não devem ser levados em conta ao determinar o nível da hierarquia de valor justo no qual a mensuração do valor justo seja classificada.
 
 
-> **Como já foi cobrado (questão inédita)**
->
-> Na mensuração do valor justo de um instrumento, a entidade utilizou três informações: uma de Nível 1, uma de Nível 2 e uma de Nível 3, sendo a de Nível 3 significativa para a mensuração como um todo. Conforme a NBC TG 46 (R2), essa mensuração é classificada
->
-> - A) proporcionalmente, 1/3 em cada nível da hierarquia.
->
-> - B) no Nível 1, por ser o de mais alta prioridade.
->
-> - C) integralmente no Nível 3, que é o nível mais baixo de informação significativa para a mensuração.
->
-> - D) no Nível 2, por ser a média entre os níveis utilizados.
->
-> - E) no nível da informação de maior valor monetário.
->
-> **Gabarito:** C
->
-> **Resolução**
->
-> ⚖️ **Item 73** · NBC TG 46
->
-> 📌 A mensuração é classificada ==integralmente no nível da informação de nível mais baixo que seja significativa== para a mensuração como um todo.
->
-> 🔑 hierarquia · nível mais baixo · informação significativa · classificação integral
->
-> 🪤 A banca sugere média, proporção ou o nível mais alto; a regra é o elo mais fraco significativo.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; não há classificação proporcional.
->
-> - Letra B: Errada; a prioridade do Nível 1 vale para escolha de insumos, não para classificar a mensuração.
->
-> - Letra D: Errada; não se calcula média entre níveis.
->
-> - Letra E: Errada; o critério é o nível e a significância da informação, não o valor monetário.
->
-> 💡 Vale o pior nível que for significativo.
->
-
-> **Pegadinha provável:** A banca sugere média, proporção ou o nível mais alto; a regra é o elo mais fraco significativo.
-
 **Art. 62 · NBC TG 46**
 
 O objetivo de utilizar uma técnica de avaliação é estimar o preço pelo qual uma transação não forçada para a venda do ativo ou para a transferência do passivo ocorreria entre participantes do mercado na data de mensuração nas condições atuais de mercado. Três técnicas de avaliação amplamente utilizadas são (i) abordagem de mercado, (ii) abordagem de custo e (iii) abordagem de receita. Os principais aspectos dessas abordagens são resumidos nos itens B5 a B11. A entidade deve utilizar técnicas de avaliação consistentes com uma ou mais dessas abordagens para mensurar o ==valor justo==.
 
-
-> **Como já foi cobrado (questão inédita)**
->
-> Sobre as técnicas de avaliação utilizadas para mensurar o valor justo, segundo a NBC TG 46 (R2), assinale a afirmativa correta.
->
-> - A) A entidade deve adotar sempre a abordagem de custo, por ser a mais objetiva.
->
-> - B) As técnicas amplamente utilizadas são as abordagens de mercado, de custo e de receita.
->
-> - C) Quando houver dados observáveis, a entidade deve preferir dados não observáveis, por refletirem melhor a realidade da entidade.
->
-> - D) É vedado utilizar mais de uma técnica de avaliação para o mesmo ativo.
->
-> - E) A técnica escolhida deve ser mantida indefinidamente, sendo vedada qualquer mudança.
->
-> **Gabarito:** B
->
-> **Resolução**
->
-> ⚖️ **Item 62** · NBC TG 46
->
-> 📌 Três técnicas amplamente utilizadas: abordagem de ==mercado, de custo e de receita==, devendo-se maximizar dados observáveis e minimizar os não observáveis.
->
-> 🔑 abordagem de mercado · abordagem de custo · abordagem de receita · dados observáveis
->
-> 🪤 A banca inverte a prioridade dos dados (observáveis primeiro) ou impõe técnica única.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; não há técnica obrigatória; usa-se a apropriada às circunstâncias.
->
-> - Letra C: Errada; deve-se maximizar dados observáveis relevantes e minimizar os não observáveis.
->
-> - Letra D: Errada; em alguns casos múltiplas técnicas são apropriadas.
->
-> - Letra E: Errada; a técnica pode ser alterada quando a mudança resultar em mensuração igualmente ou mais representativa.
->
-> 💡 Mercado, custo, receita; observáveis em primeiro lugar.
->
-
-> **Pegadinha provável:** A banca inverte a prioridade dos dados (observáveis primeiro) ou impõe técnica única.
 
 **Art. 34 · NBC TG 46**
 
@@ -13477,46 +8023,10 @@ A mensuração do ==valor justo== presume que um passivo financeiro ou não fina
 (b) o instrumento patrimonial próprio da entidade permaneceria em aberto e o cessionário participante do mercado assumiria os direitos e as responsabilidades a ele associados. O instrumento não seria cancelado nem, de outro modo, extinto na data de mensuração.
 
 
-> **Como já foi cobrado (questão inédita)**
->
-> Para mensurar o valor justo de um passivo, a NBC TG 46 (R2) pressupõe que
->
-> - A) o passivo seria liquidado com a contraparte na data de mensuração.
->
-> - B) o passivo seria extinto, e a obrigação, cancelada, na data de mensuração.
->
-> - C) o valor justo do passivo corresponde ao valor nominal a ser pago ao credor.
->
-> - D) o passivo é mensurado pelo custo de liquidação antecipada acordado com o credor.
->
-> - E) o passivo é transferido a um participante do mercado, que permaneceria em aberto, obrigando o cessionário a satisfazer a obrigação.
->
-> **Gabarito:** E
->
-> **Resolução**
->
-> ⚖️ **Item 34** · NBC TG 46
->
-> 📌 Pressupõe-se ==transferência== do passivo a participante do mercado; o passivo permanece em aberto e o cessionário fica obrigado a satisfazê-lo.
->
-> 🔑 passivo · transferência · participante do mercado · cessionário
->
-> 🪤 Confundir transferência com liquidação ou extinção do passivo.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; o passivo não seria liquidado com a contraparte.
->
-> - Letra B: Errada; o passivo não seria extinto na data de mensuração.
->
-> - Letra C: Errada; valor justo é preço de transferência de mercado, não valor nominal ao credor.
->
-> - Letra D: Errada; liquidação antecipada com o credor contraria a premissa de transferência.
->
-> 💡 Passivo se transfere, não se liquida.
->
+**Art. 26 · NBC TG 46**
 
-> **Pegadinha provável:** Confundir transferência com liquidação ou extinção do passivo.
+Os ==custos de transação== não incluem custos de transporte. Se a localização for uma característica do ativo (como pode ser o caso para, por exemplo, uma commodity), o preço no ==mercado principal== (ou mais vantajoso) deve ser ajustado para refletir os custos, se houver, que seriam incorridos para transportar o ativo de seu local atual para esse mercado. Aplicação a ativos não financeiros Melhor uso possível para ativos não financeiros
+
 
 **Palavras-chave:** mercado principal · custos de transação · perda por desvalorização · governança · distorção · ressalva ou adversa · valor justo · preço de saída
 
@@ -13601,16 +8111,6 @@ Subvenção governamental, inclusive subvenção não monetária a valor justo, 
 >
 > 🪤 A banca exige o cumprimento prévio de todas as condições, mas a norma pede razoável segurança, não cumprimento integral.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; o ato de concessão, por si só, não basta sem razoável segurança de cumprimento das condições.
->
-> - Letra B: Errada; basta razoável segurança de que cumprirá, não o cumprimento já realizado.
->
-> - Letra C: Errada; conversão em participação societária não é requisito de reconhecimento.
->
-> - Letra E: Errada; a subvenção não pode ser creditada diretamente no patrimônio líquido.
->
 > 💡 Duas seguranças: cumprir as condições e receber.
 >
 
@@ -13646,16 +8146,6 @@ Uma subvenção governamental deve ser reconhecida como ==receita== ao longo do 
 > 🔑 receita · regime de competência · confronto com despesas · base sistemática
 >
 > 🪤 A banca oferece o crédito direto no patrimônio líquido (abordagem do capital), afastada pela norma.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; o crédito direto no patrimônio líquido é vedado.
->
-> - Letra C: Errada; o reconhecimento segue o confronto com as despesas, não o mero recebimento.
->
-> - Letra D: Errada; a subvenção afeta o resultado, não fica como passivo permanente.
->
-> - Letra E: Errada; o tratamento é de receita, podendo ser apresentada na DRE como receita ou dedução da despesa relacionada (item 29).
 >
 > 💡 Subvenção = receita no resultado, nunca direto no PL.
 >
@@ -13693,16 +8183,6 @@ Uma subvenção governamental na forma de compensação por gastos ou perdas já
 >
 > 🪤 A banca induz a diferir a receita, mas não há despesa futura a confrontar.
 >
-> ⚠️ ERROS
->
-> - Letra B: Errada; não há despesa futura relacionada que justifique o diferimento.
->
-> - Letra C: Errada; a subvenção não está relacionada à aquisição de ativo.
->
-> - Letra D: Errada; o crédito direto no patrimônio líquido é vedado; o tratamento é de receita.
->
-> - Letra E: Errada; não há obrigações futuras vinculadas, daí o reconhecimento imediato.
->
 > 💡 Sem despesa futura, reconhece logo quando for recebível.
 >
 
@@ -13738,16 +8218,6 @@ A subvenção governamental pode estar representada por ativo não monetário, c
 > 🔑 ativo não monetário · valor justo · valor nominal · terreno
 >
 > 🪤 A banca sugere registro simbólico ou omissão por não haver caixa; a norma exige valor justo como regra.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; o valor nominal só é admitido quando o valor justo não puder ser verificado.
->
-> - Letra B: Errada; o ativo recebido deve ser reconhecido, independentemente de desembolso.
->
-> - Letra C: Errada; não há dedução de custos de transação nem percentual fixo.
->
-> - Letra D: Errada; a subvenção não pode ser creditada diretamente no patrimônio líquido.
 >
 > 💡 Doação de ativo: valor justo nos dois lados.
 >
@@ -13785,16 +8255,6 @@ A subvenção governamental relacionada a ativos, incluindo aqueles ativos não 
 >
 > 🪤 A banca oferece o patrimônio líquido como destino; os dois métodos aceitos não o incluem.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; a subvenção não é creditada diretamente no patrimônio líquido.
->
-> - Letra B: Errada; o reconhecimento em resultado é sistemático, ao longo da vida do ativo.
->
-> - Letra D: Errada; a subvenção não é ativo a receber após o recebimento; é receita diferida ou redução do ativo.
->
-> - Letra E: Errada; a receita diferida não é empréstimo a restituir.
->
 > 💡 Dois caminhos: diferida no passivo ou líquida no ativo.
 >
 
@@ -13805,138 +8265,37 @@ A subvenção governamental relacionada a ativos, incluindo aqueles ativos não 
 Um dos métodos reconhece a subvenção governamental como ==receita== diferida no passivo, sendo reconhecida como ==receita== em base sistemática e racional durante a vida útil do ativo.
 
 
-> **Como já foi cobrado (questão inédita)**
->
-> Em 01/01/X1, a Cia. Zeta adquiriu uma máquina por R$ 2.000.000,00, vida útil de 10 anos, sem valor residual, depreciação linear, e recebeu subvenção governamental de R$ 600.000,00 vinculada à aquisição, sem obrigações futuras. A entidade adotou o método da receita diferida. Em 31/12/X1, o saldo de receita diferida no passivo e a receita de subvenção reconhecida no exercício são, respectivamente,
->
-> - A) R$ 600.000,00 e R$ 0,00.
->
-> - B) R$ 540.000,00 e R$ 200.000,00.
->
-> - C) R$ 560.000,00 e R$ 40.000,00.
->
-> - D) R$ 540.000,00 e R$ 60.000,00.
->
-> - E) R$ 400.000,00 e R$ 200.000,00.
->
-> **Gabarito:** D
->
-> **Resolução**
->
-> ⚖️ **Item 26** · NBC TG 07
->
-> 📌 No método da ==receita diferida==, a subvenção é reconhecida como receita de forma sistemática ao longo da vida útil do ativo: 600.000 ÷ 10 = 60.000 por ano; saldo = 600.000 − 60.000 = 540.000.
->
-> 🔑 receita diferida · vida útil · reconhecimento sistemático · passivo
->
-> 🪤 Confundir a base: reconhecer receita pelo valor do ativo (200.000) em vez de pelo valor da subvenção.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; o saldo já é reduzido pela receita reconhecida no primeiro ano.
->
-> - Letra B: Errada; usa a depreciação do ativo (2.000.000 ÷ 10) como receita, em vez do valor da subvenção.
->
-> - Letra C: Errada; não corresponde à divisão de 600.000 pela vida útil de 10 anos.
->
-> - Letra E: Errada; combina saldo e receita sem relação com a apropriação linear da subvenção.
->
-> 💡 Receita anual = subvenção ÷ vida útil.
->
-
-> **Pegadinha provável:** Confundir a base: reconhecer receita pelo valor do ativo (200.000) em vez de pelo valor da subvenção.
-
 **Art. 32 · NBC TG 07**
 
 Uma subvenção governamental que tenha que ser devolvida deve ser contabilizada como revisão de estimativa contábil (ver NBC TG 23 – Políticas Contábeis, Mudança de Estimativa e Retificação de Erro). O reembolso deve ser aplicado em primeiro lugar contra qualquer crédito diferido não amortizado relacionado à subvenção. Na medida em que o reembolso exceda tal crédito diferido, ou quando não exista crédito diferido, o reembolso deve ser reconhecido imediatamente como despesa. O reembolso de subvenção relacionada a ativo deve ser registrado aumentando o valor escriturado do ativo ou reduzindo o saldo da ==receita== diferida pelo montante reembolsável. A depreciação adicional acumulada que deveria ter sido reconhecida até a data como despesa na ausência da subvenção deve ser imediatamente reconhecida como despesa.
 
-
-> **Como já foi cobrado (questão inédita)**
->
-> Uma entidade recebeu subvenção de custeio, da qual restavam R$ 40.000,00 de crédito diferido não amortizado. Por descumprimento de condição, foi obrigada a devolver R$ 100.000,00 ao governo. De acordo com a NBC TG 07 (R2), o tratamento do reembolso é
->
-> - A) reconhecer R$ 100.000,00 como despesa e manter o crédito diferido para amortização futura.
->
-> - B) aplicar R$ 40.000,00 contra o crédito diferido e reconhecer imediatamente R$ 60.000,00 como despesa.
->
-> - C) reconhecer R$ 100.000,00 como ajuste de períodos anteriores no patrimônio líquido, por ser correção de erro.
->
-> - D) aplicar R$ 100.000,00 contra o crédito diferido, gerando saldo negativo de passivo.
->
-> - E) reconhecer R$ 60.000,00 contra o crédito diferido e R$ 40.000,00 como despesa.
->
-> **Gabarito:** B
->
-> **Resolução**
->
-> ⚖️ **Item 32** · NBC TG 07
->
-> 📌 A devolução é ==revisão de estimativa contábil==: aplica-se primeiro ao crédito diferido não amortizado e o excedente vai imediatamente a despesa (100.000 − 40.000 = 60.000).
->
-> 🔑 devolução de subvenção · revisão de estimativa · crédito diferido · despesa
->
-> 🪤 A banca apresenta a devolução como correção de erro com ajuste retrospectivo, o que a norma não prevê.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; o crédito diferido deve ser consumido primeiro pelo reembolso.
->
-> - Letra C: Errada; a devolução é revisão de estimativa, tratada prospectivamente, não erro.
->
-> - Letra D: Errada; o reembolso que excede o crédito diferido é despesa imediata, sem saldo negativo de passivo.
->
-> - Letra E: Errada; inverte os valores: o crédito diferido é de 40.000 e o excedente de 60.000.
->
-> 💡 Primeiro consome o diferido; o que passar vira despesa.
->
-
-> **Pegadinha provável:** A banca apresenta a devolução como correção de erro com ajuste retrospectivo, o que a norma não prevê.
 
 **Art. 27 · NBC TG 07**
 
 O outro método deduz a subvenção governamental do valor contábil do ativo relacionado com a subvenção para se chegar ao valor escriturado líquido do ativo, que pode ser nulo. A subvenção deve ser reconhecida como ==receita== durante a vida do ativo depreciável por meio de crédito à depreciação registrada como despesa no resultado.
 
 
-> **Como já foi cobrado (questão inédita)**
->
-> Em 01/01/X1, a Cia. Teta adquiriu uma máquina por R$ 2.000.000,00 (vida útil de 10 anos, sem valor residual, depreciação linear) e recebeu subvenção governamental de R$ 600.000,00, sem obrigações futuras, relacionada à máquina. A entidade optou por deduzir a subvenção do valor contábil do ativo. Em 31/12/X1, o valor escriturado líquido da máquina é de
->
-> - A) R$ 1.260.000,00.
->
-> - B) R$ 1.400.000,00.
->
-> - C) R$ 1.800.000,00.
->
-> - D) R$ 1.340.000,00.
->
-> - E) R$ 1.740.000,00.
->
-> **Gabarito:** A
->
-> **Resolução**
->
-> ⚖️ **Item 27** · NBC TG 07
->
-> 📌 No método da ==dedução do ativo==, o valor escriturado líquido inicial é 2.000.000 − 600.000 = 1.400.000, depreciado em 10 anos (140.000 por ano): 1.400.000 − 140.000 = 1.260.000.
->
-> 🔑 dedução do valor do ativo · valor escriturado líquido · depreciação · subvenção
->
-> 🪤 Depreciar o custo bruto (200.000) e só então deduzir a subvenção leva a resultado diferente; no método da dedução a depreciação incide sobre o valor já líquido.
->
-> ⚠️ ERROS
->
-> - Letra B: Errada; é o saldo inicial líquido, sem a depreciação do primeiro ano.
->
-> - Letra C: Errada; desconsidera a subvenção e deduz apenas a depreciação do custo bruto.
->
-> - Letra D: Errada; deduz do saldo líquido (1.400.000) uma depreciação de 60.000, que seria a apropriação da receita diferida.
->
-> - Letra E: Errada; resulta de 2.000.000 − 260.000, sem base na regra do método.
->
-> 💡 Líquido primeiro, depois deprecia: (2.000.000 − 600.000) × 9/10.
->
+**Art. 39 · NBC TG 07**
 
-> **Pegadinha provável:** Depreciar o custo bruto (200.000) e só então deduzir a subvenção leva a resultado diferente; no método da dedução a depreciação incide sobre o valor já líquido.
+A entidade deve divulgar as seguintes informações:
+
+(a) a política contábil adotada para as subvenções governamentais, incluindo os métodos de apresentação adotados nas demonstrações contábeis;
+
+(b) a natureza e a extensão das subvenções governamentais ou assistências governamentais reconhecidas nas demonstrações contábeis e uma indicação de outras formas de assistência governamental de que a entidade tenha diretamente se beneficiado;
+
+(c) ==condições== a serem regularmente satisfeitas e outras contingências ligadas à assistência governamental que tenha sido reconhecida. Em razão dessa alteração, as disposições não alteradas desta norma são mantidas, e a sigla da NBC TG 07 (R1), publicada no DOU, Seção 1, de 20/12/2013, passa a ser NBC TG 07 (R2). A alteração desta norma entra em vigor na data de sua publicação, produzindo seus efeitos a partir de 1º de janeiro de 2018. Brasília, 24 de novembro de 2017. Contador José Martonio Alves Coelho Presidente Ata CFC n.º 1.035. INTERPRETAÇÃO TÉCNICA ASSISTÊNCIA GOVERNAMENTAL SEM RELAÇÃO ESPECÍFICA COM AS ATIVIDADES OPERACIONAIS Esta Interpretação é parte integrante da Norma. Questão 1. Em alguns países, a assistência governamental a entidades pode estar concentrada no estímulo ou no apoio de longo prazo a entidades de negócio em determinadas regiões ou setores industriais. As ==condições== para receber essa assistência podem não estar especificamente relacionadas às atividades operacionais da entidade. Exemplos dessa assistência são transferências de recursos pelos governos a entidades que:
+
+(a) operam em um setor específico;
+
+(b) continuam operando em setores recentemente privatizados; ou
+
+(c) começam ou continuam a conduzir seus negócios em áreas subdesenvolvidas. 2. A questão é sobre se essa assistência governamental é uma subvenção governamental dentro do alcance desta Norma e, portanto, se deve ser contabilizada de acordo com ele. Consenso 3. A assistência governamental a entidades atende à definição de subvenções governamentais desta Norma, mesmo se não houver ==condições== relacionadas especificamente às atividades operacionais da entidade além do requisito para operar em determinadas regiões ou determinados setores industriais. Essas subvenções não devem, portanto, ser creditadas diretamente no patrimônio líquido. Bases para conclusões 4. O item 3 da NBC TG 07 define subvenção governamental como assistência pelo governo na forma de transferência de recursos a uma entidade em troca do cumprimento, passado ou futuro, de determinadas ==condições== relacionadas às atividades operacionais da entidade. O requisito geral de operar em determinadas regiões ou setores industriais para ter direito à assistência governamental constitui essa condição, de acordo com o citado item 3. Portanto, essa assistência se enquadra na definição de subvenções governamentais e os requisitos da Norma se aplicam, especialmente os itens 12 e 20 que tratam da época de ==reconhecimento== como receita. NOTA EXPLICATIVA À NORMA
+
+
+**Art. 11 · NBC TG 07**
+
+Uma vez que a subvenção governamental seja reconhecida, qualquer contingência ativa ou passiva relacionada deve ser tratada de acordo com a NBC TG 25 – Provisões, Passivos Contingentes e Ativos Contingentes.
+
 
 **Palavras-chave:** condições · receita · receita diferida · razoável segurança · recebimento · reconhecimento · regime de competência · confronto com despesas
 
@@ -14034,53 +8393,6 @@ Parágrafo único. Na companhia em que o ciclo operacional da empresa tiver dura
 >
 > 🪤 A questão exige que as duas contas sejam do ativo e realizáveis, o que exclui fornecedores e computadores.
 >
-> ⚠️ ERROS
->
-> - Letra B: Errada; fornecedores é conta do passivo.
->
-> - Letra C: Errada; as duas são obrigações do passivo.
->
-> - Letra D: Errada; depreciação acumulada retifica o imobilizado e não segue prazo de realização.
->
-> - Letra E: Errada; computadores e sua depreciação integram o imobilizado.
->
-
-> **Como já foi cobrado — FGV / 2026**
->
-> Em 01/10/2025, uma sociedade empresária aplicou R$40.000 em um fundo de investimento, cujo prazo de resgate é de 5 anos. No Balanço Patrimonial, a contrapartida da diminuição no caixa deve ser reconhecida no seguinte grupo
->
-> - A) investimentos.
->
-> - B) ativo circulante.
->
-> - C) passivo circulante.
->
-> - D) passivo não circulante
->
-> - E) ativo realizável a longo prazo.
->
-> **Gabarito:** E
->
-> **Resolução**
->
-> ⚖️ **Art. 179** ▸ **II** · Lei 6.404/1976
->
-> 📌 Aplicação com resgate em cinco anos é direito de longo prazo, no ==realizável a longo prazo==, e não em ~~investimentos~~.
->
-> 🔑 fundo de investimento · 5 anos · ativo realizável a longo prazo
->
-> 🪤 O nome fundo de investimento induz a marcar o subgrupo investimentos, reservado a aplicações permanentes.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; o subgrupo abriga aplicações permanentes, não um fundo resgatável.
->
-> - Letra B: Errada; o resgate ocorre muito depois do exercício seguinte.
->
-> - Letra C: Errada; a aplicação é direito, não obrigação.
->
-> - Letra D: Errada; não surge dívida, apenas troca entre ativos.
->
 
 > **Pegadinha provável:** A questão exige que as duas contas sejam do ativo e realizáveis, o que exclui fornecedores e computadores.
 
@@ -14129,49 +8441,6 @@ III - ==patrimônio líquido==, dividido em capital social, reservas de capital,
 >
 > 🪤 Ações em tesouraria reduzem o patrimônio líquido, mas continuam sendo um de seus componentes.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; investimentos são ativo não circulante.
->
-> - Letra B: Errada; dividendo obrigatório a pagar é passivo.
->
-> - Letra D: Errada; debêntures são dívida, no passivo.
->
-
-> **Como já foi cobrado — FGV / 2025**
->
-> Uma empresa de doces e bolos possui em 31/12/X0 os seguintes saldos em seu Balanço Patrimonial: • Caixa e equivalentes de caixa: R$ 100.000,00; • Empréstimos a pagar de curto prazo: R$ 250.000,00; • Financiamentos a pagar de longo prazo: R$ 330.000,00; • Imobilizado: R$ 450.000,00; • Intangível: R$ 320.000,00; • Estoques: R$ 250.000,00; • Capital Social: R$ 540.000,00. Com base nesses saldos, o valor do ativo não circulante da empresa é
->
-> - A) R$ 770.000,00.
->
-> - B) R$ 350.000,00.
->
-> - C) R$ 1.020.000,00.
->
-> - D) R$ 450.000,00.
->
-> **Gabarito:** A
->
-> **Resolução**
->
-> ⚖️ **Art. 178** ▸ **§ 1º** · Lei 6.404/1976
->
-> 📌 O ativo não circulante soma ==imobilizado e intangível==, sem ~~caixa e estoques~~.
->
-> 🔑 ativo não circulante · Imobilizado · Intangível
->
-> 🪤 Financiamentos de longo prazo são não circulantes, porém do passivo.
->
-> ⚠️ ERROS
->
-> - Letra B: Errada; não corresponde à soma dos itens não circulantes.
->
-> - Letra C: Errada; soma indevidamente os estoques ao imobilizado e ao intangível.
->
-> - Letra D: Errada; considera só o imobilizado e omite o intangível.
->
-> 💡 450.000 + 320.000 = 770.000.
->
 
 > **Pegadinha provável:** Ações em tesouraria reduzem o patrimônio líquido, mas continuam sendo um de seus componentes.
 
@@ -14206,56 +8475,7 @@ III - ==patrimônio líquido==, dividido em capital social, reservas de capital,
 >
 > 🪤 A classificação não fixa a data exata, mas permite saber que o vencimento é posterior ao exercício seguinte.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; vencimento em 2026 exigiria classificação no circulante.
->
-> - Letra B: Errada; restringe o vencimento a um único ano sem informação para isso.
->
-> - Letra D: Errada; exclui 2027, que já é não circulante.
->
-> - Letra E: Errada; não há data exata, mas há o limite mínimo dado pela classificação.
->
 > 💡 Não circulante: pula o próximo exercício inteiro.
->
-
-> **Como já foi cobrado — FGV / 2026**
->
-> Na elaboração de um laudo relacionado à situação financeira de uma entidade em 31/12/2024, foi constatado que as suas obrigações com terceiros eram de R$ 30.000 e que estas deveriam ser pagas em até 9 meses. Em relação ao Balanço Patrimonial da entidade, tinha saldo de R$ 30.000 o grupo denominado
->
-> - A) ativo circulante.
->
-> - B) passivo circulante.
->
-> - C) patrimônio líquido.
->
-> - D) ativo não circulante.
->
-> - E) passivo não circulante.
->
-> **Gabarito:** B
->
-> **Resolução**
->
-> ⚖️ **Art. 180** · Lei 6.404/1976
->
-> 📌 Obrigações com terceiros a pagar em até doze meses integram o ==passivo circulante==, e não ~~o não circulante~~.
->
-> 🔑 obrigações com terceiros · 9 meses · passivo circulante
->
-> 🪤 O prazo é contado a partir da data do balanço, e nove meses cabem no exercício seguinte.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; obrigações não são bens nem direitos.
->
-> - Letra C: Errada; dívida com terceiros não é capital próprio.
->
-> - Letra D: Errada; é grupo de bens e direitos, não de dívidas.
->
-> - Letra E: Errada; reúne dívidas que vencem após o exercício seguinte.
->
-> 💡 Dívida até o fim do exercício seguinte é circulante.
 >
 
 > **Pegadinha provável:** A classificação não fixa a data exata, mas permite saber que o vencimento é posterior ao exercício seguinte.
@@ -14299,58 +8519,7 @@ O passivo deve ser classificado como circulante quando satisfizer qualquer dos s
 >
 > 🪤 A intenção dos gestores de manter o pedido mínimo não garante o prazo de 15 meses.
 >
-> ⚠️ ERROS
->
-> - Letra B: Errada; não há direito assegurado de pagar após doze meses.
->
-> - Letra C: Errada; soma oito meses de pedidos ainda não realizados, que não geram obrigação.
->
-> - Letra D: Errada; a dívida tem um único prazo e não há base para dividi-la ao meio.
->
-> - Letra E: Errada; o mínimo de R$ 80.000 é condição de prazo e não reparte a dívida entre grupos.
->
 > 💡 Prazo que depende de evento futuro não garantido: circulante.
->
-
-> **Como já foi cobrado — FGV / 2024**
->
-> Em uma entidade, os passivos podem ser circulantes e não circulantes. De acordo com a NBC TG 26 (R5) – Apresentação das Demonstrações Contábeis, assinale a opção que indica um critério para que o passivo seja classificado como não circulante.
->
-> - A) É composto pelos passivos permanentes da entidade.
->
-> - B) É mantido essencialmente para a finalidade de ser negociado.
->
-> - C) Deve ser liquidado no período de até doze meses após a data do balanço.
->
-> - D) Espera-se que seja liquidado em prazo superior ao ciclo operacional normal da entidade.
->
-> - E) A entidade não tem direito incondicional de diferir a liquidação do passivo durante pelo menos doze meses após a data do balanço.
->
-> **Gabarito:** D
->
-> **Resolução**
->
-> ⚖️ **Item 69** · NBC TG 26
->
-> 📌 Passivo com liquidação esperada em prazo ==superior ao ciclo operacional== é ==não circulante==, e não ~~o mantido para negociação~~.
->
-> 🔑 não circulante · ciclo operacional normal · liquidado · NBC TG 26
->
-> ⚠️ A norma atual exige também que não se apliquem os demais critérios de circulante, como o vencimento em até doze meses.
->
-> 🪤 A alternativa sobre não ter direito de diferir a liquidação descreve justamente o passivo circulante.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; passivos permanentes não são critério de classificação previsto.
->
-> - Letra B: Errada; passivo mantido para negociação é circulante.
->
-> - Letra C: Errada; liquidação em até doze meses caracteriza o circulante.
->
-> - Letra E: Errada; a falta do direito de adiar a liquidação leva ao circulante.
->
-> 💡 Não circulante é o que sobra dos critérios do circulante.
 >
 
 > **Pegadinha provável:** A intenção dos gestores de manter o pedido mínimo não garante o prazo de 15 meses.
@@ -14384,55 +8553,6 @@ Na situação em que a entidade apresente separadamente seus ativos e passivos c
 >
 > 🪤 As demais contas podem ser circulantes conforme o prazo, mas o tributo diferido nunca é.
 >
-> ⚠️ ERROS
->
-> - Letra B: Errada; o empréstimo de diretor pode ser circulante conforme o vencimento.
->
-> - Letra C: Errada; a receita antecipada pode ser circulante se a obrigação for cumprida no curto prazo.
->
-> - Letra D: Errada; o adiantamento de controlada pode ser circulante conforme o prazo de liquidação.
->
-> 💡 Diferido nunca é circulante.
->
-
-> **Como já foi cobrado — FGV / 2024**
->
-> Uma empresa S.A. apresentou o seguinte balancete antes da apuração do resultado do exercício. Descrição da conta Débito Crédito Caixa e Equivalentes de R$ 20.000 Caixa Estoques R$ 30.000 Impostos diferidos ativos R$ 5.000 Imobilizado R$ 40.000 Depreciação acumulada R$ 2.000 Fornecedores R$ 5.000 Salários a pagar R$ 10.00 Capital Social R$ 50.000 Reserva de Lucros R$ 20.000 Receita de Vendas R$ 80.000 Custo dos bens e/ou R$ 65.000 serviços prestados Despesas com vendas R$ 2.000 Despesas gerais e R$ 5.000 administrativas Receitas financeiras R$ 1.000 Despesas de depreciação R$ 1.000 Total R$ 168.000 R$ 168.000 A empresa apresenta separadamente seus ativos e passivos circulantes e não circulantes no balanço patrimonial. Considerando-se as informações apresentadas e os preceitos do CPC 26 – Apresentação das Demonstrações Contábeis, a empresa apresentou um:
->
-> - A) ativo circulante de R$ 50.000 e um resultado antes dos impostos de R$ 8.000;
->
-> - B) ativo circulante de R$ 55.000 e um resultado antes dos impostos de R$ 8.000;
->
-> - C) passivo circulante de R$ 10.000 e um resultado antes dos impostos de R$ 8.000;
->
-> - D) passivo circulante de R$ 20.000 e um resultado bruto de R$ 8.000;
->
-> - E) passivo circulante de R$ 20.000 e um resultado bruto de R$ 81.000.
->
-> **Gabarito:** A
->
-> **Resolução**
->
-> ⚖️ **Item 56** · NBC TG 26
->
-> 📌 Caixa e estoques formam ==ativo circulante== de R$ 50.000, com resultado antes dos impostos de R$ 8.000, e não ~~incluem tributos diferidos~~.
->
-> 🔑 ativo circulante · Impostos diferidos ativos · resultado antes dos impostos · Estoques
->
-> ⚠️ O enunciado grafa salários a pagar como R$ 10.00; o total do balancete indica R$ 10.000.
->
-> 🪤 Tributo diferido ativo é sempre não circulante.
->
-> ⚠️ ERROS
->
-> - Letra B: Errada; soma ao circulante os tributos diferidos, que são não circulantes.
->
-> - Letra C: Errada; o passivo circulante é de R$ 15.000, somando fornecedores e salários.
->
-> - Letra D: Errada; o passivo circulante é de R$ 15.000 e R$ 8.000 é o resultado antes dos impostos, não o bruto.
->
-> - Letra E: Errada; o passivo circulante é de R$ 15.000 e o lucro bruto, receita menos custo, também é de R$ 15.000.
->
 > 💡 Diferido nunca é circulante.
 >
 
@@ -14443,92 +8563,10 @@ Na situação em que a entidade apresente separadamente seus ativos e passivos c
 O ciclo operacional da entidade é o tempo entre a aquisição de ativos para processamento e sua realização em caixa ou seus equivalentes. Quando o ciclo operacional normal da entidade não for claramente identificável, pressupõe-se que sua duração seja de doze meses. Os ativos circulantes incluem ativos (tais como estoque e contas a receber comerciais) que são vendidos, consumidos ou realizados como parte do ciclo operacional normal, mesmo quando não se espera que sejam realizados no período de até doze meses após a data do balanço. Os ativos circulantes também incluem ativos essencialmente mantidos com a finalidade de serem negociados (por exemplo, alguns ativos financeiros que atendem à definição de mantidos para negociação na NBC TG 48 – Instrumentos Financeiros) e a parcela circulante de ativos financeiros não circulantes. (Alterado pela NBC TG 26 (R5)) ==Passivo circulante==
 
 
-> **Como já foi cobrado — FGV / 2026**
->
-> Uma sociedade empresária adquire ativos para processamento, anualmente, em 01 de janeiro. O processamento ocorre durante 15 meses e a sua realização em caixa ocorre um mês após isso. De acordo com o Pronunciamento Técnico CPC 26 (R1)- Apresentação das Demonstrações Contábeis, o ciclo operacional desta sociedade empresária é de
->
-> - A) 1 mês.
->
-> - B) 4 meses.
->
-> - C) 12 meses.
->
-> - D) 15 meses.
->
-> - E) 16 meses.
->
-> **Gabarito:** E
->
-> **Resolução**
->
-> ⚖️ **Item 68** · NBC TG 26
->
-> 📌 O ciclo operacional vai da aquisição dos ativos até a realização em caixa, somando ==16 meses==, e não ~~12 meses~~.
->
-> 🔑 ciclo operacional · processamento · caixa · 15 meses
->
-> 🪤 Os 12 meses são presunção usada apenas quando o ciclo não é claramente identificável.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; considera só o prazo de recebimento após o processamento.
->
-> - Letra B: Errada; considera apenas o que excede um ano.
->
-> - Letra C: Errada; usa a presunção anual, embora o ciclo seja identificável.
->
-> - Letra D: Errada; omite o mês até a realização em caixa.
->
-> 💡 Ciclo = 15 de processamento + 1 até o caixa.
->
-
-> **Pegadinha provável:** Os 12 meses são presunção usada apenas quando o ciclo não é claramente identificável.
-
 **Art. 70 · NBC TG 26**
 
 Alguns passivos circulantes, tais como contas a pagar comerciais e algumas apropriações por competência relativas a gastos com empregados e outros custos operacionais são parte do capital circulante usado no ciclo operacional normal da entidade. Tais itens operacionais são classificados como passivos circulantes mesmo que estejam para ser liquidados em mais de doze meses após a data do balanço. O mesmo ciclo operacional normal aplica-se à classificação dos ativos e passivos da entidade. Quando o ciclo operacional normal da entidade não for claramente identificável, pressupõe-se que a sua duração seja de doze meses.
 
-
-> **Como já foi cobrado — FGV / 2025**
->
-> De acordo com o CPC 26 (R1) - Apresentação das Demonstrações Contábeis, algumas obrigações, tais como contas a pagar comerciais e algumas apropriações por competência relativas a gastos com empregados e outros custos operacionais, são parte do capital circulante usado no ciclo operacional normal da entidade. Tais itens operacionais, mesmo que estejam para ser liquidados em mais de doze meses após a data do balanço patrimonial, são classificados como
->
-> - A) ativo circulante.
->
-> - B) passivo circulante.
->
-> - C) patrimônio líquido.
->
-> - D) conta redutora do ativo circulante.
->
-> - E) conta redutora do passivo circulante.
->
-> **Gabarito:** B
->
-> **Resolução**
->
-> ⚖️ **Item 70** · NBC TG 26
->
-> 📌 Obrigações do ciclo operacional são ==passivo circulante==, mesmo que vençam após doze meses, e não ~~conta redutora~~.
->
-> 🔑 contas a pagar comerciais · capital circulante · ciclo operacional · doze meses
->
-> 🪤 O vencimento acima de doze meses induz a pensar em longo prazo.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; são obrigações, e não bens ou direitos.
->
-> - Letra C: Errada; há dívida com terceiros, e não recurso dos sócios.
->
-> - Letra D: Errada; obrigação não reduz ativo, é apresentada no passivo.
->
-> - Letra E: Errada; são o próprio passivo, e não uma redução dele.
->
-> 💡 Ciclo operacional vence o critério dos doze meses.
->
-
-> **Pegadinha provável:** O vencimento acima de doze meses induz a pensar em longo prazo.
 
 **Art. 66 · NBC TG 26**
 
@@ -14543,46 +8581,196 @@ O ==ativo== deve ser classificado como circulante quando satisfizer qualquer dos
 (d) é caixa ou equivalente de caixa (conforme definido na NBC TG 03), a menos que sua troca ou uso para liquidação de passivo se encontre vedada durante pelo menos doze meses após a data do balanço. Todos os demais ativos devem ser classificados como não circulante.
 
 
-> **Como já foi cobrado — FGV / 2024**
->
-> Uma sociedade empresária de auditoria contábil no Brasil recebeu um sócio internacional que veio trabalhar no país durante o primeiro semestre de 2024. Para o conforto do sócio, foi adquirido, em 02/01/2024, um ar condicionado, de alta potência, por R $5.000. A sociedade empresária esperava usar o ar condicionado somente durante o semestre e, em seguida, vende-lo a terceiros por R$4.000. No Balanço Patrimonial da sociedade empresária, o ar condicionado deve ser classificado como
->
-> - A) Ativo Circulante.
->
-> - B) Ativo Realizável a Longo Prazo.
->
-> - C) Investimentos.
->
-> - D) Ativo Imobilizado.
->
-> - E) Ativo Intangível.
->
-> **Gabarito:** A
->
-> **Resolução**
->
-> ⚖️ **Item 66** · NBC TG 26
->
-> 📌 Bem que será usado só no semestre e depois vendido é ==Ativo Circulante==, e não ~~Imobilizado~~.
->
-> 🔑 ar condicionado · somente durante o semestre · Ativo Circulante
->
-> 🪤 O uso nas atividades sugere imobilizado, mas este exige uso esperado por mais de um período.
->
-> ⚠️ ERROS
->
-> - Letra B: Errada; a realização esperada ocorre em menos de doze meses.
->
-> - Letra C: Errada; o bem é usado nas atividades e será vendido no curto prazo, sem caráter de investimento permanente.
->
-> - Letra D: Errada; o uso esperado não ultrapassa um período.
->
-> - Letra E: Errada; ar condicionado é bem corpóreo.
->
-> 💡 Uso curto e venda em até doze meses: circulante.
->
+**Art. 183 · Lei 6.404**
 
-> **Pegadinha provável:** O uso nas atividades sugere imobilizado, mas este exige uso esperado por mais de um período.
+**Art. 183.** No balanço, os elementos do ==ativo== serão avaliados segundo os seguintes critérios:
+
+I - as aplicações em instrumentos financeiros, inclusive derivativos, e em direitos e títulos de créditos, classificados no ==ativo circulante== ou no ==realizável a longo prazo==: (“Caput” do inciso com redação dada pela Lei nº 11.638, de 28/12/2007)
+
+a) pelo seu valor justo, quando se tratar de aplicações destinadas à negociação ou disponíveis para venda; e (Alínea com redação dada pela Lei nº 11.941, de 27/5/2009)
+
+b) pelo valor de custo de aquisição ou valor de emissão, atualizado conforme disposições legais ou contratuais, ajustado ao valor provável de realização, quando este for inferior, no caso das demais aplicações e os direitos e títulos de crédito; (Alínea acrescida pela Lei nº 11.638, de 28/12/2007)
+
+II - os direitos que tiverem por objeto mercadorias e produtos do comércio da companhia, assim como matérias-primas, produtos em fabricação e bens em almoxarifado, pelo custo de aquisição ou produção, deduzido de provisão para ajustá-lo ao valor de mercado, quando este for inferior;
+
+III - os investimentos em participação no capital social de outras sociedades, ressalvado o disposto nos artigos 248 a 250, pelo custo de aquisição, deduzido de provisão para perdas prováveis na realização do seu valor, quando essa perda estiver comprovada como permanente, e que não será modificado em razão do recebimento, sem custo para a companhia, de ações ou quotas bonificadas;
+
+IV - os demais investimentos, pelo custo de aquisição, deduzido de provisão para atender às perdas prováveis na realização do seu valor, ou para redução do custo de aquisição ao valor de mercado, quando este for inferior;
+
+V - os direitos classificados no imobilizado, pelo custo de aquisição, deduzido do saldo da respectiva conta de depreciação, amortização ou exaustão;
+
+VI - (Revogado pela Medida Provisória nº 449, de 3/12/2008, convertida na Lei nº 11.941, de 27/5/2009)
+
+VII - os direitos classificados no intangível, pelo custo incorrido na aquisição deduzido do saldo da respectiva conta de amortização; (Inciso acrescido pela Lei nº 11.638, de 28/12/2007)
+
+VIII - os elementos do ==ativo== decorrentes de operações de longo prazo serão ajustados a valor presente, sendo os demais ajustados quando houver efeito relevante. (Inciso acrescido pela Lei nº 11.638, de 28/12/2007)
+
+§ 1º Para efeitos do disposto neste artigo, considera-se valor justo: ("Caput" do parágrafo com redação dada pela Lei nº 11.941, de 27/5/2009)
+
+a) das matérias-primas e dos bens em almoxarifado, o preço pelo qual possam ser repostos, mediante compra no mercado;
+
+b) dos bens ou direitos destinados à venda, o preço líquido de realização mediante venda no mercado, deduzidos os impostos e demais despesas necessárias para a venda, e a margem de lucro;
+
+c) dos investimentos, o valor líquido pelo qual possam ser alienados a terceiros.
+
+d) dos instrumentos financeiros, o valor que pode se obter em um mercado ==ativo==, decorrente de transação não compulsória realizada entre partes independentes; e, na ausência de um mercado ==ativo== para um determinado instrumento financeiro: (“Caput” da alínea acrescida pela Lei nº 11.638, de 28/12/2007)
+
+1) o valor que se pode obter em um mercado ==ativo== com a negociação de outro instrumento financeiro de natureza, prazo e risco similares; (Item acrescido pela Lei nº 11.638, de 28/12/2007)
+
+2) o valor presente líquido dos fluxos de caixa futuros para instrumentos financeiros de natureza, prazo e risco similares; ou (Item acrescido pela Lei nº 11.638, de 28/12/2007)
+
+3) o valor obtido por meio de modelos matemático-estatísticos de precificação de instrumentos financeiros. (Item acrescido pela Lei nº 11.638, de 28/12/2007)
+
+§ 2º A diminuição do valor dos elementos dos ativos imobilizado e intangível será registrada periodicamente nas contas de: ("Caput" do parágrafo com redação dada pela Lei nº 11.941, de 27/5/2009)
+
+a) depreciação, quando corresponder à perda do valor dos direitos que têm por objeto bens físicos sujeitos a desgaste ou perda de utilidade por uso, ação da natureza ou obsolescência;
+
+b) amortização, quando corresponder à perda do valor do capital aplicado na aquisição de direitos da propriedade industrial ou comercial e quaisquer outros com existência ou exercício de duração limitada, ou cujo objeto sejam bens de utilização por prazo legal ou contratualmente limitado;
+
+c) exaustão, quando corresponder à perda do valor, decorrente da sua exploração, de direitos cujo objeto sejam recursos minerais ou florestais, ou bens aplicados nessa exploração.
+
+§ 3º A companhia deverá efetuar, periodicamente, análise sobre a recuperação dos valores registrados no imobilizado e no intangível, a fim de que sejam: ("Caput" do parágrafo com redação dada pela Lei nº 11.941, de 27/5/2009)
+
+I - registradas as perdas de valor do capital aplicado quando houver decisão de interromper os empreendimentos ou atividades a que se destinavam ou quando comprovado que não poderão produzir resultados suficientes para recuperação desse valor; ou (Inciso acrescido pela Lei nº 11.638, de 28/12/2007)
+
+II - revisados e ajustados os critérios utilizados para determinação da vida útil econômica estimada e para cálculo da depreciação, exaustão e amortização. (Inciso acrescido pela Lei nº 11.638, de 28/12/2007)
+
+§ 4° Os ==estoques== de mercadorias fungíveis destinadas à venda poderão ser avaliados pelo valor de mercado, quando esse for o costume mercantil aceito pela técnica contábil.
+
+
+**Art. 38 · NBC TG 47**
+
+Se a obrigação de performance não for satisfeita ao longo do tempo de acordo com os itens 35 a 37, a entidade deverá satisfazer à obrigação de performance em momento específico no tempo. Para determinar o momento específico no tempo no qual o cliente obtém o controle do ==ativo== prometido e a entidade satisfaz à obrigação de performance, a entidade deve considerar os requisitos para controle, apresentados nos itens 31 a 34. Além disso, a entidade deve considerar os indicadores da transferência de controle, os quais incluem, entre outros, os seguintes:
+
+(a) a entidade possui um direito presente a pagamento pelo ==ativo== – se o cliente estiver presentemente obrigado a pagar pelo ==ativo==, isso pode indicar que o cliente obteve a capacidade de direcionar o uso do ==ativo== sujeito à troca e de obter, substancialmente, a totalidade dos benefícios restantes desse ativo;
+
+(b) o cliente possui a titularidade legal do ==ativo== – titularidade legal pode indicar qual parte do contrato tem a capacidade de direcionar o uso do ==ativo== e de obter substancialmente a totalidade dos benefícios restantes desse ==ativo== ou de restringir o acesso de outras entidades a esses benefícios. Portanto, a transferência da titularidade legal do ativo pode indicar que o cliente obteve o controle do ativo. Se a entidade retém a titularidade legal exclusivamente como proteção contra o não pagamento pelo cliente, esses direitos da entidade não impedem o cliente de obter o controle do ativo;
+
+(c) a entidade transferiu a posse física do ==ativo== – a posse física do ==ativo== pelo cliente pode indicar que o cliente tem a capacidade de direcionar o uso do ==ativo== e de obter substancialmente a totalidade dos benefícios restantes desse ativo ou de restringir o acesso de outras entidades a esses benefícios. Contudo, a posse física pode não coincidir com o controle do ativo. Por exemplo, em alguns contratos de recompra e em alguns contratos de consignação, o cliente ou consignatário pode ter a posse física do ativo que a entidade controla. Por outro lado, em alguns acordos onde há o faturamento, mas não há a entrega (bill-and-hold), a entidade pode ter a posse física do ativo que o cliente controla. Os itens B64 a B76, B77 e B78 e B79 a B82 fornecem orientação sobre a contabilização de contratos de recompra, contratos de consignação e acordos de venda na qual a entrega da mercadoria é retardada a pedido do comprador (bill-andhold), respectivamente;
+
+(d) o cliente possui os riscos e os benefícios significativos da propriedade do ==ativo== – a transferência dos riscos e benefícios significativos da propriedade do ==ativo== para o cliente pode indicar que o cliente obteve a capacidade de direcionar o uso do ==ativo== e de obter substancialmente a totalidade dos benefícios restantes desse ativo. Contudo, ao avaliar os riscos e os benefícios significativos da propriedade do ativo prometido, a entidade deve excluir quaisquer riscos que deem origem à obrigação de performance separada adicional à obrigação de performance que consiste em transferir o ativo. Por exemplo, a entidade pode ter transferido o controle do ativo ao cliente, mas ainda não ter satisfeito à obrigação de performance adicional que consiste em prestar serviços de manutenção relacionados ao ativo transferido;
+
+(e) o cliente aceitou o ==ativo== – o aceite do ==ativo== pelo cliente pode indicar que ele obteve a capacidade de direcionar o uso do ==ativo== e de obter substancialmente a totalidade dos benefícios restantes desse ativo. Para avaliar o efeito da cláusula contratual de aceite pelo cliente sobre quando o controle do ativo é transferido, a entidade deve considerar a orientação dos itens B83 a B86. Mensuração do progresso para a satisfação completa de obrigação de performance
+
+
+**Art. 248 · Lei 6.404**
+
+**Art. 248.** No ==balanço patrimonial== da companhia, os investimentos em coligadas ou em controladas e em outras sociedades que façam parte de um mesmo grupo ou estejam sob controle comum serão avaliados pelo método da equivalência patrimonial, de acordo com as seguintes normas: ("Caput" do artigo com redação dada pela Lei nº 11.941, de 27/5/2009)
+
+I - o valor do ==patrimônio líquido== da coligada ou da controlada será determinado com base em ==balanço patrimonial== ou balancete de verificação levantado, com observância das normas desta Lei, na mesma data, ou até 60 (sessenta) dias, no máximo, antes da data do balanço da companhia; no valor de ==patrimônio líquido== não serão computados os resultados não realizados decorrentes de negócios com a companhia, ou com outras sociedades coligadas à companhia, ou por ela controladas;
+
+II - o valor do investimento será determinado mediante a aplicação, sobre o valor de ==patrimônio líquido== referido no número anterior, da porcentagem de participação no capital da coligada ou controlada;
+
+III - a diferença entre o valor do investimento, de acordo com o número II, e o custo de aquisição corrigido monetariamente; somente será registrada como resultado do exercício:
+
+a) se decorrer de lucro ou prejuízo apurado na coligada ou controlada;
+
+b) se corresponder, comprovadamente, a ganhos ou perdas efetivos;
+
+c) no caso de companhia aberta, com observância das normas expedidas pela Comissão de Valores Mobiliários.
+
+§ 1º Para efeito de determinar a relevância do investimento, nos casos deste artigo, serão computados como parte do custo de aquisição os saldos de créditos da companhia contra as coligadas e controladas.
+
+§ 2º A sociedade coligada, sempre que solicitada pela companhia, deverá elaborar e fornecer o balanço ou balancete de verificação previsto no número I.
+
+
+**Art. 48 · NBC TG 27**
+
+A despesa de depreciação de cada período deve ser reconhecida no resultado a menos que seja incluída no valor contábil de outro ==ativo==.
+
+
+**Art. 35 · NBC TG 39**
+
+Juros, dividendos, perdas e ganhos relativos a um instrumento financeiro ou a um componente que é um passivo financeiro devem ser reconhecidos como receita ou despesa no resultado. Distribuições a titulares de instrumento patrimonial devem ser debitadas pela entidade diretamente no ==patrimônio líquido==, líquido de qualquer benefício tributário. Custos de transação de uma transação de ==patrimônio líquido== devem ser contabilizados como dedução do ==patrimônio líquido==, líquido de qualquer benefício fiscal.
+
+
+**Art. 106 · NBC TG 26**
+
+A entidade deve apresentar a demonstração das mutações do ==patrimônio líquido==, conforme requerido no item 10. A demonstração das mutações do ==patrimônio líquido== inclui as seguintes informações: (Redação alterada pela Resolução CFC n.º 1.376/11)
+
+(a) o resultado abrangente do período, apresentando separadamente o montante total atribuível aos proprietários da entidade controladora e o montante correspondente à participação de não controladores;
+
+(b) para cada componente do ==patrimônio líquido==, os efeitos da aplicação retrospectiva ou da reapresentação retrospectiva, reconhecidos de acordo com a NBC TG 23; (Redação alterada pela Resolução CFC n.º 1.376/11)
+
+(c) eliminado;
+
+(d) para cada componente do ==patrimônio líquido==, a conciliação do saldo no início e no final do período, demonstrando-se separadamente (no mínimo) as mutações decorrentes: (Alterada pela NBC TG 26 (R5))
+
+(i) do resultado líquido;
+
+(ii) de cada item dos outros resultados abrangentes; e
+
+(iii) de transações com os proprietários realizadas na condição de proprietário, demonstrando separadamente suas integralizações e as distribuições realizadas, bem como modificações nas participações em controladas que não implicaram perda do controle. Informação a ser apresentada na demonstração das mutações do ==patrimônio líquido== ou nas notas explicativas (Título incluído pela Resolução CFC n.º 1.376/11)
+
+
+**Art. 106 · NBC TG 47**
+
+Se o cliente pagar a contraprestação ou a entidade tiver direito ao valor da contraprestação que seja incondicional (ou seja, recebível), antes que a entidade transfira o bem ou serviço ao cliente, a entidade deve apresentar o contrato como passivo de contrato quando o pagamento for efetuado ou o pagamento for devido (o que ocorrer antes). Passivo de contrato é a obrigação da entidade de transferir bens ou serviços ao cliente, em relação aos quais a entidade recebeu a contraprestação do cliente ou o valor da contraprestação for devido pelo cliente.
+
+
+**Art. 68 · NBC TG 27**
+
+Ganhos ou perdas decorrentes da baixa de um item do ==ativo== imobilizado devem ser reconhecidos no resultado quando o item é baixado (a menos que a NBC TG 06 exija de outra forma em operação de venda e leaseback). Os ganhos não devem ser classificados como receita de venda.
+
+
+**Art. 6 · NBC TG 16**
+
+Os seguintes termos são usados nesta Norma, com os significados especificados: ==Estoques== são ativos:
+
+(a) mantidos para venda no curso normal dos negócios;
+
+(b) em processo de produção para venda; ou
+
+(c) na forma de materiais ou suprimentos a serem consumidos ou transformados no processo de produção ou na prestação de serviços. Valor realizável líquido é o preço de venda estimado no curso normal dos negócios deduzido dos custos estimados para sua conclusão e dos gastos estimados necessários para se concretizar a venda. Valor justo é o preço que seria recebido pela venda de um ==ativo== ou que seria pago pela transferência de um passivo em uma transação não forçada entre participantes do mercado na data de mensuração. (Alterada pela NBC TG 16 (R1))
+
+
+**Art. 7 · Lei 6.404**
+
+**Art. 7º** O capital social poderá ser formado com contribuições em dinheiro ou em qualquer espécie de bens suscetíveis de avaliação em dinheiro.
+
+
+**Art. 6 · NBC TG 03**
+
+Os seguintes termos são usados nesta Norma, com os significados abaixo especificados: Caixa compreende numerário em espécie e depósitos bancários disponíveis. Equivalentes de caixa são aplicações financeiras de curto prazo, de alta liquidez, que são prontamente conversíveis em montante conhecido de caixa e que estão sujeitas a um insignificante risco de mudança de valor. Fluxos de caixa são as entradas e saídas de caixa e equivalentes de caixa. Atividades operacionais são as principais atividades geradoras de receita da entidade e outras atividades que não são de investimento e tampouco de financiamento. Atividades de investimento são as referentes à aquisição e à venda de ativos de longo prazo e de outros investimentos não incluídos nos equivalentes de caixa e o recebimento de juros e dividendos conforme descrito nos itens 34A a 34D. (Alterado pela Revisão NBC 31) Atividades de financiamento são aquelas que resultam em mudanças no tamanho e na composição do capital próprio e no capital de terceiros da entidade. Caixa e equivalentes de caixa
+
+
+**Art. 71 · NBC TG 26**
+
+Outros passivos circulantes não são liquidados como parte do ciclo operacional normal, mas está prevista a sua liquidação para o período de até doze meses após a data do balanço ou estão essencialmente mantidos com a finalidade de serem negociados. Exemplos disso são alguns passivos financeiros que atendem à definição de mantidos para negociação na NBC TG 48, saldos bancários a descoberto e a parcela circulante de passivos financeiros não circulantes, dividendos a pagar, imposto de renda e outras dívidas a pagar não comerciais. Os passivos financeiros, que proporcionem financiamento em longo prazo (ou seja, não façam parte do capital circulante usado no ciclo operacional normal da entidade) e cuja liquidação não esteja prevista para o período de até doze meses após a data do balanço, são passivos não circulantes, sujeitos aos itens 74 e 75. (Alterado pela NBC TG 26 (R5))
+
+
+**Art. 182 · Lei 6.404**
+
+**Art. 182.** A conta do capital social discriminará o montante subscrito e, por dedução, a parcela ainda não realizada.
+
+§ 1º Serão classificadas como reservas de capital as contas que registrarem:
+
+a) a contribuição do subscritor de ações que ultrapassar o valor nominal e a parte do preço de emissão das ações sem valor nominal que ultrapassar a importância destinada à formação do capital social, inclusive nos casos de conversão em ações de debêntures ou partes beneficiárias;
+
+b) o produto da alienação de partes beneficiárias e bônus de subscrição;
+
+c) (Revogada pela Lei nº 11.638, de 28/12/2007)
+
+d) (Revogada pela Lei nº 11.638, de 28/12/2007)
+
+§ 2°. Será ainda registrado como reserva de capital o resultado da correção monetária do capital realizado, enquanto não-capitalizado.
+
+§ 3º Serão classificadas como ajustes de avaliação patrimonial, enquanto não computadas no resultado do exercício em obediência ao regime de competência, as contrapartidas de aumentos ou diminuições de valor atribuídos a elementos do ==ativo== e do passivo, em decorrência da sua avaliação a valor justo, nos casos previstos nesta Lei ou, em normas expedidas pela Comissão de Valores Mobiliários, com base na competência conferida pelo § 3º do art. 177 desta Lei. (Parágrafo com redação dada pela Lei nº 11.941, de 27/5/2009)
+
+§ 4º Serão classificados como reservas de lucros as contas constituídas pela apropriação de lucros da companhia.
+
+§ 5º As ações em tesouraria deverão ser destacadas no balanço como dedução da conta do ==patrimônio líquido== que registrar a origem dos recursos aplicados na sua aquisição.
+
+
+**Art. 31 · NBC TG 47**
+
+A entidade deve reconhecer receitas quando (ou à medida que) a entidade satisfizer à obrigação de performance ao transferir o bem ou o serviço (ou seja, um ==ativo==) prometido ao cliente. O ==ativo== é considerado transferido quando (ou à medida que) o cliente obtiver o controle desse ==ativo==.
+
+
+**Art. 93 · NBC TG 26**
+
+Algumas normas, interpretações e comunicados especificam se e quando itens anteriormente registrados como outros resultados abrangentes devem ser reclassificados para o resultado do período. Essas reclassificações são referidas nesta norma como ajustes de reclassificação. Tais ajustes de reclassificação são incluídos no respectivo componente de outros resultados abrangentes no período em que o ajuste é reclassificado para o resultado líquido do período. Esse ganho pode ter sido reconhecido como ganho não realizado em outros resultados abrangentes do período corrente ou de períodos anteriores. Dessa forma, os ganhos não realizados devem ser deduzidos dos outros resultados abrangentes no período em que os ganhos realizados são reconhecidos no resultado líquido do período, evitando que esse mesmo ganho seja reconhecido em duplicidade. (Alterado pela NBC TG 26 (R5))
+
 
 **Palavras-chave:** ativo circulante · passivo circulante · patrimônio líquido · balanço patrimonial · estoques · realizável a longo prazo · ativo · disponibilidades
 
@@ -14686,56 +8874,7 @@ b) os custos, despesas, encargos e perdas, pagos ou incorridos, correspondentes 
 >
 > 🪤 Deduzir da receita líquida seria descontar os tributos depois de ela já ter sido apurada.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; não decorre de financiamento.
->
-> - Letra B: Errada; não é gasto do esforço de venda.
->
-> - Letra C: Errada; não é gasto de gestão da entidade.
->
-> - Letra E: Errada; a receita líquida já resulta depois dessa dedução.
->
 > 💡 Bruta − tributos = líquida.
->
-
-> **Como já foi cobrado — FGV / 2026**
->
-> Em uma perícia contábil para a verificação das demonstrações contábeis de uma entidade prestadora de serviços, em 31/12/2025, foi verificado que o saldo de tributos incidentes sobre vendas era de R$20.000. O valor pode ser observado em conta
->
-> - A) redutora da receita bruta.
->
-> - B) redutora da receita líquida.
->
-> - C) integrante da despesa financeira.
->
-> - D) integrante da despesa operacional.
->
-> - E) integrante do custo das mercadorias vendidas.
->
-> **Gabarito:** A
->
-> **Resolução**
->
-> ⚖️ **Art. 187** ▸ **I** · Lei 6.404/1976
->
-> 📌 Os tributos sobre vendas aparecem como ==dedução da receita bruta==, e não como ~~despesa~~.
->
-> 🔑 tributos incidentes sobre vendas · receita bruta · redutora
->
-> 🪤 A receita líquida já é o valor obtido depois de retirados esses tributos.
->
-> ⚠️ ERROS
->
-> - Letra B: Errada; os tributos são deduzidos antes de se chegar à receita líquida.
->
-> - Letra C: Errada; tributo sobre venda não é encargo de financiamento.
->
-> - Letra D: Errada; não é despesa de operação, e sim dedução da receita.
->
-> - Letra E: Errada; o custo reflete a mercadoria baixada, não os tributos sobre a venda.
->
-> 💡 Imposto sobre venda sai antes da receita líquida.
 >
 
 > **Pegadinha provável:** Deduzir da receita líquida seria descontar os tributos depois de ela já ter sido apurada.
@@ -14771,56 +8910,7 @@ A primeira forma de análise é o método da natureza da ==despesa==. As despesa
 >
 > 🪤 Todas as verbas listadas remuneram o trabalho e entram na soma.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; considera só os salários.
->
-> - Letra B: Errada; não inclui todas as verbas remuneratórias listadas.
->
-> - Letra C: Errada; soma apenas salários e férias.
->
-> - Letra D: Errada; deixa de incluir parte das verbas listadas.
->
 > 💡 Verba paga ao empregado é despesa com pessoal.
->
-
-> **Como já foi cobrado — FGV / 2024**
->
-> Uma empresa comercial apresentou a seguinte Demonstração do Resultado do Exercício (DRE) de 20X3. Descrição Valor Receitas R$ 100.000 Outras receitas R$ 20.000 Variação do estoque de produtos R$ 40.000 acabados Consumo de matérias-primas e materiais R$ 10.000 Despesa com benefícios a empregados R$ 5.000 Depreciações e amortizações R$ 20.000 Outras despesas R$ 2.000 Total da despesa R$ 77.000 Resultado antes dos tributos R$ 43.000 Impostos R$ 10.750 Lucro líquido R$ 32.250 As despesas apresentadas estão subclassificadas a fim de destacar os componentes do desempenho. Considerando-se a forma apresentada na DRE, observa-se o método da despesa por:
->
-> - A) função;
->
-> - B) operação;
->
-> - C) natureza;
->
-> - D) utilidade;
->
-> - E) atividade.
->
-> **Gabarito:** C
->
-> **Resolução**
->
-> ⚖️ **Item 102** · NBC TG 26
->
-> 📌 A DRE que mostra consumo de materiais, benefícios a empregados e depreciações classifica as despesas por ==natureza==, e não ~~por função~~.
->
-> 🔑 Consumo de matérias-primas · benefícios a empregados · Depreciações e amortizações · natureza
->
-> 🪤 A função exigiria separar custo das vendas, despesas de vendas e administrativas.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; não há segregação em custo, vendas e administração.
->
-> - Letra B: Errada; não é método de classificação de despesas previsto para a DRE.
->
-> - Letra D: Errada; utilidade não é critério de subclassificação de despesas.
->
-> - Letra E: Errada; a classificação por atividade é própria do fluxo de caixa.
->
-> 💡 Natureza diz o que foi gasto; função diz para que foi gasto.
 >
 
 > **Pegadinha provável:** Todas as verbas listadas remuneram o trabalho e entram na soma.
@@ -14854,54 +8944,7 @@ A entidade deve elaborar as suas demonstrações contábeis, exceto para a demon
 >
 > 🪤 O exame é anual, mas o serviço foi prestado em janeiro e não deve ser diluído nos doze meses.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; dilui em doze meses um serviço já recebido em janeiro.
->
-> - Letra B: Errada; rateia o gasto total e ainda ignora a parte dos empregados.
->
-> - Letra D: Errada; inclui a parcela paga pelos empregados.
->
 > 💡 Desconte a parte do empregado e não rateie.
->
-
-> **Como já foi cobrado — FGV / 2024**
->
-> Um consultório médico atende apenas clientes particulares e recebe à vista pelas consultas realizadas. Os seguintes fatos aconteceram no consultório no ano de 2023: 01/01: Pagamento de R$48.000 a título de aluguel antecipado de dois anos do consultório, para uso imediato, apropriado mensalmente de forma linear. 02/01: Pagamento de R$15.000 referente à dívida com fornecedor, por compra realizada e recebida no ano anterior. 31/12: Constatação de que a receita com atendimentos no ano foi de R$500.000. Os custos com os serviços prestados foram de R$120.000. Assinale a opção que indica o resultado antes do imposto de renda apurado pelo consultório, em relação ao ano de 2023, sem considerar a incidência de impostos:
->
-> - A) R$317.000.
->
-> - B) R$332.000.
->
-> - C) R$341.000.
->
-> - D) R$356.000.
->
-> - E) R$380.000.
->
-> **Gabarito:** D
->
-> **Resolução**
->
-> ⚖️ **Item 27** · NBC TG 26
->
-> 📌 O resultado deduz da receita os custos e só ==um ano de aluguel==, e não ~~o valor total antecipado nem a dívida paga~~.
->
-> 🔑 aluguel antecipado · dívida com fornecedor · receita com atendimentos · resultado antes do imposto
->
-> 🪤 Pagar dívida antiga mexe no caixa e no passivo, não no resultado.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; deduz o aluguel dos dois anos e o pagamento ao fornecedor.
->
-> - Letra B: Errada; deduz os dois anos de aluguel, quando cabe apenas um.
->
-> - Letra C: Errada; deduz indevidamente o pagamento ao fornecedor.
->
-> - Letra E: Errada; deduz só os custos e ignora o aluguel do ano.
->
-> 💡 500 − 120 − 24 = 356 (em mil).
 >
 
 > **Pegadinha provável:** O exame é anual, mas o serviço foi prestado em janeiro e não deve ser diluído nos doze meses.
@@ -14936,16 +8979,6 @@ A entidade deve apresentar na demonstração das mutações do patrimônio líqu
 > 🔑 dividendos · distribuição aos proprietários · Mutações do Patrimônio Líquido · Notas Explicativas
 >
 > 🪤 Dividendo é distribuição aos sócios, não despesa, por isso fica fora do resultado.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; dividendos a sócios não integram a demonstração do resultado.
->
-> - Letra B: Errada; admite o resultado e exclui as notas explicativas.
->
-> - Letra C: Errada; admite o resultado e exclui a demonstração das mutações.
->
-> - Letra E: Errada; inclui a demonstração do resultado, que não recebe essa informação.
 >
 > 💡 Dividendo: DMPL ou notas.
 >
@@ -14983,16 +9016,6 @@ Transações de investimento e financiamento que não envolvem o uso de caixa ou
 >
 > 🪤 A palavra venda sugere resultado, mas negócios com ações próprias não geram receita.
 >
-> ⚠️ ERROS
->
-> - Letra B: Errada; venda de ações próprias não transita pelo resultado.
->
-> - Letra C: Errada; o resultado não registra transações com instrumentos patrimoniais próprios.
->
-> - Letra D: Errada; o pagamento em imobilizado não movimenta caixa.
->
-> - Letra E: Errada; não há efeito no resultado nem no caixa.
->
 > 💡 Ação própria mexe no PL; sem dinheiro, fora da DFC.
 >
 
@@ -15014,49 +9037,12 @@ II - (revogado). (Parágrafo com redação dada pela Lei nº 11.941, de 27/5/200
 
 § 4º As demonstrações financeiras serão assinadas pelos administradores e por contabilistas legalmente habilitados.
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+§ 5º As normas expedidas pela Comissão de Valores Mobiliários a que se refere o § 3º deste artigo deverão ser elaboradas em consonância com os padrões internacionais de contabilidade adotados nos principais mercados de valores mobiliários. (Parágrafo acrescido pela Lei nº 11.638, de 28/12/2007)
 
+§ 6º As companhias fechadas poderão optar por observar as normas sobre demonstrações financeiras expedidas pela Comissão de Valores Mobiliários para as companhias abertas. (Parágrafo acrescido pela Lei nº 11.638, de 28/12/2007)
 
-> **Como já foi cobrado — FGV / 2024**
->
-> A Cia Lua foi constituída em 01/12/2023. Os seguintes fatos aconteceram no mês de sua constituição: 01/12: Os sócios integralizaram R$200.000 em capital social, sendo R$100.000 em dinheiro e R$100.000 em estoque. 01/12: Pagamento de R$24.000 referente a aluguel antecipado de um ano, apropriado linearmente a partir desta data. 31/12: Reconhecimento da venda de todo o estoque por R$240.000. Metade do valor foi recebida em dezembro e o restante tem recebimento previsto para fevereiro de 2024. A inadimplência é estimada em 2%. 31/12: Reconhecimento de despesas de salários, no valor de R$18.000 para pagamento no mês seguinte. 31/12: Reconhecimento e pagamento de despesas gerais no valor de R$12.000. Assinale a opção que indica o resultado apurado em 31/12/2023, sem considerar a incidência de impostos.
->
-> - A) R$93.200.
->
-> - B) R$95.600.
->
-> - C) R$103.200.
->
-> - D) R$105.600.
->
-> - E) R$108.000.
->
-> **Gabarito:** D
->
-> **Resolução**
->
-> ⚖️ **Art. 177** · Lei 6.404/1976
->
-> 📌 Pelo regime de competência, o resultado é de ==R$ 105.600==, com um mês de aluguel e perda estimada sobre o saldo a receber, e não ~~o aluguel anual~~.
->
-> 🔑 aluguel antecipado · inadimplência · salários · resultado
->
-> 🪤 A perda de 2% incide só sobre os R$ 120.000 a receber, e do aluguel entra apenas um mês.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; o valor não resulta da apropriação correta, pois a competência leva a R$ 105.600.
->
-> - Letra B: Errada; reflete o reconhecimento de doze meses de aluguel sobre a base de R$ 105.600, com diferença de R$ 10.000 não sustentada pelos dados.
->
-> - Letra C: Errada; a perda estimada teria sido calculada sobre toda a venda, e não só sobre o saldo a receber.
->
-> - Letra E: Errada; desconsidera a perda estimada de R$ 2.400.
->
-> 💡 240.000 − 100.000 − 2.000 − 2.400 − 18.000 − 12.000.
->
+§ 7º (Revogado pela Medida Provisória nº 449, de 3/12/2008, convertida na Lei nº 11.941, de 27/5/2009)
 
-> **Pegadinha provável:** A perda de 2% incide só sobre os R$ 120.000 a receber, e do aluguel entra apenas um mês.
 
 **Art. 82 · NBC TG 26**
 
@@ -15082,87 +9068,70 @@ Além dos itens requeridos em outras normas, a demonstração do resultado do pe
 
 (ea) um único valor para o total de operações descontinuadas (ver a NBC TG 31);
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+(f) em atendimento à legislação societária brasileira vigente na data da emissão desta Norma, a demonstração do resultado deve incluir ainda as seguintes rubricas:
 
+(i) custo dos produtos, das mercadorias e dos serviços vendidos;
 
-> **Como já foi cobrado — FGV / 2024**
->
-> De acordo com a NBC TG 26 (R5) – Apresentação das Demonstrações Contábeis, além dos itens requeridos em outras normas, a demonstração do resultado do período deve incluir as rubricas a seguir, com exceção de uma. Assinale-a.
->
-> - A) Custos de financiamento.
->
-> - B) Distribuição do resultado do período.
->
-> - C) Parcela dos resultados de empresas investidas reconhecida por meio do método da equivalência patrimonial.
->
-> - D) Ganhos e perdas decorrentes do desreconhecimento de ativos financeiros mensurados pelo custo amortizado.
->
-> **Gabarito:** B
->
-> **Resolução**
->
-> ⚖️ **Item 82** · NBC TG 26
->
-> 📌 A ==distribuição do resultado== não é rubrica da demonstração do resultado, e não se confunde com ~~custos de financiamento~~.
->
-> 🔑 demonstração do resultado do período · Distribuição do resultado · equivalência patrimonial · Custos de financiamento
->
-> 🪤 A questão pede a exceção; destinar o lucro é diferente de apurá-lo.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; custos de financiamento são rubrica exigida no resultado.
->
-> - Letra C: Errada; a parcela da equivalência patrimonial é rubrica exigida.
->
-> - Letra D: Errada; esses ganhos e perdas têm apresentação exigida no resultado.
->
-> 💡 Distribuir lucro é assunto da DMPL.
->
+(ii) ==lucro bruto==;
 
-> **Pegadinha provável:** A questão pede a exceção; destinar o lucro é diferente de apurá-lo.
+(iii) despesas com vendas, gerais, administrativas e outras despesas e receitas operacionais;
+
+(iv) resultado antes das receitas e despesas financeiras;
+
+(v) resultado antes dos tributos sobre o lucro;
+
+(vi) resultado líquido do período. (Alterado pela NBC TG 26 (R2)) (d)
+
 
 **Art. 104 · NBC TG 26**
 
 As entidades que classifiquem os gastos por função devem divulgar informação adicional sobre a natureza das despesas, incluindo as despesas de depreciação e de amortização e as despesas com benefícios aos empregados.
 
 
-> **Como já foi cobrado — FGV / 2024**
->
-> Uma sociedade empresária elaborou a seguinte Demonstração do Resultado do Exercício: Receita de Vendas 100.000 Custo dos produtos e serviços vendidos -50.000 Lucro bruto 50.000 Outras receitas 20.000 Despesas de vendas -5.000 Despesas administrativas -10.000 Outras despesas -12.000 Resultado antes dos tributos 43.000 De acordo com a NBC TG 26 (R5) – APRESENTAÇÃO DAS DEMONSTRAÇÕES CONTÁBEIS, a demonstração é elaborada de acordo com o método da
->
-> - A) função da despesa e não é necessária divulgação adicional.
->
-> - B) natureza da despesa e não é necessária divulgação adicional.
->
-> - C) função da despesa e a sociedade empresária deve divulgar informação adicional sobre a natureza das despesas.
->
-> - D) natureza da despesa e a sociedade empresária deve divulgar informação adicional sobre a função das despesas.
->
-> **Gabarito:** C
->
-> **Resolução**
->
-> ⚖️ **Item 104** · NBC TG 26
->
-> 📌 A DRE usa o método da ==função da despesa== e exige informação adicional sobre a natureza, e não ~~dispensa a divulgação~~.
->
-> 🔑 Custo dos produtos · função da despesa · natureza das despesas · informação adicional
->
-> 🪤 Identificar o método da função não basta: falta lembrar da divulgação adicional.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; o método da função exige informação adicional sobre a natureza.
->
-> - Letra B: Errada; as despesas estão separadas por função, e não por natureza.
->
-> - Letra D: Errada; o método usado é o da função, o que inverte a exigência.
->
-> 💡 Custo, vendas e administrativas: função; contar a natureza em nota.
->
+**Art. 68 · NBC TG 27**
 
-> **Pegadinha provável:** Identificar o método da função não basta: falta lembrar da divulgação adicional.
+Ganhos ou perdas decorrentes da baixa de um item do ativo imobilizado devem ser reconhecidos no resultado quando o item é baixado (a menos que a NBC TG 06 exija de outra forma em operação de venda e leaseback). Os ganhos não devem ser classificados como receita de venda.
+
+
+**Art. 12 · NBC TG 27**
+
+Segundo o princípio de reconhecimento do item 7, a entidade não reconhece no valor contábil de um item do ativo imobilizado os custos da manutenção periódica do item. Pelo contrário, esses custos são reconhecidos no resultado quando incorridos. Os custos da manutenção periódica são principalmente os custos de mão-de-obra e de produtos consumíveis, e podem incluir o custo de pequenas peças. A finalidade desses gastos é muitas vezes descrita como sendo para “reparo e manutenção” de item do ativo imobilizado.
+
+
+**Art. 11 · NBC TG 16**
+
+O custo de aquisição dos estoques compreende o preço de compra, os impostos de importação e outros tributos (exceto os recuperáveis perante o fisco), bem como os custos de transporte, seguro, manuseio e outros diretamente atribuíveis à aquisição de produtos acabados, materiais e serviços. Descontos comerciais, abatimentos e outros itens semelhantes devem ser deduzidos na determinação do custo de aquisição. (Redação dada pela Resolução CFC nº. 1.273/10) Custos de transformação
+
+
+**Art. 10 · NBC TG 16**
+
+O valor de custo do ==estoque== deve incluir todos os custos de aquisição e de transformação, bem como outros custos incorridos para trazer os estoques à sua condição e localização atuais. Custos de aquisição
+
+
+**Art. 103 · NBC TG 26**
+
+A segunda forma de análise é o método da função da ==despesa== ou do ”custo dos produtos e serviços vendidos”, classificando-se as despesas de acordo com a sua função como parte do custo dos produtos ou serviços vendidos ou, por exemplo, das despesas de distribuição ou das atividades administrativas. No mínimo, a entidade divulga o custo dos produtos e serviços vendidos segundo esse método separadamente das outras despesas. Esse método pode proporcionar informação mais relevante aos usuários do que a classificação de gastos por natureza, mas a alocação de despesas às funções pode exigir alocações arbitrárias e envolver considerável julgamento. Um exemplo de classificação que utiliza o método da função da ==despesa== é a seguinte: Receitas X Custo dos produtos e serviços vendidos (X) ==Lucro bruto== X Outras receitas X Despesas de vendas (X) Despesas administrativas (X) Outras despesas (X) Resultado antes dos tributos X
+
+
+**Art. 12 · NBC TG 07**
+
+Uma subvenção governamental deve ser reconhecida como receita ao longo do período e confrontada com as despesas que pretende compensar, em base sistemática, desde que atendidas as condições desta Norma. A subvenção governamental não pode ser creditada diretamente no patrimônio líquido.
+
+
+**Art. 47 · NBC TG 47**
+
+A entidade deve considerar os termos do contrato e suas práticas de negócios usuais para determinar o preço da transação. O preço da transação é o valor da contraprestação à qual a entidade espera ter direito em troca da transferência dos bens ou serviços prometidos ao cliente, excluindo quantias cobradas em nome de terceiros (por exemplo, alguns impostos sobre vendas). A contraprestação prometida em contrato com o cliente pode incluir valores fixos, valores variáveis ou ambos.
+
+
+**Art. 55 · NBC TG 27**
+
+A depreciação do ativo se inicia quando este está disponível para uso, ou seja, quando está no local e em condição de funcionamento na forma pretendida pela administração. A depreciação de um ativo deve cessar na data em que o ativo é classificado como mantido para venda (ou incluído em um grupo de ativos classificado como mantido para venda de acordo com a NBC TG 31) ou, ainda, na data em que o ativo é baixado, o que ocorrer primeiro. Portanto, a depreciação não cessa quando o ativo se torna ocioso ou é retirado do uso normal, a não ser que o ativo esteja totalmente depreciado. No entanto, de acordo com os métodos de depreciação pelo uso, a ==despesa== de depreciação pode ser zero enquanto não houver produção.
+
+
+**Art. 46 · NBC TG 47**
+
+Quando (ou à medida que) uma obrigação de performance for satisfeita, a entidade deve reconhecer como receita o valor do preço da transação (o qual exclui estimativas de contraprestação variável que sejam restringidas de acordo com os itens 56 a 58), o qual deve ser alocado a essa obrigação de performance. Determinação do preço da transação
+
 
 **Palavras-chave:** lucro bruto · inadimplência · receita bruta · receita líquida · receita de vendas · estoque · despesa · receita bruta de vendas
 
@@ -15269,54 +9238,7 @@ d) (Revogada pela Lei nº 11.638, de 28/12/2007)
 >
 > 🪤 A conta não é reserva, por isso não entra no limite das reservas de lucros.
 >
-> ⚠️ ERROS
->
-> - Letra B: Errada; conta do patrimônio líquido não tem vida útil nem amortização.
->
-> - Letra C: Errada; o teste de recuperabilidade se aplica a ativos.
->
-> - Letra D: Errada; o saldo não é incorporado para formar reserva de lucros a realizar.
->
-> - Letra E: Errada; não é reserva de lucros e fica fora desse limite.
->
 > 💡 Ajuste espera a realização para ir ao resultado.
->
-
-> **Como já foi cobrado — FGV / 2024**
->
-> Uma entidade possui, entre seus ativos, instrumentos financeiros, que são mensurados pelo valor justo por meio de outros resultados abrangentes. Em 2023, o valor justo desses instrumentos financeiros aumentou em R$50.000. A contrapartida desse aumento é apresentada na seguinte conta:
->
-> - A) Reserva de lucros no Balanço Patrimonial.
->
-> - B) Reserva de capital no Balanço Patrimonial.
->
-> - C) Ajustes de avaliação patrimonial no Balanço Patrimonial.
->
-> - D) Receitas financeiras na Demonstração do Resultado do Exercício.
->
-> - E) Receitas operacionais na Demonstração do Resultado do Exercício.
->
-> **Gabarito:** C
->
-> **Resolução**
->
-> ⚖️ **Art. 182** ▸ **§ 3º** · Lei 6.404/1976
->
-> 📌 A variação de valor justo por outros resultados abrangentes vai para ==Ajustes de avaliação patrimonial==, e não ~~para o resultado~~.
->
-> 🔑 valor justo · outros resultados abrangentes · Ajustes de avaliação patrimonial · contrapartida
->
-> 🪤 O aumento de valor é ganho ainda não realizado e não passa agora pelo resultado.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; reservas de lucros vêm de lucros que passaram pelo resultado.
->
-> - Letra B: Errada; reservas de capital não registram variação de valor justo.
->
-> - Letra D: Errada; nessa categoria a variação de valor justo não vai para o resultado.
->
-> - Letra E: Errada; o ganho não é receita operacional nem transita pelo resultado nesse momento.
 >
 
 > **Pegadinha provável:** A conta não é reserva, por isso não entra no limite das reservas de lucros.
@@ -15349,14 +9271,6 @@ A escolha entre o método da função das despesas e o método da natureza das d
 > 🔑 resultado abrangente · natureza da despesa · função das despesas · itens extraordinários
 >
 > 🪤 Recompra de ações é transação com sócios: reduz o patrimônio líquido sem afetar o resultado abrangente.
->
-> ⚠️ ERROS
->
-> - Letra B: Errada; recompra de ações não afeta o resultado abrangente, o texto descreve o método da função e não há itens extraordinários.
->
-> - Letra C: Errada; inclui a afirmativa III, que troca o método da natureza pelo da função.
->
-> - Letra D: Errada; inclui a recompra de ações e os itens extraordinários, ambos incorretos.
 >
 > 💡 Transação com sócio não é resultado; extraordinário não existe.
 >
@@ -15410,16 +9324,6 @@ A entidade deve apresentar a demonstração das mutações do ==patrimônio líq
 >
 > 🪤 A reclassificação para o resultado e o aumento de capital com reservas não são riqueza nova.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; o valor não corresponde ao lucro menos as saídas para os sócios.
->
-> - Letra C: Errada; o valor não corresponde às transações que alteram o total do patrimônio.
->
-> - Letra D: Errada; deduz só os dividendos e ignora as ações próprias.
->
-> - Letra E: Errada; soma a capitalização de reservas, que não altera o total.
->
 > 💡 100 − 20 − 30 = 50 (em mil).
 >
 
@@ -15427,7 +9331,35 @@ A entidade deve apresentar a demonstração das mutações do ==patrimônio líq
 
 **Art. 7 · NBC TG 26**
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+Os termos abaixo são utilizados nesta norma com os seguintes significados: Demonstrações contábeis de propósito geral (referidas simplesmente como demonstrações contábeis) são aquelas cujo propósito reside no atendimento das necessidades informacionais de usuários externos que não se encontram em condições de requerer relatórios especificamente planejados para atender às suas necessidades peculiares. Aplicação impraticável – A aplicação de um requisito é impraticável quando a entidade não pode aplicá-lo depois de ter feito todos os esforços razoáveis nesse sentido. Práticas contábeis brasileiras compreendem a legislação societária brasileira, as Normas Brasileiras de Contabilidade, emitidas pelo Conselho Federal de Contabilidade, os pronunciamentos, as interpretações e as orientações emitidos pelo CPC e homologados pelos órgãos reguladores, e práticas adotadas pelas entidades em assuntos não regulados, desde que atendam à NBC TG ESTRUTURA CONCEITUAL – Estrutura Conceitual para Relatório Financeiro emitida pelo CFC e, por conseguinte, em consonância com as normas contábeis internacionais. (Redação alterada pela Resolução CFC n.º 1.376/11) (Eliminada pela Revisão NBC 04) Material – A informação é material se sua omissão, distorção ou obscuridade pode influenciar, de modo razoável, decisões que os usuários primários das demonstrações contábeis de propósito geral tomam como base nessas demonstrações contábeis, que fornecem informações financeiras sobre relatório específico da entidade. A materialidade depende da natureza ou magnitude da informação, ou de ambas. A entidade avalia se a informação, individualmente ou em combinação com outra informação, é material no contexto das suas demonstrações contábeis tomadas como um todo. A informação é obscura se for comunicada de forma que teria efeito semelhante, para os usuários primários das demonstrações contábeis, à omissão ou ao erro dessa informação. Seguem-se exemplos de circunstâncias que podem resultar na ocultação de informações relevantes:
+
+(a) as informações relativas ao item, transação ou outro evento relevante são divulgadas nas demonstrações contábeis, mas a linguagem utilizada é vaga ou pouco clara;
+
+(b) as informações relativas ao item, transação ou outro evento relevante estão dispersas nas demonstrações contábeis;
+
+(c) itens distintos, transações ou outros eventos são agregados de forma inadequada;
+
+(d) itens similares, transações ou outros eventos são desagregados inadequadamente; e
+
+(e) a compreensibilidade das demonstrações contábeis é reduzida como resultado de informações materiais ocultas por informações imateriais, na medida em que o usuário principal não consegue determinar quais informações são relevantes. Avaliar se poderia ser razoavelmente esperado que a informação influencie as decisões tomadas pelos usuários primários das demonstrações contábeis para fins gerais de entidade específica requer que a entidade considere as características desses usuários e, ao mesmo tempo, considere as próprias circunstâncias da entidade. Muitos investidores, mutuantes e outros credores existentes e potenciais não podem exigir que a entidade que reporta forneça informações diretamente a eles e devem confiar nas demonstrações contábeis para fins gerais para grande parte das informações financeiras de que precisam. Consequentemente, eles são os usuários primários para os quais as demonstrações contábeis para fins gerais são direcionadas. As demonstrações contábeis são elaboradas para usuários que tenham conhecimento razoável das atividades econômicas e de negócios e que revisem e analisem as informações com diligência. Às vezes, até mesmo usuários bem informados e diligentes podem precisar buscar ajuda de consultor para entender às informações sobre fenômenos econômicos complexos. (Incluída pela Revisão NBC 04) Notas explicativas contêm informação adicional em relação à apresentada nas demonstrações contábeis. As notas explicativas oferecem descrições narrativas ou segregações e aberturas de itens divulgados nessas demonstrações e informação acerca de itens que não se enquadram nos critérios de reconhecimento nas demonstrações contábeis. ==Outros resultados abrangentes== compreendem itens de receita e despesa (incluindo ajustes de reclassificação), que não são reconhecidos na demonstração do resultado como requerido ou permitido pelas normas, interpretações e comunicados emitidos pelo CFC. Os componentes dos ==outros resultados abrangentes== incluem:
+
+(a) variações na reserva de reavaliação quando permitidas legalmente (ver a NBC TG 27 – Ativo Imobilizado e a NBC TG 04 – Ativo Intangível);
+
+(b) ganhos e perdas atuariais em planos de pensão com benefício definido reconhecidos conforme item 93A da NBC TG 33 – Benefícios a Empregados;
+
+(c) ganhos e perdas derivados de conversão de demonstrações contábeis de operações no exterior (ver a NBC TG 02 – Efeitos das Mudanças nas Taxas de Câmbio e Conversão de Demonstrações Contábeis); (Redação alterada pela Resolução CFC n.º 1.376/11)
+
+(d) ganhos e perdas resultantes de investimentos em instrumentos patrimoniais designados ao ==valor justo== por meio de ==outros resultados abrangentes==, de acordo com o item 5.7.5 da NBC TG 48 – Instrumentos Financeiros; (Alterada pela NBC TG 26 (R5))
+
+(da) ganhos e perdas em ativos financeiros mensurados ao ==valor justo== por meio de ==outros resultados abrangentes==, de acordo com o item 4.1.2A da NBC TG 48; (Incluída pela NBC TG 26 (R5)) (Redação alterada pela Resolução CFC n.º 1.376/11)
+
+(e) parcela efetiva de ganhos e perdas de instrumentos de hedge em operação de hedge de fluxo de caixa e os ganhos e perdas em instrumentos de hedge que protegem investimentos em instrumentos patrimoniais mensurados ao ==valor justo== por meio de ==outros resultados abrangentes==, de acordo com o item 5.7.5 da NBC TG 48 (ver Capítulo 6 da NBC TG 48); (Alterada pela NBC TG 26 (R5))
+
+(f) para passivos específicos designados como ao ==valor justo== por meio do resultado, o valor da alteração no ==valor justo== que for atribuível a alterações no risco de crédito do passivo (ver item 5.7.7 da NBC TG 48); (Incluída pela NBC TG 26 (R5))
+
+(g) alteração no valor temporal de opções quando separar o valor intrínseco e o valor temporal do contrato de opção e designar como instrumento de hedge somente as alterações no valor intrínseco (ver Capítulo 6 da NBC TG 48); e (Incluída pela NBC TG 26 (R5))
+
+(h) alteração no valor dos elementos a termo de contratos a termo ao separar o elemento a termo e o elemento à vista de contrato a termo e designar, como instrumento de hedge, somente as alterações no elemento à vista, e alterações no valor do spread com base na moeda estrangeira de instrumento financeiro ao excluí-lo da designação desse instrumento financeiro como instrumento de hedge (ver Capítulo 6 da NBC TG 48). (Incluída pela NBC TG 26 (R5)) Proprietário é o detentor de instrumentos classificados como patrimoniais (de capital próprio, no ==patrimônio líquido==). Resultado do período é o total das receitas deduzido das despesas, exceto os itens reconhecidos como ==outros resultados abrangentes== no ==patrimônio líquido==. Ajuste de reclassificação é o valor reclassificado para o resultado no período corrente que foi inicialmente reconhecido como outros resultados abrangentes no período corrente ou em período anterior. Resultado abrangente é a mutação que ocorre no patrimônio líquido durante um período que resulta de transações e outros eventos que não derivados de transações com os sócios na sua qualidade de proprietários. Resultado abrangente compreende todos os componentes da “demonstração do resultado” e da “demonstração dos outros resultados abrangentes”.
 
 
 > **Como já foi cobrado (questão inédita)**
@@ -15455,18 +9387,6 @@ A entidade deve apresentar a demonstração das mutações do ==patrimônio líq
 > 🔑 resultado abrangente · outros resultados abrangentes · resultado líquido · transações com sócios
 >
 > 🪤 Somar o capital integralizado ao resultado abrangente.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; ignora os outros resultados abrangentes, que compõem o resultado abrangente.
->
-> - Letra B: Errada; inclui a integralização de capital, que é transação com os sócios na qualidade de proprietários.
->
-> - Letra C: Errada; considera apenas os outros resultados abrangentes, omitindo o resultado líquido.
->
-> - Letra E: Errada; soma o resultado líquido à integralização de capital, que não integra o resultado abrangente.
->
-> ⚠️ Vigência: a NBC TG 26 vale em 2026; a NBC TG 51 (IFRS 18) muda a estrutura da demonstração do resultado a partir de 2027.
 >
 > 💡 Abrangente = lucro + OCI; sócio fica de fora.
 >
@@ -15508,18 +9428,6 @@ Os componentes dos ==outros resultados abrangentes== podem ser apresentados:
 >
 > 🪤 Achar que só há uma forma de apresentar o efeito tributário do OCI.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; a norma admite as duas formas de apresentação.
->
-> - Letra B: Errada; a norma admite também a apresentação líquida dos tributos.
->
-> - Letra C: Errada; o efeito tributário relativo aos componentes de OCI é apresentado ou divulgado conforme a norma.
->
-> - Letra D: Errada; a entidade deve divulgar o efeito tributário relativo a cada componente do OCI.
->
-> ⚠️ Vigência: a NBC TG 26 vale em 2026; a NBC TG 51 (IFRS 18) muda a estrutura da demonstração do resultado a partir de 2027.
->
 > 💡 OCI líquido de imposto ou bruto com imposto em linha única.
 >
 
@@ -15530,96 +9438,10 @@ Os componentes dos ==outros resultados abrangentes== podem ser apresentados:
 Algumas normas, interpretações e comunicados especificam se e quando itens anteriormente registrados como ==outros resultados abrangentes== devem ser reclassificados para o resultado do período. Essas reclassificações são referidas nesta norma como ajustes de reclassificação. Tais ajustes de reclassificação são incluídos no respectivo componente de ==outros resultados abrangentes== no período em que o ajuste é reclassificado para o ==resultado líquido== do período. Esse ganho pode ter sido reconhecido como ganho não realizado em outros resultados abrangentes do período corrente ou de períodos anteriores. Dessa forma, os ganhos não realizados devem ser deduzidos dos outros resultados abrangentes no período em que os ganhos realizados são reconhecidos no resultado líquido do período, evitando que esse mesmo ganho seja reconhecido em duplicidade. (Alterado pela NBC TG 26 (R5))
 
 
-> **Como já foi cobrado (questão inédita)**
->
-> Em 20X0, a Cia. Iota reconheceu em outros resultados abrangentes um ganho não realizado de R$ 30.000. Em 20X1, esse ganho foi realizado e reclassificado para o resultado do período. O resultado líquido de 20X1, já incluindo o ganho realizado de R$ 30.000, foi de R$ 130.000, e a companhia reconheceu, ainda, novo ganho de R$ 10.000 em outros resultados abrangentes no ano. O resultado abrangente total de 20X1 foi:
->
-> - A) R$ 110.000.
->
-> - B) R$ 140.000.
->
-> - C) R$ 130.000.
->
-> - D) R$ 100.000.
->
-> - E) R$ 160.000.
->
-> **Gabarito:** A
->
-> **Resolução**
->
-> ⚖️ **Item 93** · NBC TG 26
->
-> 📌 O ==ajuste de reclassificação== reduz o OCI do período quando o ganho passa ao resultado: OCI = 10.000 − 30.000 = −20.000; resultado abrangente = 130.000 − 20.000 = 110.000.
->
-> 🔑 ajuste de reclassificação · ganho realizado · outros resultados abrangentes · duplicidade
->
-> 🪤 Contar duas vezes o ganho: no resultado e de novo no OCI.
->
-> ⚠️ ERROS
->
-> - Letra B: Errada; soma o novo ganho de OCI ao resultado, mas ignora a dedução do ajuste de reclassificação.
->
-> - Letra C: Errada; considera apenas o resultado líquido, omitindo os componentes de OCI do ano.
->
-> - Letra D: Errada; deduz a reclassificação, mas esquece o novo ganho de R$ 10.000 em OCI.
->
-> - Letra E: Errada; soma a reclassificação em vez de deduzi-la dos outros resultados abrangentes.
->
-> ⚠️ Vigência: a NBC TG 26 vale em 2026; a NBC TG 51 (IFRS 18) muda a estrutura da demonstração do resultado a partir de 2027.
->
-> 💡 O que entra no resultado sai do OCI; o total não duplica.
->
-
-> **Pegadinha provável:** Contar duas vezes o ganho: no resultado e de novo no OCI.
-
 **Art. 88 · NBC TG 26**
 
 Todos os itens de receitas e despesas reconhecidos no período devem ser incluídos no ==resultado líquido== do período a menos que uma ou mais normas, interpretações e comunicados técnicos requeiram ou permitam procedimento distinto. (Redação alterada pela Resolução CFC n.º 1.376/11)
 
-
-> **Como já foi cobrado (questão inédita)**
->
-> De acordo com a NBC TG 26, os itens de receitas e despesas reconhecidos no período devem ser:
->
-> - A) incluídos sempre em outros resultados abrangentes, transferindo-se ao resultado somente na baixa.
->
-> - B) incluídos no resultado apenas quando realizados em caixa.
->
-> - C) incluídos no resultado ou diretamente no patrimônio líquido, a critério da administração.
->
-> - D) incluídos no resultado líquido do período, a menos que uma ou mais normas, interpretações e comunicados requeiram ou permitam procedimento distinto.
->
-> - E) excluídos do resultado sempre que forem materiais, sendo levados aos outros resultados abrangentes.
->
-> **Gabarito:** D
->
-> **Resolução**
->
-> ⚖️ **Item 88** · NBC TG 26
->
-> 📌 Regra geral: toda receita e despesa vai ao ==resultado líquido==, salvo norma que ==requeira ou permita== tratamento distinto.
->
-> 🔑 resultado líquido · receitas e despesas · exceção por norma · outros resultados abrangentes
->
-> 🪤 Imaginar que a administração escolhe entre resultado e OCI.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; a regra geral é o resultado líquido; o OCI é exceção prevista em norma.
->
-> - Letra B: Errada; a norma não condiciona a inclusão no resultado à realização em caixa.
->
-> - Letra C: Errada; a exceção depende de requisito ou permissão de norma, não de escolha livre.
->
-> - Letra E: Errada; a materialidade não é critério para excluir itens do resultado.
->
-> ⚠️ Vigência: a NBC TG 26 vale em 2026; a NBC TG 51 (IFRS 18) muda a estrutura da demonstração do resultado a partir de 2027.
->
-> 💡 Padrão é DRE; OCI só com autorização de norma.
->
-
-> **Pegadinha provável:** Imaginar que a administração escolhe entre resultado e OCI.
 
 **Palavras-chave:** outros resultados abrangentes · ajustes de avaliação patrimonial · resultado abrangente · resultado líquido · valor justo · contrapartida · resultado do exercício · patrimônio líquido
 
@@ -15721,56 +9543,7 @@ A entidade deve apresentar a demonstração das ==mutações do patrimônio líq
 >
 > 🪤 O Balanço mostra o saldo final do capital, mas não explica a movimentação.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; apresenta a posição final, não a movimentação.
->
-> - Letra B: Errada; o uso de reservas não é receita nem despesa.
->
-> - Letra C: Errada; não há movimentação de caixa.
->
-> - Letra D: Errada; trata da geração e distribuição de riqueza, não de capitalização de reservas.
->
 > 💡 Movimentou conta do PL: olhe a DMPL.
->
-
-> **Como já foi cobrado — FGV / 2026**
->
-> Em 31/12/2025, uma entidade apresentou lucro de R$ 180.000. Um analista desejava obter informações sobre a parcela do lucro que seria reinvestida na entidade, suas apropriações e distribuições. Para isso, é necessário analisar a seguinte demonstração
->
-> - A) Balanço Patrimonial.
->
-> - B) Demonstração do Resultado.
->
-> - C) Demonstração dos Fluxos de Caixa.
->
-> - D) Demonstração do Valor Adicionado.
->
-> - E) Demonstração das Mutações do Patrimônio Líquido.
->
-> **Gabarito:** E
->
-> **Resolução**
->
-> ⚖️ **Item 106** · NBC TG 26
->
-> 📌 A destinação do lucro, com reinvestimento, apropriações e distribuições, aparece na ==DMPL==, e não ~~na demonstração do resultado~~.
->
-> 🔑 lucro · reinvestida · apropriações · distribuições
->
-> 🪤 A DRE apura o lucro, mas não mostra o destino dele.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; mostra os saldos, sem detalhar a destinação do lucro.
->
-> - Letra B: Errada; apura o lucro, mas não evidencia as destinações.
->
-> - Letra C: Errada; mostra apenas movimentações de caixa.
->
-> - Letra D: Errada; evidencia a distribuição da riqueza, sem detalhar as reservas do patrimônio líquido.
->
-> 💡 DRE apura; DMPL destina.
 >
 
 > **Pegadinha provável:** O Balanço mostra o saldo final do capital, mas não explica a movimentação.
@@ -15816,54 +9589,7 @@ III - as transferências para ==reservas==, os ==dividendos==, a parcela dos luc
 >
 > 🪤 O balanço mostra saldos, e não a apuração nem a movimentação do lucro.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; o balanço não demonstra a distribuição dos dividendos como movimentação.
->
-> - Letra B: Errada; o balanço não apura o lucro, e a resultado não evidencia a distribuição.
->
-> - Letra C: Errada; a apuração do lucro é feita na demonstração do resultado.
->
-> - Letra E: Errada; o balanço apresenta saldos, não a apuração do resultado.
->
 > 💡 Apurou: DRE. Distribuiu: DMPL.
->
-
-> **Como já foi cobrado — FGV / 2026**
->
-> Uma entidade elaborava apenas a sua Demonstração dos Lucros ou Prejuízos Acumulados (DLPA). Após a emissão da NBC TG 26 (R5) – Apresentação das Demonstrações Contábeis, a entidade substituiu essa demonstração pela Demonstração das Mutações do Patrimônio Líquido (DMPL). Com relação às vantagens da DMPL quando comparada à DLPA, analise o que se afirma a seguir. I. Evidenciação de todas as contas do patrimônio líquido. II. Indicação da formação e utilização de todas as reservas. III. Acompanhamento das entradas e saídas de caixa. As informações incluídas pela DMPL, que não constam na DLPA, estão em
->
-> - A) I, somente.
->
-> - B) I e II, somente.
->
-> - C) I e III, somente.
->
-> - D) II e III, somente.
->
-> - E) I, II e III.
->
-> **Gabarito:** B
->
-> **Resolução**
->
-> ⚖️ **Art. 186** ▸ **§ 2º** · Lei 6.404/1976
->
-> 📌 A DMPL acrescenta à DLPA ==todas as contas== do patrimônio líquido e a formação e utilização de todas as reservas, e não ~~o movimento de caixa~~.
->
-> 🔑 todas as contas · reservas · DLPA · caixa
->
-> 🪤 Entradas e saídas de caixa pertencem à demonstração dos fluxos de caixa.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; omite a formação e a utilização das reservas.
->
-> - Letra C: Errada; inclui o fluxo de caixa e omite as reservas.
->
-> - Letra D: Errada; inclui o fluxo de caixa e omite a evidenciação das contas.
->
-> - Letra E: Errada; o fluxo de caixa não é informação da DMPL.
 >
 
 > **Pegadinha provável:** O balanço mostra saldos, e não a apuração nem a movimentação do lucro.
@@ -15899,56 +9625,7 @@ A entidade deve apresentar na demonstração das ==mutações do patrimônio lí
 >
 > 🪤 Dividendos declarados a pagar são passivo e não aumentam conta alguma da DMPL.
 >
-> ⚠️ ERROS
->
-> - Letra B: Errada; dividendos saem de lucros, não da reserva de capital no caso narrado.
->
-> - Letra C: Errada; o dividendo declarado vai para o passivo, fora da DMPL.
->
-> - Letra D: Errada; usa a reserva errada e trata o passivo como conta do patrimônio.
->
-> - Letra E: Errada; a declaração reduz o patrimônio líquido e aparece na demonstração.
->
 > 💡 Declarou: sai do PL e entra no passivo.
->
-
-> **Como já foi cobrado — FGV / 2024**
->
-> Um investidor deseja verificar o montante dos dividendos declarados por uma sociedade empresária ao longo dos anos, a fim de avaliar um possível investimento. A demonstração contábil mais indicada para essa análise é
->
-> - A) o Balanço Patrimonial.
->
-> - B) a Demonstração do Resultado do Exercício.
->
-> - C) a Demonstração das Mutações do Patrimônio Líquido.
->
-> - D) a Demonstração dos Fluxos de Caixa - método direto.
->
-> - E) a Demonstração dos Fluxos de Caixa - método indireto.
->
-> **Gabarito:** C
->
-> **Resolução**
->
-> ⚖️ **Item 107** · NBC TG 26
->
-> 📌 Os dividendos declarados são evidenciados na ==DMPL==, e não ~~nos fluxos de caixa, que mostram o que foi pago~~.
->
-> 🔑 dividendos declarados · investidor · Mutações do Patrimônio Líquido · Fluxos de Caixa
->
-> 🪤 Dividendo declarado não é o mesmo que dividendo pago.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; mostra saldos em uma data, sem a movimentação dos dividendos.
->
-> - Letra B: Errada; dividendos não são despesa do resultado.
->
-> - Letra D: Errada; registra dividendos pagos, não os declarados.
->
-> - Letra E: Errada; o método indireto também mostra apenas o efeito em caixa.
->
-> 💡 Declarado: DMPL. Pago: DFC.
 >
 
 > **Pegadinha provável:** Dividendos declarados a pagar são passivo e não aumentam conta alguma da DMPL.
@@ -16006,16 +9683,6 @@ b) os custos, despesas, encargos e perdas, pagos ou incorridos, correspondentes 
 >
 > 🪤 O balanço mostra saldos, e não a apuração nem a movimentação do lucro.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; o balanço não demonstra a distribuição dos dividendos como movimentação.
->
-> - Letra B: Errada; o balanço não apura o lucro, e a resultado não evidencia a distribuição.
->
-> - Letra C: Errada; a apuração do lucro é feita na demonstração do resultado.
->
-> - Letra E: Errada; o balanço apresenta saldos, não a apuração do resultado.
->
 > 💡 Apurou: DRE. Distribuiu: DMPL.
 >
 
@@ -16052,16 +9719,6 @@ Se a entidade readquire seus próprios instrumentos patrimoniais, esses instrume
 >
 > 🪤 Esquecer os custos de transação leva ao valor de R$10.000.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; transação com ações próprias não gera receita.
->
-> - Letra B: Errada; não há receita e os custos foram ignorados.
->
-> - Letra D: Errada; não desconta os custos de transação.
->
-> - Letra E: Errada; o ganho não é outro resultado abrangente.
->
 > 💡 Negócio com ações próprias não passa pela DRE: 90 − 4 − 80 = 6.
 >
 
@@ -16079,43 +9736,6 @@ II - o lucro, rendimento ou ganho líquidos em operações ou contabilização d
 
 § 2º A reserva de lucros a realizar somente poderá ser utilizada para pagamento do dividendo obrigatório e, para efeito do inciso III do art. 202, serão considerados como integrantes da reserva os lucros a realizar de cada exercício que forem os primeiros a serem realizados em dinheiro. (Parágrafo acrescido pela Lei nº 10.303, de 31/10/2001)
 
-
-> **Como já foi cobrado — FGV / 2024**
->
-> Em 2023 o patrimônio líquido de uma empresa teve redução de R$100.000. Assinale a opção que indica o evento que pode ter causado a redução.
->
-> - A) Compensação de prejuízos com Reservas.
->
-> - B) Reversão de reservas estatutárias para a conta de lucros acumulados.
->
-> - C) Venda de ações próprias, mantidas em tesouraria, pelo valor de aquisição.
->
-> - D) Reversão da Reserva de Lucros a Realizar para a conta Dividendos a pagar.
->
-> **Gabarito:** D
->
-> **Resolução**
->
-> ⚖️ **Art. 197** ▸ **§ 2º** · Lei 6.404/1976
->
-> 📌 Reduz o patrimônio líquido a reversão de reserva para ==Dividendos a pagar==, que é passivo, e não ~~as transferências entre contas do próprio patrimônio~~.
->
-> 🔑 redução · Reserva de Lucros a Realizar · Dividendos a pagar · tesouraria
->
-> 🪤 Compensações e reversões entre contas do patrimônio líquido não mudam o total.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; a compensação ocorre entre contas do patrimônio líquido.
->
-> - Letra B: Errada; a reversão apenas transfere valores dentro do patrimônio líquido.
->
-> - Letra C: Errada; a venda de ações em tesouraria aumenta o patrimônio líquido.
->
-> 💡 Foi para o passivo, o PL caiu.
->
-
-> **Pegadinha provável:** Compensações e reversões entre contas do patrimônio líquido não mudam o total.
 
 **Palavras-chave:** mutações do patrimônio líquido · reservas · dividendos · capital social · lucro líquido · reserva de capital · todas as contas · dlpa
 
@@ -16206,56 +9826,7 @@ De acordo com o ==método indireto==, o fluxo de caixa líquido advindo das ativ
 >
 > 🪤 A soma não significa que a depreciação gere dinheiro; ela apenas anula uma redução do lucro sem saída de caixa.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; no método indireto a despesa sem caixa é somada de volta.
->
-> - Letra B: Errada; ela afeta o lucro ajustado justamente por ser estornada.
->
-> - Letra D: Errada; a depreciação não é fluxo de investimento.
->
-> - Letra E: Errada; a depreciação não se relaciona com financiamento.
->
 > 💡 Despesa sem desembolso volta somando.
->
-
-> **Como já foi cobrado — FGV / 2026**
->
-> Ao analisar a Demonstração dos Fluxos de Caixa de uma sociedade empresária, elaborada pelo método indireto, foi possível observar que o resultado com a venda de equipamentos foi somado ao lucro líquido, para apurar o lucro ajustado. Pode-se constatar que
->
-> - A) a venda dos equipamentos foi realizada à vista.
->
-> - B) os equipamentos não haviam sido depreciados.
->
-> - C) os equipamentos foram vendidos no final do exercício.
->
-> - D) os equipamentos foram vendidos por valor menor ao contábil.
->
-> - E) a atividade fim da sociedade empresária é a venda de equipamentos.
->
-> **Gabarito:** D
->
-> **Resolução**
->
-> ⚖️ **Item 20** · NBC TG 03
->
-> 📌 Resultado de venda somado ao lucro no método indireto é uma ==perda==: o bem foi vendido ==abaixo do valor contábil==, e não ~~com ganho~~.
->
-> 🔑 método indireto · somado ao lucro líquido · venda de equipamentos · contábil
->
-> 🪤 O ajuste nada diz sobre o prazo de recebimento nem sobre a data da venda.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; o ajuste do resultado não revela se a venda foi à vista.
->
-> - Letra B: Errada; o ajuste não permite concluir que não houve depreciação.
->
-> - Letra C: Errada; a data da venda não se extrai do ajuste.
->
-> - Letra E: Errada; a venda ocasional de equipamentos não indica atividade fim.
->
-> 💡 Perda soma, ganho subtrai.
 >
 
 > **Pegadinha provável:** A soma não significa que a depreciação gere dinheiro; ela apenas anula uma redução do lucro sem saída de caixa.
@@ -16278,7 +9849,7 @@ Os fluxos de caixa advindos das atividades operacionais são basicamente derivad
 
 (g) recebimentos e pagamentos de caixa de contratos mantidos para negociação imediata ou disponíveis para venda futura.
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+(h) recebimentos de caixa de dividendos e recebimentos e pagamentos de caixa de juros conforme descrito nos itens 34B a 34D. (Incluído pela Revisão NBC 31) Algumas transações, como a venda de item do imobilizado, podem resultar em ganho ou perda, que é incluído na apuração do ==lucro líquido== ou prejuízo. Os fluxos de caixa relativos a tais transações são fluxos de caixa provenientes de atividades de ==investimento==. Entretanto, pagamentos em caixa para a produção ou a aquisição de ativos mantidos para aluguel a terceiros que, em sequência, são vendidos, conforme descrito no item 68A da NBC TG 27 – Ativo Imobilizado, são fluxos de caixa advindos das atividades operacionais. Os recebimentos de aluguéis e das vendas subsequentes de tais ativos são também fluxos de caixa das atividades operacionais.
 
 
 > **Como já foi cobrado — FGV / 2026**
@@ -16307,56 +9878,7 @@ Os fluxos de caixa advindos das atividades operacionais são basicamente derivad
 >
 > 🪤 A receita é de 2024 pela competência, mas o fluxo de caixa é de 2025.
 >
-> ⚠️ ERROS
->
-> - Letra B: Errada; investimento envolve ativos de longo prazo, não a prestação de serviços.
->
-> - Letra C: Errada; financiamento envolve capital próprio e empréstimos.
->
-> - Letra D: Errada; o recebimento de clientes se enquadra em uma das três atividades.
->
-> - Letra E: Errada; houve entrada de caixa em 2025, que deve ser apresentada.
->
 > 💡 DFC segue o dinheiro.
->
-
-> **Como já foi cobrado — FGV / 2025**
->
-> Em 01/01/2025, uma sociedade empresária que prestava serviços de perícia adquiriu, à vista, um computador para ser utilizado em sua atividade fim por R$ 12.000. Em 31/01/2025, a sociedade empresária reconheceu a despesa de depreciação do computador, de R$ 200, e a despesa de salários de R$ 5.000, com pagamento previsto para fevereiro. Além disso, pagou antecipadamente o aluguel do mês de fevereiro, que era de R$ 1.000. Na Demonstração dos Fluxos de Caixa da sociedade empresária, a atividade operacional consumiu, em janeiro, o seguinte montante:
->
-> - A) R$ 1.000.
->
-> - B) R$ 6.000.
->
-> - C) R$ 12.000.
->
-> - D) R$ 13.000.
->
-> - E) R$ 18.000.
->
-> **Gabarito:** A
->
-> **Resolução**
->
-> ⚖️ **Item 14** · NBC TG 03
->
-> 📌 No operacional de janeiro só há o ==aluguel pago antecipadamente==; o computador é investimento e os salários ainda não foram pagos.
->
-> 🔑 computador · depreciação · salários · aluguel
->
-> 🪤 Depreciação e salários a pagar são despesas sem saída de caixa no mês.
->
-> ⚠️ ERROS
->
-> - Letra B: Errada; inclui salários que só serão pagos em fevereiro.
->
-> - Letra C: Errada; o computador é consumo de investimento.
->
-> - Letra D: Errada; soma o computador ao aluguel no operacional.
->
-> - Letra E: Errada; soma investimento e salários não pagos.
->
-> 💡 Só conta o que saiu do caixa.
 >
 
 > **Pegadinha provável:** A receita é de 2024 pela competência, mas o fluxo de caixa é de 2025.
@@ -16373,7 +9895,15 @@ A apresentação em separado dos fluxos de caixa advindos das atividades de ==in
 
 (d) recebimentos de caixa provenientes da venda de instrumentos patrimoniais ou instrumentos de dívida de outras entidades e participações societárias em joint ventures (exceto aqueles recebimentos referentes aos títulos considerados como equivalentes de caixa e aqueles mantidos para negociação imediata ou futura). (Alterado pela Revisão NBC 31)
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+(e) adiantamentos em caixa e empréstimos feitos a terceiros (exceto aqueles adiantamentos e empréstimos feitos por instituição financeira). (Alterado pela Revisão NBC 31)
+
+(f) recebimentos de caixa pela liquidação de adiantamentos ou amortização de empréstimos concedidos a terceiros (exceto aqueles adiantamentos e empréstimos de instituição financeira). (Alterado pela Revisão NBC 31)
+
+(g) pagamentos em caixa por contratos futuros, a termo, de opção e swap, exceto quando tais contratos forem mantidos para negociação imediata ou futura, ou os pagamentos forem classificados como atividades de ==financiamento==. (Alterado pela Revisão NBC 31)
+
+(h) recebimentos de caixa por contratos futuros, a termo, de opção e swap, exceto quando tais contratos forem mantidos para negociação imediata ou venda futura, ou os recebimentos forem classificados como atividades de ==financiamento==.
+
+(i) recebimentos de caixa de juros e dividendos conforme descrito nos itens 34A a 34D. (Incluído pela Revisão NBC 31) Quando um contrato for contabilizado como proteção (hedge) de posição identificável, os fluxos de caixa do contrato devem ser classificados do mesmo modo como foram classificados os fluxos de caixa da posição que estiver sendo protegida. Atividades de ==financiamento==
 
 
 > **Como já foi cobrado — FGV / 2026**
@@ -16402,52 +9932,7 @@ A apresentação em separado dos fluxos de caixa advindos das atividades de ==in
 >
 > 🪤 A controlada toma recursos (financiamento para ela), mas a pergunta é sobre a controladora, que emprestou.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; conceder empréstimo não é financiamento, nem seu retorno é operacional para uma consultoria.
->
-> - Letra B: Errada; o recebimento da amortização também é investimento.
->
-> - Letra C: Errada; a saída por empréstimo concedido não é financiamento.
->
-> - Letra E: Errada; financiamento seria a ótica de quem toma o empréstimo.
->
 > 💡 Emprestar e receber de volta: investimento.
->
-
-> **Como já foi cobrado — FGV / 2026**
->
-> Em 01/01/2025, a Cia XYZ comprou um veículo para utilizar em seus negócios por R$ 50.000,00, à vista. Na data, a entidade planejava utilizar o veículo durante cinco anos. No entanto, em 31/12/2025, os gestores da Cia XYZ constataram que o veículo era pouco utilizado e o venderam por R$ 42.000,00, à vista. A Cia XYZ utiliza o método da linha reta para depreciar os seus ativos imobilizados e considera valor residual nulo. Considerando apenas esses fatos, em 31/12/2025, na Demonstração dos Fluxos de Caixa anual da entidade, a atividade de investimento
->
-> - A) gerou líquido R$ 2.000,00.
->
-> - B) gerou líquido R$ 42.000,00.
->
-> - C) consumiu líquido R$ 8.000,00.
->
-> - D) consumiu líquido R$ 10.000,00.
->
-> **Gabarito:** C
->
-> **Resolução**
->
-> ⚖️ **Item 16** · NBC TG 03
->
-> 📌 A atividade de investimento mostra a compra menos a venda, com ==consumo líquido== igual à diferença entre os valores em dinheiro, e não ~~o resultado contábil~~.
->
-> 🔑 veículo · à vista · atividade de investimento · depreciar
->
-> 🪤 A depreciação e o ganho contábil na venda não entram no cálculo: contam só os 50.000 pagos e os 42.000 recebidos.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; 2.000 é o ganho contábil na venda, não o fluxo líquido.
->
-> - Letra B: Errada; considera só a venda e ignora a compra no mesmo ano.
->
-> - Letra D: Errada; 10.000 é a depreciação do ano, que não movimenta caixa.
->
-> 💡 Saiu 50, entrou 42: consumiu 8.
 >
 
 > **Pegadinha provável:** A controlada toma recursos (financiamento para ela), mas a pergunta é sobre a controladora, que emprestou.
@@ -16493,52 +9978,7 @@ A entidade deve apresentar os fluxos de caixa das atividades operacionais, usand
 >
 > 🪤 A compra do imobilizado é investimento, mas a depreciação dele não é fluxo de caixa.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; a depreciação não é fluxo operacional no direto nem de investimento no indireto.
->
-> - Letra B: Errada; no direto ela não é investimento, pois não há caixa envolvido.
->
-> - Letra C: Errada; no direto a depreciação não é apresentada em atividade alguma.
->
-> - Letra D: Errada; no indireto ela é ajuste do lucro no operacional, não investimento.
->
 > 💡 Direto mostra dinheiro; indireto ajusta o lucro.
->
-
-> **Como já foi cobrado — FGV / 2026**
->
-> Uma sociedade empresária apresentava a sua Demonstração dos Fluxos de Caixa de acordo com o método direto. Em 01/01/2025, resolveu começar a apresentar a demonstração de acordo com o método indireto. Desse modo, em 31/12/2025, a sociedade empresária divulgou a Demonstração dos Fluxos de Caixa de 31/12/2024, elaborada de acordo com o método indireto, para fins comparativos. Pôde-se constatar, a partir da demonstração, que as atividades operacional, de investimento e de financiamento geraram caixa para a sociedade empresária. Ao comparar o saldo de caixa gerado pelas três atividades na Demonstração dos Fluxos de Caixa, referente a 31/12/2024, de acordo com o método direto e indireto, pode-se verificar que
->
-> - A) o saldo de caixa gerado pelas três atividades permanece igual.
->
-> - B) o saldo de caixa apresentado pelas três atividades apresenta mudança.
->
-> - C) apenas o saldo de caixa gerado pela atividade operacional apresenta mudança.
->
-> - D) apenas o saldo de caixa gerado pela atividade de financiamento apresenta mudança.
->
-> **Gabarito:** A
->
-> **Resolução**
->
-> ⚖️ **Item 18** · NBC TG 03
->
-> 📌 A troca do método direto pelo indireto muda só a apresentação operacional; o caixa gerado em cada atividade ==permanece igual==.
->
-> 🔑 método direto · método indireto · saldo de caixa · três atividades
->
-> 🪤 Mudar a forma de apresentar o fluxo operacional não muda o seu valor líquido.
->
-> ⚠️ ERROS
->
-> - Letra B: Errada; os saldos das atividades não se alteram com o método.
->
-> - Letra C: Errada; no operacional muda a apresentação, não o valor gerado.
->
-> - Letra D: Errada; o financiamento é apresentado igualmente nos dois métodos.
->
-> 💡 Métodos diferentes, mesmo total.
 >
 
 > **Pegadinha provável:** A compra do imobilizado é investimento, mas a depreciação dele não é fluxo de caixa.
@@ -16588,56 +10028,7 @@ A apresentação separada dos fluxos de caixa advindos das atividades de ==finan
 >
 > 🪤 O destino do dinheiro em disponibilidades não transforma a emissão em investimento.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; debêntures são captação de recursos, não operação da atividade.
->
-> - Letra B: Errada; investimento envolve ativos de longo prazo, não dívida emitida.
->
-> - Letra D: Errada; a emissão não é investimento.
->
-> - Letra E: Errada; o resgate não é investimento.
->
 > 💡 Dívida captada ou devolvida: financiamento.
->
-
-> **Como já foi cobrado — FGV / 2026**
->
-> Em dezembro de 2025, uma entidade recebeu um empréstimo bancário de R$ 100.000. O objetivo da entidade era utilizar, em janeiro de 2026, 70% do valor do empréstimo para adquirir estoques para revenda e o restante para adquirir uma moto para realizar as entregas das vendas. Na Demonstração dos Fluxos de Caixa da entidade, em 31/12/2025, foi reconhecida a seguinte variação:
->
-> - A) Atividade Operacional: R$ 100.000.
->
-> - B) Atividade de Investimento: R$ 100.000.
->
-> - C) Atividade de Financiamento: R$ 100.000.
->
-> - D) Atividade Operacional: R$ 70.000 e Atividade de Investimento: R$ 30.000.
->
-> - E) Atividade Operacional: R$ 70.000 e Atividade de Financiamento: R$ 30.000.
->
-> **Gabarito:** C
->
-> **Resolução**
->
-> ⚖️ **Item 17** · NBC TG 03
->
-> 📌 O recebimento do empréstimo é entrada de ==financiamento==, qualquer que seja o uso planejado, e não ~~operacional ou de investimento~~.
->
-> 🔑 empréstimo bancário · Financiamento · estoques · moto
->
-> 🪤 As compras só ocorrerão em janeiro de 2026 e não afetam a demonstração de 2025.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; captar empréstimo não é atividade operacional.
->
-> - Letra B: Errada; o empréstimo tomado não é investimento.
->
-> - Letra D: Errada; divide pelo uso futuro, ainda não realizado.
->
-> - Letra E: Errada; todo o valor recebido é financiamento.
->
-> 💡 Classifique o que aconteceu, não o que se pretende fazer.
 >
 
 > **Pegadinha provável:** O destino do dinheiro em disponibilidades não transforma a emissão em investimento.
@@ -16647,210 +10038,113 @@ A apresentação separada dos fluxos de caixa advindos das atividades de ==finan
 Os juros pagos e recebidos e os dividendos e os juros sobre o capital próprio recebidos são comumente classificados como fluxos de caixa operacionais em instituições financeiras. Todavia, não há consenso sobre a classificação desses fluxos de caixa para outras entidades. Os juros pagos e recebidos e os dividendos e os juros sobre o capital próprio recebidos podem ser classificados como fluxos de caixa operacionais, porque eles entram na determinação do ==lucro líquido== ou prejuízo. Alternativamente, os juros pagos e os juros, os dividendos e os juros sobre o capital próprio recebidos podem ser classificados, respectivamente, como fluxos de caixa de ==financiamento== e fluxos de caixa de ==investimento==, porque são custos de obtenção de recursos financeiros ou retornos sobre investimentos. [Redação em vigor em 2026: a Revisão NBC 31 elimina este item apenas para exercícios iniciados a partir de 1/1/2027.]
 
 
-> **Como já foi cobrado — FGV / 2026**
->
-> Em 2023, uma empresa de consultoria contábil pagou R$ 20.000,00 a título de juros sobre empréstimo bancário. De acordo com a NBC TG 03 (R3) – DEMONSTRAÇÃO DOS FLUXOS DE CAIXA, os juros pagos podem ser classificados, na Demonstração dos Fluxos de Caixa, como fluxos de caixa
->
-> - A) operacionais ou de investimento.
->
-> - B) operacionais ou de financiamento.
->
-> - C) de investimento ou de financiamento.
->
-> - D) de financiamento ou de equivalentes de caixa.
->
-> **Gabarito:** B
->
-> **Resolução**
->
-> ⚖️ **Item 33** · NBC TG 03
->
-> 📌 Os juros pagos podem ser classificados como fluxo ==operacional ou de financiamento==, e não ~~de investimento~~.
->
-> 🔑 juros · empréstimo bancário · operacionais · financiamento
->
-> 🪤 Investimento é alternativa para juros recebidos, não para juros pagos.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; investimento não é opção para juros pagos.
->
-> - Letra C: Errada; exclui o operacional e inclui o investimento.
->
-> - Letra D: Errada; equivalentes de caixa não são categoria de fluxo.
->
-> 💡 Pago: operacional ou financiamento. Recebido: operacional ou investimento.
->
-
-> **Como já foi cobrado — FGV / 2026**
->
-> Ao analisar as demonstrações contábeis da Cia. ABC, de 31/12/2025, um auditor constatou que, na Demonstração dos Fluxos de Caixa, os juros recebidos de um investimento foram classificados em desacordo com as normas contábeis. De acordo com a NBC TG 03 (R3) – Demonstração dos Fluxos de Caixa, os fluxos de caixa do período são classificados por meio das atividades: I. operacionais; II. de investimento; III. de financiamento. Considerando a situação identificada pelo auditor e as disposições da NBC TG 03 (R3), a classificação adotada equivocadamente pela Cia. ABC para os juros recebidos correspondia à(s) atividade(s)
->
-> - A) I.
->
-> - B) II.
->
-> - C) III.
->
-> - D) I ou II.
->
-> - E) I ou III.
->
-> **Gabarito:** C
->
-> **Resolução**
->
-> ⚖️ **Item 33** · NBC TG 03
->
-> 📌 Juros recebidos podem ser operacionais ou de investimento; a classificação errada é em ==financiamento==.
->
-> 🔑 juros recebidos · investimento · financiamento · operacionais
->
-> 🪤 A pergunta pede a classificação equivocada, não as permitidas.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; o operacional é classificação permitida para juros recebidos.
->
-> - Letra B: Errada; o investimento é classificação permitida.
->
-> - Letra D: Errada; reúne justamente as duas classificações aceitas.
->
-> - Letra E: Errada; inclui o operacional, que é permitido.
->
-
-> **Pegadinha provável:** Investimento é alternativa para juros recebidos, não para juros pagos.
-
 **Art. 35 · NBC TG 03**
 
 Os fluxos de caixa referentes ao imposto de renda (IR) e contribuição social sobre o ==lucro líquido== (CSLL) devem ser divulgados separadamente e devem ser classificados como fluxos de caixa das atividades operacionais, a menos que possam ser identificados especificamente como atividades de ==financiamento== e de ==investimento==. (Alterado pela Revisão NBC 31)
 
-
-> **Como já foi cobrado — FGV / 2026**
->
-> Uma entidade presta serviços a terceiros. Em 2025, o valor reconhecido em sua Demonstração do Resultado relacionado ao imposto sobre a renda foi de R$ 230.000. O valor foi pago integralmente em 2026. Na Demonstração dos Fluxos de Caixa da entidade, o fato deve ser reconhecido como fluxo de caixa consumido pela atividade
->
-> - A) Operacional, em 2025.
->
-> - B) Operacional, em 2026.
->
-> - C) de Financiamento, em 2025.
->
-> - D) de Financiamento, em 2026.
->
-> - E) de Investimento, em 2025.
->
-> **Gabarito:** B
->
-> **Resolução**
->
-> ⚖️ **Item 35** · NBC TG 03
->
-> 📌 O imposto sobre a renda entra na DFC quando é pago, como consumo ==operacional no ano do pagamento==, e não ~~no ano da despesa~~.
->
-> 🔑 imposto sobre a renda · pago integralmente · Operacional · 2026
->
-> 🪤 A despesa reconhecida no resultado de um ano não gera fluxo se o pagamento ocorre no seguinte.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; em 2025 houve apenas a despesa, sem pagamento.
->
-> - Letra C: Errada; o imposto não é financiamento e não foi pago em 2025.
->
-> - Letra D: Errada; o ano está certo, mas o imposto sobre o lucro não é financiamento.
->
-> - Letra E: Errada; não há investimento nem pagamento em 2025.
->
-> 💡 Competência vai para a DRE; pagamento vai para a DFC.
->
-
-> **Como já foi cobrado — FGV / 2026**
->
-> Em 2024, uma entidade reconheceu os seguintes fatos: • Receita com a prestação de serviços: R$ 200.000, com recebimento previsto para 2025. • Custo com o serviço prestado: R$ 80.000, pagos à vista. • Receita com a venda de ativo imobilizado: R$ 50.000, com recebimento previsto para 2025. • Custo do ativo imobilizado vendido: R$ 20.000. • Despesas gerais: R$ 60.000, pagas à vista. • Reconhecimento de imposto sobre a renda e contribuição social: 34% sobre o lucro antes do imposto de renda e contribuição social, com pagamento previsto para 2025. Todas as receitas são tributáveis e os custos e as despesas dedutíveis. Assinale a opção que indica o impacto destas transações nas atividades Operacional, de Investimento e de Financiamento, respectivamente, na Demonstração dos Fluxos de Caixa anual da entidade, em 31/12/2025, admitindo que todas as premissas apresentadas foram realizadas
->
-> - A) consumo de R$ 140.000; zero; zero.
->
-> - B) geração de R$ 169.400; geração de R$ 50.000; zero.
->
-> - C) geração de R$ 179.600; geração de R$ 39.800; zero.
->
-> - D) geração de R$200.000; geração de R$ 50.000; consumo de R$ 30.600.
->
-> - E) geração de R$200.000; geração de R$ 19.400; zero.
->
-> **Gabarito:** B
->
-> **Resolução**
->
-> ⚖️ **Item 35** · NBC TG 03
->
-> 📌 No ano do recebimento, o operacional gera a receita do serviço ==menos o imposto pago==, e o investimento gera o ==preço de venda do imobilizado==, e não ~~apenas o ganho~~.
->
-> 🔑 Operacional · Investimento · imobilizado · imposto sobre a renda
->
-> 🪤 Os custos e despesas pagos à vista saíram do caixa em 2024 e não voltam a afetar 2025.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; considera saídas pagas em 2024 e ignora os recebimentos de 2025.
->
-> - Letra C: Errada; rateia o imposto entre atividades e reduz a entrada da venda, contrariando a apuração com o imposto no operacional.
->
-> - Letra D: Errada; o imposto sobre o lucro não é financiamento.
->
-> - Letra E: Errada; desloca o imposto para o investimento sem identificação específica com essa atividade.
->
-> 💡 DFC olha a data do dinheiro, não a da competência.
->
-
-> **Pegadinha provável:** A despesa reconhecida no resultado de um ano não gera fluxo se o pagamento ocorre no seguinte.
 
 **Art. 7 · NBC TG 03**
 
 Os equivalentes de caixa são mantidos com a finalidade de atender a compromissos de caixa de curto prazo e, não, para ==investimento== ou outros propósitos. Para que um ==investimento== seja qualificado como equivalente de caixa, ele precisa ter conversibilidade imediata em montante conhecido de caixa e estar sujeito a um insignificante risco de mudança de valor. Portanto, um ==investimento== normalmente qualifica-se como equivalente de caixa somente quando tem vencimento de curto prazo, por exemplo, três meses ou menos, a contar da data da aquisição. Os investimentos em instrumentos patrimoniais (de patrimônio líquido) não estão contemplados no conceito de equivalentes de caixa, a menos que eles sejam, substancialmente, equivalentes de caixa, como, por exemplo, no caso de ações preferenciais resgatáveis que tenham prazo definido de resgate e cujo prazo atenda à definição de curto prazo.
 
 
-> **Como já foi cobrado — FGV / 2026**
->
-> Uma entidade apresentava, em 31/12/2025, as seguintes contas em seu ativo circulante: • Aplicação financeira de R$ 10.000 com vencimento em dois meses e cláusula de resgaste antecipado, mediante um deságio de 10%. • Aplicação financeira de R$ 15.000 com prazo de resgate de 180 dias e um risco insignificante de mudança de valor. • Contas a receber de clientes de R$ 20.000, com expectativa de recebimento em 30 dias. Assinale a opção que indica o saldo dos “equivalentes de caixa” da entidade em seu Balanço Patrimonial, em 31/12/2025
->
-> - A) zero.
->
-> - B) R$ 10.000.
->
-> - C) R$ 20.000.
->
-> - D) R$ 25.000.
->
-> - E) R$ 30.000.
->
-> **Gabarito:** A
->
-> **Resolução**
->
-> ⚖️ **Item 7** · NBC TG 03
->
-> 📌 Não há equivalente de caixa: uma aplicação tem ==deságio relevante== no resgate e a outra tem ==prazo longo==, e não ~~conversibilidade imediata sem risco~~.
->
-> 🔑 equivalentes de caixa · Aplicação financeira · deságio · 180 dias
->
-> 🪤 Vencimento curto não basta se o resgate antecipado altera significativamente o valor; contas a receber também não são equivalentes.
->
-> ⚠️ ERROS
->
-> - Letra B: Errada; a aplicação de dois meses sofre deságio de 10% no resgate, risco que não é insignificante.
->
-> - Letra C: Errada; contas a receber de clientes não são equivalentes de caixa.
->
-> - Letra D: Errada; nenhuma das duas aplicações atende aos requisitos.
->
-> - Letra E: Errada; soma contas a receber e a aplicação com deságio, que não se qualificam.
->
-> 💡 Equivalente: curto prazo (até três meses), liquidez imediata e risco insignificante.
->
+**Art. 28 · NBC TG 03**
 
-> **Pegadinha provável:** Vencimento curto não basta se o resgate antecipado altera significativamente o valor; contas a receber também não são equivalentes.
+Ganhos e perdas não realizados resultantes de mudanças nas taxas de câmbio de moedas estrangeiras não são fluxos de caixa. Todavia, o efeito das mudanças nas taxas de câmbio sobre o caixa e equivalentes de caixa, mantidos ou devidos em moeda estrangeira, é apresentado na demonstração dos fluxos de caixa, a fim de conciliar o caixa e equivalentes de caixa no começo e no fim do período. Esse valor é apresentado separadamente dos fluxos de caixa das atividades operacionais, de ==investimento== e de ==financiamento== e inclui as diferenças, se existirem, caso tais fluxos de caixa tivessem sido divulgados às taxas de câmbio do fim do período.
+
+
+**Art. 54 · NBC TG 04**
+
+Nenhum ativo intangível resultante de pesquisa (ou da fase de pesquisa de projeto interno) deve ser reconhecido. Os gastos com pesquisa (ou da fase de pesquisa de projeto interno) devem ser reconhecidos como despesa quando incorridos.
+
+
+**Art. 10 · NBC TG 03**
+
+A demonstração dos fluxos de caixa deve apresentar os fluxos de caixa do período classificados por atividades operacionais, de ==investimento== e de ==financiamento==. Ao elaborar a demonstração dos fluxos de caixa, uma entidade aplicará esta Revisão e também aplicará os requisitos gerais para demonstrações contábeis nos itens de 9 a 43, 113 e 114 da NBC TG 51 – Apresentação e Divulgação nas Demonstrações Contábeis. (Alterado pela Revisão NBC 31)
+
+
+**Art. 34 · NBC TG 03**
+
+Os dividendos e os juros sobre o capital próprio pagos podem ser classificados como fluxo de caixa de ==financiamento== porque são custos da obtenção de recursos financeiros. Alternativamente, os dividendos e os juros sobre o capital próprio pagos podem ser classificados como componente dos fluxos de caixa das atividades operacionais, a fim de auxiliar os usuários a determinar a capacidade de a entidade pagar dividendos e juros sobre o capital próprio utilizando os fluxos de caixa operacionais. [Redação em vigor em 2026: a Revisão NBC 31 elimina este item apenas para exercícios iniciados a partir de 1/1/2027.]
+
+
+**Art. 176 · Lei 6.404**
+
+**Art. 176.** Ao fim de cada exercício social, a diretoria fará elaborar, com base na escrituração mercantil da companhia, as seguintes demonstrações financeiras, que deverão exprimir com clareza a situação do patrimônio da companhia e as mutações ocorridas no exercício:
+
+I - balanço patrimonial;
+
+II - demonstração dos lucros ou prejuízos acumulados;
+
+III - demonstração do resultado do exercício; e
+
+IV - demonstração dos fluxos de caixa; e (Inciso com redação dada pela Lei nº 11.638, de 28/12/2007)
+
+V - se companhia aberta, demonstração do valor adicionado. (Inciso acrescido pela Lei nº 11.638, de 28/12/2007)
+
+§ 1º As demonstrações de cada exercício serão publicadas com a indicação dos valores correspondentes das demonstrações do exercício anterior.
+
+§ 2º Nas demonstrações, as contas semelhantes poderão ser agrupadas; os pequenos saldos poderão ser agregados, desde que indicada a sua natureza e não ultrapassem 0,1 (um décimo) do valor do respectivo grupo de contas; mas é vedada a utilização de designações genéricas, como "diversas contas" ou "contas-correntes".
+
+§ 3º As demonstrações financeiras registrarão a destinação dos lucros segundo a proposta dos órgãos da administração, no pressuposto de sua aprovação pela assembléia-geral.
+
+§ 4º As demonstrações serão complementadas por notas explicativas e outros quadros analíticos ou demonstrações contábeis necessários para esclarecimento da situação patrimonial e dos resultados do exercício.
+
+§ 5º As notas explicativas devem:
+
+I - apresentar informações sobre a base de preparação das demonstrações financeiras e das práticas contábeis específicas selecionadas e aplicadas para negócios e eventos significativos;
+
+II - divulgar as informações exigidas pelas práticas contábeis adotadas no Brasil que não estejam apresentadas em nenhuma outra parte das demonstrações financeiras;
+
+III - fornecer informações adicionais não indicadas nas próprias demonstrações financeiras e consideradas necessárias para uma apresentação adequada; e
+
+IV - indicar:
+
+a) os principais critérios de avaliação dos elementos patrimoniais, especialmente estoques, dos cálculos de ==depreciação==, amortização e exaustão, de constituição de provisões para encargos ou riscos, e dos ajustes para atender a perdas prováveis na realização de elementos do ativo;
+
+b) os investimentos em outras sociedades, quando relevantes (art. 247, parágrafo único);
+
+c) o aumento de valor de elementos do ativo resultante de novas avaliações (art. 182, § 3º );
+
+d) os ônus reais constituídos sobre elementos do ativo, as garantias prestadas a terceiros e outras responsabilidades eventuais ou contingentes;
+
+e) a taxa de juros, as datas de vencimento e as garantias das obrigações a longo prazo;
+
+f) o número, espécies e classes das ações do capital social;
+
+g) as opções de compra de ações outorgadas e exercidas no exercício;
+
+h) os ajustes de exercícios anteriores (art. 186, § 1º); e
+
+i) os eventos subsequentes à data de encerramento do exercício que tenham, ou possam vir a ter, efeito relevante sobre a situação financeira e os resultados futuros da companhia. (Parágrafo com redação dada pela Lei nº 11.941, de 27/5/2009)
+
+§ 6º A companhia fechada com patrimônio líquido, na data do balanço, inferior a R$ 2.000.000,00 (dois milhões de reais) não será obrigada à elaboração e publicação da demonstração dos fluxos de caixa. (Parágrafo com redação dada pela Lei nº 11.638, de 28/12/2007)
+
+
+**Art. 8 · NBC TG 03**
+
+Empréstimos bancários são geralmente considerados como atividades de ==financiamento==. Entretanto, saldos bancários a descoberto, decorrentes de empréstimos obtidos por meio de instrumentos como cheques especiais ou contas correntes garantidas que são liquidados em curto lapso temporal compõem parte integral da gestão de caixa da entidade. Nessas circunstâncias, saldos bancários a descoberto são incluídos como componente de caixa e equivalentes de caixa. Uma característica desses arranjos oferecidos pelos bancos é que frequentemente os saldos flutuam de devedor para credor.
+
+
+**Art. 15 · NBC TG 03**
+
+A entidade pode manter títulos e empréstimos para fins de negociação imediata ou futura (dealing or trading purposes), os quais, no caso, são semelhantes a estoques adquiridos especificamente para revenda. Dessa forma, os fluxos de caixa advindos da compra e venda desses títulos são classificados como atividades operacionais. Da mesma forma, as antecipações de caixa e os empréstimos feitos por instituições financeiras são comumente classificados como atividades operacionais, uma vez que se referem à principal atividade geradora de receita dessas entidades. Atividades de ==investimento==
+
+
+**Art. 43 · NBC TG 03**
+
+Transações de ==investimento== e ==financiamento== que não envolvem o uso de caixa ou equivalentes de caixa devem ser excluídas da demonstração dos fluxos de caixa. Tais transações devem ser divulgadas nas notas explicativas às demonstrações contábeis, de modo que forneçam todas as informações relevantes sobre essas atividades de ==investimento== e de financiamento.
+
+
+**Art. 8 · NBC TG 27**
+
+Sobressalentes, peças de reposição, ferramentas e equipamentos de uso interno são classificados como ativo imobilizado quando a entidade espera usá-los por mais de um período. Da mesma forma, se puderem ser utilizados somente em conexão com itens do ativo imobilizado, também são contabilizados como ativo imobilizado.
+
+
+**Art. 39 · NBC TG 03**
+
+Os fluxos de caixa agregados advindos da obtenção ou da perda de controle de controladas ou outros negócios devem ser apresentados separadamente e classificados como atividades de ==investimento==.
+
 
 **Palavras-chave:** atividade operacional · método indireto · investimento · depreciação · lucro líquido · financiamento · método direto · operacional
 
@@ -16909,7 +10203,7 @@ A DVA evidencia a riqueza criada pela entidade, a riqueza ==recebida em transfer
 
 **Art. 9 · NBC TG 09**
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+Os termos abaixo são utilizados nesta Norma com os seguintes significados: ==Valor adicionado== representa a ==riqueza criada== pela empresa, de forma geral medida pela diferença entre o valor das vendas e os insumos adquiridos de terceiros. Inclui também o ==valor adicionado== recebido em transferência, ou seja, produzido por terceiros e transferido à entidade. Receita de venda de mercadorias, produtos e serviços representa os valores reconhecidos na contabilidade a esse título pelo regime de competência e incluídos na Demonstração do Resultado do Período. Outras receitas representam os valores que sejam oriundos, principalmente, de baixas por alienação de ativos não-circulantes, tais como resultados na venda de imobilizado, de investimentos, e outras transações incluídas na demonstração do resultado do exercício que não configuram reconhecimento de transferência à entidade de riqueza criada por outras entidades. Inclui os ajustes (positivos e negativos) de mensuração de ativos não monetários (valor justo, valor realizável líquido etc), tais como ativos biológicos, estoques, propriedades para investimentos etc. Dessa forma, o item de “outras receitas” pode apresentar sinal negativo e assim deve ser mantido. Insumo adquirido de terceiros representa os valores relativos às aquisições de matérias-primas, mercadorias, materiais, energia, serviços, etc. que tenham sido transformados em despesas do período. Enquanto permanecerem nos estoques, não compõem a formação da riqueza criada e distribuída. Depreciação, amortização e exaustão representam os valores reconhecidos no resultado do período e normalmente utilizados para conciliação entre o fluxo de caixa das atividades operacionais e o resultado líquido do exercício. Valor adicionado recebido em transferência representa a riqueza que não tenha sido criada pela própria entidade, e sim por terceiros, e que a ela é transferida, como por exemplo receitas financeiras, de equivalência patrimonial, dividendos, aluguel, royalties, etc. Precisa ficar destacado, inclusive para evitar dupla-contagem em certas agregações. Características das informações da DVA
 
 
 > **Como já foi cobrado — FGV / 2026**
@@ -16938,59 +10232,14 @@ A DVA evidencia a riqueza criada pela entidade, a riqueza ==recebida em transfer
 >
 > 🪤 Receitas financeiras, aluguéis e dividendos também são transferências, mas o enunciado pede um item que comporte receita **e** despesa.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; o gabarito privilegia o resultado de participação societária, e as despesas financeiras são distribuição a capitais de terceiros.
->
-> - Letra B: Errada; só a receita de aluguel é transferência, pois a despesa é remuneração de capitais de terceiros.
->
-> - Letra C: Errada; dividendos recebidos representam receita, sem despesa correspondente nesse grupo.
->
-> - Letra E: Errada; o resultado na venda de imobilizado integra a riqueza criada pela própria entidade.
->
 > 💡 Equivalência entra com sinal: ganho soma, perda subtrai.
->
-
-> **Como já foi cobrado — FGV / 2026**
->
-> Em 31/12/2025, a Cia. KMLK não apresentou, em sua Demonstração do Valor Adicionado, saldo no item “Valor Adicionado Recebido em Transferência”. O fato de a empresa não apresentar valor nesse item pode indicar que a Cia. KMLK
->
-> - A) presta as suas atividades em imóvel próprio.
->
-> - B) não possui investimento em controladas e coligadas.
->
-> - C) não reconheceu perda de recuperabilidade de seus ativos.
->
-> - D) tem todo o serviço realizado por mão de obra contratada.
->
-> **Gabarito:** B
->
-> **Resolução**
->
-> ⚖️ **Item 9** · NBC TG 09
->
-> 📌 A ausência de valor recebido em transferência pode indicar que não há ==investimento em controladas e coligadas==, fonte de equivalência patrimonial, e não ~~uso de imóvel próprio~~.
->
-> 🔑 Valor Adicionado Recebido em Transferência · controladas · coligadas · investimento
->
-> 🪤 Ocupar imóvel próprio apenas evita despesa de aluguel; o que entra em transferência é a receita de aluguel.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; o uso de imóvel próprio não impede receitas financeiras, dividendos ou equivalência.
->
-> - Letra C: Errada; perdas por recuperabilidade afetam os insumos, e não as transferências.
->
-> - Letra D: Errada; a mão de obra contratada é tratada como insumo de terceiros, sem relação com transferências.
->
-> 💡 Transferência: riqueza gerada por terceiros e recebida pela entidade.
 >
 
 > **Pegadinha provável:** Receitas financeiras, aluguéis e dividendos também são transferências, mas o enunciado pede um item que comporte receita e despesa.
 
 **Art. 15 · NBC TG 09**
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+A segunda parte da DVA deve apresentar de forma detalhada como a riqueza obtida pela entidade foi distribuída. Os principais componentes dessa distribuição estão apresentados a seguir: Pessoal – valores apropriados ao custo e ao resultado do exercício na forma de:  Remuneração direta – representada pelos valores relativos a salários, 13º salário, honorários da administração (inclusive os pagamentos baseados em ações), férias, comissões, horas extras, participação de empregados nos resultados, etc.  Benefícios – representados pelos valores relativos a assistência médica, alimentação, transporte, planos de aposentadoria etc.  FGTS – representado pelos valores devidos aos empregados. Impostos, taxas e contribuições – valores relativos ao imposto de renda, contribuição social sobre o lucro, contribuições ao INSS (incluídos aqui os valores do Seguro de Acidentes do Trabalho e ao Sistema “S”) que sejam ônus do empregador, bem como os demais impostos e contribuições a que a empresa esteja sujeita. Para os impostos compensáveis, tais como ICMS, IPI, PIS e COFINS, devem ser considerados apenas os valores devidos ou já recolhidos, e representam a diferença entre os impostos e contribuições incidentes sobre as receitas e os respectivos valores incidentes sobre os itens considerados como “insumos adquiridos de terceiros”.  Federais – inclui os tributos devidos à União, inclusive aqueles que são repassados no todo ou em parte aos Estados, Municípios, Autarquias etc., tais como: IRPJ, CSLL, IPI, CIDE, PIS, COFINS. Inclui também a contribuição sindical patronal.  Estaduais – inclui os tributos devidos aos Estados, inclusive aqueles que são repassados no todo ou em parte aos Municípios, Autarquias etc., tais como o ICMS e o IPVA.  Municipais – inclui os tributos devidos aos Municípios, inclusive aqueles que são repassados no todo ou em parte às Autarquias, ou quaisquer outras entidades, tais como o ISS e o IPTU. Remuneração de capitais de terceiros – valores pagos ou creditados aos financiadores externos de capital.  ==Juros== – inclui as despesas financeiras, inclusive as variações cambiais passivas, relativas a quaisquer tipos de empréstimos e financiamentos junto a instituições financeiras, empresas do grupo ou outras formas de obtenção de recursos. Inclui os valores que tenham sido capitalizados no período (ver item 22A).  Aluguéis – inclui os aluguéis (não reconhecidos de acordo com os critérios estabelecidos nos itens 22 a 49 da NBC TG 06 (R3)) creditados a terceiros, inclusive os acrescidos aos ativos.  Outras – inclui outras remunerações que configurem ==transferência== de riqueza a terceiros, mesmo que originadas em capital intelectual, tais como royalties, franquia, direitos autorais, etc. Remuneração de capitais próprios – valores relativos à remuneração atribuída aos sócios e acionistas. O total desse grupo deve ser igual ao resultado líquido do exercício, reportado na Demonstração do Resultado do Período.  ==Juros== sobre o capital próprio (JCP) e dividendos – inclui os valores pagos ou creditados aos sócios e acionistas por conta do resultado do período, ressalvando-se os valores dos JCP transferidos para conta de reserva de lucros. Devem ser incluídos apenas os valores distribuídos com base no resultado do próprio exercício, desconsiderando-se os dividendos distribuídos com base em lucros acumulados de exercícios anteriores, uma vez que já foram tratados como “lucros retidos” no exercício em que foram gerados.  Lucros retidos e prejuízos do exercício – inclui os valores relativos ao lucro do exercício destinados às reservas, inclusive os JCP quando tiverem esse tratamento; nos casos de prejuízo, esse valor deve ser incluído com sinal negativo.  As quantias destinadas aos sócios e acionistas na forma de Juros sobre o Capital Próprio – JCP, independentemente de serem registradas como passivo (JCP a pagar) ou como reserva de lucros, devem ter o mesmo tratamento dado aos dividendos no que diz respeito ao exercício a que devem ser imputados. Casos especiais – alguns exemplos Depreciação de itens reavaliados ou avaliados ao valor justo (fair value).
 
 
 > **Como já foi cobrado — FGV / 2026**
@@ -17019,56 +10268,7 @@ A DVA evidencia a riqueza criada pela entidade, a riqueza ==recebida em transfer
 >
 > 🪤 O pagamento em 2025 refere-se à despesa do ano anterior, já distribuída na época.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; o imposto do ano é reconhecido mesmo sem pagamento.
->
-> - Letra B: Errada; a diferença entre os dois anos não tem significado na demonstração.
->
-> - Letra C: Errada; é a despesa do ano anterior, apenas paga em 2025.
->
-> - Letra E: Errada; soma despesas de dois exercícios diferentes.
->
 > 💡 A demonstração do valor adicionado usa competência, não caixa.
->
-
-> **Como já foi cobrado — FGV / 2025**
->
-> Uma sociedade empresária paga os salários de seus empregados no dia 10 do mês seguinte ao trabalhado. Deste modo, os salários de dezembro são pagos em janeiro do ano seguinte. Em 2022, os salários mensais somavam R$ 200.000, enquanto em 01/01/2023 eles foram ajustados para R$ 220.000. Do valor, 90% era destinado a empregados da sociedade empresária, enquanto o restante a prestadores de serviços terceirizados. Assinale a opção que indica o valor referente à distribuição do valor adicionado para Pessoal, na Demonstração do Valor Adicionado da sociedade empresária em 31/12/2023:
->
-> - A) R$ 2.358.000.
->
-> - B) R$ 2.376.000.
->
-> - C) R$ 2.400.000.
->
-> - D) R$ 2.620.000.
->
-> - E) R$ 2.640.000.
->
-> **Gabarito:** B
->
-> **Resolução**
->
-> ⚖️ **Item 15** · NBC TG 09
->
-> 📌 A despesa de pessoal segue a ==competência== e abrange só os ==empregados próprios==, e não os ~~salários pagos no ano~~ nem os terceirizados.
->
-> 🔑 competência · empregados · terceirizados · Pessoal · salários
->
-> 🪤 O pagamento no mês seguinte induz ao regime de caixa, e os terceirizados são insumos adquiridos de terceiros.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; aplica o regime de caixa aos empregados próprios.
->
-> - Letra C: Errada; usa o salário antigo no ano todo e não exclui os terceirizados.
->
-> - Letra D: Errada; usa o regime de caixa e inclui os terceirizados.
->
-> - Letra E: Errada; segue a competência, mas inclui os prestadores terceirizados.
->
-> 💡 220 mil × 12 × 90%.
 >
 
 > **Pegadinha provável:** O pagamento em 2025 refere-se à despesa do ano anterior, já distribuída na época.
@@ -17104,52 +10304,7 @@ No subgrupo 8.3 do modelo – Remuneração de Capitais de Terceiros – apresen
 >
 > 🪤 O empréstimo da empresa do grupo também é capital de terceiros.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; ignora os juros devidos à empresa do grupo.
->
-> - Letra C: Errada; soma juros com parte do principal.
->
-> - Letra D: Errada; soma principal de um empréstimo aos juros.
->
-> - Letra E: Errada; soma os principais aos juros, mas principal não é remuneração.
->
 > 💡 Principal não entra; juros entram.
->
-
-> **Como já foi cobrado — FGV / 2026**
->
-> Em sua Demonstração do Valor Adicionado, uma sociedade empresária apresentou os seguintes saldos: Despesas financeiras: R$ 35.000,00; Assistência médica a empregados: R$ 80.000,00; Aluguel: R$ 120.000,00; Remuneração direta de empregados: R$ 240.000,00. O saldo apresentado em “Remuneração de Capitais de Terceiros”, na segunda parte da Demonstração do Valor Adicionado, de acordo com a NBC TG 09 (R1) – DEMONSTRAÇÃO DO VALOR ADICIONADO, foi de
->
-> - A) R$ 155.000,00.
->
-> - B) R$ 235.000,00.
->
-> - C) R$ 320.000,00.
->
-> - D) R$ 475.000,00.
->
-> **Gabarito:** A
->
-> **Resolução**
->
-> ⚖️ **Item 36** · NBC TG 09
->
-> 📌 A remuneração de capitais de terceiros soma despesas financeiras e aluguel, totalizando ==R$ 155.000,00==, e não ~~os gastos com empregados~~.
->
-> 🔑 Despesas financeiras · Aluguel · Assistência médica · Remuneração de Capitais de Terceiros
->
-> 🪤 Assistência médica e remuneração direta pertencem à parcela de pessoal.
->
-> ⚠️ ERROS
->
-> - Letra B: Errada; inclui a assistência médica, que é gasto de pessoal.
->
-> - Letra C: Errada; soma remuneração de empregados e assistência médica, que são parcela de pessoal.
->
-> - Letra D: Errada; totaliza todos os itens, sem separar pessoal de terceiros.
->
-> 💡 Terceiros: juros e aluguéis.
 >
 
 > **Pegadinha provável:** O empréstimo da empresa do grupo também é capital de terceiros.
@@ -17185,16 +10340,6 @@ A construção de ativos dentro da própria empresa para seu próprio uso é pro
 >
 > 🪤 O valor justo informado é dado para distrair: a DVA usa o montante contabilizado na construção.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; a receita da construção própria não é medida pelo valor justo estimado.
->
-> - Letra C: Errada; a construção própria é riqueza gerada pela entidade, e não transferida por terceiros.
->
-> - Letra D: Errada; a diferença para o valor justo não é reconhecida e não representa insumo comprado.
->
-> - Letra E: Errada; a valorização estimada não é registrada nem constitui transferência.
->
 > 💡 Construiu para si: é como se vendesse a si mesmo, pelo valor contábil.
 >
 
@@ -17202,7 +10347,7 @@ A construção de ativos dentro da própria empresa para seu próprio uso é pro
 
 **Art. 14 · NBC TG 09**
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+A DVA, em sua primeira parte, deve apresentar de forma detalhada a ==riqueza criada== pela entidade. Os principais componentes da ==riqueza criada== estão apresentados a seguir: Receitas Receita de contrato com cliente – inclui os valores dos tributos incidentes sobre essas receitas (por exemplo, ICMS, IPI, PIS e COFINS), ou seja, corresponde ao ingresso bruto ou faturamento bruto, mesmo quando na Demonstração do Resultado do Período tais tributos estejam fora do cômputo dessas receitas. ==Outras receitas== – da mesma forma que o item anterior, inclui os tributos incidentes sobre essas receitas, quando aplicável. Perdas estimadas com créditos de liquidação duvidosa – Constituição/Reversão – inclui os valores relativos à constituição e reversão dessas perdas estimadas. Insumos adquiridos de terceiros Custo dos produtos, das mercadorias e dos serviços vendidos – inclui os valores das matériasprimas adquiridas junto a terceiros e contidas no custo do produto vendido, das mercadorias e dos serviços vendidos adquiridos de terceiros; não inclui gastos com pessoal próprio. Materiais, energia, serviços de terceiros e outros – inclui valores relativos às despesas originadas da utilização desses bens, utilidades e serviços adquiridos junto a terceiros. Nos valores dos custos dos produtos e mercadorias vendidos, materiais, serviços, energia etc. consumidos, devem ser considerados os tributos incluídos no momento das compras (por exemplo, ICMS, IPI, PIS e COFINS), recuperáveis ou não. Esse procedimento é diferente das práticas utilizadas na Demonstração do Resultado do Período. Perda e recuperação de valores ativos – Devem ser incluídos os valores reconhecidos no resultado do período, tanto na constituição quanto na reversão de estimativas de perdas por desvalorização de ativos, conforme aplicação da NBC TG 01 – Redução ao Valor Recuperável de Ativos (se no período o valor líquido for positivo, deve ser somado). Depreciação, amortização e exaustão – inclui a despesa ou o custo contabilizados no período. Valor adicionado recebido em transferência Resultado de equivalência patrimonial – o resultado da equivalência pode representar receita ou despesa; se despesa, deve ser considerado como redução ou valor negativo. Receitas financeiras – inclui todas as receitas financeiras, inclusive as variações de valor justo de instrumentos financeiros ativos reconhecidas na Demonstração do Resultado do Período e as variações cambiais ativas, independentemente de sua origem. Outras transferências recebidas – inclui dividendos relativos a investimentos avaliados ao custo, aluguéis (exceto quando se tratar do objeto da entidade), direitos de franquia, etc. Distribuição da riqueza
 
 
 > **Como já foi cobrado — FGV / 2025**
@@ -17229,14 +10374,6 @@ A construção de ativos dentro da própria empresa para seu próprio uso é pro
 >
 > 🪤 A reversão é receita contábil, mas não vem de terceiros como transferência nem representa distribuição.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; a reversão não é remuneração de sócios.
->
-> - Letra B: Errada; a reversão não é pagamento a financiadores ou locadores.
->
-> - Letra C: Errada; não se trata de riqueza gerada por terceiros e recebida em transferência.
->
 > 💡 Perda ou reversão de crédito fica junto das receitas.
 >
 
@@ -17246,43 +10383,6 @@ A construção de ativos dentro da própria empresa para seu próprio uso é pro
 
 No subgrupo 8.4 do modelo – Remuneração de Capitais Próprios – apresentam-se os ==juros== sobre o capital próprio e dividendos, bem como os lucros retidos (ou prejuízo do exercício) e a participação de acionistas não controladores nos lucros retidos (só para a DVA consolidada). Ressalta-se que, na DVA, a distribuição de lucros aos acionistas (na forma de ==juros== sobre o capital próprio e dividendos) deve ser composta APENAS por lucros do período de apresentação, para evitar dupla contagem em relação aos períodos anteriores. Isso porque, caso a entidade decida distribuir lucros com base em lucros de períodos anteriores, tais lucros já terão sido, nos períodos anteriores, incluídos na DVA como remuneração de capitais próprios, na linha de lucros retidos. Essa segregação pode, em alguns casos, representar um desafio aos preparadores da DVA, pois nem sempre o valor distribuído está declarado em relação a qual período contábil ele se refere. De qualquer modo, torna-se necessário o exercício de julgamento para que seja feita a adequada segregação.
 
-
-> **Como já foi cobrado — FGV / 2025**
->
-> A Demonstração do Valor Adicionado proporciona aos usuários das demonstrações contábeis informações relativas à riqueza criada pela entidade em determinado período e à forma como tais riquezas foram distribuídas. Na distribuição do valor adicionado, o total de “Remuneração de capitais próprios” deve ser igual
->
-> - A) às reservas de lucro reportadas no Balanço Patrimonial.
->
-> - B) ao pagamento de dividendos reportado na Demonstração dos Fluxos de Caixa.
->
-> - C) ao resultado líquido do exercício reportado na Demonstração do Resultado do Período.
->
-> - D) à distribuição de dividendos reportada na Demonstração das Mutações do Patrimônio Líquido.
->
-> **Gabarito:** C
->
-> **Resolução**
->
-> ⚖️ **Item 37** · NBC TG 09
->
-> 📌 A remuneração de capitais próprios corresponde ao ==resultado líquido do exercício==, somando parcelas distribuídas e retidas, e não apenas aos ~~dividendos~~.
->
-> 🔑 Remuneração de capitais próprios · resultado líquido do exercício · dividendos · valor adicionado
->
-> 🪤 Dividendos são só uma parte: os lucros retidos também integram a remuneração dos sócios.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; as reservas são saldos acumulados de vários períodos.
->
-> - Letra B: Errada; o pagamento segue o caixa, pode se referir a anos anteriores e ignora lucros retidos.
->
-> - Letra D: Errada; os dividendos distribuídos não abrangem a parcela do lucro retida.
->
-> 💡 Capital próprio na DVA = lucro (ou prejuízo) da DRE.
->
-
-> **Pegadinha provável:** Dividendos são só uma parte: os lucros retidos também integram a remuneração dos sócios.
 
 **Palavras-chave:** outras receitas · valor justo · valor adicionado · valor adicionado recebido em transferência · juros · aluguel · transferência · riqueza criada
 
@@ -17375,16 +10475,6 @@ A entidade deve selecionar e aplicar suas ==políticas contábeis== uniformement
 >
 > 🪤 Relevância é citada como motivo para mudar a política, não como finalidade da uniformidade.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; relevância é característica fundamental que pode justificar a mudança de política.
->
-> - Letra B: Errada; oportunidade não decorre da uniformidade entre períodos.
->
-> - Letra C: Errada; tempestividade trata de a informação chegar a tempo de decidir.
->
-> - Letra E: Errada; compreensibilidade trata de clareza e concisão na apresentação.
->
 > 💡 Mesma política, períodos comparáveis.
 >
 
@@ -17437,16 +10527,6 @@ As demonstrações contábeis devem divulgar:
 >
 > 🪤 As três afirmativas reproduzem exigências de divulgação; excluir qualquer uma é o erro induzido.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; omite o valor total escriturado e as políticas contábeis.
->
-> - Letra B: Errada; omite as políticas contábeis de mensuração.
->
-> - Letra C: Errada; omite o valor total escriturado em estoques.
->
-> - Letra D: Errada; omite o valor reconhecido como despesa no período.
->
 > 💡 Estoque se divulga: política, saldo e o que virou despesa.
 >
 
@@ -17484,16 +10564,6 @@ O valor residual e a ==vida útil== de um ativo são revisados pelo menos ao fin
 > ⚠️ O cálculo considera os cinco anos como vida útil remanescente a partir da mudança, leitura que a redação não deixa clara.
 >
 > 🪤 A nova taxa parte do valor contábil, já descontada a depreciação anterior, e não do custo original.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; classifica a revisão como mudança de política e usa valor incompatível.
->
-> - Letra B: Errada; o valor não parte do saldo contábil após a depreciação acumulada.
->
-> - Letra C: Errada; o valor serve, mas a revisão não é mudança de política.
->
-> - Letra E: Errada; o valor e a natureza da mudança estão incorretos.
 >
 > 💡 Mexeu em vida útil ou residual: estimativa, daqui para frente.
 >
@@ -17545,16 +10615,6 @@ A entidade deve apresentar a demonstração das mutações do patrimônio líqui
 >
 > 🪤 A mudança de estimativa é prospectiva e afeta o resultado, sem ajuste de saldos anteriores.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; omite a mudança de política contábil, que também ajusta saldos.
->
-> - Letra C: Errada; inclui a mudança de estimativa e omite a de política.
->
-> - Letra D: Errada; inclui a estimativa e omite a retificação de erros.
->
-> - Letra E: Errada; a mudança de estimativa é prospectiva.
->
 > 💡 Erro e política olham para trás; estimativa olha para frente.
 >
 
@@ -17595,16 +10655,6 @@ A entidade deve alterar uma política contábil apenas se a mudança:
 >
 > 🪤 A banca oferece justificativas subjetivas (resultado, vontade dos controladores) em lugar dos dois critérios da norma.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; reduzir o lucro não é critério para mudar política contábil.
->
-> - Letra C: Errada; a vontade dos controladores não justifica a mudança sem ganho de informação.
->
-> - Letra D: Errada; a autorização da administração tributária não é critério da norma.
->
-> - Letra E: Errada; a comparabilidade pede políticas uniformes ao longo do tempo, e não mudanças a cada exercício.
->
 > 💡 Mudar política: ou a norma manda, ou a informação melhora.
 >
 
@@ -17615,47 +10665,6 @@ A entidade deve alterar uma política contábil apenas se a mudança:
 Observado o disposto no item 23, quando uma mudança na política contábil é aplicada, retrospectivamente, de acordo com os itens 19(a) ou (b), a entidade deve ajustar o saldo de abertura de cada componente do patrimônio líquido afetado para o ==período== anterior mais antigo apresentado e os demais montantes comparativos divulgados para cada ==período== anterior apresentado, como se a nova política contábil tivesse sempre sido aplicada. Limitação à aplicação retrospectiva
 
 
-> **Como já foi cobrado (questão inédita)**
->
-> Uma entidade alterou voluntariamente uma política contábil, devendo aplicar a mudança retrospectivamente. Nos termos da NBC TG 23 (R2), ela deve
->
-> - A) reconhecer o efeito acumulado integralmente no resultado do período corrente.
->
-> - B) aplicar a nova política somente às transações futuras, sem ajustar valores anteriores.
->
-> - C) reconhecer o efeito apenas nas notas explicativas, sem alterar os saldos.
->
-> - D) ajustar o saldo de abertura de cada componente do patrimônio líquido afetado para o período anterior mais antigo apresentado e os montantes comparativos, como se a nova política sempre tivesse sido aplicada.
->
-> - E) reapresentar apenas o balanço do período corrente, mantendo os comparativos originais.
->
-> **Gabarito:** D
->
-> **Resolução**
->
-> ⚖️ **Item 22** · NBC TG 23
->
-> 📌 Na aplicação ==retrospectiva==, ajusta-se o saldo de abertura do patrimônio líquido do período anterior mais antigo apresentado e os comparativos, como se a nova política sempre tivesse existido.
->
-> 🔑 aplicação retrospectiva · saldo de abertura · comparativos · patrimônio líquido
->
-> 🪤 A banca confunde o tratamento retrospectivo (mudança de política) com o prospectivo (mudança de estimativa).
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; o efeito acumulado não vai ao resultado corrente, mas ao saldo de abertura do patrimônio líquido.
->
-> - Letra B: Errada; isso descreve tratamento prospectivo, não retrospectivo.
->
-> - Letra C: Errada; os saldos e comparativos devem ser ajustados, além da divulgação.
->
-> - Letra E: Errada; os comparativos também são ajustados.
->
-> 💡 Política: olha para trás; estimativa: olha para frente.
->
-
-> **Pegadinha provável:** A banca confunde o tratamento retrospectivo (mudança de política) com o prospectivo (mudança de estimativa).
-
 **Art. 36 · NBC TG 23**
 
 O efeito de mudança na estimativa contábil que não seja uma mudança à qual se aplique o item 37 deve ser reconhecido prospectivamente, incluindo-o nos resultados do:
@@ -17664,47 +10673,6 @@ O efeito de mudança na estimativa contábil que não seja uma mudança à qual 
 
 (b) ==período== da mudança e futuros períodos, se a mudança afetar todos eles.
 
-
-> **Como já foi cobrado (questão inédita)**
->
-> Em 01/01/X1, a Cia. Sigma adquiriu uma máquina por R$ 1.000.000,00, com vida útil estimada de 10 anos e sem valor residual, depreciada linearmente. Em 01/01/X4, após três anos de depreciação, a administração concluiu, com base em nova informação, que a vida útil restante é de 5 anos, mantido o valor residual nulo. Segundo a NBC TG 23 (R2), a despesa anual de depreciação a partir de X4 é de
->
-> - A) R$ 140.000,00, tratando-se de mudança de estimativa contábil aplicada prospectivamente.
->
-> - B) R$ 100.000,00, mantendo-se a despesa anterior e ajustando-se o patrimônio líquido.
->
-> - C) R$ 200.000,00, com reapresentação retrospectiva das demonstrações anteriores.
->
-> - D) R$ 125.000,00, tratando-se de correção de erro de períodos anteriores.
->
-> - E) R$ 175.000,00, reconhecendo-se em X4 a diferença acumulada das depreciações anteriores.
->
-> **Gabarito:** A
->
-> **Resolução**
->
-> ⚖️ **Item 36** · NBC TG 23
->
-> 📌 O efeito da mudança de ==estimativa== é reconhecido prospectivamente: valor depreciável residual (1.000.000 − 300.000 = 700.000) ÷ 5 anos = 140.000 por ano.
->
-> 🔑 mudança de estimativa · tratamento prospectivo · vida útil · depreciação
->
-> 🪤 A banca induz a refazer o passado (retrospectivo) ou a tratar a revisão como erro.
->
-> ⚠️ ERROS
->
-> - Letra B: Errada; a despesa muda para refletir a nova vida útil, sem ajuste do patrimônio líquido.
->
-> - Letra C: Errada; não há reapresentação retrospectiva em mudança de estimativa e o valor não confere.
->
-> - Letra D: Errada; a revisão por nova informação não é erro, e o valor não corresponde ao cálculo.
->
-> - Letra E: Errada; a diferença acumulada não é reconhecida de uma vez; o efeito é prospectivo.
->
-> 💡 Saldo depreciável ÷ vida restante.
->
-
-> **Pegadinha provável:** A banca induz a refazer o passado (retrospectivo) ou a tratar a revisão como erro.
 
 **Art. 42 · NBC TG 23**
 
@@ -17715,46 +10683,19 @@ Sujeito ao disposto no item 43, a entidade deve corrigir os erros materiais de p
 (b) se o erro ocorreu antes do ==período== anterior mais antigo apresentado, da reapresentação dos saldos de abertura dos ativos, dos passivos e do patrimônio líquido para o ==período== anterior mais antigo apresentado. Limitação à reapresentação retrospectiva
 
 
-> **Como já foi cobrado (questão inédita)**
->
-> Em X5, a Cia. Lambda descobriu que, em X3, havia deixado de registrar uma despesa material de aluguel, erro que seria evitável com as informações disponíveis à época. De acordo com a NBC TG 23 (R2), a entidade deve
->
-> - A) reconhecer a despesa integralmente no resultado de X5, como item não recorrente.
->
-> - B) apenas divulgar o fato em nota explicativa, sem alterar os saldos.
->
-> - C) corrigir o erro retrospectivamente, reapresentando os comparativos ou os saldos de abertura, salvo se impraticável.
->
-> - D) tratar o fato como mudança de estimativa, de efeito prospectivo.
->
-> - E) ajustar apenas o saldo de X5, sem reapresentar os períodos anteriores, qualquer que seja o caso.
->
-> **Gabarito:** C
->
-> **Resolução**
->
-> ⚖️ **Item 42** · NBC TG 23
->
-> 📌 Erro material de período anterior é corrigido ==retrospectivamente==, por reapresentação dos comparativos ou dos saldos de abertura, salvo impraticabilidade.
->
-> 🔑 retificação de erro · reapresentação · retrospectivo · impraticável
->
-> 🪤 A banca joga o erro no resultado corrente ou o confunde com mudança de estimativa.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; a retificação do erro é excluída do resultado do período em que é descoberto.
->
-> - Letra B: Errada; a divulgação não substitui a correção.
->
-> - Letra D: Errada; erro evitável com informação disponível à época não é mudança de estimativa.
->
-> - Letra E: Errada; a regra é a reapresentação retrospectiva, salvo impraticabilidade.
->
-> 💡 Erro de ontem se corrige no passado, não no resultado de hoje.
->
+**Art. 35 · NBC TG 23**
 
-> **Pegadinha provável:** A banca joga o erro no resultado corrente ou o confunde com mudança de estimativa.
+A mudança na base de avaliação é uma mudança na política contábil e não uma mudança na estimativa contábil. Quando for difícil distinguir uma mudança na política contábil de uma mudança na estimativa contábil, a mudança é tratada como mudança na estimativa contábil.
+
+
+**Art. 16 · NBC TG 23**
+
+Não constituem mudanças nas ==políticas contábeis==:
+
+(a) a adoção de política contábil para transações, outros eventos ou condições que difiram em essência daqueles que ocorriam anteriormente; e
+
+(b) a adoção de nova política contábil para transações, outros eventos ou condições que não ocorriam anteriormente ou eram imateriais.
+
 
 **Palavras-chave:** políticas contábeis · comparabilidade · vida útil · período · característica qualitativa · divulgação · despesa · valor total escriturado
 
@@ -17837,16 +10778,6 @@ A ==reversão de perda== por desvalorização de um ativo, exceto o ágio por ex
 > 🔑 análise horizontal · Lucro Líquido · reversão de perda · recuperabilidade
 >
 > 🪤 Capital, dividendos e reservas mexem no patrimônio líquido, não geram lucro.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; a integralização aumenta o capital sem transitar pelo resultado.
->
-> - Letra B: Errada; mais despesas operacionais reduziriam o lucro.
->
-> - Letra C: Errada; dividendos são destinação do lucro e não alteram sua apuração.
->
-> - Letra D: Errada; reservas são contas do patrimônio líquido e sua incorporação não é receita do exercício.
 >
 > 💡 Lucro sobe com receita parada: caiu despesa ou houve reversão.
 >

@@ -49,21 +49,6 @@ O objetivo da auditoria é aumentar o grau de confiança nas ==demonstrações c
 > 🔑 auditoria financeira · confiança · demonstrações contábeis
 >
 
-> **Como já foi cobrado — CEBRASPE / 2025**
->
-> Acerca dos tipos de auditoria governamental, sua finalidade e sua abrangência, julgue o item a seguir. O objetivo da auditoria de demonstrações contábeis é verificar se as informações financeiras refletem adequadamente a posição patrimonial e o desempenho da entidade.
->
-> **Gabarito:** Certo
->
-> **Resolução**
->
-> ⚖️ **Item 3** · NBC TA 200
->
-> 📌 A auditoria de demonstrações verifica se elas refletem adequadamente a ==posição patrimonial== e o ==desempenho== da entidade.
->
-> 🔑 demonstrações contábeis · posição patrimonial · desempenho
->
-
 **Art. 3 · NBC TA 540**
 
 Embora esta Norma se aplique a todas as estimativas contábeis, o grau de incerteza ao qual uma estimativa contábil está sujeita à incerteza da estimativa varia substancialmente. A natureza, a época e a extensão da avaliação de risco e os procedimentos adicionais de auditoria exigidos por esta Norma variam em relação à incerteza da estimativa e à avaliação dos riscos relacionados de ==distorção relevante==. Para algumas estimativas contábeis, a incerteza da estimativa, com base em sua natureza, e a complexidade e a subjetividade envolvidas na sua elaboração podem ser muito baixas. Para essas estimativas contábeis, não se espera que os procedimentos de avaliação de risco e os procedimentos adicionais de auditoria exigidos por esta Norma sejam extensos. Quando a incerteza da estimativa, sua complexidade ou subjetividade são muito altas, é esperado que esses procedimentos sejam mais extensos. Esta Norma contém orientação sobre o modo como os requisitos desta Norma podem ser escalonados (ver item A7).
@@ -84,23 +69,6 @@ Embora esta Norma se aplique a todas as estimativas contábeis, o grau de incert
 > 🔑 incerteza da estimativa · complexidade · subjetividade · mais extensos
 >
 > 💡 Escalabilidade da NBC TA 540.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Acerca de auditoria no ativo realizável a longo prazo: identificação de origens de recursos fictícias, julgue o item a seguir. De acordo com a NBC TA 540, a natureza, a época e a extensão dos procedimentos de avaliação de risco e dos procedimentos adicionais de auditoria independem do grau de incerteza da estimativa, devendo ser uniformes para todas as estimativas contábeis.
->
-> **Gabarito:** Errado
->
-> **Resolução**
->
-> ⚖️ **Item 3** · NBC TA 540
->
-> 📌 Na NBC TA 540, natureza, época e extensão dos procedimentos ==dependem do grau de incerteza== da estimativa, e não ~~são uniformes~~ para todas.
->
-> 🔑 NBC TA 540 · grau de incerteza · estimativas contábeis · procedimentos adicionais de auditoria
->
-> 💡 Mais incerteza, mais trabalho (escalabilidade).
 >
 
 **Art. 2 · NBC TA 550**
@@ -126,23 +94,6 @@ Muitas transações com ==partes relacionadas== são efetuadas no curso normal d
 > 🔑 NBC TA 550 · parte relacionada · curso normal dos negócios · risco de distorção relevante
 >
 > 💡 Risco maior vem de transações fora do curso normal.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Acerca de auditoria no ativo realizável a longo prazo: identificação de origens de recursos fictícias, julgue o item a seguir. Segundo a NBC TA 550, transações com partes relacionadas podem não ser conduzidas nos termos e condições normais de mercado, como no caso de algumas transações realizadas sem o pagamento de contraprestação, o que pode elevar os riscos de distorção relevante.
->
-> **Gabarito:** Certo
->
-> **Resolução**
->
-> ⚖️ **Item 2** · NBC TA 550
->
-> 📌 Transações com partes relacionadas podem não seguir ==condições normais de mercado==, como as sem contraprestação, elevando os ==riscos de distorção relevante==.
->
-> 🔑 partes relacionadas · termos e condições normais de mercado · contraprestação · distorção relevante
->
-> 💡 Fora do mercado, risco maior.
 >
 
 **Art. 5 · NBC TA 200**
@@ -176,16 +127,6 @@ Como base para a opinião do auditor, as NBCs TA exigem que ele obtenha seguran�
 >
 > 🪤 Asseguração razoável não é absoluta nem exata; sempre há risco residual.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; asseguração não é incondicional e não se expressa em gráfico.
->
-> - Letra B: Errada; asseguração absoluta não existe em auditoria, e o número de assinaturas é irrelevante.
->
-> - Letra C: Errada; a asseguração limitada é a de revisões, não a da auditoria financeira, e não se mostra em planilha.
->
-> - Letra E: Errada; asseguração exata não existe, pois há limitações inerentes e risco residual.
->
 > 💡 Razoável = opinião; nunca 100%.
 >
 
@@ -218,68 +159,10 @@ A NBC TA 200, itens 15 e 16, requer que o auditor exerça julgamento profissiona
 Dependendo da posição hierárquica da ==auditoria interna== na organizacão e se suas políticas e procedimentos propiciam adequada objetividade dos auditores internos, considerando, também, se o nível de competência e a aplicação de abordagem sistemática e disciplinada em seus trabalhos torna possível para o auditor independente utilizar o trabalho da ==auditoria interna== de maneira construtiva e complementar. Esta Norma trata das responsabilidades do auditor independente quando, com base no seu entendimento preliminar da função de ==auditoria interna==, obtida como resultado dos procedimentos executados em consonância com a NBC TA 315, ele espera utilizar o trabalho da auditoria interna como parte da evidência de auditoria obtida (ver também itens 15 e 25 desta Norma). A utilização do trabalho da auditoria interna afeta a natureza, a época ou reduz a extensão dos proced Aimentos de auditoria a I R serem executados pelo próprio auditor independente. O T I D
 
 
-> **Como já foi cobrado — CEBRASPE / 2024**
->
-> Julgue o próximo item, referente a monitoramento, informação e comunicação no âmbito do controle interno. Na condução das atividades de monitoramento, o auditor independente deve evitar a utilização de informações produzidas pela auditoria interna da organização, com o intuito de preservar-se contra qualquer espécie de suspeição em relação à integridade das conclusões apresentadas no relatório de auditoria independente.
->
-> **Gabarito:** Errado
->
-> **Resolução**
->
-> ⚖️ **Item 8** · NBC TA 610
->
-> 📌 O auditor independente pode ==utilizar== o trabalho da auditoria interna, avaliando-o, e não ~~evitar~~ suas informações.
->
-> 🔑 auditor independente · auditoria interna · monitoramento · suspeição
->
-> 💡 Pode usar, mas avalia e mantém a responsabilidade.
->
-
 **Art. 9 · NBC TA 240**
 
 Embora o risco de não detectar uma ==distorção relevante== decorrente de fraude seja maior do que o risco de não detectar uma decorrente de erro, isso não diminui a responsabilidade do auditor de planejar e executar a auditoria para obter segurança razoável de que as ==demonstrações contábeis== como um todo estão livres de ==distorção relevante== decorrente de fraude. Segurança razoável é um nível elevado, mas não absoluto, de segurança (ver item 5 da NBC TA 200).
 
-
-> **Como já foi cobrado — CEBRASPE / 2026**
->
-> As NBC TA exigem que o auditor independente obtenha segurança razoável de que as demonstrações contábeis como um todo estão livres de distorção relevante, independentemente de fraude ou erro. A asseguração razoável exigida pelas NBC TA é obtida quando o trabalho do auditor independente consegue alcançar
->
-> - A) um nível elevado de segurança.
->
-> - B) um nível de segurança em que o risco de auditoria seja eliminado.
->
-> - C) um nível de segurança minimamente aceitável, consideradas as circunstâncias do trabalho.
->
-> - D) um nível de segurança que permita a emissão de uma opinião conclusiva e não persuasiva.
->
-> - E) um nível absoluto de segurança.
->
-> **Gabarito:** A
->
-> **Resolução**
->
-> ⚖️ **Item 9** · NBC TA 240
->
-> 📌 Asseguração razoável é um ==nível elevado== de segurança, e não ~~absoluto~~ nem ~~eliminação do risco~~.
->
-> 🔑 asseguração razoável · segurança razoável · nível elevado · distorção relevante
->
-> 🪤 Confundir asseguração razoável com absoluta ou com risco zero é erro comum; o risco de auditoria permanece.
->
-> ⚠️ ERROS
->
-> - Letra B: Errada; o risco de auditoria nunca é eliminado.
->
-> - Letra C: Errada; o nível exigido é elevado, não minimamente aceitável.
->
-> - Letra D: Errada; a opinião é baseada em evidência persuasiva, e a expressão "não persuasiva" não cabe.
->
-> - Letra E: Errada; segurança absoluta é inatingível por causa das limitações inerentes da auditoria.
->
-> 💡 Razoável = elevada, não absoluta.
->
-
-> **Pegadinha provável:** Confundir asseguração razoável com absoluta ou com risco zero é erro comum; o risco de auditoria permanece.
 
 **Art. 11 · NBC TA 200**
 
@@ -290,22 +173,92 @@ Ao conduzir a auditoria de ==demonstrações contábeis==, os objetivos gerais d
 (b) apresentar relatório sobre as ==demonstrações contábeis== e comunicar-se como exigido pelas NBCs TA, em conformidade com as constatações do auditor.
 
 
-> **Como já foi cobrado — CEBRASPE / 2025**
->
-> A respeito da natureza da evidência de auditoria, da documentação de auditoria, da amostragem em auditoria, de técnicas de controle e dos objetivos do auditor independente, julgue o item a seguir, de acordo com as Normas Brasileiras de Contabilidade (NBC). O objetivo do auditor independente deve ser emitir uma opinião imparcial com base nas expectativas do gestor da organização auditada.
->
-> **Gabarito:** Errado
->
-> **Resolução**
->
-> ⚖️ **Item 11** · NBC TA 200
->
-> 📌 O objetivo é emitir opinião sobre as demonstrações com base em ==evidências== e critérios, e não nas ~~expectativas do gestor~~.
->
-> 🔑 objetivo do auditor · opinião · expectativas do gestor
->
-> 💡 Opinião segue evidência, nunca expectativa.
->
+**Art. 13 · NBC TA 200**
+
+Para fins das NBCs TA, os seguintes termos possuem os significados atribuídos a seguir:
+
+(a) Estrutura de relatório financeiro aplicável é a estrutura de relatório financeiro adotada pela administração e, quando apropriado, pelos responsáveis pela governança na elaboração das ==demonstrações contábeis==, que é aceitável em vista da natureza da entidade e do objetivo das ==demonstrações contábeis== ou que seja exigida por lei ou regulamento. A expressão “estrutura de apresentação adequada” é utilizada para se referir a uma estrutura de relatório financeiro que exige conformidade com as exigências dessa estrutura e:
+
+(i) reconhece explícita ou implicitamente que, para conseguir a apresentação adequada das ==demonstrações contábeis==, pode ser necessário que a administração forneça divulgações além das especificamente exigidas pela estrutura; ou
+
+(ii) reconhece explicitamente que pode ser necessário que a administração se desvie de uma exigência da estrutura para conseguir a apresentação adequada das ==demonstrações contábeis==. Espera-se que tais desvios sejam necessários apenas em circunstâncias extremamente raras. A expressão “estrutura de conformidade” (compliance) é utilizada para se referir a uma estrutura de relatório financeiro que exija a conformidade com as exigências dessa estrutura, mas não reconhece os aspectos contidos em (i) e (ii) acima.
+
+(b) Evidências de auditoria são as informações utilizadas pelo auditor para fundamentar suas conclusões em que se baseia a sua opinião. As evidências de auditoria incluem informações contidas nos registros contábeis subjacentes às ==demonstrações contábeis== e outras informações. Para fins das NBCs TA:
+
+(i) a suficiência das evidências de auditoria é a medida da quantidade da evidência de auditoria. A quantidade necessária da evidência de auditoria é afetada pela avaliação do auditor dos riscos de ==distorção relevante== e também pela qualidade de tal evidência;
+
+(ii) a adequação da evidência de auditoria é a medida da qualidade da evidência de auditoria; isto é, sua relevância e confiabilidade no fornecimento de suporte às conclusões em que se baseia a opinião do auditor.
+
+(c) Risco de auditoria é o risco de que o auditor expresse uma opinião de auditoria inadequada quando as ==demonstrações contábeis== contiverem ==distorção relevante==. O risco de auditoria é uma função dos riscos de ==distorção relevante== e do risco de detecção.
+
+(d) Auditor é usado em referência à pessoa ou pessoas que conduzem a auditoria, geralmente o sócio do trabalho ou outros integrantes da equipe do trabalho, ou, como aplicável, à firma. Quando uma NBC TA pretende expressamente que uma exigência ou responsabilidade seja cumprida pelo sócio do trabalho, usa-se o termo “sócio do trabalho” ao invés de auditor. “Sócio do trabalho” e “firma” devem ser lidos como se referindo a seus equivalentes no setor público, quando for relevante.
+
+(e) Risco de detecção é o risco de que os procedimentos executados pelo auditor para reduzir o risco de auditoria a um nível aceitavelmente baixo não detectem uma distorção existente que possa ser relevante, individualmente ou em conjunto com outras distorções.
+
+(f) ==Demonstrações contábeis== são a representação estruturada de informações financeiras históricas, incluindo divulgações, com a finalidade de informar os recursos econômicos ou as obrigações da entidade em determinada data no tempo ou as mutações de tais recursos ou obrigações durante um período de tempo em conformidade com a estrutura de relatório financeiro. O termo “==demonstrações contábeis==” refere-se normalmente ao conjunto completo de ==demonstrações contábeis== como determinado pela estrutura de relatório financeiro aplicável, mas também pode referir-se a quadros isolados das demonstrações contábeis. As divulgações compreendem informações explicativas ou descritivas, elaboradas conforme requeridas, permitidas expressamente ou de outra forma pela estrutura de relatório financeiro aplicável, incluídas nas demonstrações contábeis, ou nas notas explicativas, ou incorporadas por referência cruzada (ver itens Al e A2). (Alterado pela NBC TA 200 (R1))
+
+(g) Informação contábil histórica é a informação expressa em termos financeiros em relação a uma entidade específica, derivada principalmente do sistema contábil da entidade, a respeito de eventos econômicos ocorridos em períodos passados ou de condições ou circunstâncias econômicas em determinada data no passado.
+
+(h) Administração é a pessoa com responsabilidade executiva pela condução das operações da entidade. Para algumas entidades, como no Brasil, a administração inclui alguns ou todos os responsáveis pela governança, por exemplo, membros executivos de um conselho de governança, ou sócio-diretor.
+
+(i) Distorção é a diferença entre o valor, a classificação, a apresentação ou a divulgação de uma demonstração contábil relatada e o valor, a classificação, a apresentação ou a divulgação que é exigida para que o item esteja de acordo com a estrutura de relatório financeiro aplicável. As distorções podem originar-se de erro ou fraude. Quando o auditor expressa uma opinião sobre se as ==demonstrações contábeis== foram apresentadas adequadamente, em todos os aspectos relevantes, as distorções também incluem os ajustes de valor, classificação, apresentação ou divulgação que, no julgamento do auditor, são necessários para que as ==demonstrações contábeis== estejam apresentadas adequadamente, em todos os aspectos relevantes.
+
+(j) Premissa, relativa às responsabilidades da administração e, quando apropriado, dos responsáveis pela governança, com base na qual a auditoria é conduzida – Que a administração e, quando apropriado, os responsáveis pela governança, tenham conhecimento e entendido que eles têm as seguintes responsabilidades, fundamentais para a condução da auditoria em conformidade com as normas de auditoria. Isto é, a responsabilidade:
+
+(i) pela elaboração das ==demonstrações contábeis== em conformidade com a estrutura de relatório financeiro aplicável, incluindo quando relevante sua apresentação adequada;
+
+(ii) pelo controle interno que os administradores e, quando apropriado, os responsáveis pela governança, determinam ser necessário para permitir a elaboração de ==demonstrações contábeis== que estejam livres de ==distorção relevante==, independentemente se causada por fraude ou erro;
+
+(iii) por fornecer ao auditor: a. acesso às informações que os administradores e, quando apropriado, os responsáveis pela governança, tenham conhecimento que sejam relevantes para a elaboração e apresentação das ==demonstrações contábeis== como registros, documentação e outros assuntos; b. quaisquer informações adicionais que o auditor possa solicitar da administração e, quando apropriado, dos responsáveis pela governança para o propósito da auditoria; e c. acesso irrestrito àqueles dentro da entidade que o auditor determina ser necessário obter evidências de auditoria. No caso de uma estrutura de apresentação adequada, o item (i) acima pode ser redigido como “pela elaboração e apresentação adequada das ==demonstrações contábeis== em conformidade com a estrutura de relatório financeiro”, ou “pela elaboração de ==demonstrações contábeis== que propiciem uma visão verdadeira e justa em conformidade com a estrutura de relatório financeiro”. Isso se aplica a todas as referências à elaboração e apresentação das demonstrações contábeis nas normas de auditoria.
+
+(k) Julgamento profissional é a aplicação do treinamento, conhecimento e experiência relevantes, dentro do contexto fornecido pelas normas de auditoria, contábeis e éticas, na tomada de decisões informadas a respeito dos cursos de ação apropriados nas circunstâncias do trabalho de auditoria.
+
+(l) Ceticismo profissional é a postura que inclui uma mente questionadora e alerta para condições que possam indicar possível distorção devido a erro ou fraude e uma avaliação crítica das evidências de auditoria.
+
+(m) ==Asseguração razoável== é, no contexto da auditoria de ==demonstrações contábeis==, um nível alto, mas não absoluto, de segurança.
+
+(n) Risco de ==distorção relevante== é o risco de que as ==demonstrações contábeis== contenham ==distorção relevante== antes da auditoria. Consiste em dois componentes, descritos a seguir no nível das afirmações:
+
+(i) risco inerente é a suscetibilidade de uma afirmação a respeito de uma transação, saldo contábil ou divulgação, a uma distorção que possa ser relevante, individualmente ou em conjunto com outras distorções, antes da consideração de quaisquer controles relacionados;
+
+(ii) risco de controle é o risco de que uma distorção que possa ocorrer em uma afirmação sobre uma classe de transação, saldo contábil ou divulgação e que possa ser relevante, individualmente ou em conjunto com outras distorções, não seja prevenida, detectada e corrigida tempestivamente pelo controle interno da entidade.
+
+(o) Responsável pela governança é a pessoa ou organização com a responsabilidade de supervisionar de forma geral a direção estratégica da entidade e obrigações relacionadas com a responsabilidade da entidade. Isso inclui a supervisão geral do processo de relatório financeiro. Para algumas entidades, os responsáveis pela governança podem incluir empregados da administração, por exemplo, membros executivos de conselho de governança de uma entidade do setor privado ou público, ou sócio-diretor. Requisitos Requisitos éticos relacionados à auditoria de ==demonstrações contábeis==
+
+
+**Art. 2 · NBC TA 540**
+
+As estimativas contábeis variam, significativamente, em sua natureza e devem ser feitas pela administração quando os valores monetários não puderem ser diretamente observados. A mensuração desses valores monetários está sujeita a uma incerteza da estimativa, o que reflete em limitações inerentes de conhecimento ou dados. Essas limitações dão origem à subjetividade e à variação inerentes nos resultados da mensuração. O processo de elaboração das estimativas contábeis envolve a seleção e a aplicação de método que utiliza premissas e dados que requerem o julgamento da administração e podem dar origem à complexidade na mensuração. Os efeitos da complexidade, subjetividade ou outros fatores de risco inerente na mensuração desses valores monetários afetam sua susceptibilidade à distorção (ver itens de A1 a A6 e Apêndice 1).
+
+
+**Art. 4 · NBC TA 540**
+
+Esta Norma requer a avaliação separada do risco inerente para fins da avaliação dos riscos de ==distorção relevante== no nível de afirmações para estimativas contábeis. Dependendo da natureza da estimativa contábil específica, a susceptibilidade de distorção em uma afirmação que possa ser relevante pode estar sujeita ou ser afetada pela incerteza, complexidade ou subjetividade da estimativa ou outros fatores de risco inerente, bem como a inter-relação entre eles. Conforme explicado no item A40 da NBC TA 200, o risco inerente é maior para algumas afirmações e respectivas classes de transações, saldos contábeis e divulgações do que para outras. Da mesma forma, a avaliação do risco inerente depende do grau no qual os fatores de risco inerente afetam a probabilidade ou magnitude da distorção e varia de acordo com uma escala que é tratada nesta Norma como spectrum de níveis de risco inerente (ver itens A8, A9, A65, A66 e Apêndice 1).
+
+
+**Art. 4 · NBC TA 550**
+
+Mesmo que a estrutura de relatório financeiro aplicável não estabeleça nenhuma exigência ou estabeleça exigências mínimas para ==partes relacionadas==, o auditor, não obstante, precisa obter o entendimento dos relacionamentos e transações com as ==partes relacionadas== à entidade que seja suficiente para que ele possa concluir se as ==demonstrações contábeis==, afetadas por esses relacionamentos e transações, atendem os seguintes aspectos (ver item A1):
+
+(a) atingem apresentação adequada (como no caso da Estrutura Conceitual para a Elaboração e Apresentação das ==Demonstrações Contábeis== aprovada pelo CFC) (ver item A2); ou
+
+(b) não são enganosas (para estar de acordo com a estrutura de conformidade (compliance)) (ver item A3).
+
+
+**Art. 5 · NBC TA 550**
+
+Além disso, o entendimento dos relacionamentos e das transações com ==partes relacionadas== é relevante para que o auditor avalie se estão presentes um ou mais fatores de risco de fraude, como exigido pela NBC TA 240, item 24, porque a fraude pode ser cometida mais facilmente por meio das ==partes relacionadas==.
+
+
+**Art. 17 · NBC TA 570**
+
+O auditor deve planejar e executar procedimentos de auditoria para analisar a avaliação da administração sobre a capacidade de ==continuidade operacional== da entidade, incluindo os julgamentos significativos sobre os quais a avaliação da administração está baseada (ver itens A34 a A36).
+
+
+**Art. 4 · NBC TA 570**
+
+Em outras estruturas de relatórios financeiros, pode não haver exigência explícita para que a administração faça uma avaliação específica da capacidade de ==continuidade operacional== da entidade. Porém, quando a base de ==continuidade operacional== é um princípio fundamental na elaboração das ==demonstrações contábeis==, conforme discutido no item 2, a elaboração das demonstrações contábeis requer que a administração avalie a capacidade de continuidade operacional da entidade, mesmo se a estrutura de relatório financeiro não incluir exigência explícita para isso.
+
 
 **Palavras-chave:** auditoria interna · continuidade operacional · demonstrações contábeis · asseguração razoável · distorção relevante · comitê de auditoria · nbc ta 540 · partes relacionadas
 
@@ -370,7 +323,11 @@ Para fins das normas de auditoria, os termos a seguir têm os significados a ele
 
 (a) no caso de teste de controles, em que os controles são considerados mais eficazes do que realmente são ou no caso de teste de detalhes, em que não seja identificada ==distorção== relevante, quando, na verdade, ela existe. O auditor está preocupado com esse tipo de conclusão errônea porque ela afeta a eficácia da auditoria e é provável que leve a uma opinião de auditoria não apropriada.
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+(b) no caso de teste de controles, em que os controles são considerados menos eficazes do que realmente são ou no caso de teste de detalhes, em que seja identificada ==distorção== relevante, quando, na verdade, ela não existe. Esse tipo de conclusão errônea afeta a eficiência da auditoria porque ela normalmente levaria a um trabalho adicional para estabelecer que as conclusões iniciais estavam incorretas. Risco não resultante da ==amostragem== é o risco de que o auditor chegue a uma conclusão errônea por qualquer outra razão que não seja relacionada ao risco de ==amostragem== (ver item A1). Anomalia é a distorção ou o desvio que é comprovadamente não representativo de distorção ou desvio em uma população. Unidade de amostragem é cada um dos itens individuais que constituem uma população (ver item A2). Amostragem estatística é a abordagem à amostragem com as seguintes características:
+
+(a) seleção aleatória dos itens da ==amostra==; e
+
+(b) o uso da teoria das probabilidades para avaliar os resultados das amostras, incluindo a mensuração do risco de ==amostragem==. A abordagem de ==amostragem== que não tem as características (a) e (b) é considerada uma ==amostragem== não estatística. Estratificação é o processo de dividir uma população em subpopulações, cada uma sendo um grupo de unidades de amostragem com características semelhantes (geralmente valor monetário). Distorção tolerável é um valor monetário definido pelo auditor para obter um nível apropriado de segurança de que esse valor monetário não seja excedido pela distorção real na população (ver item A3). Taxa tolerável de desvio é a taxa de desvio dos procedimentos de controles internos previstos, definida pelo auditor para obter um nível apropriado de segurança de que essa taxa de desvio não seja excedida pela taxa real de desvio na população. Requisitos Definição da amostra, tamanho e seleção dos itens para teste
 
 
 > **Como já foi cobrado — CEBRASPE / 2026**
@@ -396,33 +353,6 @@ Para fins das normas de auditoria, os termos a seguir têm os significados a ele
 > 📌 O ==risco de amostragem== é a conclusão da amostra diferir da que seria obtida na população, como concluir haver distorção que ==não== existe; e não ~~erro de julgamento~~.
 >
 > 🔑 risco de amostragem · distorção relevante · teste de detalhe
->
-> ⚠️ ERROS
->
-> - Letra B: Errada; interpretação equivocada é risco não resultante da amostragem.
->
-> - Letra C: Errada; não reconhecer desvio por falha do auditor é risco não amostral.
->
-> - Letra D: Errada; planejamento inadequado não é risco de amostragem.
->
-> - Letra E: Errada; procedimento inapropriado é risco não amostral.
->
-
-> **Como já foi cobrado — CEBRASPE / 2025**
->
-> Acerca dos conceitos, dos objetivos e do exercício da auditoria, do risco de auditoria, das evidências e da amostragem, julgue o item a seguir. No que se refere a amostragens de estoques, o auditor pode definir a distorção tolerável com base apenas em inconsistências na descrição dos itens do inventário, sem necessidade de estabelecer um limite monetário para as distorções.
->
-> **Gabarito:** Errado
->
-> **Resolução**
->
-> ⚖️ **Item 5** · NBC TA 530
->
-> 📌 A distorção tolerável é ==valor monetário== fixado pelo auditor, e não definida ~~apenas por inconsistências descritivas~~ sem limite monetário.
->
-> 🔑 distorção tolerável · estoques · limite monetário
->
-> 💡 Tolerável = quantia em reais.
 >
 
 **Art. 8 · NBC TA 530**
@@ -477,16 +407,6 @@ O objetivo do auditor, ao usar a ==amostragem== em auditoria, é o de proporcion
 > 🔑 NBC TA 530 · amostragem · evidências representativas · segurança razoável
 >
 > 🪤 A alternativa A, D e E prometem eliminar risco ou erros, o que a amostragem não faz.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; a amostragem não busca aumentar trabalho nem reduzir risco intencionalmente.
->
-> - Letra B: Errada; amostragem é método de execução de testes e não os substitui.
->
-> - Letra D: Errada; amostragem não verifica 100% e não elimina risco.
->
-> - Letra E: Errada; amostragem não garante identificar todos os erros.
 >
 > 💡 Amostra: base razoável para conclusão.
 >
@@ -587,7 +507,45 @@ Para fins das normas de auditoria, os termos abaixo têm os seguintes significad
 
 (ii) procedimentos são ações para implementar as políticas.
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+(d) Controles gerais de tecnologia da informação (TI) são os controles sobre os processos de TI da entidade que suportam a operação adequada contínua do ambiente de TI, incluindo o funcionamento efetivo continuado dos controles de processamento de informações e a integridade das informações (ou seja, a integridade, a precisão e a validade das informações) no sistema de informações da entidade. Ver também a definição de Ambiente de TI.
+
+(e) Controles de processamento de informações são os controles relacionados com o processamento das informações em aplicativos de TI ou processos manuais de informações no sistema de informação da entidade que abordam diretamente os riscos à integridade das informações (ou seja, a integridade, a precisão e a validade das transações e outras informações) (ver item A6).
+
+(f) Fatores de risco inerentes são características de eventos ou condições que afetam a suscetibilidade à distorção, independentemente de se causada por fraude ou erro, de uma afirmação relevante sobre uma classe de transações, saldo contábil ou divulgação, antes da consideração dos controles. Esses fatores podem ser qualitativos ou quantitativos e incluem complexidade, subjetividade, mudanças, incertezas ou susceptibilidade à distorção devido à tendência da administração ou a outros fatores de risco de fraude na medida em que eles afetam o risco inerente (ver itens A7 e A8 e NBC TA 240, itens de A24 a A27).
+
+(g) Ambiente de TI são aplicativos de TI e a infraestrutura de suporte de TI, assim como os processos de TI e o pessoal envolvido nesses processos, que uma entidade utiliza para suportar as operações comerciais e alcançar estratégias de negócios. Para fins desta Norma:
+
+(i) aplicativo de TI é um programa ou um conjunto de programas que é utilizado na iniciação, no processamento, no registro e na divulgação de transações ou informações. Os aplicativos de TI incluem depósitos de dados e geradores de relatórios;
+
+(ii) A infraestrutura de TI inclui a rede, os sistemas operacionais e os bancos de dados e seus respectivos hardwares e softwares;
+
+(iii) processos de TI são os processos da entidade para gerenciar o acesso ao ambiente de TI, gerenciar alterações nos programas ou alterações no ambiente de TI e gerenciar operações de TI.
+
+(h) Afirmações relevantes – Uma afirmação sobre uma classe de transações, saldo contábeis ou divulgação é relevante quando ela tem um risco identificado de distorção relevante. A determinação de se uma afirmação é uma afirmação relevante é feita antes da consideração de quaisquer controles relacionados (ou seja, o risco inerente) (ver item A9).
+
+(i) Riscos oriundos do uso de TI é a susceptibilidade dos controles de processamento de informações ao desenho ou à operação ineficiente, ou os riscos à integridade das informações (ou seja, a integridade, a precisão e a validade das transações e outras informações) no sistema de informação da entidade, devido ao desenho ou à operação ineficiente de controles nos processos de TI da entidade (ver Ambiente de TI).
+
+(j) Procedimentos de ==avaliação de riscos== são procedimentos de auditoria planejados e realizados para identificar e avaliar os riscos de distorção relevante independentemente de se causados por fraude ou erro nos níveis das demonstrações contábeis e da afirmação.
+
+(k) Classe significativa de transações, saldo contábil ou divulgação é a classe de transações, saldo contábil ou divulgação para a qual há apenas uma ou mais afirmações relevantes.
+
+(l) Risco significativo é o risco identificado de distorção relevante (ver item A10):
+
+(i) para o qual a avaliação do risco inerente está próxima ao limite superior do spectrum de risco inerente devido à extensão na qual os fatores de risco inerentes afetam a combinação de probabilidade de ocorrência da distorção e a magnitude da distorção potencial caso ocorra a distorção; ou
+
+(ii) ele deve ser tratado como risco significativo de acordo com os requisitos de outras normas de auditoria (ver NBC TA 240, item 28, e NBC TA 550 – Partes Relacionadas, item 18).
+
+(m) Sistema de ==controle interno== é o sistema planejado, implementado e mantido pelos responsáveis pela governança, pela administração e por outros empregados para fornecer segurança razoável quanto ao alcance dos objetivos da entidade no que se refere à confiabilidade dos relatórios financeiros, à efetividade e eficiência das operações e à ==conformidade== com leis e regulamentos aplicáveis. Para fins das normas de auditoria, o sistema de ==controles internos== consiste de cinco componentes inter- relacionados:
+
+(i) ambiente de controle;
+
+(ii) processo de ==avaliação de riscos== da entidade;
+
+(iii) processo da entidade para monitorar o sistema de ==controles internos==;
+
+(iv) sistema de informação e comunicação; e
+
+(v) ==atividades de controle==.
 
 
 > **Como já foi cobrado — CEBRASPE / 2026**
@@ -603,23 +561,6 @@ Para fins das normas de auditoria, os termos abaixo têm os seguintes significad
 > 📌 Controle interno fornece segurança ==razoável== quanto ao alcance dos objetivos, e não ~~segurança absoluta~~; ==limitações inerentes== impedem garantia total.
 >
 > 🔑 controle interno · conselho de administração · gerência · segurança absoluta · objetivos
->
-
-> **Como já foi cobrado — CEBRASPE / 2026**
->
-> Julgue o item seguinte, no que concerne aos controles internos na administração pública. Os objetivos dos controles internos limitam-se a duas categorias, quais sejam, a operacional, relacionada à eficácia das operações da organização, e a de conformidade, associada ao cumprimento de leis e regulamentações.
->
-> **Gabarito:** Errado
->
-> **Resolução**
->
-> ⚖️ **Item 12** · NBC TA 315
->
-> 📌 Os objetivos do controle interno abrangem ==três== categorias: operações, ==comunicação== (relatórios) e conformidade; não se limitam a ~~duas~~.
->
-> 🔑 objetivos · operacional · conformidade
->
-> 💡 Operação, divulgação e conformidade.
 >
 
 **Art. 4 · NBC TA 330**
@@ -648,23 +589,6 @@ Para fins das normas de auditoria, os termos abaixo têm os seguintes significad
 > 📌 Testes de ==observância== avaliam se os controles internos existem e funcionam; a suficiência e validade dos dados é objeto dos testes ~~de observância~~ ==substantivos==.
 >
 > 🔑 testes de observância · evidência · sistemas de informação
->
-
-> **Como já foi cobrado — CEBRASPE / 2026**
->
-> Durante a execução de uma auditoria interna com o objetivo de obter e avaliar evidências a respeito da eficiência e eficácia da atividade de vendas em uma organização, a equipe de auditoria julgou necessário testar se os controles estavam funcionando da forma estabelecida. Com base nessa situação hipotética, julgue o seguinte item. Para testar o funcionamento dos controles, a equipe deve realizar testes substantivos.
->
-> **Gabarito:** Errado
->
-> **Resolução**
->
-> ⚖️ **Item 4** · NBC TA 330
->
-> 📌 Para verificar se os controles funcionam como estabelecido, aplicam-se ==testes de observância==, e não ~~testes substantivos~~.
->
-> 🔑 testar o funcionamento dos controles · testes substantivos · auditoria interna · controles
->
-> 💡 Observância testa o controle; substantivo testa o saldo ou a transação.
 >
 
 **Art. 8 · NBC TA 330**
@@ -696,47 +620,6 @@ O auditor deve planejar e realizar testes de controle para obter evidência de a
 >
 > 💡 Observância testa o controle; substantivo testa o saldo.
 >
-
-> **Como já foi cobrado — CEBRASPE / 2025**
->
-> Em avaliação de controles sobre emissão de NF-e e escrituração na EFD ICMS/IPI, um auditor pretende confiar em controles automáticos do Sistema Integrado de Gestão Empresarial (ERP), usado pelo contribuinte, para apropriação de CFOP e CST. Com base na situação hipotética apresentada, assinale a opção correta em relação à resposta aos riscos.
->
-> - A) Testes de controles devem incluir inspeção de parametrizações e reexecução de regras no ambiente de teste, antes da redução da extensão de testes substantivos.
->
-> - B) A existência de logs de sistema, por si só, comprova a eficácia do controle e autoriza a redução da amostra substantiva sem testes adicionais.
->
-> - C) O auditor não deve testar controles em ambiente fiscal, pois a NBC TA 330 veda testes de observância quando houver base digital extensa.
->
-> - D) O auditor deve inquirir o responsável pelo ERP e registrar a resposta em ata, podendo dispensar inspeções ou reexecuções, pois o controle é automatizado.
->
-> - E) O auditor deve substituir integralmente os testes substantivos por observação às rotinas de tecnologia da informação em produção.
->
-> **Gabarito:** A
->
-> **Resolução**
->
-> ⚖️ **Item 8** · NBC TA 330
->
-> 📌 Para confiar em controles automáticos, testar ==parametrizações== e reexecutar regras antes de reduzir substantivos, e não ~~apenas logs ou indagação~~.
->
-> 🔑 controles automáticos · ERP · parametrizações · reexecução
->
-> 🪤 Logs ou inquirição isolados não comprovam eficácia do controle.
->
-> ⚠️ ERROS
->
-> - Letra B: Errada; logs isolados não comprovam eficácia do controle.
->
-> - Letra C: Errada; a norma não veda testar controles em base digital.
->
-> - Letra D: Errada; inquirição isolada não basta nem em controle automatizado.
->
-> - Letra E: Errada; observação de rotinas de TI não substitui integralmente os substantivos.
->
-> 💡 Confiar no controle? Teste antes de reduzir.
->
-
-> **Pegadinha provável:** Logs ou inquirição isolados não comprovam eficácia do controle.
 
 **Art. 22 · NBC TA 315**
 
@@ -815,23 +698,6 @@ Ao planejar e executar os testes de controle, o auditor deve:
 O auditor deve comunicar tempestivamente por escrito as deficiências significativas de ==controle interno== identificadas durante a auditoria aos responsáveis pela governança (ver itens A12 a A18 e A27).
 
 
-> **Como já foi cobrado — CEBRASPE / 2025**
->
-> Julgue o item subsequente no que se refere ao gerenciamento de riscos e às atividades de controle interno nas organizações. O auditor deve comunicar verbalmente a descrição das deficiências significativas encontradas no controle interno e realizar a explanação de seus possíveis efeitos à organização auditada.
->
-> **Gabarito:** Errado
->
-> **Resolução**
->
-> ⚖️ **Item 9** · NBC TA 265
->
-> 📌 Deficiências significativas são comunicadas ==por escrito==, e não ~~verbalmente~~.
->
-> 🔑 deficiências significativas · comunicar · controle interno
->
-> 💡 Significativa: por escrito.
->
-
 **Art. 21 · NBC TA 315**
 
 O auditor deve obter entendimento do ambiente de controles relevante para a preparação das demonstrações contábeis por meio da realização de procedimentos de ==avaliação de riscos==, mediante (ver itens A99 e A100):
@@ -856,21 +722,6 @@ O auditor deve obter entendimento do ambiente de controles relevante para a prep
 
 (iii) deficiências nos controles identificadas no ambiente de controle enfraquecem os outros componentes do sistema de ==controles internos== da entidade.
 
-
-> **Como já foi cobrado — CEBRASPE / 2026**
->
-> No que diz respeito à relação entre os objetivos e os componentes dos controles internos nas organizações públicas, julgue o item subsequente. Para alcançar um ambiente de controle, a administração deve estabelecer, com a supervisão da estrutura de governança, as estruturas, os níveis de subordinação e as autoridades e responsabilidades adequadas na busca dos objetivos organizacionais.
->
-> **Gabarito:** Certo
->
-> **Resolução**
->
-> ⚖️ **Item 21** · NBC TA 315
->
-> 📌 O ==ambiente de controle== exige que a administração, com supervisão da governança, defina estruturas, subordinação, autoridades e responsabilidades.
->
-> 🔑 ambiente de controle · estrutura de governança · autoridades e responsabilidades · níveis de subordinação
->
 
 **Palavras-chave:** controle interno · controles internos · testes de observância · monitoramento · segregação de funções · conformidade · avaliação de riscos · atividades de controle
 
@@ -968,56 +819,7 @@ Para fins das normas de auditoria, os termos abaixo têm os seguintes significad
 >
 > 🪤 Confirmar saldo não testa controle; ele testa o saldo.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; não analisa relações entre dados.
->
-> - Letra C: Errada; não testa controles.
->
-> - Letra D: Errada; inspeção é outro procedimento.
->
-> - Letra E: Errada; não testa controles.
->
 > 💡 Circularização = teste de detalhes.
->
-
-> **Como já foi cobrado — CEBRASPE / 2025**
->
-> Na auditoria de demonstrações financeiras, a principal finalidade dos testes substantivos é
->
-> - A) confirmar a integridade e a exatidão dos registros por meio de evidências consistentes.
->
-> - B) substituir a necessidade de auditoria analítica dos registros financeiros.
->
-> - C) evitar a necessidade de verificação da veracidade dos saldos no âmbito do tratamento contábil aplicado.
->
-> - D) conduzir auditorias operacionais e evitar a intervenção na avaliação dos controles internos.
->
-> - E) realizar a análise dos controles internos, dispensando a verificação dos saldos contábeis.
->
-> **Gabarito:** A
->
-> **Resolução**
->
-> ⚖️ **Item 4** · NBC TA 330
->
-> 📌 Testes substantivos buscam ==evidências== da integridade e exatidão dos registros e saldos, e não ~~dispensam verificação~~ dos saldos.
->
-> 🔑 testes substantivos · integridade · exatidão · evidências
->
-> 🪤 Alternativas que dispensam saldos ou controles trocam os conceitos.
->
-> ⚠️ ERROS
->
-> - Letra B: Errada; testes substantivos não substituem procedimentos analíticos.
->
-> - Letra C: Errada; testes substantivos exatamente verificam a veracidade dos saldos.
->
-> - Letra D: Errada; confunde com auditoria operacional e afasta a avaliação de controles sem base.
->
-> - Letra E: Errada; descreve testes de controle e dispensa saldos, o oposto dos substantivos.
->
-> 💡 Substantivo = confirma o saldo.
 >
 
 > **Pegadinha provável:** Confirmar saldo não testa controle; ele testa o saldo.
@@ -1052,16 +854,6 @@ Para fins das normas de auditoria, o termo procedimento analítico significa ava
 > 🔑 procedimento analítico substantivo · prazo médio · fornecedores
 >
 > 🪤 Circularização, recálculo e exame de documentos são testes de detalhes.
->
-> ⚠️ ERROS
->
-> - Letra B: Errada; revisão de vida útil é teste de detalhes.
->
-> - Letra C: Errada; circularização é teste de detalhes.
->
-> - Letra D: Errada; recálculo é teste de detalhes.
->
-> - Letra E: Errada; exame documental é teste de detalhes.
 >
 > 💡 Índice ou relação = analítico.
 >
@@ -1150,21 +942,6 @@ Para fins das normas de auditoria, os termos abaixo têm os seguintes significad
 > 💡 Controle testa controles; substantivo testa saldos.
 >
 
-> **Como já foi cobrado (questão inédita)**
->
-> Acerca de testes para subavaliação e testes para superavaliação, julgue o item a seguir. Segundo a NBC TA 330, procedimento substantivo é aquele planejado para detectar distorções relevantes no nível de afirmações, e inclui tanto os testes de detalhes de classes de transações, saldos de contas e divulgações quanto os procedimentos analíticos substantivos.
->
-> **Gabarito:** Certo
->
-> **Resolução**
->
-> ⚖️ **Item 4** · NBC TA 330
->
-> 📌 Procedimento ==substantivo== detecta distorções relevantes nas afirmações e abrange ==testes de detalhes== e procedimentos analíticos substantivos.
->
-> 🔑 procedimento substantivo · distorções relevantes · testes de detalhes · procedimentos analíticos substantivos
->
-
 **Art. 5 · NBC TA 500**
 
 Para os fins das normas de auditoria, os termos a seguir têm os significados atribuídos abaixo:
@@ -1179,7 +956,19 @@ Para os fins das normas de auditoria, os termos a seguir têm os significados at
 
 (d) Especialista da administração é uma pessoa ou organização com especialização em uma área, que não contabilidade ou auditoria, cujo trabalho naquela área de especialização é utilizado pela entidade para ajudá-la na elaboração das demonstrações contábeis.
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+(e) Suficiência da evidência de auditoria é a medida da quantidade da evidência de auditoria. A quantidade necessária da evidência de auditoria é afetada pela avaliação do auditor dos riscos de distorção relevante e também pela qualidade da evidência de auditoria.
+
+(a) Registros contábeis compreendem os registros de lançamentos contábeis e sua documentação-suporte (cheques e registros de transferências eletrônicas de fundos, faturas, contratos); os livros diário, razões geral e auxiliares; as reclassificações nas demonstrações contábeis não refletidas no diário; e as planilhas de trabalho, que suportem as alocações de custos, cálculos, conciliações e divulgações.
+
+(b) Adequação da evidência de auditoria é a medida da qualidade da evidência de auditoria, isto é, a sua relevância e confiabilidade para suportar as conclusões em que se fundamenta a opinião do auditor.
+
+(c) Evidência de auditoria compreende as informações utilizadas pelo auditor para chegar às conclusões em que se fundamentam a sua opinião. A evidência de auditoria inclui as informações contidas nos registros contábeis que suportam as demonstrações contábeis e informações obtidas de outras fontes.
+
+(d) Fonte de informação externa é um indivíduo ou organização externa que fornece informação que foi utilizada pela entidade na elaboração das demonstrações contábeis, ou que foi obtida pelo auditor como evidência de auditoria, quando tal informação é apropriada para utilização por diversos usuários. Quando a informação que foi fornecida por indivíduo ou organização agindo como especialista da administração, prestador de serviço (NBC TA 402, item 8), ou especialista do auditor (NBC TA 620, item 6), o indivíduo ou a organização não é considerado fonte de informação externa em relação àquela informação (ver itens de A1 a A3).
+
+(e) Especialista da administração é uma pessoa ou organização com especialização em uma área, que não Contabilidade ou Auditoria, cujo trabalho naquela área de especialização é utilizado pela entidade para ajudá-la na elaboração das demonstrações contábeis.
+
+(f)   Suficiência da evidência de auditoria é a medida da quantidade da evidência de auditoria. A quantidade necessária da evidência de auditoria é afetada pela avaliação do auditor dos riscos de distorção relevante e também pela qualidade da evidência de auditoria. (alterado pelo Revisão NBC 3)
 
 
 > **Como já foi cobrado (questão inédita)**
@@ -1195,21 +984,6 @@ Para os fins das normas de auditoria, os termos a seguir têm os significados at
 > 📌 ==Suficiência== mede a ==quantidade== da evidência; ~~adequação~~ mede a qualidade (relevância e confiabilidade). O item inverteu os conceitos.
 >
 > 🔑 suficiência · adequação · relevância e confiabilidade · NBC TA 500
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Acerca de testes para subavaliação e testes para superavaliação, julgue o item a seguir. De acordo com a NBC TA 500, a quantidade necessária de evidência de auditoria é afetada pela avaliação do auditor dos riscos de distorção relevante e também pela qualidade da evidência obtida.
->
-> **Gabarito:** Certo
->
-> **Resolução**
->
-> ⚖️ **Item 5** · NBC TA 500
->
-> 📌 A ==quantidade== de evidência depende do risco de distorção relevante avaliado e da ==qualidade== da evidência obtida.
->
-> 🔑 quantidade necessária de evidência · riscos de distorção relevante · qualidade da evidência · NBC TA 500
 >
 
 **Art. 8 · NBC TA 330**
@@ -1280,7 +1054,9 @@ Ao planejar procedimentos adicionais de auditoria a serem realizados, o auditor 
 
 (i) a probabilidade e magnitude da distorção devido às características particulares da classe de transações, saldo contábil ou divulgação significativa (isto é, risco inerente); e
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+(ii) se a avaliação de risco leva em consideração os controles que tratam do risco de distorção relevante (isto é, risco de controle), exigindo assim que o auditor obtenha evidência de auditoria para determinar se os controles estão operando efetivamente (isto é, o auditor planeja testar a efetividade operacional dos controles para determinar a natureza, a época e a extensão dos procedimentos substantivos) (ver itens de A9 a A18); e
+
+(b) obter evidência de auditoria mais persuasiva quanto maior for a avaliação de risco do auditor (ver item A19). (Alterado pela Revisão NBC 11)
 
 
 > **Como já foi cobrado (questão inédita)**
@@ -1367,7 +1143,19 @@ Para os fins das normas de auditoria, os termos a seguir têm os significados at
 
 (d) Especialista da ==administração== é uma pessoa ou organização com especialização em uma área, que não contabilidade ou auditoria, cujo trabalho naquela área de especialização é utilizado pela entidade para ajudá-la na elaboração das demonstrações contábeis.
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+(e) Suficiência da ==evidência de auditoria== é a medida da ==quantidade== da ==evidência de auditoria==. A quantidade necessária da evidência de auditoria é afetada pela avaliação do auditor dos riscos de distorção relevante e também pela qualidade da evidência de auditoria.
+
+(a) Registros contábeis compreendem os registros de lançamentos contábeis e sua documentação-suporte (cheques e registros de transferências eletrônicas de fundos, faturas, contratos); os livros diário, razões geral e auxiliares; as reclassificações nas demonstrações contábeis não refletidas no diário; e as planilhas de trabalho, que suportem as alocações de custos, cálculos, conciliações e divulgações.
+
+(b) Adequação da ==evidência de auditoria== é a medida da qualidade da ==evidência de auditoria==, isto é, a sua relevância e ==confiabilidade== para suportar as conclusões em que se fundamenta a opinião do auditor.
+
+(c) ==Evidência de auditoria== compreende as informações utilizadas pelo auditor para chegar às conclusões em que se fundamentam a sua opinião. A ==evidência de auditoria== inclui as informações contidas nos registros contábeis que suportam as demonstrações contábeis e informações obtidas de outras fontes.
+
+(d) Fonte de informação externa é um indivíduo ou organização externa que fornece informação que foi utilizada pela entidade na elaboração das demonstrações contábeis, ou que foi obtida pelo auditor como ==evidência de auditoria==, quando tal informação é apropriada para utilização por diversos usuários. Quando a informação que foi fornecida por indivíduo ou organização agindo como especialista da ==administração==, prestador de serviço (NBC TA 402, item 8), ou especialista do auditor (NBC TA 620, item 6), o indivíduo ou a organização não é considerado fonte de informação externa em relação àquela informação (ver itens de A1 a A3).
+
+(e) Especialista da ==administração== é uma pessoa ou organização com especialização em uma área, que não Contabilidade ou Auditoria, cujo trabalho naquela área de especialização é utilizado pela entidade para ajudá-la na elaboração das demonstrações contábeis.
+
+(f)   Suficiência da ==evidência de auditoria== é a medida da ==quantidade== da ==evidência de auditoria==. A quantidade necessária da evidência de auditoria é afetada pela avaliação do auditor dos riscos de distorção relevante e também pela qualidade da evidência de auditoria. (alterado pelo Revisão NBC 3)
 
 
 > **Como já foi cobrado — CEBRASPE / 2026**
@@ -1396,33 +1184,6 @@ Para os fins das normas de auditoria, os termos a seguir têm os significados at
 >
 > 🪤 Materialidade é conceito de planejamento, não medida da evidência.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; materialidade é limiar de planejamento, não medida da evidência.
->
-> - Letra B: Errada; objetividade e não cumulatividade não são medidas da evidência.
->
-> - Letra D: Errada; relevância é atributo da adequação, e diversidade não é medida.
->
-> - Letra E: Errada; confiabilidade integra a adequação, e proporcionalidade não é medida.
->
-
-> **Como já foi cobrado — CEBRASPE / 2025**
->
-> Julgue o item a seguir, em relação a evidências, risco de auditoria, amostragem, procedimentos, fraude e erro. A quantidade necessária da evidência de auditoria é diretamente afetada pela avaliação do auditor dos riscos de distorção relevante e pela qualidade da evidência considerada.
->
-> **Gabarito:** Certo
->
-> **Resolução**
->
-> ⚖️ **Item 5** · NBC TA 500
->
-> 📌 A ==quantidade== de evidência depende da avaliação dos riscos de distorção relevante e da ==qualidade== da evidência obtida.
->
-> 🔑 quantidade · riscos de distorção relevante · qualidade · evidência de auditoria
->
-> 💡 Mais risco, mais evidência; mais qualidade, menos quantidade.
->
 
 > **Pegadinha provável:** Materialidade é conceito de planejamento, não medida da evidência.
 
@@ -1448,45 +1209,6 @@ A NBC TA 500, item A5, indica que a ==confiabilidade== da ==evidência de audito
 > 💡 Fonte externa vence a interna.
 >
 
-> **Como já foi cobrado — CEBRASPE / 2025**
->
-> Tendo em vista que, em auditoria de créditos tributários presumidos, o auditor deve considerar a obtenção de confirmações com fornecedores e clientes, bem como o acesso a extratos bancários, assinale a opção correta acerca de confirmações externas e restrições legais de sigilo.
->
-> - A) Uma vez enviadas, as confirmações a terceiros prescindem de controle de respostas, presumindo-se veracidade após cinco dias úteis.
->
-> - B) As confirmações externas substituem qualquer evidência documental interna, dispensando-se conciliações com SPED ou ECD.
->
-> - C) O auditor pode acessar dados bancários de terceiros sem autorização, desde que o objetivo seja arrecadatório e que o pedido conste formalmente nos papéis de trabalho.
->
-> - D) A NBC TA 505 – Confirmações Externas impede confirmações no ambiente fiscal por envolver dados sigilosos, devendo o auditor limitar-se a entrevistas e observações.
->
-> - E) Confirmações externas são obtidas quando úteis e proporcionais ao risco; acesso a dados bancários depende de fundamentos legais e procedimentos específicos de quebra de sigilo e de possibilidade de compartilhamento.
->
-> **Gabarito:** E
->
-> **Resolução**
->
-> ⚖️ **Item 2** · NBC TA 505
->
-> 📌 Confirmações externas dependem de utilidade e proporção ao risco, e acesso bancário exige ==fundamento legal== e quebra de sigilo, e não ~~acesso livre~~.
->
-> 🔑 confirmações externas · sigilo · dados bancários · quebra de sigilo
->
-> 🪤 A NBC TA 505 não proíbe confirmações; confirmação não dispensa outras evidências.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; confirmações exigem controle de respostas e não geram presunção por decurso de prazo.
->
-> - Letra B: Errada; confirmações externas não dispensam outras evidências nem conciliações.
->
-> - Letra C: Errada; acesso a dados bancários exige base legal, não basta finalidade arrecadatória.
->
-> - Letra D: Errada; a norma não impede confirmações em ambiente fiscal.
->
-
-> **Pegadinha provável:** A NBC TA 505 não proíbe confirmações; confirmação não dispensa outras evidências.
-
 **Art. 7 · NBC TA 580**
 
 Para fins das normas de auditoria, ==representação formal== é uma declaração escrita pela ==administração==, fornecida ao auditor, para confirmar certos assuntos ou suportar outra ==evidência de auditoria==. Representações formais, neste contexto, não incluem as demonstrações contábeis, as afirmações nelas contidas ou livros e registros comprobatórios.
@@ -1505,23 +1227,6 @@ Para fins das normas de auditoria, ==representação formal== é uma declaraçã
 > 📌 ==Representação formal== é declaração escrita da administração ao auditor, para confirmar assuntos ou ==suportar outra evidência==, e não abrange as demonstrações nem os livros e registros.
 >
 > 🔑 representação formal · declaração escrita · administração · livros e registros
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Acerca de auditoria no patrimônio líquido, julgue o item a seguir. Nos termos da NBC TA 580, representação formal é uma declaração escrita pela administração, fornecida ao auditor, para confirmar certos assuntos ou suportar outra evidência de auditoria, não se incluindo nesse conceito as demonstrações contábeis, as afirmações nelas contidas ou os livros e registros comprobatórios.
->
-> **Gabarito:** Certo
->
-> **Resolução**
->
-> ⚖️ **Item 7** · NBC TA 580
->
-> 📌 ==Representação formal== é declaração escrita da administração ao auditor; ==não inclui== demonstrações contábeis, afirmações nelas contidas nem livros e registros.
->
-> 🔑 representação formal · declaração escrita · administração · livros e registros
->
-> 💡 Representação é declaração; demonstração e registros são outra coisa.
 >
 
 **Art. 4 · NBC TA 580**
@@ -1544,23 +1249,6 @@ Embora forneçam ==evidência de auditoria== necessária, as ==representações 
 > 🔑 representações formais · dispensado · outras evidências · apropriada e suficiente
 >
 > 💡 Representação não substitui evidência.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Acerca de auditoria no patrimônio líquido, julgue o item a seguir. Segundo a NBC TA 580, as representações formais, por si sós, fornecem evidência de auditoria apropriada e suficiente sobre os assuntos de que tratam, de modo que, obtidas representações confiáveis da administração, o auditor pode reduzir a extensão das demais evidências relativas a afirmações específicas.
->
-> **Gabarito:** Errado
->
-> **Resolução**
->
-> ⚖️ **Item 4** · NBC TA 580
->
-> 📌 Representações formais da administração ==não substituem== outras evidências; ==não== autorizam reduzir a extensão dos demais procedimentos, e não ~~fornecem evidência apropriada e suficiente por si sós~~.
->
-> 🔑 representações formais · evidência de auditoria · NBC TA 580 · reduzir a extensão
->
-> 💡 Declaração escrita não substitui prova.
 >
 
 **Art. 11 · NBC TA 580**
@@ -1587,132 +1275,46 @@ O auditor deve solicitar à ==administração== que forneça ==representação f
 > 🔑 representação formal · informações e acessos · transações · administração
 >
 
-> **Como já foi cobrado (questão inédita)**
->
-> Acerca de auditoria no passivo não circulante, julgue o item a seguir. O auditor deve solicitar à administração representação formal de que todas as informações e acessos necessários foram fornecidos conforme os termos do trabalho de auditoria e de que todas as transações foram registradas, sendo dispensável nessa representação a menção à responsabilidade pela elaboração das demonstrações contábeis de acordo com a estrutura de relatório financeiro aplicável.
->
-> **Gabarito:** Errado
->
-> **Resolução**
->
-> ⚖️ **Item 11** · NBC TA 580
->
-> 📌 A representação formal deve ==incluir== a responsabilidade pela elaboração das demonstrações conforme a estrutura aplicável; é ~~dispensável~~ apenas o que não for requerido.
->
-> 🔑 representação formal · todas as transações foram registradas · responsabilidade pela elaboração · estrutura de relatório financeiro
->
-
 **Art. 7 · NBC TA 500**
 
 Ao estabelecer e executar procedimentos de auditoria, o auditor deve considerar a relevância e ==confiabilidade== das informações a serem utilizadas como ==evidência de auditoria== (ver itens A26 a A33). relevância e a ==confiabilidade== das informações a serem utilizadas como evidência de auditoria, incluindo informações obtidas de fonte de informações externa (ver itens de A30 a A44). (alterado pelo Revisão NBC 3)
 
-
-> **Como já foi cobrado — CEBRASPE / 2026**
->
-> Um auditor do TCE está revisando os papéis de trabalho de uma auditoria de conformidade realizada em um ente público. Ele observa que o papel de trabalho relativo aos testes de conciliação bancária possui apenas o resumo da conciliação final, sem anexação das confirmações bancárias diretas (circularização), obtidas junto às instituições financeiras. No papel de trabalho, há apenas uma nota de rodapé indicando que “as confirmações foram realizadas e estavam em ordem”. Considerando a situação hipotética apresentada e as normas de auditoria, assinale a opção correta.
->
-> - A) Os papéis de trabalho estão inadequados por não conterem o planejamento da auditoria, mas a ausência da confirmação bancária não é grave, pois o próprio auditor atestou a sua validade.
->
-> - B) A ausência da confirmação direta (evidência de fonte externa) prejudica a suficiência da evidência, mas não a adequação, desde que a conciliação final esteja assinada pelo gestor.
->
-> - C) A circularização bancária é um procedimento de auditoria obrigatório apenas na auditoria independente, não sendo essencial na auditoria de conformidade do setor público.
->
-> - D) A falha é de ordem formal e não material, pois a confirmação, de acordo com a nota de rodapé constante do papel de trabalho, foi realizada e estava em ordem, o que garante a validade da conclusão do auditor.
->
-> - E) Os papéis de trabalho estão incompletos e não suportam a conclusão do auditor, bem como o resumo da conciliação sem a fonte externa compromete a qualidade da documentação e a confiabilidade da evidência.
->
-> **Gabarito:** E
->
-> **Resolução**
->
-> ⚖️ **Item 7** · NBC TA 500
->
-> 📌 Papel de trabalho sem a ==confirmação externa== anexada não sustenta a conclusão, ==e não== basta ~~nota de rodapé~~.
->
-> 🔑 papéis de trabalho · confirmações bancárias · evidência · conciliação
->
-> 🪤 Aceitar a declaração do próprio auditor como substituta da evidência.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; a atestação do auditor não substitui a evidência.
->
-> - Letra B: Errada; a falta afeta também a adequação, e a assinatura do gestor não supre.
->
-> - Letra C: Errada; a confirmação externa é válida também no setor público.
->
-> - Letra D: Errada; a falha é material, pois a nota não comprova.
->
-> 💡 Sem documento, sem evidência.
->
-
-> **Pegadinha provável:** Aceitar a declaração do próprio auditor como substituta da evidência.
 
 **Art. 9 · NBC TA 330**
 
 Ao planejar e executar os testes de controle, o auditor deve obter ==evidência de auditoria== mais persuasiva quanto maior for a sua confiança na efetividade do controle (ver item A25).
 
 
-> **Como já foi cobrado — CEBRASPE / 2026**
->
-> Se, no processo de auditoria financeira do ativo imobilizado, forem identificados elevados riscos de distorções relevantes, o auditor, de acordo com a ISSAI 200, deve
->
-> - A) obter evidência de auditoria limitada ao essencial.
->
-> - B) aplicar procedimentos de auditoria resumidos e contundentes.
->
-> - C) desconsiderar o risco de controle.
->
-> - D) reavaliar o risco de distorções relevantes e aplicar procedimentos de auditoria sucintos e objetivos.
->
-> - E) obter evidência de auditoria mais persuasiva.
->
-> **Gabarito:** E
->
-> **Resolução**
->
-> ⚖️ **Item 9** · NBC TA 330
->
-> 📌 Com riscos elevados de distorção, o auditor obtém evidência ==mais persuasiva==, ==e não== ~~mais resumida~~.
->
-> 🔑 riscos de distorções relevantes · evidência de auditoria · mais persuasiva · ativo imobilizado
->
-> 🪤 Reduzir procedimentos diante de risco alto.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; risco alto exige mais evidência.
->
-> - Letra B: Errada; procedimentos resumidos não respondem ao risco.
->
-> - Letra C: Errada; o risco de controle deve ser considerado.
->
-> - Letra D: Errada; procedimentos sucintos não respondem ao risco elevado.
->
-> 💡 Mais risco, mais persuasão.
->
-
-> **Pegadinha provável:** Reduzir procedimentos diante de risco alto.
-
 **Art. 11 · NBC TA 230**
 
 Se o auditor identificou informações referentes a um assunto significativo que são inconsistentes com a sua conclusão final, ele deve documentar como tratou essa inconsistência (ver item A15). Não atendimento de exigência relevante
 
 
-> **Como já foi cobrado — CEBRASPE / 2024**
->
-> Enquanto conduzia uma auditoria em um órgão público estadual do Acre, um auditor de controle externo do TCEAC encontrou várias irregularidades em contratos de licitação. Agora, ele está na fase de documentação dos achados de auditoria e preparação do relatório final. A partir dessa situação hipotética, julgue o item subsequente. O auditor deve documentar detalhadamente todas as evidências coletadas, mesmo aquelas que não sustentem diretamente suas conclusões, para garantir a transparência do processo de auditoria.
->
-> **Gabarito:** Certo
->
-> **Resolução**
->
-> ⚖️ **Item 11** · NBC TA 230
->
-> 📌 O auditor deve documentar as evidências coletadas, inclusive as que não sustentam diretamente a conclusão, por ==transparência== do processo.
->
-> 🔑 documentar · evidências · conclusões · transparência
->
+**Art. 15 · NBC TA 610**
+
+O auditor independente deve determinar se o trabalho da auditoria interna pode ser utilizado para os fins da auditoria, considerando o seguinte:
+
+(a) a extensão na qual a posição hierárquica da auditoria interna na organização e suas políticas e procedimentos propiciam objetividade dos auditores internos (ver itens A5 a A9);
+
+(b) o nível de competência da função de auditoria interna (ver itens A5 a A9); e
+
+(c) se a função de auditoria interna aplica uma abordagem sistemática e disciplinada, incluindo controle de qualidade (ver itens A10 e A11).
+
+
+**Art. 30 · NBC TA 540**
+
+Ao obter ==evidência de auditoria== relacionada com os riscos de distorção relevante associados com as estimativas contábeis, independentemente das fontes de informações a serem utilizadas como ==evidência de auditoria==, o auditor deve cumprir com os requisitos relevantes da NBC TA 500. Ao utilizar o trabalho de especialista da ==administração==, os requisitos dos itens de 21 a 29 desta Norma podem auxiliar o auditor a avaliar a adequação do trabalho do especialista como evidência de auditoria para uma afirmação relevante, de acordo com o item 8(c) da NBC TA 500. Ao avaliar o trabalho do especialista da administração, a natureza, a época e a extensão dos procedimentos adicionais de auditoria são afetados i) pela avaliação do auditor da competência, das habilidades e da objetividade do especialista, ii) pelo entendimento do auditor da natureza do trabalho realizado pelo especialista e iii) pela familiaridade do auditor com o campo de especialização do especialista (ver itens de A126 a A132).
+
+
+**Art. 3 · NBC TA 580**
+
+==Evidência de auditoria== é a informação usada pelo auditor para chegar às conclusões nas quais se baseia o seu relatório de auditoria (NBC TA 500 – ==Evidência de Auditoria==, item 5c). As ==representações formais== são informações necessárias que o auditor exige relativamente à auditoria das demonstrações contábeis da entidade. Portanto, similarmente às respostas às indagações, as representações formais são evidências de auditoria (ver A1).
+
+
+**Art. 9 · NBC TA 580**
+
+O auditor deve solicitar ==representações formais== dos membros da ==administração== com responsabilidades apropriadas pelas demonstrações contábeis e conhecimento dos assuntos envolvidos (ver itens A2 a A6).
+
 
 **Palavras-chave:** evidência de auditoria · evidências · evidência · administração · representação formal · representações formais · confiabilidade · quantidade
 
@@ -1785,7 +1387,45 @@ Para fins das NBCs TA, os seguintes termos possuem os significados atribuídos a
 
 (b) Evidências de auditoria são as informações utilizadas pelo auditor para fundamentar suas conclusões em que se baseia a sua opinião. As evidências de auditoria incluem informações contidas nos registros contábeis subjacentes às demonstrações contábeis e outras informações. Para fins das NBCs TA:
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+(i) a suficiência das evidências de auditoria é a medida da quantidade da evidência de auditoria. A quantidade necessária da evidência de auditoria é afetada pela avaliação do auditor dos riscos de distorção relevante e também pela qualidade de tal evidência;
+
+(ii) a adequação da evidência de auditoria é a medida da qualidade da evidência de auditoria; isto é, sua relevância e confiabilidade no fornecimento de suporte às conclusões em que se baseia a opinião do auditor.
+
+(c) ==Risco de auditoria== é o risco de que o auditor expresse uma opinião de auditoria inadequada quando as demonstrações contábeis contiverem distorção relevante. O ==risco de auditoria== é uma função dos riscos de distorção relevante e do ==risco de detecção==.
+
+(d) Auditor é usado em referência à pessoa ou pessoas que conduzem a auditoria, geralmente o sócio do trabalho ou outros integrantes da equipe do trabalho, ou, como aplicável, à firma. Quando uma NBC TA pretende expressamente que uma exigência ou responsabilidade seja cumprida pelo sócio do trabalho, usa-se o termo “sócio do trabalho” ao invés de auditor. “Sócio do trabalho” e “firma” devem ser lidos como se referindo a seus equivalentes no setor público, quando for relevante.
+
+(e) ==Risco de detecção== é o risco de que os procedimentos executados pelo auditor para reduzir o ==risco de auditoria== a um nível aceitavelmente baixo não detectem uma distorção existente que possa ser relevante, individualmente ou em conjunto com outras distorções.
+
+(f) Demonstrações contábeis são a representação estruturada de informações financeiras históricas, incluindo divulgações, com a finalidade de informar os recursos econômicos ou as obrigações da entidade em determinada data no tempo ou as mutações de tais recursos ou obrigações durante um período de tempo em conformidade com a estrutura de relatório financeiro. O termo “demonstrações contábeis” refere-se normalmente ao conjunto completo de demonstrações contábeis como determinado pela estrutura de relatório financeiro aplicável, mas também pode referir-se a quadros isolados das demonstrações contábeis. As divulgações compreendem informações explicativas ou descritivas, elaboradas conforme requeridas, permitidas expressamente ou de outra forma pela estrutura de relatório financeiro aplicável, incluídas nas demonstrações contábeis, ou nas notas explicativas, ou incorporadas por referência cruzada (ver itens Al e A2). (Alterado pela NBC TA 200 (R1))
+
+(g) Informação contábil histórica é a informação expressa em termos financeiros em relação a uma entidade específica, derivada principalmente do sistema contábil da entidade, a respeito de eventos econômicos ocorridos em períodos passados ou de condições ou circunstâncias econômicas em determinada data no passado.
+
+(h) Administração é a pessoa com responsabilidade executiva pela condução das operações da entidade. Para algumas entidades, como no Brasil, a administração inclui alguns ou todos os responsáveis pela governança, por exemplo, membros executivos de um conselho de governança, ou sócio-diretor.
+
+(i) Distorção é a diferença entre o valor, a classificação, a apresentação ou a divulgação de uma demonstração contábil relatada e o valor, a classificação, a apresentação ou a divulgação que é exigida para que o item esteja de acordo com a estrutura de relatório financeiro aplicável. As distorções podem originar-se de erro ou fraude. Quando o auditor expressa uma opinião sobre se as demonstrações contábeis foram apresentadas adequadamente, em todos os aspectos relevantes, as distorções também incluem os ajustes de valor, classificação, apresentação ou divulgação que, no julgamento do auditor, são necessários para que as demonstrações contábeis estejam apresentadas adequadamente, em todos os aspectos relevantes.
+
+(j) Premissa, relativa às responsabilidades da administração e, quando apropriado, dos responsáveis pela governança, com base na qual a auditoria é conduzida – Que a administração e, quando apropriado, os responsáveis pela governança, tenham conhecimento e entendido que eles têm as seguintes responsabilidades, fundamentais para a condução da auditoria em conformidade com as normas de auditoria. Isto é, a responsabilidade:
+
+(i) pela elaboração das demonstrações contábeis em conformidade com a estrutura de relatório financeiro aplicável, incluindo quando relevante sua apresentação adequada;
+
+(ii) pelo controle interno que os administradores e, quando apropriado, os responsáveis pela governança, determinam ser necessário para permitir a elaboração de demonstrações contábeis que estejam livres de distorção relevante, independentemente se causada por fraude ou erro;
+
+(iii) por fornecer ao auditor: a. acesso às informações que os administradores e, quando apropriado, os responsáveis pela governança, tenham conhecimento que sejam relevantes para a elaboração e apresentação das demonstrações contábeis como registros, documentação e outros assuntos; b. quaisquer informações adicionais que o auditor possa solicitar da administração e, quando apropriado, dos responsáveis pela governança para o propósito da auditoria; e c. acesso irrestrito àqueles dentro da entidade que o auditor determina ser necessário obter evidências de auditoria. No caso de uma estrutura de apresentação adequada, o item (i) acima pode ser redigido como “pela elaboração e apresentação adequada das demonstrações contábeis em conformidade com a estrutura de relatório financeiro”, ou “pela elaboração de demonstrações contábeis que propiciem uma visão verdadeira e justa em conformidade com a estrutura de relatório financeiro”. Isso se aplica a todas as referências à elaboração e apresentação das demonstrações contábeis nas normas de auditoria.
+
+(k) Julgamento profissional é a aplicação do treinamento, conhecimento e experiência relevantes, dentro do contexto fornecido pelas normas de auditoria, contábeis e éticas, na tomada de decisões informadas a respeito dos cursos de ação apropriados nas circunstâncias do trabalho de auditoria.
+
+(l) Ceticismo profissional é a postura que inclui uma mente questionadora e alerta para condições que possam indicar possível distorção devido a erro ou fraude e uma avaliação crítica das evidências de auditoria.
+
+(m) Asseguração razoável é, no contexto da auditoria de demonstrações contábeis, um nível alto, mas não absoluto, de segurança.
+
+(n) Risco de distorção relevante é o risco de que as demonstrações contábeis contenham distorção relevante antes da auditoria. Consiste em dois componentes, descritos a seguir no nível das afirmações:
+
+(i) ==risco inerente== é a suscetibilidade de uma afirmação a respeito de uma transação, saldo contábil ou divulgação, a uma distorção que possa ser relevante, individualmente ou em conjunto com outras distorções, antes da consideração de quaisquer controles relacionados;
+
+(ii) risco de controle é o risco de que uma distorção que possa ocorrer em uma afirmação sobre uma classe de transação, saldo contábil ou divulgação e que possa ser relevante, individualmente ou em conjunto com outras distorções, não seja prevenida, detectada e corrigida tempestivamente pelo controle interno da entidade.
+
+(o) Responsável pela governança é a pessoa ou organização com a responsabilidade de supervisionar de forma geral a direção estratégica da entidade e obrigações relacionadas com a responsabilidade da entidade. Isso inclui a supervisão geral do processo de relatório financeiro. Para algumas entidades, os responsáveis pela governança podem incluir empregados da administração, por exemplo, membros executivos de conselho de governança de uma entidade do setor privado ou público, ou sócio-diretor. Requisitos Requisitos éticos relacionados à auditoria de demonstrações contábeis
 
 
 > **Como já foi cobrado — CEBRASPE / 2024**
@@ -1814,31 +1454,6 @@ Para fins das NBCs TA, os seguintes termos possuem os significados atribuídos a
 >
 > 🪤 Erro e fraude são causas possíveis da distorção, não o seu conceito; a diferença de valor em si é a distorção.
 >
-> ⚠️ ERROS
->
-> - Letra B: Errada; suficiência mede a quantidade de evidência de auditoria, não a diferença de valores nas demonstrações.
->
-> - Letra C: Errada; evidência é a informação usada pelo auditor para fundamentar sua conclusão, não a diferença de valor.
->
-> - Letra D: Errada; erro é ato não intencional que pode causar distorção, mas não define a diferença de valor em si.
->
-> - Letra E: Errada; fraude é ato intencional que pode causar distorção, mas não é o conceito da diferença de valor.
->
-
-> **Como já foi cobrado — CEBRASPE / 2024**
->
-> Em relação a auditoria governamental, controle interno, planejamento de auditoria e gestão de riscos no setor público, julgue o item seguinte. O risco inerente é aquele que permanece mesmo após a implementação de controles internos para mitigação dos riscos identificados.
->
-> **Gabarito:** Errado
->
-> **Resolução**
->
-> ⚖️ **Item 13** · NBC TA 200
->
-> 📌 O risco ==residual== é o que permanece após os controles internos; o risco ~~inerente~~ existe antes deles, pela própria natureza da atividade.
->
-> 🔑 risco inerente · controles internos · mitigação · riscos identificados
->
 
 > **Pegadinha provável:** Erro e fraude são causas possíveis da distorção, não o seu conceito; a diferença de valor em si é a distorção.
 
@@ -1864,21 +1479,6 @@ Os riscos no nível geral da demonstração contábil referem-se às demonstraç
 > 🔑 risco de distorção relevante · risco inerente · controles internos · auditoria financeira
 >
 
-> **Como já foi cobrado — CEBRASPE / 2025**
->
-> Acerca de riscos de auditoria, supervisão e controle de qualidade, continuidade dos negócios e avaliação do sistema contábil da auditada, julgue o item a seguir. Os riscos no nível geral das demonstrações contábeis referem-se às demonstrações como um todo, enquanto os riscos de distorção relevante no nível da afirmação consistem em risco inerente e risco de controle.
->
-> **Gabarito:** Certo
->
-> **Resolução**
->
-> ⚖️ **Item 4** · NBC TA 315
->
-> 📌 Risco de distorção no nível da afirmação compõe-se de ==risco inerente== e ==risco de controle==.
->
-> 🔑 nível geral · nível da afirmação · risco inerente · risco de controle
->
-
 **Art. 2 · NBC TA 315**
 
 A NBC TA 200 - Objetivos Gerais do Auditor Independente e a Condução da Auditoria em Conformidade com Normas de Auditoria , itens 13(c) e 17, trata dos objetivos gerais do auditor na condução da auditoria de demonstrações contábeis, inclusive para obter evidência de auditoria apropriada e suficiente para reduzir o ==risco de auditoria== a um nível baixo aceitável. O ==risco de auditoria== é uma função dos riscos de distorção relevante e do ==risco de detecção==. A NBC TA 200, item A37, explica que os riscos de distorção relevante podem existir em dois níveis: no nível geral das demonstrações contábeis e no nível da afirmação para classes de transações, saldos contábeis e divulgações.
@@ -1899,23 +1499,6 @@ A NBC TA 200 - Objetivos Gerais do Auditor Independente e a Condução da Audito
 > 🔑 risco de detecção · procedimentos de auditoria · distorções relevantes
 >
 > 💡 Detecção = falha do auditor.
->
-
-> **Como já foi cobrado — CEBRASPE / 2025**
->
-> Acerca de riscos de auditoria, supervisão e controle de qualidade, continuidade dos negócios e avaliação do sistema contábil da auditada, julgue o item a seguir. O risco de auditoria decorre da função dos riscos de distorção relevante e do risco de que os procedimentos executados pelo auditor para reduzir o risco de auditoria a um nível aceitavelmente baixo não detectem uma distorção que possa ser relevante.
->
-> **Gabarito:** Certo
->
-> **Resolução**
->
-> ⚖️ **Item 2** · NBC TA 315
->
-> 📌 Risco de auditoria combina ==risco de distorção relevante== e ==risco de detecção==.
->
-> 🔑 risco de auditoria · distorção relevante · nível aceitavelmente baixo
->
-> 💡 RA = RDR × RD.
 >
 
 **Art. 9 · NBC TA 570**
@@ -1946,23 +1529,6 @@ Os objetivos do auditor são:
 > ⚠️ É preciso avaliar planos da administração e fatores mitigadores.
 >
 > 💡 Indicador financeiro isolado não prova incerteza relevante.
->
-
-> **Como já foi cobrado — CEBRASPE / 2024**
->
-> Acerca de auditoria e perícia contábil, julgue o item a seguir. A continuidade normal dos negócios da entidade é um aspecto que deve ser considerado pelo auditor ao avaliar as demonstrações financeiras.
->
-> **Gabarito:** Certo
->
-> **Resolução**
->
-> ⚖️ **Item 9** · NBC TA 570
->
-> 📌 A ==continuidade== normal dos negócios deve ser considerada pelo auditor ao avaliar as demonstrações financeiras.
->
-> 🔑 continuidade · negócios · auditor · demonstrações financeiras
->
-> 💡 Continuidade operacional é pressuposto a avaliar.
 >
 
 **Art. 9 · NBC TA 240**
@@ -1996,16 +1562,6 @@ Embora o risco de não detectar uma distorção relevante decorrente de fraude s
 >
 > 🪤 Asseguração nunca é 100%, mas 95% ainda é considerada razoável.
 >
-> ⚠️ ERROS
->
-> - Letra B: Errada; 95% não é classificado como asseguração média.
->
-> - Letra C: Errada; 95% é nível alto, não baixo.
->
-> - Letra D: Errada; asseguração elevada sugere nível próximo ao absoluto, o que não existe.
->
-> - Letra E: Errada; moderado corresponde a menor confiança que 95%.
->
 
 > **Pegadinha provável:** Asseguração nunca é 100%, mas 95% ainda é considerada razoável.
 
@@ -2014,112 +1570,132 @@ Embora o risco de não detectar uma distorção relevante decorrente de fraude s
 Ao estabelecer a estratégia global de auditoria, o auditor deve determinar a ==materialidade== para as demonstrações contábeis como um todo. Se, nas circunstâncias específicas da entidade, houver uma ou mais classes específicas de transações, saldos contábeis ou divulgação para as quais se poderia razoavelmente esperar que distorções de valores menores que a ==materialidade== para as demonstrações contábeis como um todo influenciem as decisões econômicas dos usuários tomadas com base nas demonstrações contábeis, o auditor deve determinar, também, o nível ou níveis de ==materialidade== a serem aplicados a essas classes específicas de transações, saldos contábeis e divulgações (ver itens A3 a A12).
 
 
-> **Como já foi cobrado — CEBRASPE / 2026**
->
-> Considere que, na definição da materialidade para auditoria das contas anuais de um órgão, haja alto risco em contratos e baixo risco em custeio. Nesse caso hipotético, a abordagem correta sobre materialidade a ser aditada no planejamento contempla
->
-> - A) a adoção de materialidade zero para contratos e materialidade máxima para custeio; e a não recalibração ao longo do trabalho, independentemente de achados e variações.
->
-> - B) a fixação de materialidade única por 2% da despesa total; a não definição de materialidade de desempenho; e a utilização da mesma base para todas as áreas e unidades.
->
-> - C) o estabelecimento de materialidade global e de desempenho; e a aplicação da alocação por classes com limiares menores para contratos de alto risco e maiores para custeio.
->
-> - D) a utilização exclusiva da materialidade qualitativa; a dispensa de percentuais; e o foco no julgamento do auditor, sem documentação de bases, critérios ou cálculos.
->
-> - E) a definição da materialidade por 1% da receita corrente; o não ajustamento por risco; e a escolha de amostras iguais para contratos e custeio, a fim de facilitar comparações.
->
-> **Gabarito:** C
->
-> **Resolução**
->
-> ⚖️ **Item 10** · NBC TA 320
->
-> 📌 Estabelecem-se materialidade ==global e de desempenho==, com alocação por classes: limiares menores para alto risco e maiores para baixo risco.
->
-> 🔑 materialidade · materialidade de desempenho · alto risco · contratos
->
-> 🪤 Materialidade deve ser calibrada por risco e revista, não única.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; materialidade zero ou máxima é inadequada e deve ser recalibrada.
->
-> - Letra B: Errada; materialidade única ignora o risco e a de desempenho.
->
-> - Letra D: Errada; exige documentação e componente quantitativo.
->
-> - Letra E: Errada; não ajustar por risco e usar amostras iguais contraria o planejamento.
->
-
-> **Pegadinha provável:** Materialidade deve ser calibrada por risco e revista, não única.
-
 **Art. 53 · NBC TA 240**
 
 Ao aplicar o item 6 da NBC TA 520, o auditor deve determinar se os resultados dos ==procedimentos analíticos== que são executados perto do final da auditoria, na formação de uma conclusão global sobre se as demonstrações contábeis são consistentes com o entendimento da entidade pelo auditor, indicam um risco de distorção relevante decorrente de fraude anteriormente não reconhecido (ver itens A154 e A155).
 
-
-> **Como já foi cobrado — CEBRASPE / 2026**
->
-> Um auditor de determinado tribunal de contas está aplicando procedimento analítico (PA) no final de uma auditoria. O PA revelou que o saldo da conta denominada receita de serviços de terceiros apresentou um aumento de 40% em relação ao ano anterior, enquanto o indicador de número de contratos de serviços aumentou apenas 5%. Considerando a situação hipotética apresentada e as Normas de Execução dos Trabalhos de Auditoria, assinale a opção correta.
->
-> - A) O auditor deve reavaliar o risco inerente para alto e, em seguida, reduzir a extensão dos testes de detalhes, pois a diferença é explicada pelo aumento de apenas 5% nos contratos.
->
-> - B) O desvio de 35% na proporção não é materialmente relevante, pois a receita é apenas uma parte das demonstrações, e a diferença é provavelmente decorrente de ajustes contábeis de final de ano.
->
-> - C) O auditor deve considerar a diferença de 35% entre o aumento do saldo da conta e o aumento do número de contratos de serviço como um indicador de distorção relevante (fraude ou erro), exigindo a aplicação de testes de detalhes para investigar a causa do desvio.
->
-> - D) O aumento de 40% na receita, por ser um valor positivo, é uma evidência de desempenho positivo da entidade e não exige investigação adicional.
->
-> - E) O PA não é evidência de auditoria suficiente, pois se baseia em expectativa, devendo o auditor apenas documentar o desvio e não tomar nenhuma ação adicional.
->
-> **Gabarito:** C
->
-> **Resolução**
->
-> ⚖️ **Item 53** · NBC TA 240
->
-> 📌 Variação de saldo muito superior ao indicador operacional é ==desvio inesperado== que exige investigação com testes de detalhes, e não ~~aceitação~~ da diferença.
->
-> 🔑 procedimento analítico · receita de serviços de terceiros · 40% · testes de detalhes
->
-> 🪤 Aceitar o desvio como explicável sem corroboração ou como benéfico por ser positivo.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; desvio inesperado eleva o risco e exige mais testes de detalhes, não menos, e a diferença não é explicada pelos contratos.
->
-> - Letra B: Errada; a diferença é relevante e não pode ser atribuída a ajustes sem corroboração.
->
-> - Letra D: Errada; aumento positivo não afasta risco de distorção, erro ou fraude e exige investigação.
->
-> - Letra E: Errada; o desvio deve ser investigado com procedimentos adicionais, e não apenas documentado.
->
-
-> **Pegadinha provável:** Aceitar o desvio como explicável sem corroboração ou como benéfico por ser positivo.
 
 **Art. 12 · NBC TA 320**
 
 O auditor deve revisar a ==materialidade== para as demonstrações contábeis como um todo (e, se aplicável, o nível ou níveis de ==materialidade== para classes específicas de transações, saldos contábeis ou divulgação) no caso de tomar conhecimento de informações durante a auditoria que teriam levado o auditor a determinar inicialmente um valor (ou valores) diferente (ver item A14).
 
 
-> **Como já foi cobrado — CEBRASPE / 2025**
->
-> A respeito de fraude, erro e relevância/materialidade, documentação, planejamento e execução da auditoria, julgue o item a seguir. A determinação da relevância deve ser inserida no planejamento da auditoria, sendo desnecessárias adaptações e revisão na execução do trabalho, pois eventuais necessidades na execução são atinentes aos procedimentos e às evidências.
->
-> **Gabarito:** Errado
->
-> **Resolução**
->
-> ⚖️ **Item 12** · NBC TA 320
->
-> 📌 A ==relevância== é determinada no planejamento, mas deve ser ~~revisada~~ e adaptada durante a execução, conforme novas informações; não é ~~desnecessária~~ a revisão.
->
-> 🔑 relevância · planejamento · execução do trabalho · evidências
->
-> ⚠️ Fatos novos na execução podem exigir revisão da relevância e dos procedimentos.
->
-> 💡 Relevância se define no planejamento e se revisa na execução.
->
+**Art. 5 · NBC TA 200**
+
+Como base para a opinião do auditor, as NBCs TA exigem que ele obtenha segurança razoável de que as demonstrações contábeis como um todo estão livres de distorção relevante, independentemente se causadas por fraude ou erro. Asseguração razoável é um nível elevado de segurança. Esse nível é conseguido quando o auditor obtém evidência de auditoria apropriada e suficiente para reduzir a um nível aceitavelmente baixo o ==risco de auditoria== (isto é, o risco de que o auditor expresse uma opinião inadequada quando as demonstrações contábeis contiverem distorção relevante). Contudo, asseguração razoável não é um nível absoluto de segurança porque há limitações inerentes em uma auditoria, as quais resultam do fato de que a maioria das evidências de auditoria em que o auditor baseia suas conclusões e sua opinião, é persuasiva e não conclusiva (ver itens A28 a A52).
+
+
+**Art. 7 · NBC TA 330**
+
+Ao planejar procedimentos adicionais de auditoria a serem realizados, o auditor deve:
+
+(a) considerar as razões para a avaliação atribuída ao risco de distorção relevante no nível de afirmações para cada classe de transações, saldo de contas e divulgações, incluindo:
+
+(i)   a probabilidade de distorção relevante devido às características particulares da classe de transações, saldo de contas ou divulgação relevantes (isto é, o ==risco inerente==); e
+
+(ii) se a avaliação de risco leva em consideração os controles relevantes (isto é, o risco de controle), exigindo assim que o auditor obtenha evidência de auditoria para determinar se os controles estão operando eficazmente (isto é, o auditor pretende confiar na efetividade operacional dos controles para determinar a natureza, época e extensão dos procedimentos substantivos) (ver itens A9 a A18); e
+
+(b) obter evidência de auditoria mais persuasiva quanto maior for a avaliação de risco do auditor (ver item A19).
+
+(a) considerar as razões para a avaliação atribuída ao risco de distorção relevante no nível da afirmação para cada classe de transações, saldo contábil e divulgação significativa, incluindo:
+
+(i) a probabilidade e magnitude da distorção devido às características particulares da classe de transações, saldo contábil ou divulgação significativa (isto é, ==risco inerente==); e
+
+(ii) se a avaliação de risco leva em consideração os controles que tratam do risco de distorção relevante (isto é, risco de controle), exigindo assim que o auditor obtenha evidência de auditoria para determinar se os controles estão operando efetivamente (isto é, o auditor planeja testar a efetividade operacional dos controles para determinar a natureza, a época e a extensão dos procedimentos substantivos) (ver itens de A9 a A18); e
+
+(b) obter evidência de auditoria mais persuasiva quanto maior for a avaliação de risco do auditor (ver item A19). (Alterado pela Revisão NBC 11)
+
+
+**Art. 4 · NBC TA 320**
+
+A determinação de ==materialidade== pelo auditor é uma questão de julgamento profissional e é afetada pela percepção do auditor das necessidades de informações financeiras dos usuários das demonstrações contábeis. Neste contexto, é razoável que o auditor assuma que os usuários:
+
+(a) possuem conhecimento razoável de negócios, atividades econômicas, de contabilidade e a disposição de estudar as informações das demonstrações contábeis com razoável diligência;
+
+(b) entendem que as demonstrações contábeis são elaboradas, apresentadas e auditadas considerando níveis de ==materialidade==;
+
+(c) reconhecem as incertezas inerentes à mensuração de valores baseados no uso de estimativas, julgamento e a consideração sobre eventos futuros; e
+
+(d) tomam decisões econômicas razoáveis com base nas informações das demonstrações contábeis.
+
+
+**Art. 6 · NBC TA 510**
+
+O auditor deve obter evidência de auditoria apropriada e suficiente sobre se os saldos iniciais contêm distorções que afetam de forma relevante as demonstrações contábeis do período corrente por meio de (ver itens A1 e A2):
+
+(a) determinação se os saldos finais do período anterior foram corretamente transferidos para o período corrente ou, quando apropriado, se foram corrigidos;
+
+(b) determinação se os saldos iniciais refletem a aplicação de políticas contábeis apropriadas; e
+
+(c) realização de um ou mais dos seguintes procedimentos (ver itens A3 a A7):
+
+(i) no caso de as demonstrações contábeis do exercício anterior terem sido auditadas, revisar os papéis de trabalho do auditor independente antecessor para obter evidência com relação aos saldos iniciais;
+
+(ii) avaliar se os procedimentos de auditoria executados no período corrente fornecem evidência relevante para os saldos iniciais; ou
+
+(iii) executar procedimentos de auditoria específicos para obter evidência com relação aos saldos iniciais.
+
+
+**Art. 7 · NBC TA 520**
+
+Se os ==procedimentos analíticos== executados de acordo com esta Norma identificam flutuações ou relações que são inconsistentes com outras informações relevantes ou que diferem dos valores esperados de maneira significativa, o auditor deve examinar essas diferenças por meio de:
+
+(a) indagação à administração e obtenção de evidência de auditoria apropriada e relevante para as respostas da administração; e
+
+(b) aplicação de outros procedimentos de auditoria conforme necessário nas circunstâncias (ver itens A20 e A21). Aplicação e outros materiais explicativos Definição dos ==procedimentos analíticos== (ver item 4)
+
+
+**Art. 6 · NBC TA 505**
+
+Para fins das normas de auditoria, os termos a seguir possuem os significados a eles atribuídos: Confirmação externa é a evidência de auditoria obtida como resposta por escrito direta para o auditor de um terceiro (a parte que confirma), em papel, no formato eletrônico ou outro meio. Solicitação de confirmação positiva é a solicitação de que a parte que confirma responda diretamente ao auditor indicando se concorda ou discorda das informações na solicitação, ou forneça as informações solicitadas. Solicitação de confirmação negativa é a solicitação de que a parte que confirma responda diretamente ao auditor somente se discorda das informações fornecidas na solicitação. Resposta não recebida é quando a parte que confirma não responde ou não responde de maneira completa, a uma solicitação de confirmação positiva, ou a devolução de uma solicitação de confirmação não entregue (devolução pelo correio, por exemplo, para um destinatário não localizado). Exceção é a resposta que indica uma diferença entre as informações para as quais se solicitou confirmação ou diferença entre os registros da entidade e as informações fornecidas pela parte que confirma.
+
+
+**Art. 14 · NBC TA 540**
+
+O auditor deve revisar o resultado das estimativas contábeis anteriores ou, quando aplicável, sua reestimativa subsequente para auxiliar na identificação e na avaliação dos riscos de distorção relevante no período corrente. O auditor deve levar em consideração as características das estimativas contábeis para determinar a natureza e a extensão dessa revisão. A revisão não visa questionar julgamentos sobre estimativas contábeis de períodos anteriores que eram apropriadas com base nas informações disponíveis na época em que foram elaboradas (ver itens de A55 a A60).
+
+
+**Art. 28 · NBC TG 25**
+
+O passivo contingente é divulgado, como exigido pelo item 86, a menos que seja remota a possibilidade de uma saída de recursos que incorporam benefícios econômicos.
+
+
+**Art. 8 · NBC TA 560**
+
+Se, em decorrência dos procedimentos aplicados conforme exigido pelos itens 6 e 7, o auditor identificar eventos que requerem ajuste ou divulgação nas demonstrações contábeis, o auditor independente deve determinar se cada um desses eventos está refletido de maneira apropriada nas referidas demonstrações contábeis de acordo com a estrutura conceitual aplicável.
+
+
+**Art. 13 · NBC TA 315**
+
+O auditor deve planejar e realizar procedimentos de avaliação de riscos para obter evidência de auditoria que forneça uma base adequada para (ver itens de A11 a A18):
+
+(a) a identificação e a avaliação dos riscos de distorção relevante, independentemente de se causados por fraude ou erro, nos níveis das demonstrações contábeis e da afirmação; e
+
+(b) o ==planejamento== de procedimentos adicionais de auditoria de acordo com a NBC TA 330. O auditor deve planejar e realizar procedimentos de avaliação de riscos de forma não tendenciosa em relação à obtenção de evidência de auditoria que possa ser comprobatória ou em relação à exclusão de evidência de auditoria que possa ser contraditória (ver item A14).
+
+
+**Art. 4 · NBC TA 450**
+
+Para fins das normas de auditoria, os termos a seguir possuem os significados abaixo:
+
+(a) Distorção é a diferença entre o valor divulgado, classificação, apresentação ou divulgação de um item nas demonstrações contábeis e o valor, classificação, apresentação ou divulgação que é requerido para que o item esteja de acordo com a estrutura de relatório financeiro aplicável. Distorção pode ser decorrente de erro ou fraude (item A1). (Alterada pela NBC TA 450 (R1)) Quando o auditor expressa uma opinião sobre se as demonstrações contábeis estão apresentadas adequadamente, em todos os aspectos relevantes, as distorções também incluem aqueles ajustes de valor, classificação, apresentação ou divulgação que, no julgamento do auditor, são necessários para que as demonstrações contábeis estejam apresentadas adequadamente, em todos os aspectos relevantes.
+
+(b) Distorções não corrigidas são as distorções que o auditor detectou durante a auditoria e que não foram corrigidas. Requisitos Acumulação de distorções identificadas
+
+
+**Art. 28 · NBC TA 315**
+
+O auditor deve identificar os riscos de distorção relevante e determinar se eles existem (ver itens de A186 a A192):
+
+(a) no nível das demonstrações contábeis (ver itens de A193 a A200); ou
+
+(b) no nível da afirmação para classes de transações, saldos contábeis e divulgações (ver item A201).
+
+
+**Art. 7 · NBC TA 315**
+
+O processo de identificação e avaliação de riscos por parte do auditor é interativo e dinâmico. O entendimento do auditor da entidade e do seu ambiente, da estrutura de relatório financeiro aplicável e do seu sistema de controles internos são interdependentes dos conceitos dos requisitos para identificar e avaliar os riscos de distorção relevante. Na obtenção do entendimento requerido por esta Norma, as expectativas iniciais dos riscos podem ser desenvolvidas e podem ser mais refinadas à medida que o auditor evolui por meio do processo de identificação e avaliação dos riscos. Além disso, esta Norma e a NBC TA 330 - Resposta do Auditor aos Riscos Avaliados requerem que o auditor revise as avaliações de riscos e modifique as respostas gerais adicionais e os procedimentos adicionais de auditoria, com base em evidência de auditoria obtida a partir da realização de procedimentos adicionais de auditoria, de acordo com a NBC TA 330, ou se novas informações forem obtidas.
+
 
 **Palavras-chave:** materialidade · risco de auditoria · risco inerente · planejamento · risco de detecção · procedimentos analíticos · inspeção física · testes substantivos
 
@@ -2201,23 +1777,6 @@ Após a montagem do arquivo final de auditoria ter sido completada, o auditor n�
 > 💡 Aprovou relatório? Guarde até vencer o prazo.
 >
 
-> **Como já foi cobrado — CEBRASPE / 2025**
->
-> Em relação ao planejamento e à execução de auditoria, bem como à comunicação de seus resultados, julgue o seguinte item. Os papéis de trabalho são documentos auxiliares da auditoria e podem ser descartados após a elaboração do relatório final, por não consistirem em evidência formal.
->
-> **Gabarito:** Errado
->
-> **Resolução**
->
-> ⚖️ **Item 15** · NBC TA 230
->
-> 📌 Papéis de trabalho ==são evidência== do trabalho realizado e devem ser mantidos após o relatório final, e não ~~descartados~~.
->
-> 🔑 papéis de trabalho · descartados · relatório final · evidência formal
->
-> 💡 Papel de trabalho é evidência, não acessório.
->
-
 **Art. 8 · NBC TA 230**
 
 O auditor deve preparar ==documentação de auditoria== que seja suficiente para permitir que um ==auditor experiente==, sem nenhum envolvimento anterior com a auditoria, entenda (ver itens A2 a A5 e A16 e A17):
@@ -2244,21 +1803,6 @@ O auditor deve preparar ==documentação de auditoria== que seja suficiente para
 > 🔑 documentadas · qualquer pessoa · repetir o trabalho · mesmos resultados
 >
 > 💡 O leitor-padrão é um auditor experiente.
->
-
-> **Como já foi cobrado — CEBRASPE / 2025**
->
-> Em relação à caracterização de achados e à documentação exigida nas auditorias, julgue o item que se segue. A documentação da auditoria deve conter apenas os papéis de trabalho essenciais para fundamentar a opinião do auditor, sendo desnecessário arquivar registros sobre itens avaliados que não resultaram em achados ou recomendações.
->
-> **Gabarito:** Errado
->
-> **Resolução**
->
-> ⚖️ **Item 8** · NBC TA 230
->
-> 📌 A documentação deve ser ==suficiente== para que auditor experiente compreenda o trabalho, incluindo itens avaliados ~~sem achados~~, e não apenas os que geraram recomendações.
->
-> 🔑 documentação da auditoria · papéis de trabalho · achados · recomendações
 >
 
 **Art. 6 · NBC TA 230**
@@ -2293,21 +1837,6 @@ Para fins das normas de auditoria, os seguintes termos possuem os significados a
 > 📌 Os papéis de trabalho incluem ==evidências, procedimentos, julgamentos e conclusões==, e não ~~apenas evidências~~ que suportem a opinião.
 >
 > 🔑 papéis de trabalho · evidências · opinião do auditor
->
-
-> **Como já foi cobrado — CEBRASPE / 2024**
->
-> Julgue o item subsecutivo, referentes à comunicação dos resultados de auditoria, ao monitoramento das recomendações de auditoria e aos relatórios de auditoria. A documentação da auditoria inclui todos os papéis de trabalho, evidências coletadas e conclusões alcançadas durante o processo de auditoria.
->
-> **Gabarito:** Certo
->
-> **Resolução**
->
-> ⚖️ **Item 6** · NBC TA 230
->
-> 📌 A documentação de auditoria ==abrange== papéis de trabalho, evidências coletadas e conclusões alcançadas.
->
-> 🔑 documentação da auditoria · papéis de trabalho · evidências · conclusões
 >
 
 **Art. 29 · NBC TA 330**
@@ -2373,23 +1902,6 @@ O auditor deve incluir na ==documentação de auditoria==:
 (c) os resultados dos procedimentos de auditoria, incluindo as ==conclusões== nos casos em que eles não estiverem de outra forma claros (ver item A65). (Alterado pela Revisão NBC 11)
 
 
-> **Como já foi cobrado — CEBRASPE / 2025**
->
-> Acerca do planejamento da auditoria, dos riscos envolvidos e da utilização de técnicas e instrumentos associados à avaliação de controles e à obtenção de evidência, julgue o item a seguir. Quando os controles internos da entidade são considerados ineficazes, dispensa-se o registro de sua avaliação nos papéis de trabalho do auditor.
->
-> **Gabarito:** Errado
->
-> **Resolução**
->
-> ⚖️ **Item 28** · NBC TA 330
->
-> 📌 Mesmo com controles ineficazes, a avaliação ==deve ser registrada== nos papéis de trabalho, e não ~~dispensada~~.
->
-> 🔑 controles internos · ineficazes · papéis de trabalho
->
-> 💡 Controle fraco também se documenta.
->
-
 **Art. 16 · NBC TA 230**
 
 Em outras circunstâncias, que não as contempladas no item 13, nas quais o auditor julgar necessário modificar a ==documentação de auditoria== existente ou acrescentar nova ==documentação de auditoria== após a montagem do arquivo final de auditoria, o auditor, independentemente da natureza das modificações ou acréscimos, deve documentar (ver item A24):
@@ -2398,23 +1910,6 @@ Em outras circunstâncias, que não as contempladas no item 13, nas quais o audi
 
 (b) quando e por quem foram executados e revisados. Em razão dessas alterações, as disposições não alteradas desta norma são mantidas e a sigla da NBC TA 230, publicada no DOU, Seção 1, de 3/12/2009, passa a ser NBC TA 230 (R1). As alterações desta norma entram em vigor na data de sua publicação, aplicando-se a auditorias de demonstrações contábeis para períodos que se findam em, ou após, 31 de dezembro de 2016. Brasília, 19 de agosto de 2016. Contador José Martonio Alves Coelho Presidente Aplicação e outros materiais explicativos Elaboração tempestiva da ==documentação de auditoria== (ver item 7)
 
-
-> **Como já foi cobrado — CEBRASPE / 2025**
->
-> A respeito da natureza da evidência de auditoria, da documentação de auditoria, da amostragem em auditoria, de técnicas de controle e dos objetivos do auditor independente, julgue o item a seguir, de acordo com as Normas Brasileiras de Contabilidade (NBC). Segundo a NBC que dispõe sobre documentação de auditoria, o auditor pode alterar a documentação de auditoria sem realizar o registro das modificações efetuadas, desde que tais alterações ocorram antes da data do relatório de auditoria.
->
-> **Gabarito:** Errado
->
-> **Resolução**
->
-> ⚖️ **Item 16** · NBC TA 230
->
-> 📌 Alterações na documentação após a conclusão exigem ==registro==: quando, por quem e por quê; a data do relatório ~~não dispensa~~ esse registro.
->
-> 🔑 documentação de auditoria · alterar · registro · data do relatório
->
-> 💡 Alterou, registrou.
->
 
 **Palavras-chave:** papéis de trabalho · conclusões · documentação de auditoria · evidências · documentação · auditor experiente · documentação da auditoria · análise de dados
 
@@ -2508,32 +2003,7 @@ O auditor deve expressar uma “Opinião com ressalva” quando:
 >
 > 🪤 Distorção relevante e generalizada leva à opinião adversa.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; sem avaliar fidedignidade não há opinião formal, logo não há ressalva.
->
-> - Letra B: Errada; limitação generalizada leva à abstenção de opinião.
->
-> - Letra D: Errada; distorção relevante e generalizada leva à opinião adversa.
->
-> - Letra E: Errada; sem distorções relevantes a opinião é sem ressalva.
->
 > 💡 Ressalva = relevante e localizada.
->
-
-> **Como já foi cobrado — CEBRASPE / 2025**
->
-> Acerca da realização de auditorias, julgue o item seguinte. As limitações ao escopo e as demonstrações contábeis consideradas pelo auditor como incompletas ou enganosas são fatores que impossibilitam a emissão de parecer pleno de uma auditoria.
->
-> **Gabarito:** Certo
->
-> **Resolução**
->
-> ⚖️ **Item 7** · NBC TA 705
->
-> 📌 Limitação de escopo e demonstrações incompletas ou enganosas ==impedem== o parecer sem ressalvas (pleno).
->
-> 🔑 limitações ao escopo · incompletas ou enganosas · parecer pleno
 >
 
 > **Pegadinha provável:** Distorção relevante e generalizada leva à opinião adversa.
@@ -2568,16 +2038,6 @@ O auditor deve comunicar, salvo se proibido por lei ou regulamento, tempestivame
 > 🔑 distorções · administração · governança · opinião de auditoria
 >
 > 🪤 Distorção corrigida continua devendo ser registrada e comunicada; a comunicação vem antes da avaliação de relevância.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; distorções relevantes devem ser registradas mesmo quando corrigidas.
->
-> - Letra C: Errada; a correção pela administração não leva, por si, a modificar a opinião, sobretudo se pouco relevantes.
->
-> - Letra D: Errada; inverte a ordem: a comunicação ocorre tempestivamente, e a avaliação de relevância cabe às não corrigidas.
->
-> - Letra E: Errada; a comunicação deve ser tempestiva, sem esperar a conclusão do relatório.
 >
 > 💡 Primeiro comunica, depois avalia se não for corrigida.
 >
@@ -2618,16 +2078,6 @@ O ==relatório== do auditor não pode ter data anterior à data em que ele obtev
 > 🔑 data do relatório · evidências apropriadas e suficientes · demonstrações contábeis
 >
 > 🪤 Confundir a data do relatório com a data de aprovação pela administração ou fixá-la antes de concluir os procedimentos.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; a data nunca antecede evidências suficientes, independentemente de eventos subsequentes.
->
-> - Letra B: Errada; a data não é fixada no início, pois depende de evidências suficientes.
->
-> - Letra D: Errada; a data não pode preceder a conclusão dos procedimentos, nem a assinatura de papéis supre isso.
->
-> - Letra E: Errada; a data não coincide obrigatoriamente com a aprovação pela administração, mas é posterior às evidências.
 >
 > 💡 Relatório só depois da evidência.
 >
@@ -2689,64 +2139,38 @@ O objetivo do auditor, depois de ter formado opinião sobre as ==demonstrações
 O auditor deve expressar uma opinião não modificada quando concluir que as ==demonstrações contábeis== são elaboradas, em todos os aspectos relevantes, de acordo com a estrutura de ==relatório== financeiro aplicável.
 
 
-> **Como já foi cobrado — CEBRASPE / 2025**
->
-> Acerca dos diferentes tipos de relatórios de auditoria e da aplicação dos princípios de contabilidade, julgue o item a seguir. Um relatório de auditoria sem ressalvas é uma indicação de que o auditor não encontrou distorções materiais nas demonstrações financeiras, assegurando sua conformidade com os princípios contábeis aplicáveis.
->
-> **Gabarito:** Certo
->
-> **Resolução**
->
-> ⚖️ **Item 16** · NBC TA 700
->
-> 📌 Relatório sem ressalvas indica ausência de distorções ==relevantes== e conformidade com a estrutura de relatório financeiro aplicável.
->
-> 🔑 relatório sem ressalvas · distorções materiais · conformidade
->
-> ⚠️ A asseguração é razoável, não absoluta.
->
-
 **Art. 8 · NBC TA 705**
 
 O auditor deve expressar uma “Opinião adversa” quando, tendo obtido evidência de auditoria apropriada e suficiente, conclui que as distorções, individualmente ou em conjunto, são relevantes e generalizadas para as ==demonstrações contábeis==. Abstenção de opinião
 
-
-> **Como já foi cobrado — CEBRASPE / 2025**
->
-> Acerca dos diferentes tipos de relatórios de auditoria e da aplicação dos princípios de contabilidade, julgue o item a seguir. Relatórios adversos são aqueles emitidos quando há distorção material generalizada em contas específicas, de modo que o fato de as demonstrações financeiras não estarem de acordo com os princípios contábeis ou com a estrutura conceitual não é razão para emissão de relatório adverso.
->
-> **Gabarito:** Errado
->
-> **Resolução**
->
-> ⚖️ **Item 8** · NBC TA 705
->
-> 📌 O relatório ==adverso== é emitido quando as distorções são materiais e generalizadas nas demonstrações, o que decorre de desacordo com a estrutura conceitual; não se limita a ~~contas específicas~~.
->
-> 🔑 relatórios adversos · distorção material generalizada · estrutura conceitual · contas específicas
->
-> 💡 Adverso: material e generalizado.
->
 
 **Art. 9 · NBC TA 240**
 
 Embora o risco de não detectar uma distorção relevante decorrente de fraude seja maior do que o risco de não detectar uma decorrente de erro, isso não diminui a responsabilidade do auditor de planejar e executar a auditoria para obter segurança razoável de que as ==demonstrações contábeis== como um todo estão livres de distorção relevante decorrente de fraude. Segurança razoável é um nível elevado, mas não absoluto, de segurança (ver item 5 da NBC TA 200).
 
 
-> **Como já foi cobrado — CEBRASPE / 2025**
->
-> Com base nas normas brasileiras de contabilidade de auditoria, julgue o item a seguir. Para emitir um parecer sem ressalvas, o auditor deve obter segurança absoluta de que as demonstrações contábeis estão livres de distorção relevante, seja por erro ou fraude.
->
-> **Gabarito:** Errado
->
-> **Resolução**
->
-> ⚖️ **Item 9** · NBC TA 240
->
-> 📌 Parecer sem ressalvas exige ==segurança razoável==, e não ~~segurança absoluta~~, de ausência de distorção relevante.
->
-> 🔑 parecer sem ressalvas · segurança absoluta · distorção relevante · erro ou fraude
->
+**Art. 27 · NBC TA 330**
+
+Se o auditor não obteve evidência de auditoria apropriada e suficiente quanto a uma afirmação relevante nas ==demonstrações contábeis==, o auditor deve tentar obter evidência adicional de auditoria. Se o auditor não conseguir obter evidência apropriada e suficiente, o auditor deve expressar opinião com ressalva ou abster-se de opinar sobre as ==demonstrações contábeis==. afirmação relevante sobre uma classe de transações, saldo contábil ou divulgação, o auditor deve tentar obter evidência adicional de auditoria. Se o auditor não conseguir obter evidência apropriada e suficiente, o auditor deve expressar opinião com ressalva ou abster- se de opinar sobre as ==demonstrações contábeis==. (Alterado pela Revisão NBC 11)
+
+
+**Art. 8 · NBC TA 706**
+
+Se o auditor considera necessário chamar a atenção dos usuários para um assunto apresentado ou divulgado nas ==demonstrações contábeis== que, segundo seu julgamento, é de tal importância que é fundamental para o entendimento pelos usuários das ==demonstrações contábeis==, ele deve incluir ==parágrafo de ênfase== no seu relatório, desde que (ver itens A5 e A6):
+
+(a) como resultado desse assunto, não fosse exigido que o auditor modificasse a opinião, de acordo com a NBC TA 705 – Modificações na Opinião do Auditor Independente; e
+
+(b) quando a NBC TA 701 se aplica, o assunto não tenha sido determinado como um principal assunto de auditoria a ser comunicado no ==relatório== do auditor (ver itens A1 a A3).
+
+
+**Art. 6 · NBC TA 705**
+
+O auditor deve modificar a opinião no seu ==relatório== quando:
+
+(a) conclui, com base na evidência de auditoria obtida, que as ==demonstrações contábeis== como um todo apresentam ==distorções relevantes== (ver itens A2 a A7); ou
+
+(b) não consegue obter evidência de auditoria apropriada e suficiente para concluir que as ==demonstrações contábeis== como um todo não apresentam ==distorções relevantes== (ver itens
+
 
 **Palavras-chave:** relatório de auditoria · achados · relatório · distorções relevantes · demonstrações contábeis · conformidade · parágrafo de ênfase · modificar sua opinião
 
@@ -2831,23 +2255,6 @@ A ==responsabilidade primária== pela prevenção e detecção de ==fraude== é 
 > 💡 Quem gere previne; quem audita avalia.
 >
 
-> **Como já foi cobrado (questão inédita)**
->
-> Acerca de auditoria em contas de resultado, julgue o item a seguir. De acordo com a NBC TA 240, a responsabilidade primária pela prevenção e detecção de fraude recai sobre o auditor independente, que deve obter segurança absoluta de que as demonstrações contábeis estão livres de distorção relevante decorrente de fraude.
->
-> **Gabarito:** Errado
->
-> **Resolução**
->
-> ⚖️ **Item 3** · NBC TA 240
->
-> 📌 A responsabilidade primária pela prevenção e detecção de fraude é da ==administração== e dos responsáveis pela governança, e não ~~do auditor~~, que obtém segurança razoável.
->
-> 🔑 responsabilidade primária · fraude · segurança absoluta · auditor independente
->
-> 💡 Auditor: segurança razoável, nunca absoluta.
->
-
 **Art. 9 · NBC TA 240**
 
 Embora o risco de não detectar uma distorção relevante decorrente de ==fraude== seja maior do que o risco de não detectar uma decorrente de ==erro==, isso não diminui a responsabilidade do ==auditor== de planejar e executar a auditoria para obter segurança razoável de que as demonstrações contábeis como um todo estão livres de distorção relevante decorrente de fraude. Segurança razoável é um nível elevado, mas não absoluto, de segurança (ver item 5 da NBC TA 200).
@@ -2868,23 +2275,6 @@ Embora o risco de não detectar uma distorção relevante decorrente de ==fraude
 > 🔑 prevenir · fraudes · distorções dolosas · relatório
 >
 > 💡 Prevenir é da administração; auditor detecta com segurança razoável.
->
-
-> **Como já foi cobrado — CEBRASPE / 2024**
->
-> À luz dos princípios de auditoria financeira aplicáveis ao setor público, julgue o item subsequente. Assim como a administração da entidade e os responsáveis pela governança, o auditor também detém responsabilidade primária pela prevenção e detecção de fraudes.
->
-> **Gabarito:** Errado
->
-> **Resolução**
->
-> ⚖️ **Item 9** · NBC TA 240
->
-> 📌 A responsabilidade primária pela prevenção e detecção de fraudes é da ==administração== e dos responsáveis pela governança; o auditor ~~não detém responsabilidade primária~~, apenas busca segurança razoável de que as demonstrações estão livres de distorção relevante.
->
-> 🔑 auditor · responsabilidade primária · prevenção e detecção de fraudes · governança
->
-> 💡 Prevenir e detectar fraude: gestão e governança. Auditor: obter segurança razoável.
 >
 
 **Art. 2 · NBC TA 240**
@@ -2911,21 +2301,6 @@ A responsabilidade do ==auditor== em relação à ==fraude== na condução da au
 > 🔑 segurança razoável · distorção relevante · fraude · erro
 >
 
-> **Como já foi cobrado (questão inédita)**
->
-> Acerca de auditoria em contas de resultado, julgue o item a seguir. Segundo a NBC TA 240, a responsabilidade do auditor em relação à fraude inclui planejar e executar a auditoria para obter segurança razoável de que as demonstrações contábeis como um todo estão livres de distorção relevante decorrente de fraude, o que abrange identificar e avaliar os riscos de distorção relevante decorrente de fraude e planejar e implementar respostas para tratar dos riscos avaliados.
->
-> **Gabarito:** Certo
->
-> **Resolução**
->
-> ⚖️ **Item 2** · NBC TA 240
->
-> 📌 O auditor busca ==segurança razoável== de que as demonstrações estão livres de distorção por fraude, ==identificando e avaliando riscos== e respondendo a eles.
->
-> 🔑 segurança razoável · fraude · riscos de distorção relevante · respostas
->
-
 **Art. 10 · NBC TA 500**
 
 Ao definir os testes de controles e os testes de detalhes, o ==auditor== deve determinar meios para selecionar itens a serem testados que sejam eficazes para o cumprimento dos procedimentos de auditoria (ver itens A52 a A56).
@@ -2934,23 +2309,6 @@ Ao definir os testes de controles e os testes de detalhes, o ==auditor== deve de
 > **Como já foi cobrado — CEBRASPE / 2024**
 >
 > Acerca de passivos fictícios e da identificação de erros e fraudes na escrituração contábil e fiscal, julgue o item a seguir. Ao identificar indícios de fraudes ou erros significativos na escrita fiscal, o auditor deve revisar a totalidade das transações fiscais da entidade auditada, para garantir que todas as irregularidades sejam descobertas e corrigidas antes da emissão do relatório final de auditoria.
->
-> **Gabarito:** Errado
->
-> **Resolução**
->
-> ⚖️ **Item 10** · NBC TA 500
->
-> 📌 O auditor não revisa a ==totalidade== das transações; aplica procedimentos com base em risco, relevância e amostragem, e não ~~revisão de todas~~.
->
-> 🔑 indícios de fraudes · escrita fiscal · totalidade das transações · relatório final
->
-> 💡 Auditoria usa testes e amostras, não exaustão.
->
-
-> **Como já foi cobrado — CEBRASPE / 2024**
->
-> Acerca de ativos ocultos e passivos fictícios e da identificação de erros e fraudes na escrituração contábil e fiscal, julgue o item a seguir. Ao identificar indícios de fraudes ou erros significativos na escrita fiscal, o auditor deve revisar a totalidade das transações fiscais da entidade auditada, para garantir que todas as irregularidades sejam descobertas e corrigidas antes da emissão do relatório final de auditoria.
 >
 > **Gabarito:** Errado
 >
@@ -3002,16 +2360,6 @@ A menos que todos os responsáveis pela ==governança== estejam envolvidos na ad
 >
 > 🪤 Reduzir testes ou evitar comunicação por conveniência de prazo.
 >
-> ⚠️ ERROS
->
-> - Letra B: Errada; transferir e aguardar abandona a responsabilidade do auditor.
->
-> - Letra C: Errada; encerrar e não comunicar é inadequado diante de indício de fraude.
->
-> - Letra D: Errada; manter testes e ocultar da governança contraria a conduta exigida.
->
-> - Letra E: Errada; reduzir testes e confiar em carta de representação é inadequado.
->
 > 💡 Fraude: desconfiança profissional e comunicação.
 >
 
@@ -3022,62 +2370,53 @@ A menos que todos os responsáveis pela ==governança== estejam envolvidos na ad
 De acordo com os itens 15 e 16 da NBC TA 200, o ==auditor== deve planejar e executar a auditoria com ==ceticismo profissional== e exercer julgamento profissional. Esta Norma requer que o ==auditor== permaneça atento à possibilidade de que outros procedimentos de auditoria executados possam levar ao seu conhecimento informações sobre fraude ou suspeita de fraude. Consequentemente, é importante que o auditor mantenha o ceticismo profissional ao longo da auditoria, considerando a possibilidade de transgressão dos controles pela administração, e reconheça que os procedimentos de auditoria que são eficazes para detectar erro podem não ser eficazes para detectar fraude.
 
 
-> **Como já foi cobrado — CEBRASPE / 2024**
->
-> À luz das Normas Brasileiras de Contabilidade de Auditoria (NBC TA e NBC PA), julgue o próximo item, a respeito da condução da auditoria, de testes de observância e de evidências de auditoria. Ao conduzir uma auditoria de demonstrações contábeis, o auditor deve aplicar o julgamento e o ceticismo profissional ao longo de todo o trabalho, considerando a possibilidade de fraude ao avaliar as evidências obtidas e ao formar suas conclusões sobre as demonstrações contábeis.
->
-> **Gabarito:** Certo
->
-> **Resolução**
->
-> ⚖️ **Item 12** · NBC TA 240
->
-> 📌 O auditor aplica ==julgamento e ceticismo profissional== durante todo o trabalho, considerando a possibilidade de ==fraude== ao avaliar evidências.
->
-> 🔑 ceticismo profissional · julgamento · fraude · evidências
->
-
 **Art. 43 · NBC TA 240**
 
 Ao determinar respostas para tratar dos riscos avaliados de distorção relevante decorrente de ==fraude==, o ==auditor== deve incorporar um elemento de imprevisibilidade na seleção da natureza, da época e da extensão dos procedimentos de auditoria (ver itens A126 e A127).
 
-
-> **Como já foi cobrado — CEBRASPE / 2026**
->
-> Considerando o cenário atual da governança corporativa e sua relação com a auditoria integral, julgue o item. Na resposta aos riscos de distorção relevante decorrente de fraude, a utilização de procedimentos uniformes ao longo dos trabalhos favorece a consistência metodológica da auditoria e reduz a necessidade de alterações na natureza, época e extensão dos testes.
->
-> **Gabarito:** Errado
->
-> **Resolução**
->
-> ⚖️ **Item 43** · NBC TA 240
->
-> 📌 Na resposta a riscos de fraude, o auditor deve ==variar== natureza, época e extensão dos testes, com imprevisibilidade, e não usar ~~procedimentos uniformes~~.
->
-> 🔑 riscos de distorção relevante · fraude · procedimentos uniformes · natureza, época e extensão
->
 
 **Art. 6 · NBC TA 240**
 
 Embora a ==fraude== constitua um conceito jurídico amplo, para efeitos das normas de auditoria, o ==auditor== está preocupado com a ==fraude== que cause distorção relevante nas demonstrações contábeis. Apesar de o auditor poder identificar a ocorrência de fraude, ou suspeitar dela, conforme definido por esta Norma, ele não estabelece juridicamente se realmente ocorreu fraude. SAUS – Quadra 5 – Lote 3 – Bloco J – Edifício CFC Telefone: (61) 3314-9600 – CEP: 70070-920 – Brasília/DF cfc@cfc.org.br – www.cfc.org.br 4
 
 
-> **Como já foi cobrado — CEBRASPE / 2025**
->
-> A respeito de fraude, erro e relevância/materialidade, documentação, planejamento e execução da auditoria, julgue o item a seguir. Apesar de o auditor poder suspeitar da ocorrência de fraude ou mesmo identificá-la, não lhe cabe estabelecer a relação jurídica de sua real ocorrência.
->
-> **Gabarito:** Certo
->
-> **Resolução**
->
-> ⚖️ **Item 6** · NBC TA 240
->
-> 📌 O auditor pode ==suspeitar== ou identificar fraude, mas a ==caracterização jurídica== da fraude não lhe cabe.
->
-> 🔑 fraude · auditor · relação jurídica
->
-> 💡 Auditor aponta indícios; quem decide juridicamente é o Judiciário.
->
+**Art. 11 · NBC TA 240**
+
+Além disso, o risco de o ==auditor== não detectar uma distorção relevante decorrente de ==fraude== da administração é maior do que no caso de ==fraude== cometida por empregados, porque a administração frequentemente tem condições de manipular, direta ou indiretamente, os registros contábeis, apresentar informações financeiras fraudulentas ou burlar controles planejados para prevenir fraudes semelhantes por outros empregados. SAUS – Quadra 5 – Lote 3 – Bloco J – Edifício CFC Telefone: (61) 3314-9600 – CEP: 70070-920 – Brasília/DF cfc@cfc.org.br – www.cfc.org.br 5
+
+
+**Art. 49 · NBC TA 240**
+
+Ao planejar e executar os procedimentos de auditoria de acordo com o item 48, o ==auditor== deve (ver item A99):
+
+(a) fazer indagações a indivíduos envolvidos no processo de relatórios financeiros sobre seu conhecimento sobre atividade inadequada ou não usual referente ao processamento de lançamentos contábeis e outros ajustes;
+
+(b) obter evidência de auditoria sobre a integridade da população de lançamentos contábeis e outros ajustes feitos durante todo o período (ver itens A140 e A147);
+
+(c) selecionar lançamentos contábeis e outros ajustes feitos no final do período de reporte (ver itens A141 a A143, A144 e A146 e A147); e
+
+(d) determinar a necessidade de testar os lançamentos contábeis e outros ajustes feitos durante todo o período (ver itens A142 e A143 e A145 e A146).
+
+
+**Art. 4 · NBC TA 240**
+
+As distorções nas demonstrações contábeis podem originar-se de ==fraude== ou ==erro==. O fator distintivo entre ==fraude== e erro está no fato de ser intencional ou não intencional a ação subjacente que resulta em distorção nas demonstrações contábeis.
+
+
+**Art. 5 · NBC TA 550**
+
+Além disso, o entendimento dos relacionamentos e das transações com partes relacionadas é relevante para que o ==auditor== avalie se estão presentes um ou mais fatores de risco de ==fraude==, como exigido pela NBC TA 240, item 24, porque a ==fraude== pode ser cometida mais facilmente por meio das partes relacionadas.
+
+
+**Art. 25 · NBC TA 240**
+
+O ==auditor== deve comunicar à administração e aos responsáveis pela ==governança== assuntos relacionados à ==fraude== em momentos apropriados ao longo do trabalho de auditoria (ver itens A44 a A48). SAUS – Quadra 5 – Lote 3 – Bloco J – Edifício CFC Telefone: (61) 3314-9600 – CEP: 70070-920 – Brasília/DF cfc@cfc.org.br – www.cfc.org.br 8
+
+
+**Art. 1 · NBC TA 240**
+
+Esta Norma trata da responsabilidade do ==auditor== no que se refere à ==fraude== na auditoria de demonstrações contábeis e das implicações para o relatório do ==auditor==. Os requisitos e as orientações nesta Norma referem-se à aplicação de outras normas de auditoria relevantes, ou as detalham, em particular a NBC TA 200, NBC TA 220, NBC TA 315, NBC TA 330, e NBC TA 701. Dessa forma, esta Norma deve ser aplicada juntamente com outras normas de auditoria relevantes.
+
 
 **Palavras-chave:** fraude · responsabilidade primária · governança · escrita fiscal · auditor · segurança razoável · erro · ceticismo profissional
 
@@ -3139,7 +2478,19 @@ Para os fins das normas de auditoria, os termos a seguir têm os significados at
 
 (d) Especialista da administração é uma pessoa ou organização com especialização em uma área, que não contabilidade ou auditoria, cujo trabalho naquela área de especialização é utilizado pela entidade para ajudá-la na elaboração das demonstrações contábeis.
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+(e) Suficiência da evidência de auditoria é a medida da quantidade da evidência de auditoria. A quantidade necessária da evidência de auditoria é afetada pela avaliação do auditor dos riscos de distorção relevante e também pela qualidade da evidência de auditoria.
+
+(a) ==Registros contábeis== compreendem os registros de lançamentos contábeis e sua documentação-suporte (cheques e registros de transferências eletrônicas de fundos, faturas, contratos); os livros diário, razões geral e auxiliares; as reclassificações nas demonstrações contábeis não refletidas no diário; e as planilhas de trabalho, que suportem as alocações de custos, cálculos, conciliações e divulgações.
+
+(b) Adequação da evidência de auditoria é a medida da qualidade da evidência de auditoria, isto é, a sua relevância e confiabilidade para suportar as conclusões em que se fundamenta a opinião do auditor.
+
+(c) Evidência de auditoria compreende as informações utilizadas pelo auditor para chegar às conclusões em que se fundamentam a sua opinião. A evidência de auditoria inclui as informações contidas nos ==registros contábeis== que suportam as demonstrações contábeis e informações obtidas de outras fontes.
+
+(d) Fonte de informação externa é um indivíduo ou organização externa que fornece informação que foi utilizada pela entidade na elaboração das demonstrações contábeis, ou que foi obtida pelo auditor como evidência de auditoria, quando tal informação é apropriada para utilização por diversos usuários. Quando a informação que foi fornecida por indivíduo ou organização agindo como especialista da administração, prestador de serviço (NBC TA 402, item 8), ou especialista do auditor (NBC TA 620, item 6), o indivíduo ou a organização não é considerado fonte de informação externa em relação àquela informação (ver itens de A1 a A3).
+
+(e) Especialista da administração é uma pessoa ou organização com especialização em uma área, que não Contabilidade ou Auditoria, cujo trabalho naquela área de especialização é utilizado pela entidade para ajudá-la na elaboração das demonstrações contábeis.
+
+(f)   Suficiência da evidência de auditoria é a medida da quantidade da evidência de auditoria. A quantidade necessária da evidência de auditoria é afetada pela avaliação do auditor dos riscos de distorção relevante e também pela qualidade da evidência de auditoria. (alterado pelo Revisão NBC 3)
 
 
 > **Como já foi cobrado (questão inédita)**
@@ -3155,21 +2506,6 @@ Para os fins das normas de auditoria, os termos a seguir têm os significados at
 > 📌 ==Adequação== é a medida da ==qualidade== (relevância e confiabilidade); a ~~quantidade~~ é a suficiência.
 >
 > 🔑 adequação da evidência de auditoria · quantidade da evidência · relevância · confiabilidade
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Acerca de auditoria no ativo circulante: recomposição contábil do fluxo de caixa da empresa, julgue o item a seguir. Segundo a NBC TA 500, a suficiência da evidência de auditoria é a medida da quantidade da evidência obtida, e essa quantidade necessária é afetada tanto pela avaliação do auditor quanto aos riscos de distorção relevante quanto pela qualidade da evidência.
->
-> **Gabarito:** Certo
->
-> **Resolução**
->
-> ⚖️ **Item 5** · NBC TA 500
->
-> 📌 ==Suficiência== é a medida da ==quantidade== de evidência, afetada pelo risco de distorção relevante avaliado e pela qualidade da evidência.
->
-> 🔑 suficiência da evidência de auditoria · quantidade · riscos de distorção relevante · qualidade da evidência
 >
 
 **Art. 6 · NBC TA 505**
@@ -3190,23 +2526,6 @@ Para fins das normas de auditoria, os termos a seguir possuem os significados a 
 > 📌 Na confirmação ==positiva== o terceiro sempre responde; responder ~~apenas se discordar~~ é a confirmação negativa.
 >
 > 🔑 confirmação positiva · responde ao auditor · apenas quando discorda · NBC TA 505
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Acerca de auditoria no ativo circulante: recomposição contábil do fluxo de caixa da empresa, julgue o item a seguir. Na solicitação de confirmação negativa, a parte que confirma responde diretamente ao auditor somente se discordar das informações fornecidas na solicitação, ao passo que, na confirmação positiva, a parte deve responder indicando se concorda ou discorda, ou fornecer as informações solicitadas.
->
-> **Gabarito:** Certo
->
-> **Resolução**
->
-> ⚖️ **Item 6** · NBC TA 505
->
-> 📌 Na confirmação ==negativa== o terceiro responde só se discordar; na ==positiva== responde concordando, discordando ou informando os dados.
->
-> 🔑 confirmação negativa · confirmação positiva · responde diretamente ao auditor · discordar
->
-> 💡 Negativa: silêncio = concordância.
 >
 
 **Art. 2 · NBC TA 505**
@@ -3317,16 +2636,6 @@ Ao aplicar os itens 25 e 26 e A62 a A64 da NBC TA 330, o auditor deve avaliar, c
 >
 > 🪤 A reclassificação para contas a pagar e a mera declaração da administração mascaram a anomalia sem evidência.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; reclassificar saldo credor para contas a pagar mascara a anomalia sem investigar a origem.
->
-> - Letra B: Errada; margem histórica estável não afasta fraude nem dispensa testes em caixa.
->
-> - Letra D: Errada; declaração da administração não é evidência suficiente isoladamente.
->
-> - Letra E: Errada; divergências entre EFD e contabilidade são indício a investigar, não a desconsiderar.
->
 > 💡 Caixa credor = receita omitida até prova em contrário.
 >
 
@@ -3421,21 +2730,6 @@ A responsabilidade primária pela prevenção e detecção de fraude é da admin
 Devido à importância das limitações inerentes de uma auditoria na medida em que elas se relacionem com fraude, há um risco inevitável de que algumas distorções relevantes nas demonstrações contábeis possam não ser detectadas, mesmo que a auditoria seja devidamente planejada e executada de acordo com as normas de auditoria (ver itens A56 e A57 da NBC TA 200). Entretanto, as limitações inerentes de uma auditoria não são uma justificativa para que o auditor fique satisfeito com evidência de auditoria menos que persuasiva (ver item A57 da NBC TA 200) (ver item A12).
 
 
-> **Como já foi cobrado (questão inédita)**
->
-> Acerca de identificação de saldo credor na conta caixa por falta de emissão de documentos fiscais, julgue o item a seguir. Conforme a NBC TA 240, as limitações inerentes de uma auditoria, que deixam um risco inevitável de algumas distorções relevantes decorrentes de fraude não serem detectadas, não justificam que o auditor se satisfaça com evidência de auditoria menos que persuasiva.
->
-> **Gabarito:** Certo
->
-> **Resolução**
->
-> ⚖️ **Item 10** · NBC TA 240
->
-> 📌 Limitações inerentes da auditoria ==não justificam== aceitar evidência ==menos que persuasiva==.
->
-> 🔑 limitações inerentes · distorções relevantes decorrentes de fraude · evidência de auditoria · persuasiva
->
-
 **Palavras-chave:** saldo credor · conta caixa · documentos fiscais · infração tributária · omissões de receitas · escrituração · saldos credores · ocultação de receitas
 
 **O que a banca cobra**
@@ -3503,23 +2797,6 @@ Muitas transações com ==partes relacionadas== são efetuadas no ==curso normal
 > 🔑 partes relacionadas · curso normal dos negócios · risco de distorção relevante · partes não relacionadas
 >
 
-> **Como já foi cobrado (questão inédita)**
->
-> Acerca de suprimento das disponibilidades sem que haja comprovação quanto à efetiva entrega dos recursos financeiros: aumento do capital social, adiantamentos d, julgue o item a seguir. Segundo a NBC TA 550, toda transação com parte relacionada representa, por sua natureza, risco de distorção relevante maior do que o de transações similares com partes não relacionadas. Por isso, o auditor deve tratá-las sempre como risco significativo, mesmo quando realizadas no curso normal dos negócios.
->
-> **Gabarito:** Errado
->
-> **Resolução**
->
-> ⚖️ **Item 2** · NBC TA 550
->
-> 📌 Partes relacionadas ==nem sempre== implicam risco maior; no curso normal podem não implicar, e ~~sempre risco significativo~~ é incorreto.
->
-> 🔑 parte relacionada · risco de distorção relevante · risco significativo · curso normal dos negócios
->
-> 💡 Nem toda parte relacionada é risco significativo.
->
-
 **Art. 10 · NBC TA 550**
 
 Para fins das normas de auditoria, os seguintes termos têm os significados atribuídos abaixo: Transação em condições normais de mercado é a transação conduzida em termos e condições como aqueles entre um comprador voluntário e um vendedor voluntário, que não são relacionados e estão agindo de maneira mutuamente independente e buscando os seus melhores interesses. Parte relacionada é a parte que é (ver itens A4 a A7):
@@ -3552,21 +2829,6 @@ Para fins das normas de auditoria, os seguintes termos têm os significados atri
 > ⚠️ A exceção para entidades estatais afasta a relação quando não há transações significativas nem recursos compartilhados.
 >
 > 💡 Estado em comum não basta.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Acerca de suprimento das disponibilidades sem que haja comprovação quanto à efetiva entrega dos recursos financeiros: aumento do capital social, adiantamentos d, julgue o item a seguir. Transação em condições normais de mercado é aquela conduzida em termos e condições como os de uma transação entre um comprador voluntário e um vendedor voluntário. Eles não são relacionados, agem de maneira mutuamente independente e buscam os seus melhores interesses.
->
-> **Gabarito:** Certo
->
-> **Resolução**
->
-> ⚖️ **Item 10** · NBC TA 550
->
-> 📌 Transação em ==condições normais de mercado== é a feita entre comprador e vendedor voluntários, não relacionados, independentes e buscando seus melhores interesses.
->
-> 🔑 condições normais de mercado · comprador voluntário · vendedor voluntário · não são relacionados
 >
 
 **Art. 3 · NBC TA 550**
@@ -3646,25 +2908,6 @@ Devido às limitações inerentes em uma auditoria, há um risco inevitável de 
   - relacionamentos com ==partes relacionadas== podem oferecer maior oportunidade para conluio, ocultação ou manipulação por parte da ==administração==.
 
 
-> **Como já foi cobrado (questão inédita)**
->
-> Acerca de suprimento das disponibilidades sem que haja comprovação quanto à efetiva entrega dos recursos financeiros: aumento do capital social, adiantamentos d, julgue o item a seguir. No contexto das partes relacionadas, os efeitos potenciais das limitações inerentes à auditoria sobre a capacidade de o auditor detectar distorções relevantes são menores. Isso ocorre porque a administração tem pleno conhecimento de todas as partes relacionadas e de suas transações.
->
-> **Gabarito:** Errado
->
-> **Resolução**
->
-> ⚖️ **Item 6** · NBC TA 550
->
-> 📌 As ==limitações inerentes== à auditoria têm efeitos ~~menores~~ sobre a detecção de distorções com partes relacionadas; o efeito potencial é maior.
->
-> 🔑 limitações inerentes · partes relacionadas · distorções relevantes · administração
->
-> ⚠️ A administração pode desconhecer ou ocultar partes relacionadas, o que amplia a limitação.
->
-> 💡 Partes relacionadas: limitação maior, não menor.
->
-
 **Art. 13 · NBC TA 550**
 
 O auditor deve fazer indagações junto à ==administração== sobre:
@@ -3675,21 +2918,6 @@ O auditor deve fazer indagações junto à ==administração== sobre:
 
 (c) se a entidade realizou transações com essas ==partes relacionadas== durante o período e, se o fez, o tipo e a finalidade das transações.
 
-
-> **Como já foi cobrado (questão inédita)**
->
-> Acerca de suprimento das disponibilidades sem que haja comprovação quanto à efetiva entrega dos recursos financeiros: aumento do capital social, adiantamentos d, julgue o item a seguir. Ao indagar a administração sobre a identificação das partes relacionadas da entidade, o auditor deve restringir a indagação às partes existentes no período corrente. As mudanças em relação ao período anterior não integram o escopo dessa indagação.
->
-> **Gabarito:** Errado
->
-> **Resolução**
->
-> ⚖️ **Item 13** · NBC TA 550
->
-> 📌 A indagação sobre ==partes relacionadas== inclui também as ~~mudanças~~ em relação ao período anterior, e não só as partes do período corrente.
->
-> 🔑 indagar a administração · partes relacionadas · período corrente · mudanças
->
 
 **Palavras-chave:** partes relacionadas · curso normal dos negócios · risco de distorção relevante · entendimento · administração · aumento do capital · integralização · transferência bancária
 
@@ -3750,7 +2978,19 @@ Para os fins das normas de auditoria, os termos a seguir têm os significados at
 
 (d) Especialista da administração é uma pessoa ou organização com especialização em uma área, que não contabilidade ou auditoria, cujo trabalho naquela área de especialização é utilizado pela entidade para ajudá-la na elaboração das demonstrações contábeis.
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+(e) Suficiência da ==evidência de auditoria== é a medida da quantidade da ==evidência de auditoria==. A quantidade necessária da ==evidência de auditoria== é afetada pela avaliação do auditor dos riscos de distorção relevante e também pela qualidade da evidência de auditoria.
+
+(a) ==Registros contábeis== compreendem os registros de lançamentos contábeis e sua documentação-suporte (cheques e registros de transferências eletrônicas de fundos, faturas, contratos); os livros diário, razões geral e auxiliares; as reclassificações nas demonstrações contábeis não refletidas no diário; e as planilhas de trabalho, que suportem as alocações de custos, cálculos, conciliações e divulgações.
+
+(b) Adequação da ==evidência de auditoria== é a medida da ==qualidade== da ==evidência de auditoria==, isto é, a sua relevância e confiabilidade para suportar as conclusões em que se fundamenta a opinião do auditor.
+
+(c) ==Evidência de auditoria== compreende as informações utilizadas pelo auditor para chegar às conclusões em que se fundamentam a sua opinião. A ==evidência de auditoria== inclui as informações contidas nos ==registros contábeis== que suportam as demonstrações contábeis e informações obtidas de outras fontes.
+
+(d) Fonte de informação externa é um indivíduo ou organização externa que fornece informação que foi utilizada pela entidade na elaboração das demonstrações contábeis, ou que foi obtida pelo auditor como ==evidência de auditoria==, quando tal informação é apropriada para utilização por diversos usuários. Quando a informação que foi fornecida por indivíduo ou organização agindo como especialista da administração, prestador de serviço (NBC TA 402, item 8), ou especialista do auditor (NBC TA 620, item 6), o indivíduo ou a organização não é considerado fonte de informação externa em relação àquela informação (ver itens de A1 a A3).
+
+(e) Especialista da administração é uma pessoa ou organização com especialização em uma área, que não Contabilidade ou Auditoria, cujo trabalho naquela área de especialização é utilizado pela entidade para ajudá-la na elaboração das demonstrações contábeis.
+
+(f)   Suficiência da ==evidência de auditoria== é a medida da quantidade da ==evidência de auditoria==. A quantidade necessária da ==evidência de auditoria== é afetada pela avaliação do auditor dos riscos de distorção relevante e também pela qualidade da evidência de auditoria. (alterado pelo Revisão NBC 3)
 
 
 > **Como já foi cobrado (questão inédita)**
@@ -3768,21 +3008,6 @@ Para os fins das normas de auditoria, os termos a seguir têm os significados at
 > 🔑 quantidade necessária · riscos de distorção relevante · qualidade · evidência
 >
 > 💡 Mais risco, mais evidência; mais qualidade, menos quantidade.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Acerca de aquisições de mercadorias, bens, serviços e outros ativos não contabilizados e sem comprovação da origem do numerário, julgue o item a seguir. A adequação da evidência de auditoria mede a qualidade dessa evidência, ou seja, sua relevância e confiabilidade para suportar as conclusões em que se fundamenta a opinião do auditor.
->
-> **Gabarito:** Certo
->
-> **Resolução**
->
-> ⚖️ **Item 5** · NBC TA 500
->
-> 📌 A ==adequação== é a medida da ==qualidade== da evidência: relevância e confiabilidade para suportar as conclusões do auditor.
->
-> 🔑 adequação · qualidade · relevância · confiabilidade
 >
 
 **Art. 2 · NBC TA 240**
@@ -3895,21 +3120,6 @@ Para fins das normas de auditoria, os termos a seguir possuem os significados a 
 > 💡 Negativa: silêncio = concordância.
 >
 
-> **Como já foi cobrado (questão inédita)**
->
-> Acerca de baixa fictícia de títulos não recebidos, julgue o item a seguir. Segundo a NBC TA 505, confirmação externa é a evidência de auditoria obtida como resposta por escrito direta para o auditor de um terceiro, a parte que confirma, podendo ser em papel, no formato eletrônico ou outro meio.
->
-> **Gabarito:** Certo
->
-> **Resolução**
->
-> ⚖️ **Item 6** · NBC TA 505
->
-> 📌 ==Confirmação externa== é a evidência obtida como ==resposta escrita direta== de terceiro ao auditor, em papel, formato eletrônico ou outro meio.
->
-> 🔑 confirmação externa · resposta por escrito · parte que confirma · formato eletrônico
->
-
 **Art. 4 · NBC TA 240**
 
 As distorções nas demonstrações contábeis podem originar-se de fraude ou erro. O fator distintivo entre fraude e erro está no fato de ser intencional ou não intencional a ação subjacente que resulta em distorção nas demonstrações contábeis.
@@ -4017,42 +3227,10 @@ No caso da administração se recusar a permitir que o auditor envie solicitaç�
 No caso de ==resposta não recebida==,Para cada ==resposta não recebida==, o auditor deve executar ==procedimentos alternativos== de auditoria para obter evidência de auditoria relevante e confiável (ver itens A18 e A19). (Retificação publicada no D.O.U. de 4.11.10, Seção I, pág. 185)
 
 
-> **Como já foi cobrado (questão inédita)**
->
-> Acerca de baixa fictícia de títulos não recebidos, julgue o item a seguir. Para cada resposta não recebida a uma solicitação de confirmação, o auditor deve executar procedimentos alternativos de auditoria para obter evidência de auditoria relevante e confiável, como forma de verificar, por exemplo, se títulos a receber de fato existem e não foram objeto de baixa fictícia.
->
-> **Gabarito:** Certo
->
-> **Resolução**
->
-> ⚖️ **Item 12** · NBC TA 505
->
-> 📌 Para cada ==resposta não recebida==, o auditor executa ==procedimentos alternativos== para obter evidência relevante e confiável, como testar a existência dos títulos.
->
-> 🔑 resposta não recebida · procedimentos alternativos · títulos a receber · baixa fictícia
->
-
 **Art. 13 · NBC TA 505**
 
 Se o auditor determinou que uma resposta a uma solicitação de confirmação positiva é necessária para obter ==evidência de auditoria==, ==procedimentos alternativos== de auditoria não fornecerão a ==evidência de auditoria== que o auditor precisa. Se o auditor não obtiver essa confirmação, o auditor deve determinar as implicações para a auditoria e para a sua opinião de acordo com a NBC TA 705 (ver item A20).
 
-
-> **Como já foi cobrado (questão inédita)**
->
-> Acerca de baixa fictícia de títulos não recebidos, julgue o item a seguir. Se o auditor determinar que uma resposta positiva é necessária para obter evidência de auditoria apropriada e suficiente e não a obtiver, os procedimentos alternativos de auditoria serão suficientes para fornecer a evidência necessária, não havendo implicações para a opinião do auditor.
->
-> **Gabarito:** Errado
->
-> **Resolução**
->
-> ⚖️ **Item 13** · NBC TA 505
->
-> 📌 Se a ==resposta positiva== for necessária e não vier, os alternativos ~~não bastam~~ e há ==implicações para a opinião==, como ressalva ou abstenção.
->
-> 🔑 resposta positiva · procedimentos alternativos · evidência de auditoria · opinião do auditor
->
-> 💡 Positiva necessária e ausente: efeito na opinião.
->
 
 **Palavras-chave:** baixa fictícia · procedimentos alternativos · títulos a receber · confirmação externa · parte que confirma · evidência de auditoria · confirmação negativa · resposta não recebida
 
@@ -4127,23 +3305,6 @@ A NBC TA 500, item A5, indica que a confiabilidade da ==evidência de auditoria=
 > 💡 Direta vence inferida.
 >
 
-> **Como já foi cobrado (questão inédita)**
->
-> Acerca de cotejamento de recebíveis com os registros contábeis de receitas, julgue o item a seguir. Segundo a NBC TA 505, a evidência de auditoria é mais confiável quando obtida de fontes independentes externas à entidade, razão pela qual, em determinadas circunstâncias, confirmações externas recebidas diretamente pelo auditor podem ser mais confiáveis que a evidência gerada internamente pela entidade.
->
-> **Gabarito:** Certo
->
-> **Resolução**
->
-> ⚖️ **Item 2** · NBC TA 505
->
-> 📌 A evidência é mais confiável quando vem de ==fontes independentes externas==; confirmações diretas ao auditor podem superar a evidência gerada ==internamente==.
->
-> 🔑 fontes independentes externas · confirmações externas · mais confiável · evidência gerada internamente
->
-> 💡 Externa e direta pesa mais.
->
-
 **Art. 6 · NBC TA 505**
 
 Para fins das normas de auditoria, os termos a seguir possuem os significados a eles atribuídos: ==Confirmação externa== é a ==evidência de auditoria== obtida como resposta por escrito direta para o auditor de um terceiro (a ==parte que confirma==), em papel, no formato eletrônico ou outro meio. Solicitação de confirmação positiva é a solicitação de que a parte que confirma responda diretamente ao auditor indicando se concorda ou discorda das informações na solicitação, ou forneça as informações solicitadas. Solicitação de confirmação negativa é a solicitação de que a parte que confirma responda diretamente ao auditor somente se discorda das informações fornecidas na solicitação. Resposta não recebida é quando a parte que confirma não responde ou não responde de maneira completa, a uma solicitação de confirmação positiva, ou a devolução de uma solicitação de confirmação não entregue (devolução pelo correio, por exemplo, para um destinatário não localizado). Exceção é a resposta que indica uma diferença entre as informações para as quais se solicitou confirmação ou diferença entre os registros da entidade e as informações fornecidas pela parte que confirma.
@@ -4162,21 +3323,6 @@ Para fins das normas de auditoria, os termos a seguir possuem os significados a 
 > 📌 Na ==confirmação negativa== a parte responde ~~em qualquer hipótese~~; só responde se ==discordar==. Resposta de concordar ou discordar é a positiva.
 >
 > 🔑 confirmação negativa · parte que confirma · responder diretamente · discorda
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Acerca de cotejamento de recebíveis com os registros contábeis de receitas, julgue o item a seguir. Na terminologia da NBC TA 505, confirmação externa é a evidência de auditoria obtida como resposta por escrito direta para o auditor de um terceiro (a parte que confirma), que pode ser em papel, em formato eletrônico ou em outro meio.
->
-> **Gabarito:** Certo
->
-> **Resolução**
->
-> ⚖️ **Item 6** · NBC TA 505
->
-> 📌 ==Confirmação externa== é a evidência obtida como ==resposta escrita direta== de terceiro ao auditor, em papel, eletrônico ou outro meio.
->
-> 🔑 confirmação externa · resposta por escrito · parte que confirma · outro meio
 >
 
 **Art. 7 · NBC TA 505**
@@ -4209,23 +3355,6 @@ Ao usar procedimentos de ==confirmação externa==, o auditor deve manter o cont
 > 💡 Resposta que passa pela administração perde confiabilidade.
 >
 
-> **Como já foi cobrado (questão inédita)**
->
-> Acerca de cotejamento de recebíveis com os registros contábeis de receitas, julgue o item a seguir. Quando utiliza procedimentos de confirmação externa, o auditor deve manter o controle sobre as solicitações, o que inclui determinar as informações a serem confirmadas, selecionar a parte que confirma apropriada, definir as solicitações com endereçamento adequado e enviá-las, inclusive com segundo pedido quando aplicável.
->
-> **Gabarito:** Certo
->
-> **Resolução**
->
-> ⚖️ **Item 7** · NBC TA 505
->
-> 📌 Na confirmação externa, o auditor mantém ==controle== sobre as solicitações: define a informação, escolhe a parte confirmante, endereça, envia e faz ==segundo pedido== se cabível.
->
-> 🔑 confirmação externa · controle · solicitações · segundo pedido
->
-> 💡 Quem envia e recebe é o auditor.
->
-
 **Art. 8 · NBC TA 505**
 
 No caso da ==administração== se recusar a permitir que o auditor envie solicitações de confirmação, o auditor deve:
@@ -4254,23 +3383,6 @@ No caso da ==administração== se recusar a permitir que o auditor envie solicit
 > 💡 Recusa razoável não elimina a necessidade de evidência.
 >
 
-> **Como já foi cobrado (questão inédita)**
->
-> Acerca de cotejamento de recebíveis com os registros contábeis de receitas, julgue o item a seguir. Se a administração se recusar a permitir que o auditor envie solicitações de confirmação, o auditor deve indagar as razões da recusa e buscar evidência sobre sua validade e razoabilidade, avaliar as implicações na avaliação dos riscos de distorção relevante, incluindo fraude, e executar procedimentos alternativos de auditoria.
->
-> **Gabarito:** Certo
->
-> **Resolução**
->
-> ⚖️ **Item 8** · NBC TA 505
->
-> 📌 Diante da recusa da administração, o auditor indaga as razões, avalia ==riscos de distorção== e fraude e executa ==procedimentos alternativos==.
->
-> 🔑 recusa · administração · procedimentos alternativos · fraude
->
-> 💡 Recusa: indagar, avaliar, alternativos.
->
-
 **Art. 12 · NBC TA 505**
 
 No caso de resposta não recebida,Para cada resposta não recebida, o auditor deve executar ==procedimentos alternativos== de auditoria para obter ==evidência de auditoria== relevante e confiável (ver itens A18 e A19). (Retificação publicada no D.O.U. de 4.11.10, Seção I, pág. 185)
@@ -4297,23 +3409,6 @@ No caso de resposta não recebida,Para cada resposta não recebida, o auditor de
 
 Se o auditor determinou que uma resposta a uma solicitação de confirmação positiva é necessária para obter ==evidência de auditoria==, ==procedimentos alternativos== de auditoria não fornecerão a ==evidência de auditoria== que o auditor precisa. Se o auditor não obtiver essa confirmação, o auditor deve determinar as implicações para a auditoria e para a sua opinião de acordo com a NBC TA 705 (ver item A20).
 
-
-> **Como já foi cobrado (questão inédita)**
->
-> Acerca de cotejamento de recebíveis com os registros contábeis de receitas, julgue o item a seguir. Se o auditor determinar que uma resposta a uma solicitação de confirmação positiva é necessária para obter evidência de auditoria apropriada e suficiente, procedimentos alternativos poderão fornecer a evidência necessária, de modo que a ausência da confirmação não afeta a opinião do auditor.
->
-> **Gabarito:** Errado
->
-> **Resolução**
->
-> ⚖️ **Item 13** · NBC TA 505
->
-> 📌 Se a confirmação positiva é necessária e os procedimentos alternativos não dão evidência, há ==limitação de escopo== e a opinião é modificada, e não ~~inalterada~~.
->
-> 🔑 confirmação positiva · procedimentos alternativos · evidência de auditoria · opinião do auditor
->
-> 💡 Sem evidência suficiente, a opinião é afetada.
->
 
 **Palavras-chave:** evidência de auditoria · confirmação externa · procedimentos alternativos · parte que confirma · administração · fontes independentes externas · confirmações externas · mais confiável
 
@@ -4413,56 +3508,7 @@ Se o estoque for relevante para as demonstrações contábeis, o auditor deve ob
 >
 > 🪤 Indicadores e parametrizações isolados não substituem testes de detalhe.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; indicadores operacionais não substituem testes de detalhe e de corte.
->
-> - Letra B: Errada; revisar só o ERP não garante a apuração correta do estoque.
->
-> - Letra C: Errada; limiar fixo de variação não dispensa testes de detalhes.
->
-> - Letra E: Errada; circularização a fornecedores não substitui a observação física.
->
 > 💡 Estoque: contar, cortar, reprecificar.
->
-
-> **Como já foi cobrado — CEBRASPE / 2025**
->
-> Determinada rede varejista, contribuinte do ICMS, apresentou aumento expressivo no saldo de estoques e na margem bruta de lucro. A parametrização do ERP indica que, para parte das entradas, o ICMS destacado foi incorporado ao custo. Há registros na EFD-ICMS/IPI com CFOP de compra para revenda e fretes CIF e FOB tratados de forma indistinta. Um auditor fiscal foi designado para identificar e quantificar eventual superavaliação do custo dos estoques, conciliando escrituração fiscal digital, NF-e e razão contábil. Nessa situação hipotética, o plano de trabalho adequado para o auditor atingir seu objetivo com evidência suficiente e apropriada seria
->
-> - A) circularizar fornecedores e transportadores; validar preços por amostragem estatística; aceitar custos do ERP independentemente da conciliação entre NF-e/EFD/razão; desprezar a incidência de ICMS recuperável nas entradas.
->
-> - B) executar apenas procedimentos analíticos de margens e giro de estoques; desprezar contagem física; dispensar revisão de CFOP e CST nas entradas; concluir pela razoabilidade do custo médio sem recomposição por item.
->
-> - C) inspecionar o inventário físico e conferir quantidades; aceitar a composição de custo interno; verificar apenas a integridade aritmética do Kardex; dispensar validação cruzada nas NF-e e na EFD-ICMS/IPI.
->
-> - D) apoiar-se em parecer tributário pretérito; recalcular globalmente o ICMS a recuperar; ajustar o estoque por rateio linear; dispensar testes de observância e de rastreabilidade NF-e → EFD → contabilidade.
->
-> - E) dispensar circularização a clientes; mapear e testar a parametrização fiscal e contábil do ERP; recompor custos unitários, excluindo ICMS recuperável e despesas alheias; conciliar: NFe por chave de acesso → EFD blocos C e H → razão → inventário físico; aplicar testes dirigidos por materialidade e outliers.
->
-> **Gabarito:** E
->
-> **Resolução**
->
-> ⚖️ **Item 4** · NBC TA 501
->
-> 📌 O plano correto ==concilia NF-e, EFD, razão e inventário físico== e recompõe o custo sem ICMS recuperável, e não ~~aceita o custo do ERP~~.
->
-> 🔑 superavaliação · ICMS · EFD-ICMS/IPI · inventário físico
->
-> 🪤 Alternativas só com analíticos ou com aceitação do custo do ERP não geram evidência suficiente.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; aceita custos do ERP sem conciliação e ignora ICMS recuperável.
->
-> - Letra B: Errada; só analíticos e sem contagem física não quantificam a superavaliação.
->
-> - Letra C: Errada; aceita custo interno e dispensa validação cruzada com NF-e e EFD.
->
-> - Letra D: Errada; apoia-se em parecer pretérito e rateio linear, sem rastreabilidade.
->
-> 💡 Chave de acesso → EFD → razão → inventário.
 >
 
 > **Pegadinha provável:** Indicadores e parametrizações isolados não substituem testes de detalhe.
@@ -4497,16 +3543,6 @@ A alocação de custos fixos indiretos de fabricação às unidades produzidas d
 > 🔑 ociosidade anormal · estoques · superavaliação · lucro líquido
 >
 > 🪤 Elevar CMV, quando o gasto deveria ser despesa e foi ao ativo.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; ativar não reduz tributos.
->
-> - Letra B: Errada; o efeito é no resultado e no ativo.
->
-> - Letra D: Errada; o custo vendido não sobe.
->
-> - Letra E: Errada; é superavaliação.
 >
 > 💡 Custo indevido no ativo infla lucro.
 >
@@ -4552,16 +3588,6 @@ Exemplos de itens não-incluídos no custo dos ==estoques== e reconhecidos como 
 >
 > 🪤 Achar que reduz CMV não gera efeito no lucro.
 >
-> ⚠️ ERROS
->
-> - Letra A: Errada; o CCL tende a subir.
->
-> - Letra C: Errada; é superavaliação.
->
-> - Letra D: Errada; não reduz CMV no período.
->
-> - Letra E: Errada; não cria reserva a realizar.
->
 > 💡 Despesa no ativo infla lucro.
 >
 
@@ -4598,16 +3624,6 @@ O custo de aquisição dos ==estoques== compreende o preço de compra, os impost
 >
 > 🪤 Capitalizar despesas de venda, desperdícios anormais ou juros de curto prazo infla o estoque.
 >
-> ⚠️ ERROS
->
-> - Letra B: Errada; juros de compras de curto prazo não compõem o custo como regra.
->
-> - Letra C: Errada; armazenagem por conveniência logística após a produção é despesa.
->
-> - Letra D: Errada; despesas de venda, publicidade e comissões não entram no custo.
->
-> - Letra E: Errada; desperdícios anormais são despesa do período, não custo.
->
 > 💡 Custo ou VRL: vale o menor.
 >
 
@@ -4639,23 +3655,6 @@ Se a ==contagem física== dos ==estoques== for realizada em outra data que não 
 
 Se o acompanhamento da ==contagem física== dos ==estoques== for ==impraticável==, o auditor deve aplicar procedimentos alternativos de auditoria para obter evidência de auditoria apropriada e suficiente com relação à existência e às condições do estoque. Se isso não for possível, o auditor deve modificar a opinião no seu relatório de auditoria, de acordo com a NBC TA 705 que trata das modificações no relatório do auditor (ver também itens A12 a A14 desta Norma).
 
-
-> **Como já foi cobrado (questão inédita)**
->
-> Acerca de auditoria no ativo não circulante: superavaliação dos custos de estoque, julgue o item a seguir. Se for impraticável acompanhar a contagem física dos estoques e o auditor não conseguir obter evidência apropriada e suficiente por meio de procedimentos alternativos de auditoria quanto à existência e às condições do estoque, ele deve modificar a opinião no seu relatório de auditoria, de acordo com a NBC TA 705.
->
-> **Gabarito:** Certo
->
-> **Resolução**
->
-> ⚖️ **Item 7** · NBC TA 501
->
-> 📌 Impraticável o acompanhamento e sem evidência por procedimentos alternativos, o auditor ==modifica a opinião== conforme a ==NBC TA 705==.
->
-> 🔑 impraticável · procedimentos alternativos · modificar a opinião · NBC TA 705
->
-> 💡 Limitação de escopo: opinião modificada.
->
 
 **Palavras-chave:** estoques · superavaliação · inventário físico · lucro líquido · contagem física · impraticável · custo por absorção · corte
 
@@ -4733,25 +3732,6 @@ Se o investidor mantém direta ou indiretamente (por meio de controladas, por ex
 > 💡 Palavra-chave: 'não necessariamente'.
 >
 
-> **Como já foi cobrado (questão inédita)**
->
-> Acerca de classificação e mensuração de participações societárias, julgue o item a seguir. Se o investidor mantém, direta ou indiretamente, vinte por cento ou mais do poder de voto da investida, presume-se que ele tenha influência significativa, a menos que possa ser claramente demonstrado o contrário.
->
-> **Gabarito:** Certo
->
-> **Resolução**
->
-> ⚖️ **Item 5** · NBC TG 18
->
-> 📌 ==Presume-se influência significativa== com 20% ou mais do poder de voto, salvo prova clara em contrário.
->
-> 🔑 influência significativa · 20% · presunção relativa · poder de voto
->
-> ⚠️ Abaixo de 20% a presunção inversa também é relativa.
->
-> 💡 20% ou mais = presume que influencia; menos de 20% = presume que não.
->
-
 **Art. 28 · NBC TG 18**
 
 Os resultados decorrentes de transações ascendentes (upstream) e descendentes (downstream) envolvendo ativos que não constituam um negócio, conforme definido pela NBC TG 15, entre o investidor (incluindo suas controladas consolidadas) e a coligada ou o empreendimento controlado em conjunto devem ser reconhecidos nas demonstrações contábeis do investidor somente na extensão da participação de outros investidores sobre essa coligada ou empreendimento controlado em conjunto, desde que esses outros investidores sejam partes independentes do grupo econômico ao qual pertence a investidora. As transações ascendentes são, por exemplo, vendas de ativos da coligada ou do empreendimento controlado em conjunto para o investidor. As transações descendentes são, por exemplo, vendas de ativos do investidor para a coligada ou para o empreendimento controlado em conjunto. A participação do investidor no resultado de coligada ou empreendimento controlado em conjunto resultante dessas transações deve ser eliminada.
@@ -4782,16 +3762,6 @@ Os resultados decorrentes de transações ascendentes (upstream) e descendentes 
 > 🔑 equivalência patrimonial · lucros não realizados · partes relacionadas · coligadas
 >
 > 🪤 Tratá-los como ágio ou ganho.
->
-> ⚠️ ERROS
->
-> - Letra A: Errada; não é retenção na fonte.
->
-> - Letra C: Errada; não é ágio.
->
-> - Letra D: Errada; devem ser eliminados.
->
-> - Letra E: Errada; não é ganho de capital.
 >
 
 > **Pegadinha provável:** Tratá-los como ágio ou ganho.
@@ -4871,23 +3841,6 @@ O investimento em coligada e em empreendimento controlado em conjunto deve ser c
 Quando a participação do investidor nos prejuízos da coligada ou do empreendimento controlado em conjunto se igualar ou exceder o saldo contábil de sua participação na investida, o investidor deve descontinuar o reconhecimento de sua participação em perdas adicionais. A participação na investida deve ser o valor contábil do investimento nessa investida, avaliado pelo método da ==equivalência patrimonial==, juntamente com alguma participação de longo prazo que, em essência, constitui parte do investimento líquido total do investidor na investida. Por exemplo, um componente, cuja liquidação não está planejada, nem tampouco é provável que ocorra num futuro previsível, é, em essência, uma extensão do investimento da entidade naquela investida. Tais componentes podem incluir ações preferenciais, bem como recebíveis ou empréstimos de longo prazo, porém não incluem componentes como recebíveis ou exigíveis de natureza comercial ou quaisquer recebíveis de longo prazo para os quais existam garantias adequadas, tais como empréstimos garantidos. O prejuízo reconhecido pelo método da ==equivalência patrimonial== que exceda o investimento em ações ordinárias do investidor deve ser aplicado aos demais componentes que constituem a participação do investidor na investida em ordem inversa de interesse residual - seniority (isto é, prioridade na liquidação).
 
 
-> **Como já foi cobrado (questão inédita)**
->
-> Acerca de classificação e mensuração de participações societárias, julgue o item a seguir. Quando a participação do investidor nos prejuízos da coligada se iguala ou excede o saldo contábil do investimento, o investidor deve continuar reconhecendo as perdas adicionais, tornando negativo o valor do investimento.
->
-> **Gabarito:** Errado
->
-> **Resolução**
->
-> ⚖️ **Item 38** · NBC TG 18
->
-> 📌 Ao igualar ou exceder o saldo da participação, ==descontinua-se o reconhecimento de perdas adicionais==, e não ~~continua~~.
->
-> 🔑 prejuízos da coligada · participação zerada · descontinuar reconhecimento · obrigações legais ou construtivas
->
-> 💡 Investimento líquido inclui participações de longo prazo que são extensão do investimento.
->
-
 **Art. 248 · Lei 6.404**
 
 **Art. 248.** No balanço patrimonial da companhia, os ==investimentos== em coligadas ou em controladas e em outras sociedades que façam parte de um mesmo grupo ou estejam sob controle comum serão avaliados pelo método da ==equivalência patrimonial==, de acordo com as seguintes normas: ("Caput" do artigo com redação dada pela Lei nº 11.941, de 27/5/2009)
@@ -4906,27 +3859,8 @@ c) no caso de companhia aberta, com observância das normas expedidas pela Comis
 
 § 1º Para efeito de determinar a relevância do investimento, nos casos deste artigo, serão computados como parte do custo de aquisição os saldos de créditos da companhia contra as coligadas e controladas.
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+§ 2º A sociedade coligada, sempre que solicitada pela companhia, deverá elaborar e fornecer o balanço ou balancete de verificação previsto no número I.
 
-
-> **Como já foi cobrado (questão inédita)**
->
-> Acerca de classificação e mensuração de participações societárias, julgue o item a seguir. No balanço patrimonial da companhia, os investimentos em coligadas e controladas são avaliados pelo método da equivalência patrimonial, devendo o patrimônio líquido da investida ser determinado com base em balanço ou balancete de verificação levantado na mesma data ou até 60 dias, no máximo, antes da data do balanço da companhia.
->
-> **Gabarito:** Certo
->
-> **Resolução**
->
-> ⚖️ **Art. 248** · Lei 6.404/1976
->
-> 📌 Balanço ou balancete da investida na ==mesma data ou até 60 dias antes== do balanço da companhia.
->
-> 🔑 equivalência patrimonial · coligadas e controladas · balancete de verificação · 60 dias
->
-> ⚠️ Resultados não realizados em negócios com a companhia não entram no patrimônio líquido da investida.
->
-> 💡 60 dias é o teto da defasagem.
->
 
 **Art. 42 · NBC TG 18**
 
@@ -4936,21 +3870,6 @@ Em função de o ágio por expectativa de rentabilidade futura (==goodwill==) in
 
 (b) o valor presente dos fluxos de caixa futuros esperados em função do recebimento de dividendos provenientes do investimento e o valor residual esperado com a alienação do investimento. Sob as premissas adequadas, os métodos acima devem produzir o mesmo resultado.
 
-
-> **Como já foi cobrado (questão inédita)**
->
-> Acerca de classificação e mensuração de participações societárias, julgue o item a seguir. O ágio por expectativa de rentabilidade futura (goodwill) integrante do investimento em coligada deve ser testado separadamente quanto ao seu valor recuperável, de forma independente do investimento.
->
-> **Gabarito:** Errado
->
-> **Resolução**
->
-> ⚖️ **Item 42** · NBC TG 18
->
-> 📌 O goodwill ~~é testado separadamente~~; testa-se ==o valor contábil total do investimento como único ativo== (NBC TG 01).
->
-> 🔑 goodwill · teste de recuperabilidade · investimento como único ativo · NBC TG 01
->
 
 **Palavras-chave:** equivalência patrimonial · influência significativa · distribuições recebidas · goodwill · ativos realizáveis a longo prazo · investimentos · origens dos recursos · cruzamento
 
@@ -5016,23 +3935,6 @@ Algumas propriedades compreendem uma parte que é mantida para obter rendimentos
 > 📌 Partes ==vendidas separadamente== = ==contabilizadas separadamente==.
 >
 > 🔑 propriedade mista · venda separada · contabilização separada
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Acerca de classificação e mensuração de propriedades para investimento, julgue o item a seguir. Se as partes de uma propriedade mista não puderem ser vendidas separadamente, o imóvel será propriedade para investimento mesmo que parte relevante dele seja mantida para uso administrativo.
->
-> **Gabarito:** Errado
->
-> **Resolução**
->
-> ⚖️ **Item 10** · NBC TG 28
->
-> 📌 Sem venda separada, só é propriedade para investimento se ==parte insignificante== for de uso próprio, ~~mesmo que relevante~~.
->
-> 🔑 propriedade mista · parte insignificante · uso administrativo
->
-> 💡 Mista indivisível: uso próprio tem de ser insignificante.
 >
 
 **Art. 5 · NBC TG 28**
@@ -5138,42 +4040,10 @@ O ==custo== de uma ==propriedade para investimento== comprada compreende o seu p
 A ==propriedade para investimento== deve ser inicialmente mensurada pelo seu ==custo==. Os ==custos de transação== devem ser incluídos na mensuração inicial.
 
 
-> **Como já foi cobrado (questão inédita)**
->
-> Acerca de classificação e mensuração de propriedades para investimento, julgue o item a seguir. A propriedade para investimento deve ser inicialmente mensurada pelo seu custo, e os custos de transação devem ser incluídos nessa mensuração inicial.
->
-> **Gabarito:** Certo
->
-> **Resolução**
->
-> ⚖️ **Item 20** · NBC TG 28
->
-> 📌 Mensuração inicial ao ==custo==, ==incluindo custos de transação==.
->
-> 🔑 mensuração inicial · custo · custos de transação
->
-
 **Art. 30 · NBC TG 28**
 
 Com as exceções indicadas no item 32A, a entidade deve escolher como sua política contábil o método do valor justo, descrito nos itens 33 a 55, ou o método do ==custo==, descrito no item 56, e deve aplicar essa política a todas as suas propriedades para investimento. (Alterado pela Revisão NBC 01)
 
-
-> **Como já foi cobrado (questão inédita)**
->
-> Acerca de classificação e mensuração de propriedades para investimento, julgue o item a seguir. Após o reconhecimento inicial, a entidade pode escolher, propriedade a propriedade, entre o método do valor justo e o método do custo, sem necessidade de uniformidade na política contábil adotada.
->
-> **Gabarito:** Errado
->
-> **Resolução**
->
-> ⚖️ **Item 30** · NBC TG 28
->
-> 📌 A escolha entre valor justo e custo é ==política contábil aplicada a todas== as propriedades para investimento, ~~e não propriedade a propriedade~~.
->
-> 🔑 política contábil · valor justo · método do custo · uniformidade
->
-> ⚠️ Atenção à exceção do item 32A.
->
 
 **Art. 57 · NBC TG 28**
 
@@ -5190,22 +4060,10 @@ A entidade deve transferir a propriedade para, ou de, ==propriedade para investi
 (e) eliminada.
 
 
-> **Como já foi cobrado (questão inédita)**
->
-> Acerca de classificação e mensuração de propriedades para investimento, julgue o item a seguir. A entidade deve transferir uma propriedade para, ou de, propriedade para investimento apenas quando houver alteração de uso, não sendo a simples alteração nas intenções da administração evidência dessa alteração.
->
-> **Gabarito:** Certo
->
-> **Resolução**
->
-> ⚖️ **Item 57** · NBC TG 28
->
-> 📌 Transferência só com ==alteração de uso== evidenciada; ==intenção da administração não basta==.
->
-> 🔑 alteração de uso · transferência · intenção da administração · evidência
->
-> 💡 Intenção ≠ evidência.
->
+**Art. 69 · NBC TG 28**
+
+Ganhos ou perdas provenientes da retirada ou alienação de propriedades para investimento devem ser determinados como a diferença entre os valores líquidos da alienação e o valor contábil do ativo e devem ser reconhecidos no resultado (a menos que a NBC TG 06 exija outra forma no caso de venda e leaseback) no período da retirada ou da alienação.
+
 
 **Palavras-chave:** uso administrativo · propriedade mista · custo · custos de transação · propriedade para investimento · aluguel · valorização do capital · propriedade para venda
 
@@ -5277,7 +4135,19 @@ Para os fins das normas de auditoria, os termos a seguir têm os significados at
 
 (d) Especialista da administração é uma pessoa ou organização com especialização em uma área, que não contabilidade ou auditoria, cujo trabalho naquela área de especialização é utilizado pela entidade para ajudá-la na elaboração das demonstrações contábeis.
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+(e) Suficiência da ==evidência de auditoria== é a medida da quantidade da ==evidência de auditoria==. A quantidade necessária da ==evidência de auditoria== é afetada pela avaliação do auditor dos riscos de distorção relevante e também pela qualidade da evidência de auditoria.
+
+(a) ==Registros contábeis== compreendem os registros de lançamentos contábeis e sua documentação-suporte (cheques e registros de transferências eletrônicas de fundos, faturas, contratos); os livros diário, razões geral e auxiliares; as reclassificações nas demonstrações contábeis não refletidas no diário; e as planilhas de trabalho, que suportem as alocações de custos, cálculos, conciliações e divulgações.
+
+(b) Adequação da ==evidência de auditoria== é a medida da qualidade da ==evidência de auditoria==, isto é, a sua relevância e confiabilidade para suportar as conclusões em que se fundamenta a opinião do auditor.
+
+(c) ==Evidência de auditoria== compreende as informações utilizadas pelo auditor para chegar às conclusões em que se fundamentam a sua opinião. A ==evidência de auditoria== inclui as informações contidas nos ==registros contábeis== que suportam as demonstrações contábeis e informações obtidas de outras fontes.
+
+(d) Fonte de informação externa é um indivíduo ou organização externa que fornece informação que foi utilizada pela entidade na elaboração das demonstrações contábeis, ou que foi obtida pelo auditor como ==evidência de auditoria==, quando tal informação é apropriada para utilização por diversos usuários. Quando a informação que foi fornecida por indivíduo ou organização agindo como especialista da administração, prestador de serviço (NBC TA 402, item 8), ou especialista do auditor (NBC TA 620, item 6), o indivíduo ou a organização não é considerado fonte de informação externa em relação àquela informação (ver itens de A1 a A3).
+
+(e) Especialista da administração é uma pessoa ou organização com especialização em uma área, que não Contabilidade ou Auditoria, cujo trabalho naquela área de especialização é utilizado pela entidade para ajudá-la na elaboração das demonstrações contábeis.
+
+(f)   Suficiência da ==evidência de auditoria== é a medida da quantidade da ==evidência de auditoria==. A quantidade necessária da ==evidência de auditoria== é afetada pela avaliação do auditor dos riscos de distorção relevante e também pela qualidade da evidência de auditoria. (alterado pelo Revisão NBC 3)
 
 
 > **Como já foi cobrado (questão inédita)**
@@ -5293,23 +4163,6 @@ Para os fins das normas de auditoria, os termos a seguir têm os significados at
 > 📌 Na NBC TA 500, ==suficiência== mede a quantidade de evidência e a adequação mede qualidade; a quantidade ~~não é afetada~~ pelo risco, pois cresce com ele.
 >
 > 🔑 NBC TA 500 · suficiência · evidência de auditoria · riscos de distorção relevante
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Acerca de auditoria no ativo imobilizado: ativos ocultos, julgue o item a seguir. Para fins da NBC TA 500, os registros contábeis compreendem os registros de lançamentos contábeis e sua documentação-suporte, como faturas e contratos. Compreendem também os livros diário, razões geral e auxiliares, as reclassificações não refletidas no diário e as planilhas de trabalho que suportem alocações de custos, cálculos, conciliações e divulgações.
->
-> **Gabarito:** Certo
->
-> **Resolução**
->
-> ⚖️ **Item 5** · NBC TA 500
->
-> 📌 Registros contábeis incluem lançamentos e ==documentação-suporte==, livros diário e razões, reclassificações fora do diário e ==planilhas de trabalho==.
->
-> 🔑 registros contábeis · documentação-suporte · livros diário · planilhas de trabalho
->
-> 💡 Registro vai além do razão.
 >
 
 **Art. 3 · NBC TA 540**
@@ -5332,23 +4185,6 @@ Embora esta Norma se aplique a todas as ==estimativas contábeis==, o grau de in
 > 🔑 NBC TA 540 · estimativas contábeis · grau de incerteza · escopo do trabalho
 >
 > 💡 Aplicar a norma a todas não significa trabalho uniforme.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Acerca de auditoria no ativo imobilizado: ativos ocultos, julgue o item a seguir. Quando a incerteza da estimativa, a complexidade ou a subjetividade de uma estimativa contábil são muito altas, a NBC TA 540 espera que os procedimentos de avaliação de risco e os procedimentos adicionais de auditoria sejam mais extensos. Quando esses fatores são muito baixos, não se espera que tais procedimentos sejam extensos.
->
-> **Gabarito:** Certo
->
-> **Resolução**
->
-> ⚖️ **Item 3** · NBC TA 540
->
-> 📌 Incerteza, complexidade e subjetividade ==muito altas== pedem procedimentos ==mais extensos==; muito baixas, não se esperam extensos.
->
-> 🔑 incerteza da estimativa · complexidade · subjetividade · procedimentos
->
-> 💡 Escala conforme o risco.
 >
 
 **Art. 2 · NBC TA 540**
@@ -5470,21 +4306,6 @@ Muitas transações com ==partes relacionadas== são efetuadas no ==curso normal
 > 🔑 partes relacionadas · curso normal dos negócios · risco de distorção relevante · NBC TA 550
 >
 
-> **Como já foi cobrado (questão inédita)**
->
-> Acerca de alienação fictícia de bens, julgue o item a seguir. De acordo com a NBC TA 550, toda transação com parte relacionada representa, por sua natureza, risco de distorção relevante maior do que o de transações com partes não relacionadas. Por isso, o auditor deve tratar todas elas como risco significativo, ainda que tenham sido realizadas no curso normal dos negócios.
->
-> **Gabarito:** Errado
->
-> **Resolução**
->
-> ⚖️ **Item 2** · NBC TA 550
->
-> 📌 Partes relacionadas não são, por natureza, todas de risco significativo; ==risco significativo== exige transações fora do ==curso normal dos negócios== e ~~todas~~ não se enquadram.
->
-> 🔑 partes relacionadas · risco significativo · curso normal dos negócios · NBC TA 550
->
-
 **Art. 4 · NBC TA 550**
 
 Mesmo que a ==estrutura de relatório financeiro== aplicável não estabeleça nenhuma exigência ou estabeleça exigências mínimas para ==partes relacionadas==, o auditor, não obstante, precisa obter o ==entendimento== dos relacionamentos e transações com as partes relacionadas à entidade que seja suficiente para que ele possa concluir se as demonstrações contábeis, afetadas por esses relacionamentos e transações, atendem os seguintes aspectos (ver item A1):
@@ -5507,23 +4328,6 @@ Mesmo que a ==estrutura de relatório financeiro== aplicável não estabeleça n
 > 📌 Mesmo sem exigência específica na estrutura, o auditor deve ==obter entendimento== das partes relacionadas e ==não== se limita ao cumprimento ~~formal~~.
 >
 > 🔑 estrutura de relatório financeiro · partes relacionadas · entendimento · NBC TA 550
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Acerca de alienação fictícia de bens, julgue o item a seguir. Ainda que a estrutura de relatório financeiro aplicável estabeleça exigências mínimas ou nenhuma exigência sobre partes relacionadas, o auditor deve obter entendimento dos relacionamentos e transações com essas partes. Esse entendimento deve ser suficiente para concluir se as demonstrações contábeis afetadas atingem apresentação adequada ou se não são enganosas.
->
-> **Gabarito:** Certo
->
-> **Resolução**
->
-> ⚖️ **Item 4** · NBC TA 550
->
-> 📌 Mesmo com exigências ==mínimas== ou nenhuma na estrutura aplicável, o auditor ==entende== as partes relacionadas para concluir sobre apresentação adequada.
->
-> 🔑 estrutura de relatório financeiro · partes relacionadas · apresentação adequada · entendimento
->
-> 💡 Estrutura omissa não dispensa entendimento.
 >
 
 **Art. 5 · NBC TA 550**
@@ -5757,64 +4561,25 @@ A ==depreciação== do ativo se inicia quando este está disponível para uso, o
 O ==valor depreciável== de um ativo é determinado após a dedução de seu ==valor residual==. Na prática, o ==valor residual== de um ativo frequentemente não é significativo e por isso imaterial para o cálculo do valor depreciável.
 
 
-> **Como já foi cobrado (questão inédita)**
->
-> Acerca de depreciação, julgue o item a seguir. O valor depreciável de um ativo é o seu custo integral, sem dedução do valor residual, que só é considerado para fins de teste de recuperabilidade.
->
-> **Gabarito:** Errado
->
-> **Resolução**
->
-> ⚖️ **Item 53** · NBC TG 27
->
-> 📌 Valor depreciável = custo ==menos valor residual==; o residual ~~não é ignorado~~ no cálculo.
->
-> 🔑 valor depreciável · valor residual · custo
->
-> 💡 Na prática o residual muitas vezes é imaterial.
->
-
 **Art. 54 · NBC TG 27**
 
 O ==valor residual== de um ativo pode aumentar. A despesa de ==depreciação== será zero enquanto o ==valor residual== subsequente for igual ou superior ao seu valor contábil.
 
-
-> **Como já foi cobrado (questão inédita)**
->
-> Acerca de depreciação, julgue o item a seguir. O valor residual de um ativo pode aumentar, caso em que a despesa de depreciação será zero enquanto o valor residual subsequente for igual ou superior ao valor contábil do ativo.
->
-> **Gabarito:** Certo
->
-> **Resolução**
->
-> ⚖️ **Item 54** · NBC TG 27
->
-> 📌 Residual ≥ valor contábil ⇒ ==despesa de depreciação zero==.
->
-> 🔑 valor residual · aumento · despesa de depreciação zero
->
 
 **Art. 62 · NBC TG 27**
 
 Vários métodos de ==depreciação== podem ser utilizados para apropriar de forma sistemática o ==valor depreciável== de um ativo ao longo da sua ==vida útil==. Tais métodos incluem o método da linha reta, o método dos saldos decrescentes e o método de unidades produzidas. A depreciação pelo método linear resulta em despesa constante durante a vida útil do ativo, caso o seu valor residual não se altere. O método dos saldos decrescentes resulta em despesa decrescente durante a vida útil. O método de unidades produzidas resulta em despesa baseada no uso ou produção esperados. A entidade seleciona o método que melhor reflita o padrão do consumo dos benefícios econômicos futuros esperados incorporados no ativo. Esse método é aplicado consistentemente entre períodos, a não ser que exista alteração nesse padrão.
 
 
-> **Como já foi cobrado (questão inédita)**
->
-> Acerca de depreciação, julgue o item a seguir. O método dos saldos decrescentes resulta em despesa de depreciação constante durante a vida útil do ativo, ao passo que o método linear resulta em despesa decrescente.
->
-> **Gabarito:** Errado
->
-> **Resolução**
->
-> ⚖️ **Item 62** · NBC TG 27
->
-> 📌 Linha reta = despesa ==constante==; saldos decrescentes = ==decrescente==; unidades produzidas = baseada no uso. ~~Inversão~~ no item.
->
-> 🔑 método linear · saldos decrescentes · unidades produzidas · padrão de consumo
->
-> 💡 Linear = constante.
->
+**Art. 43 · NBC TG 27**
+
+Cada componente de um item do ativo imobilizado com custo significativo em relação ao custo total do item deve ser depreciado separadamente. (Alterado pela Revisão NBC 01)
+
+
+**Art. 57 · NBC TG 27**
+
+A ==vida útil== de um ativo é definida em termos da utilidade esperada do ativo para a entidade. A política de gestão de ativos da entidade pode considerar a alienação de ativos após um período determinado ou após o consumo de uma proporção específica de benefícios econômicos futuros incorporados no ativo. Por isso, a ==vida útil== de um ativo pode ser menor do que a sua vida econômica. A estimativa da ==vida útil== do ativo é uma questão de julgamento baseado na experiência da entidade com ativos semelhantes.
+
 
 **Palavras-chave:** vida útil · valor residual · depreciação · valor depreciável · mudança de estimativa · padrão de consumo · apropriação sistemática · terreno
 
@@ -5985,62 +4750,29 @@ Nem sempre é necessário determinar o ==valor justo líquido== de despesas de v
 A ==perda por desvalorização== do ativo deve ser reconhecida imediatamente na demonstração do resultado, a menos que o ativo tenha sido reavaliado. Qualquer desvalorização de ativo reavaliado deve ser tratada como diminuição do saldo da reavaliação.
 
 
-> **Como já foi cobrado (questão inédita)**
->
-> Acerca de perdas por desvalorização de ativos (teste de recuperabilidade), julgue o item a seguir. A perda por desvalorização do ativo deve ser reconhecida diretamente em outros resultados abrangentes, ainda que o ativo não tenha sido reavaliado.
->
-> **Gabarito:** Errado
->
-> **Resolução**
->
-> ⚖️ **Item 60** · NBC TG 01
->
-> 📌 Perda por desvalorização ==vai ao resultado imediatamente==; só em ativo ==reavaliado== reduz o saldo da reavaliação.
->
-> 🔑 perda por desvalorização · resultado · ativo reavaliado
->
-
 **Art. 63 · NBC TG 01**
 
 Depois do reconhecimento da ==perda por desvalorização==, a despesa de depreciação, amortização ou exaustão do ativo deve ser ajustada em períodos futuros para alocar o valor contábil revisado do ativo, menos seu valor residual (se houver), em base sistemática ao longo de sua vida útil remanescente.
 
-
-> **Como já foi cobrado (questão inédita)**
->
-> Acerca de perdas por desvalorização de ativos (teste de recuperabilidade), julgue o item a seguir. Depois do reconhecimento da perda por desvalorização, a despesa de depreciação do ativo deve ser ajustada em períodos futuros para alocar o valor contábil revisado, menos o valor residual, ao longo da vida útil remanescente.
->
-> **Gabarito:** Certo
->
-> **Resolução**
->
-> ⚖️ **Item 63** · NBC TG 01
->
-> 📌 Após a perda, ==depreciação ajustada prospectivamente== sobre o valor contábil revisado menos o residual.
->
-> 🔑 perda por desvalorização · depreciação futura · valor contábil revisado · vida útil remanescente
->
 
 **Art. 124 · NBC TG 01**
 
 A ==perda por desvalorização== reconhecida para o ágio por expectativa de rentabilidade futura (==goodwill==) não deve ser revertida em período subsequente.
 
 
-> **Como já foi cobrado (questão inédita)**
->
-> Acerca de perdas por desvalorização de ativos (teste de recuperabilidade), julgue o item a seguir. A perda por desvalorização reconhecida para o ágio por expectativa de rentabilidade futura (goodwill) deve ser revertida em período subsequente se houver aumento do valor recuperável.
->
-> **Gabarito:** Errado
->
-> **Resolução**
->
-> ⚖️ **Item 124** · NBC TG 01
->
-> 📌 Perda de goodwill ==não se reverte==; reversão vale para outros ativos, ~~não para o goodwill~~.
->
-> 🔑 goodwill · reversão vedada · goodwill gerado internamente
->
-> 💡 Goodwill: perda é definitiva.
->
+**Art. 104 · NBC TG 01**
+
+Uma ==perda por desvalorização== deve ser reconhecida para uma unidade geradora de caixa – o menor grupo da unidade geradora de caixa ao qual o ágio por expectativa de rentabilidade futura (==goodwill==) ou o ativo corporativo tenham sido alocados – se, e somente se, o ==valor recuperável== da unidade (grupo de unidades) for menor do que o valor contábil da unidade (grupo de unidades). A perda por desvalorização deve ser alocada para reduzir o valor contábil dos ativos da unidade (grupo de unidades) na seguinte ordem:
+
+(a) primeiramente, para reduzir o valor contábil de qualquer ágio por expectativa de rentabilidade futura (==goodwill==) alocado à unidade geradora de caixa (grupo de unidades); e
+
+(b) a seguir, aos outros ativos da unidade (grupo de unidades) proporcionalmente ao valor contábil de cada ativo da unidade (grupo de unidades). Essas reduções nos valores contábeis devem ser tratadas como ==perda por desvalorização== de itens individuais dos ativos e reconhecidas de acordo com o item 60.
+
+
+**Art. 117 · NBC TG 01**
+
+O aumento do valor contábil de um ativo, exceto o ágio por expectativa de rentabilidade futura (==goodwill==), atribuível à reversão de ==perda por desvalorização== não deve exceder o valor contábil que teria sido determinado (líquido de depreciação, amortização ou exaustão), caso nenhuma ==perda por desvalorização== tivesse sido reconhecida para o ativo em anos anteriores.
+
 
 **Palavras-chave:** valor recuperável · goodwill · valor justo líquido · valor em uso · perda por desvalorização · indicação de desvalorização · período de reporte · indicação
 
@@ -6236,75 +4968,28 @@ Os seguintes itens não são componentes do custo de ativo intangível gerado in
 
 (b) ineficiências identificadas e prejuízos operacionais iniciais incorridos antes do ativo atingir o desempenho planejado; e
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+(c) gastos com o treinamento de pessoal para operar o ativo. Exemplo do item 65 Uma entidade está desenvolvendo novo processo de produção. No exercício de 20X5, os gastos incorridos foram de $ 1.000, dos quais $ 900 foram incorridos antes de 1º de dezembro de 20X5 e $ 100 entre essa data e 31 de dezembro de 20X5. A entidade está apta a demonstrar que em 1º de dezembro de 20X5 o processo de produção atendia aos critérios para reconhecimento como ativo intangível. O valor recuperável do know-how incorporado no processo (inclusive futuras saídas de caixa para concluí-lo e deixá-lo pronto para uso) está estimado em $ 500. Ao final de 20X5, o processo de produção está reconhecido como ativo intangível ao custo de $ 100 (gasto incorrido desde a data em que os critérios de reconhecimento foram atendidos, ou seja, 1º de dezembro de 20X5). Os gastos de $ 900 incorridos antes de 1º de dezembro de 20X5 devem ser reconhecidos como ==despesa== porque os critérios de reconhecimento só foram atendidos nessa data, não podendo ser incluídos no custo do processo de produção reconhecido na data do balanço. No exercício de 20X6, os gastos incorridos são de $ 2.000. Ao final de 20X6, o valor recuperável do know-how incorporado no processo (inclusive futuras saídas de caixa para concluí-lo e deixá-lo pronto para uso) está estimado em $1.900. Ao final de 20X6, o custo do processo de produção é de $ 2.100 (gastos de $ 100 reconhecidos no final de 20X5 mais $ 2.000 reconhecidos em 20X6). A entidade deve reconhecer uma perda de valor de $ 200 para ajustar o valor contábil do processo antes dessa perda de valor ($ 2.100) ao seu valor recuperável ($ 1.900). Essa perda por redução no valor recuperável será revertida em um período posterior se os requerimentos de reversão de perda de valor, previstos na NBC TG 01, forem atendidos. Reconhecimento de ==despesa==
 
-
-> **Como já foi cobrado (questão inédita)**
->
-> Acerca de classificação e mensuração de intangíveis, julgue o item a seguir. Na verificação do custo de um ativo intangível gerado internamente, o auditor deve excluir desse custo os gastos com treinamento de pessoal para operar o ativo, os quais não são componentes do custo segundo a NBC TG 04.
->
-> **Gabarito:** Certo
->
-> **Resolução**
->
-> ⚖️ **Item 67** · NBC TG 04
->
-> 📌 Não compõem o custo do intangível gerado internamente: gastos com vendas/administrativos indiretos, ineficiências e prejuízos operacionais iniciais e ==treinamento== de pessoal (item 67).
->
-> 🔑 custo do ativo gerado internamente · treinamento · ineficiências
->
-> ⚠️ Gastos administrativos só entram se atribuíveis diretamente à preparação do ativo.
->
-> 💡 Treinamento fica fora do custo.
->
 
 **Art. 65 · NBC TG 04**
 
 O custo de ativo intangível gerado internamente que se qualifica para o reconhecimento contábil nos termos desta Norma como estabelecido no item 24 se restringe à soma dos gastos incorridos a partir da data em que o ativo intangível atende aos critérios de reconhecimento contidos nos itens 21, 22 e 57. O item 71 não permite a reintegração de gastos anteriormente reconhecidos como ==despesa==.
 
 
-> **Como já foi cobrado (questão inédita)**
->
-> Acerca de classificação e mensuração de intangíveis, julgue o item a seguir. Constatou-se que gastos com um projeto de desenvolvimento, anteriormente reconhecidos como despesa, foram reintegrados ao custo do intangível quando o projeto passou a atender aos critérios de reconhecimento. Conforme a NBC TG 04, esse procedimento é correto, pois o custo do ativo abrange todos os gastos do projeto desde o início.
->
-> **Gabarito:** Errado
->
-> **Resolução**
->
-> ⚖️ **Item 65** · NBC TG 04
->
-> 📌 O custo se restringe aos gastos ==a partir da data== em que os critérios de reconhecimento são atendidos; ~~reintegração~~ de gastos antes reconhecidos como despesa não é permitida.
->
-> 🔑 custo · data de atendimento dos critérios · reintegração vedada
->
-> ⚠️ Item 65 remete ao item 71, que veda a reintegração.
->
-> 💡 Capitaliza daqui pra frente.
->
-
 **Art. 104 · NBC TG 04**
 
 O período e o método de amortização de ativo intangível com vida útil definida devem ser revisados pelo menos ao final de cada exercício. Caso a vida útil prevista do ativo seja diferente de estimativas anteriores, o prazo de amortização deve ser devidamente alterado. Se houver alteração no padrão de consumo previsto, o método de amortização deve ser alterado para refletir essa mudança. Tais mudanças devem ser registradas como mudanças nas estimativas contábeis, de acordo com a NBC TG 23.
 
 
-> **Como já foi cobrado (questão inédita)**
->
-> Acerca de classificação e mensuração de intangíveis, julgue o item a seguir. O auditor deve verificar se o período e o método de amortização de ativo intangível com vida útil definida foram revisados pelo menos ao final de cada exercício, e, em caso de mudança na vida útil prevista ou no padrão de consumo, a alteração deve ser registrada como mudança de estimativa contábil.
->
-> **Gabarito:** Certo
->
-> **Resolução**
->
-> ⚖️ **Item 104** · NBC TG 04
->
-> 📌 Período e método de ==amortização== do intangível de vida útil definida são revisados ao menos a cada exercício; as mudanças são mudanças de estimativa contábil (NBC TG 23).
->
-> 🔑 revisão anual · período e método de amortização · mudança de estimativa
->
-> ⚠️ Mudança de estimativa não é erro nem retroage.
->
-> 💡 Revisar todo ano; efeito prospectivo.
->
+**Art. 33 · NBC TG 04**
+
+De acordo com a NBC TG 15, se um ativo intangível for adquirido em uma ==combinação de negócios==, o seu custo deve ser o valor justo na data de aquisição, o qual reflete as expectativas dos participantes do mercado na data de aquisição sobre a probabilidade de que os benefícios econômicos futuros incorporados no ativo serão gerados em favor da entidade. Em outras palavras, a entidade espera que haja benefícios econômicos em seu favor, mesmo se houver incerteza em relação à época e ao valor desses benefícios econômicos. Portanto, a condição de probabilidade a que se refere o item 21(a) é sempre considerada atendida para ativos intangíveis adquiridos em uma ==combinação de negócios==. Se um ativo adquirido em uma ==combinação de negócios== for separável ou resultar de direitos contratuais ou outros direitos legais, considera-se que exista informação suficiente para mensurar com confiabilidade o seu valor justo. Portanto, o critério de mensuração previsto no item 21(b) é sempre considerado atendido para ativos intangíveis adquiridos em uma combinação de negócios. (Alterado pela NBC TG 04 (R1))
+
+
+**Art. 10 · NBC TG 04**
+
+Nem todos os itens descritos no item anterior se enquadram na definição de ativo intangível, ou seja, são identificáveis, controlados e geradores de benefícios econômicos futuros. Caso um item abrangido pela presente Norma não atenda à definição de ativo intangível, o gasto incorrido na sua aquisição ou geração interna deve ser reconhecido como ==despesa== quando incorrido. No entanto, se o item for adquirido em uma ==combinação de negócios==, passa a fazer parte do ágio derivado da expectativa de rentabilidade futura (goodwill) reconhecido na data da aquisição (ver item 68). Identificação
+
 
 **Palavras-chave:** combinação de negócios · pesquisa · despesa · ativo gerado internamente · desenvolvimento · viabilidade técnica · intenção de concluir · todos os aspectos
 
@@ -6378,23 +5063,6 @@ Para fins das normas de auditoria, os termos a seguir possuem os significados a 
 > 🔑 confirmação externa · resposta por escrito · terceiro · parte que confirma
 >
 
-> **Como já foi cobrado (questão inédita)**
->
-> Acerca de auditoria no passivo circulante de curto prazo, julgue o item a seguir. Na solicitação de confirmação negativa, definida pela NBC TA 505, a parte que confirma deve responder diretamente ao auditor em qualquer hipótese, indicando se concorda ou discorda das informações constantes da solicitação.
->
-> **Gabarito:** Errado
->
-> **Resolução**
->
-> ⚖️ **Item 6** · NBC TA 505
->
-> 📌 Na confirmação ==negativa== a resposta ocorre só se a parte ==discordar==; ~~não~~ há resposta em qualquer hipótese.
->
-> 🔑 confirmação negativa · parte que confirma · discorda · NBC TA 505
->
-> 💡 Negativa: só responde quem discorda.
->
-
 **Art. 2 · NBC TA 505**
 
 A NBC TA 500, item A5, indica que a confiabilidade da ==evidência de auditoria== é influenciada pela fonte e por sua natureza e depende das circunstâncias individuais em que é obtida. Esta Norma inclui, também, as seguintes generalizações aplicáveis à ==evidência de auditoria==:  a ==evidência de auditoria== é mais confiável quando é obtida de fontes independentes externas à entidade;  a evidência de auditoria obtida diretamente pelo auditor é mais confiável que a evidência de auditoria obtida indiretamente ou por inferência;  a evidência de auditoria é mais confiável quando está na forma de documento, seja em papel, no formato eletrônico ou outro meio. Consequentemente, dependendo das circunstâncias da auditoria, a evidência de auditoria na forma de confirmações externas recebidas diretamente pelo auditor das partes que confirmam pode ser mais confiável que a evidência gerada internamente pela entidade. Esta Norma tem a finalidade de ajudar o auditor a definir e executar procedimentos de confirmação externa para obtenção de evidência de auditoria relevante e confiável.
@@ -6416,27 +5084,6 @@ A NBC TA 500, item A5, indica que a confiabilidade da ==evidência de auditoria=
 >
 > 💡 Direta > indireta.
 >
-
-> **Como já foi cobrado (questão inédita)**
->
-> Acerca de auditoria no passivo circulante de curto prazo, julgue o item a seguir. Segundo a NBC TA 505, a evidência de auditoria é mais confiável quando obtida de fontes independentes externas à entidade, razão pela qual confirmações externas recebidas diretamente pelo auditor podem ser mais confiáveis que evidências geradas internamente pela entidade, dependendo das circunstâncias da auditoria.
->
-> **Gabarito:** Certo
->
-> **Resolução**
->
-> ⚖️ **Item 2** · NBC TA 505
->
-> 📌 Evidência de ==fontes independentes externas== é mais confiável, e confirmações recebidas direto pelo auditor podem superar evidências ==internas==.
->
-> 🔑 NBC TA 505 · fontes independentes externas · confirmações externas · evidência de auditoria
->
-> 🪤 A afirmação é condicionada às circunstâncias; não é regra absoluta.
->
-> 💡 Externa e direta pesa mais.
->
-
-> **Pegadinha provável:** A afirmação é condicionada às circunstâncias; não é regra absoluta.
 
 **Art. 5 · NBC TA 505**
 
@@ -6512,21 +5159,6 @@ Os objetivos do auditor são:
 
 O auditor independente deve executar procedimentos de auditoria desenhados para obter ==evidência de auditoria== apropriada e suficiente de que todos os eventos ocorridos entre a data das demonstrações contábeis e a ==data do relatório== do auditor independente que precisam ser ajustados ou divulgados nas demonstrações contábeis foram identificados. Não se espera, contudo, que o auditor execute procedimentos adicionais de auditoria para assuntos para os quais os procedimentos de auditoria anteriormente aplicados forneceram conclusões satisfatórias (ver item A6).
 
-
-> **Como já foi cobrado (questão inédita)**
->
-> Acerca de auditoria no passivo circulante de curto prazo, julgue o item a seguir. Conforme a NBC TA 560, o auditor deve executar procedimentos desenhados para obter evidência apropriada e suficiente de que todos os eventos ocorridos entre a data das demonstrações contábeis e a data de seu relatório que precisam ser ajustados ou divulgados foram identificados, não sendo esperados procedimentos adicionais para assuntos em que procedimentos anteriormente aplicados forneceram conclusões satisfatórias.
->
-> **Gabarito:** Certo
->
-> **Resolução**
->
-> ⚖️ **Item 6** · NBC TA 560
->
-> 📌 O auditor executa procedimentos para identificar eventos até a ==data do relatório==, sem repetir os que já deram conclusões ==satisfatórias==.
->
-> 🔑 NBC TA 560 · eventos ocorridos · data do relatório · conclusões satisfatórias
->
 
 **Palavras-chave:** nbc ta 505 · evidência de auditoria · confirmação externa · parte que confirma · data do relatório · nbc ta 560 · fontes independentes externas · confirmações externas
 
@@ -6606,21 +5238,6 @@ Para fins das normas de auditoria, os termos a seguir possuem os significados a 
 > 💡 Negativa: só discordância.
 >
 
-> **Como já foi cobrado (questão inédita)**
->
-> Acerca de passivos fictícios, julgue o item a seguir. Nos termos da NBC TA 505, confirmação externa é a evidência de auditoria obtida como resposta por escrito direta para o auditor de um terceiro (a parte que confirma), podendo ser em papel, em formato eletrônico ou outro meio.
->
-> **Gabarito:** Certo
->
-> **Resolução**
->
-> ⚖️ **Item 6** · NBC TA 505
->
-> 📌 Confirmação externa é resposta ==por escrito== direta ao auditor de um ==terceiro==, em qualquer meio.
->
-> 🔑 NBC TA 505 · confirmação externa · parte que confirma · resposta por escrito
->
-
 **Art. 2 · NBC TA 240**
 
 A responsabilidade do auditor em relação à ==fraude== na condução da auditoria de acordo com esta Norma e outras normas de auditoria relevantes é de (ver item A1):
@@ -6645,21 +5262,6 @@ A responsabilidade do auditor em relação à ==fraude== na condução da audito
 > 🔑 NBC TA 240 · riscos de distorção relevante · fraude · respostas
 >
 
-> **Como já foi cobrado (questão inédita)**
->
-> Acerca de passivos fictícios, julgue o item a seguir. Segundo a NBC TA 240, a responsabilidade primária pela prevenção e detecção de fraude cabe à administração e aos responsáveis pela governança da entidade, e não ao auditor, cuja responsabilidade consiste em planejar e executar a auditoria para obter segurança razoável de que as demonstrações contábeis, como um todo, estão livres de distorção relevante decorrente de fraude.
->
-> **Gabarito:** Certo
->
-> **Resolução**
->
-> ⚖️ **Item 2** · NBC TA 240
->
-> 📌 A responsabilidade primária pela fraude é da ==administração== e da governança; o auditor busca ==segurança razoável==, e não ~~absoluta~~.
->
-> 🔑 NBC TA 240 · responsabilidade primária · segurança razoável · distorção relevante
->
-
 **Art. 2 · NBC TA 505**
 
 A NBC TA 500, item A5, indica que a confiabilidade da evidência de auditoria é influenciada pela fonte e por sua natureza e depende das circunstâncias individuais em que é obtida. Esta Norma inclui, também, as seguintes generalizações aplicáveis à evidência de auditoria:  a evidência de auditoria é mais confiável quando é obtida de fontes independentes externas à entidade;  a evidência de auditoria obtida diretamente pelo auditor é mais confiável que a evidência de auditoria obtida indiretamente ou por inferência;  a evidência de auditoria é mais confiável quando está na forma de documento, seja em papel, no formato eletrônico ou outro meio. Consequentemente, dependendo das circunstâncias da auditoria, a evidência de auditoria na forma de confirmações externas recebidas diretamente pelo auditor das partes que confirmam pode ser mais confiável que a evidência gerada internamente pela entidade. Esta Norma tem a finalidade de ajudar o auditor a definir e executar procedimentos de ==confirmação externa== para obtenção de evidência de auditoria relevante e confiável.
@@ -6681,25 +5283,6 @@ A NBC TA 500, item A5, indica que a confiabilidade da evidência de auditoria é
 >
 > 💡 Controle da confirmação é do auditor.
 >
-
-> **Como já foi cobrado (questão inédita)**
->
-> Acerca de passivos fictícios, julgue o item a seguir. A NBC TA 505 reconhece que a evidência de auditoria é mais confiável quando obtida de fontes independentes externas à entidade e quando obtida diretamente pelo auditor, de modo que, dependendo das circunstâncias, confirmações externas recebidas diretamente pelo auditor podem ser mais confiáveis que evidências geradas internamente pela entidade.
->
-> **Gabarito:** Certo
->
-> **Resolução**
->
-> ⚖️ **Item 2** · NBC TA 505
->
-> 📌 Evidência é mais confiável quando ==externa== e ==direta==; assim, confirmações recebidas pelo auditor podem superar evidências internas.
->
-> 🔑 NBC TA 505 · fontes independentes externas · obtida diretamente · confirmações externas
->
-> 🪤 Vale conforme as circunstâncias, sem caráter absoluto.
->
-
-> **Pegadinha provável:** Vale conforme as circunstâncias, sem caráter absoluto.
 
 **Art. 4 · NBC TA 240**
 
@@ -6745,23 +5328,6 @@ Embora o risco de não detectar uma distorção relevante decorrente de ==fraude
 
 Esta Norma trata do uso de procedimentos de ==confirmação externa== pelo auditor de acordo com os requisitos da NBC TA 330 – Resposta do Auditor aos Riscos Avaliados e da NBC TA 500 – Evidência de Auditoria. Ela não aborda indagações relativas a litígio e reclamações que são tratadas na NBC TA 501 – Evidência de Auditoria – Considerações Específicas para Itens Selecionados.
 
-
-> **Como já foi cobrado (questão inédita)**
->
-> Acerca de passivos fictícios, julgue o item a seguir. A NBC TA 505 estabelece que seu objetivo é tratar também das indagações relativas a litígio e reclamações, as quais são disciplinadas integralmente por essa Norma, e não pela NBC TA 501.
->
-> **Gabarito:** Errado
->
-> **Resolução**
->
-> ⚖️ **Item 1** · NBC TA 505
->
-> 📌 Litígios e reclamações ==não== são tratados integralmente pela NBC TA 505; a norma que trata do tema é a ==NBC TA 501==.
->
-> 🔑 NBC TA 505 · litígio e reclamações · NBC TA 501 · integralmente
->
-> 💡 Litígio: NBC TA 501.
->
 
 **Palavras-chave:** nbc ta 505 · nbc ta 240 · parte que confirma · responsabilidade primária · fraude · confirmação externa · passivos fictícios · manipulação intencional
 
@@ -6837,23 +5403,6 @@ Para fins das normas de auditoria, os termos a seguir possuem os significados a 
 > 💡 Negativa = silêncio significa concordância.
 >
 
-> **Como já foi cobrado (questão inédita)**
->
-> Acerca de identificação de passivos já pagos e não baixados, julgue o item a seguir. Conforme a NBC TA 505, confirmação externa é a evidência de auditoria obtida como resposta por escrito direta para o auditor de um terceiro, a parte que confirma, podendo ocorrer em papel, no formato eletrônico ou em outro meio.
->
-> **Gabarito:** Certo
->
-> **Resolução**
->
-> ⚖️ **Item 6** · NBC TA 505
->
-> 📌 Confirmação externa é ==resposta por escrito== direta ao auditor, dada por terceiro, em ==papel, meio eletrônico== ou outro meio.
->
-> 🔑 confirmação externa · resposta por escrito · parte que confirma · formato eletrônico
->
-> 💡 Terceiro responde direto ao auditor.
->
-
 **Art. 2 · NBC TA 505**
 
 A NBC TA 500, item A5, indica que a confiabilidade da evidência de auditoria é influenciada pela fonte e por sua natureza e depende das circunstâncias individuais em que é obtida. Esta Norma inclui, também, as seguintes generalizações aplicáveis à evidência de auditoria:  a evidência de auditoria é mais confiável quando é obtida de ==fontes independentes externas== à entidade;  a evidência de auditoria obtida diretamente pelo auditor é mais confiável que a evidência de auditoria obtida indiretamente ou por inferência;  a evidência de auditoria é mais confiável quando está na forma de documento, seja em papel, no formato eletrônico ou outro meio. Consequentemente, dependendo das circunstâncias da auditoria, a evidência de auditoria na forma de ==confirmações externas== recebidas diretamente pelo auditor das partes que confirmam pode ser mais confiável que a evidência gerada internamente pela entidade. Esta Norma tem a finalidade de ajudar o auditor a definir e executar procedimentos de ==confirmação externa== para obtenção de evidência de auditoria relevante e confiável.
@@ -6874,23 +5423,6 @@ A NBC TA 500, item A5, indica que a confiabilidade da evidência de auditoria é
 > 🔑 indiretamente ou por inferência · mais confiável · diretamente pelo auditor · validação da administração
 >
 > 💡 Direta > indireta ou por inferência.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Acerca de identificação de passivos já pagos e não baixados, julgue o item a seguir. Segundo a NBC TA 505, a evidência de auditoria é mais confiável quando obtida de fontes independentes externas à entidade, o que pode tornar as confirmações externas recebidas diretamente pelo auditor mais confiáveis que a evidência gerada internamente pela entidade, dependendo das circunstâncias da auditoria.
->
-> **Gabarito:** Certo
->
-> **Resolução**
->
-> ⚖️ **Item 2** · NBC TA 505
->
-> 📌 Evidência é mais confiável quando vem de ==fontes independentes externas== à entidade; confirmação externa direta ao auditor tende a superar a evidência ==gerada internamente==.
->
-> 🔑 fontes independentes externas · confirmações externas · mais confiáveis · evidência gerada internamente
->
-> 💡 Fora da entidade e direto ao auditor: mais confiável.
 >
 
 **Art. 5 · NBC TA 560**
@@ -6923,23 +5455,6 @@ Para fins das normas de auditoria, os termos a seguir possuem os significados a 
 > 🔑 NBC TA 560 · data das demonstrações contábeis · relatório do auditor independente · disponibilizados a terceiros
 >
 > 💡 Demonstrações = fim do período; relatório = data da conclusão da auditoria; divulgação = disponibilização a terceiros.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Acerca de identificação de passivos já pagos e não baixados, julgue o item a seguir. Segundo a NBC TA 560, eventos subsequentes são os eventos ocorridos entre a data das demonstrações contábeis e a data do relatório do auditor independente, bem como os fatos que chegaram ao conhecimento do auditor após a data desse relatório.
->
-> **Gabarito:** Certo
->
-> **Resolução**
->
-> ⚖️ **Item 5** · NBC TA 560
->
-> 📌 Eventos subsequentes abrangem os ocorridos entre a ==data das demonstrações== e a data do relatório do auditor, e os fatos conhecidos ==após== esse relatório.
->
-> 🔑 eventos subsequentes · data das demonstrações contábeis · data do relatório do auditor · conhecimento do auditor
->
-> 💡 Antes e depois do relatório: ambos são subsequentes.
 >
 
 **Art. 5 · NBC TA 505**
@@ -6986,21 +5501,6 @@ Esta Norma trata do uso de procedimentos de ==confirmação externa== pelo audit
 
 O auditor independente deve executar procedimentos de auditoria desenhados para obter evidência de auditoria apropriada e suficiente de que todos os eventos ocorridos entre a ==data das demonstrações contábeis== e a data do relatório do auditor independente que precisam ser ajustados ou divulgados nas demonstrações contábeis foram identificados. Não se espera, contudo, que o auditor execute procedimentos adicionais de auditoria para assuntos para os quais os procedimentos de auditoria anteriormente aplicados forneceram conclusões satisfatórias (ver item A6).
 
-
-> **Como já foi cobrado (questão inédita)**
->
-> Acerca de identificação de passivos já pagos e não baixados, julgue o item a seguir. Conforme a NBC TA 560, o auditor deve executar procedimentos para obter evidência apropriada e suficiente de que foram identificados os eventos ocorridos entre a data das demonstrações contábeis e a data do seu relatório que precisam ser ajustados ou divulgados, não se esperando procedimentos adicionais quanto a assuntos para os quais procedimentos anteriores forneceram conclusões satisfatórias.
->
-> **Gabarito:** Certo
->
-> **Resolução**
->
-> ⚖️ **Item 6** · NBC TA 560
->
-> 📌 O auditor executa procedimentos para identificar eventos entre as duas datas que exijam ==ajuste ou divulgação==, sem repetir os já com conclusão satisfatória.
->
-> 🔑 evidência apropriada e suficiente · ajustados ou divulgados · procedimentos adicionais · conclusões satisfatórias
->
 
 **Palavras-chave:** confirmação externa · parte que confirma · confirmação negativa · diretamente ao auditor · data das demonstrações contábeis · fontes independentes externas · confirmações externas · mais confiáveis
 
@@ -7086,23 +5586,6 @@ No aumento de capital, o auditor verifica se a ==integralização== de fato ocor
 > 📌 Bens que integralizam o capital são avaliados por ==3 peritos ou empresa especializada== nomeados em assembleia-geral dos subscritores.
 >
 > 🔑 avaliação · peritos · empresa especializada · assembleia dos subscritores
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Acerca de responsabilidade pela avaliação de bens, julgue o item a seguir. Os avaliadores e o subscritor respondem perante a companhia, os acionistas e terceiros pelos danos que causarem por culpa ou dolo na avaliação dos bens, sem prejuízo da responsabilidade penal.
->
-> **Gabarito:** Certo
->
-> **Resolução**
->
-> ⚖️ **Art. 8º, § 6º** · Lei 6.404/1976
->
-> 📌 Avaliadores e subscritor respondem ==perante companhia, acionistas e terceiros== por culpa ou dolo, sem prejuízo da esfera penal.
->
-> 🔑 responsabilidade · avaliadores · culpa ou dolo · terceiros
->
-> ⚠️ Em bens em condomínio, a responsabilidade dos subscritores é solidária.
 >
 
 **Art. 7 · Lei 6.404**
@@ -7218,21 +5701,6 @@ Ao usar informações apresentadas pela entidade, o auditor deve avaliar se as i
 (b) avaliar se as informações são suficientemente precisas e detalhadas para os fins da auditoria (ver item A51).
 
 
-> **Como já foi cobrado (questão inédita)**
->
-> Acerca de informações apresentadas pela entidade como evidência, julgue o item a seguir. Ao usar como evidência informações apresentadas pela própria entidade, o auditor fica dispensado de avaliar sua confiabilidade quando elas provêm do sistema contábil.
->
-> **Gabarito:** Errado
->
-> **Resolução**
->
-> ⚖️ **Item 9** · NBC TA 500
->
-> 📌 Informação apresentada pela entidade deve ter ==exatidão e integridade== avaliadas e ser precisa e detalhada o bastante; ~~não há dispensa~~ por vir do sistema contábil.
->
-> 🔑 evidência de auditoria · informação da entidade · exatidão · integridade
->
-
 **Palavras-chave:** integralização · imóveis · laudo de avaliação · valor justo · capital social · bens · avaliação em dinheiro · avaliação
 
 **O que a banca cobra**
@@ -7298,7 +5766,19 @@ Para os fins das normas de auditoria, os termos a seguir têm os significados at
 
 (d) Especialista da administração é uma pessoa ou organização com especialização em uma área, que não contabilidade ou auditoria, cujo trabalho naquela área de especialização é utilizado pela entidade para ajudá-la na elaboração das demonstrações contábeis.
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+(e) Suficiência da ==evidência de auditoria== é a medida da ==quantidade== da ==evidência de auditoria==. A quantidade necessária da evidência de auditoria é afetada pela avaliação do auditor dos riscos de distorção relevante e também pela qualidade da evidência de auditoria.
+
+(a) ==Registros contábeis== compreendem os registros de lançamentos contábeis e sua documentação-suporte (cheques e registros de transferências eletrônicas de fundos, faturas, contratos); os livros diário, razões geral e auxiliares; as reclassificações nas demonstrações contábeis não refletidas no diário; e as planilhas de trabalho, que suportem as alocações de custos, cálculos, conciliações e divulgações.
+
+(b) ==Adequação== da ==evidência de auditoria== é a medida da qualidade da ==evidência de auditoria==, isto é, a sua relevância e confiabilidade para suportar as conclusões em que se fundamenta a opinião do auditor.
+
+(c) ==Evidência de auditoria== compreende as informações utilizadas pelo auditor para chegar às conclusões em que se fundamentam a sua ==opinião==. A ==evidência de auditoria== inclui as informações contidas nos registros contábeis que suportam as demonstrações contábeis e informações obtidas de outras fontes.
+
+(d) Fonte de informação externa é um indivíduo ou organização externa que fornece informação que foi utilizada pela entidade na elaboração das demonstrações contábeis, ou que foi obtida pelo auditor como ==evidência de auditoria==, quando tal informação é apropriada para utilização por diversos usuários. Quando a informação que foi fornecida por indivíduo ou organização agindo como especialista da administração, prestador de serviço (NBC TA 402, item 8), ou especialista do auditor (NBC TA 620, item 6), o indivíduo ou a organização não é considerado fonte de informação externa em relação àquela informação (ver itens de A1 a A3).
+
+(e) Especialista da administração é uma pessoa ou organização com especialização em uma área, que não Contabilidade ou Auditoria, cujo trabalho naquela área de especialização é utilizado pela entidade para ajudá-la na elaboração das demonstrações contábeis.
+
+(f)   Suficiência da ==evidência de auditoria== é a medida da ==quantidade== da ==evidência de auditoria==. A quantidade necessária da evidência de auditoria é afetada pela avaliação do auditor dos riscos de distorção relevante e também pela qualidade da evidência de auditoria. (alterado pelo Revisão NBC 3)
 
 
 > **Como já foi cobrado (questão inédita)**
@@ -7314,21 +5794,6 @@ Para os fins das normas de auditoria, os termos a seguir têm os significados at
 > 📌 A ==suficiência== mede a quantidade da evidência de auditoria; a ~~adequação~~ mede sua qualidade (relevância e confiabilidade).
 >
 > 🔑 adequação · evidência de auditoria · quantidade · NBC TA 500
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Acerca de contabilização de reservas, julgue o item a seguir. Conforme a NBC TA 500, a adequação da evidência de auditoria refere-se à sua qualidade, isto é, à sua relevância e confiabilidade para suportar as conclusões em que se fundamenta a opinião do auditor.
->
-> **Gabarito:** Certo
->
-> **Resolução**
->
-> ⚖️ **Item 5** · NBC TA 500
->
-> 📌 ==Adequação== refere-se à ==qualidade== da evidência: relevância e confiabilidade para suportar as conclusões.
->
-> 🔑 adequação · qualidade · relevância · confiabilidade
 >
 
 **Art. 4 · NBC TA 580**
@@ -7351,21 +5816,6 @@ Embora forneçam ==evidência de auditoria== necessária, as representações fo
 > 🔑 representações formais · declarações escritas · evidência de auditoria · dispensando outros procedimentos
 >
 > 💡 Representação não dispensa prova.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Acerca de contabilização de reservas, julgue o item a seguir. Conforme a NBC TA 580, o fato de a administração fornecer representações formais confiáveis não afeta a natureza ou a extensão das demais evidências de auditoria que o auditor obtém sobre a responsabilidade da administração ou sobre afirmações específicas.
->
-> **Gabarito:** Certo
->
-> **Resolução**
->
-> ⚖️ **Item 4** · NBC TA 580
->
-> 📌 Representações confiáveis ==não afetam== a natureza ou extensão das ==demais evidências== sobre responsabilidade da administração ou afirmações.
->
-> 🔑 representações formais confiáveis · natureza ou extensão · demais evidências
 >
 
 **Art. 197 · Lei 6.404**
@@ -7406,16 +5856,6 @@ II - o lucro, rendimento ou ganho líquidos em operações ou contabilização d
 > 🔑 reserva de lucros a realizar · equivalência patrimonial · lucro não realizado · dividendo obrigatório
 >
 > 🪤 Supor que lucro de MEP é realizado.
->
-> ⚠️ ERROS
->
-> - Letra B: Errada; ajuste de avaliação não absorve MEP.
->
-> - Letra C: Errada; a redução não é proporcional ao ganho.
->
-> - Letra D: Errada; a reserva legal segue o lucro líquido.
->
-> - Letra E: Errada; MEP não é realizado financeiramente.
 >
 
 > **Pegadinha provável:** Supor que lucro de MEP é realizado.
@@ -7513,6 +5953,30 @@ A ==subvenção governamental== só é reconhecida quando há ==razoável segura
 
 **Análise artigo por artigo**
 
+**Art. 195 · Lei 6.404**
+
+**Art. 195.** A assembléia-geral poderá, por proposta dos órgãos da administração, destinar parte do lucro líquido à formação de reserva com a finalidade de compensar, em exercício futuro, a diminuição do lucro decorrente de perda julgada provável, cujo valor possa ser estimado.
+
+§ 1º A proposta dos órgãos da administração deverá indicar a causa da perda prevista e justificar, com as razões de prudência que a recomendem, a constituição da reserva.
+
+§ 2º A reserva será revertida no exercício em que deixarem de existir as razões que justificaram a sua constituição ou em que ocorrer a perda.
+
+
+> **Como já foi cobrado (questão inédita)**
+>
+> Acerca de destinação de subvenção à reserva de incentivos fiscais, julgue o item a seguir. A parcela do lucro líquido decorrente de subvenções governamentais para investimentos é automaticamente destinada à reserva de incentivos fiscais, independentemente de proposta da administração ou deliberação da assembleia-geral.
+>
+> **Gabarito:** Errado
+>
+> **Resolução**
+>
+> ⚖️ **Art. 195-A** · Lei 6.404/1976
+>
+> 📌 A destinação à reserva de incentivos fiscais é ==deliberada pela assembleia por proposta da administração==; ~~não é automática~~.
+>
+> 🔑 reserva de incentivos fiscais · proposta da administração · assembleia-geral
+>
+
 **Art. 7 · NBC TG 07**
 
 ==Subvenção== governamental, inclusive ==subvenção== não monetária a valor justo, não deve ser reconhecida até que exista ==razoável segurança== de que:
@@ -7606,62 +6070,15 @@ Uma ==subvenção== governamental na forma de compensação por gastos ou perdas
 A ==subvenção== governamental relacionada a ativos, incluindo aqueles ativos não monetários mensurados ao valor justo, deve ser apresentada no balanço patrimonial em conta de passivo, como receita diferida, ou deduzindo o valor contábil do ativo relacionado.
 
 
-> **Como já foi cobrado (questão inédita)**
->
-> Acerca de apresentação de subvenção relacionada a ativos, julgue o item a seguir. A subvenção governamental relacionada a ativos deve ser apresentada no balanço patrimonial em conta de passivo, como receita diferida, ou deduzindo o valor contábil do ativo relacionado.
->
-> **Gabarito:** Certo
->
-> **Resolução**
->
-> ⚖️ **Item 24** · NBC TG 07
->
-> 📌 Subvenção de ativos: ==receita diferida no passivo== ou ==dedução do valor contábil do ativo==.
->
-> 🔑 subvenção relacionada a ativos · receita diferida · balanço patrimonial
->
-
 **Art. 17 · NBC TG 07**
 
 Na maioria dos casos essa correlação pode ser feita, e a ==subvenção== deve ser reconhecida em confronto com as despesas correspondentes. Semelhantemente, a ==subvenção== relacionada a ativo depreciável deve ser reconhecida como receita ao longo do período da vida útil do bem e na mesma proporção de sua depreciação.
 
 
-> **Como já foi cobrado (questão inédita)**
->
-> Acerca de subvenção relacionada a ativo depreciável, julgue o item a seguir. A subvenção relacionada a ativo depreciável deve ser reconhecida integralmente como receita no momento do recebimento, independentemente da vida útil do bem.
->
-> **Gabarito:** Errado
->
-> **Resolução**
->
-> ⚖️ **Item 17** · NBC TG 07
->
-> 📌 A receita é reconhecida ==ao longo da vida útil e na mesma proporção da depreciação==; ~~integralmente no recebimento~~ é erro.
->
-> 🔑 ativo depreciável · vida útil · depreciação · regime de competência
->
-> ⚠️ Reconhecer tudo no recebimento antecipa resultado e infla o lucro que vai à reserva.
->
-
 **Art. 32 · NBC TG 07**
 
 Uma ==subvenção== governamental que tenha que ser devolvida deve ser contabilizada como revisão de estimativa contábil (ver NBC TG 23 – Políticas Contábeis, Mudança de Estimativa e Retificação de Erro). O reembolso deve ser aplicado em primeiro lugar contra qualquer crédito diferido não amortizado relacionado à ==subvenção==. Na medida em que o reembolso exceda tal crédito diferido, ou quando não exista crédito diferido, o reembolso deve ser reconhecido imediatamente como despesa. O reembolso de ==subvenção== relacionada a ativo deve ser registrado aumentando o valor escriturado do ativo ou reduzindo o saldo da receita diferida pelo montante reembolsável. A depreciação adicional acumulada que deveria ter sido reconhecida até a data como despesa na ausência da subvenção deve ser imediatamente reconhecida como despesa.
 
-
-> **Como já foi cobrado (questão inédita)**
->
-> Acerca de devolução de subvenção governamental, julgue o item a seguir. A subvenção governamental que tenha de ser devolvida deve ser contabilizada como revisão de estimativa contábil, aplicando-se o reembolso primeiro contra o crédito diferido não amortizado.
->
-> **Gabarito:** Certo
->
-> **Resolução**
->
-> ⚖️ **Item 32** · NBC TG 07
->
-> 📌 Devolução de subvenção é ==revisão de estimativa contábil==; o reembolso vai primeiro ao crédito diferido não amortizado.
->
-> 🔑 devolução de subvenção · estimativa contábil · crédito diferido
->
 
 **Art. 39 · NBC TG 07**
 
@@ -7677,23 +6094,8 @@ A entidade deve divulgar as seguintes informações:
 
 (b) continuam operando em setores recentemente privatizados; ou
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+(c) começam ou continuam a conduzir seus negócios em áreas subdesenvolvidas. 2. A questão é sobre se essa assistência governamental é uma ==subvenção== governamental dentro do alcance desta Norma e, portanto, se deve ser contabilizada de acordo com ele. Consenso 3. A assistência governamental a entidades atende à definição de subvenções governamentais desta Norma, mesmo se não houver ==condições== relacionadas especificamente às atividades operacionais da entidade além do requisito para operar em determinadas regiões ou determinados setores industriais. Essas subvenções não devem, portanto, ser creditadas diretamente no patrimônio líquido. Bases para conclusões 4. O item 3 da NBC TG 07 define ==subvenção== governamental como assistência pelo governo na forma de transferência de recursos a uma entidade em troca do cumprimento, passado ou futuro, de determinadas condições relacionadas às atividades operacionais da entidade. O requisito geral de operar em determinadas regiões ou setores industriais para ter direito à assistência governamental constitui essa condição, de acordo com o citado item 3. Portanto, essa assistência se enquadra na definição de subvenções governamentais e os requisitos da Norma se aplicam, especialmente os itens 12 e 20 que tratam da época de reconhecimento como receita. NOTA EXPLICATIVA À NORMA
 
-
-> **Como já foi cobrado (questão inédita)**
->
-> Acerca de divulgação de subvenções governamentais, julgue o item a seguir. A entidade que reconhece subvenções governamentais fica dispensada de divulgar a política contábil adotada, bastando evidenciar o valor reconhecido no resultado.
->
-> **Gabarito:** Errado
->
-> **Resolução**
->
-> ⚖️ **Item 39** · NBC TG 07
->
-> 📌 Deve-se divulgar a ==política contábil e os métodos de apresentação==, além da natureza e extensão das subvenções; ~~não há dispensa~~.
->
-> 🔑 divulgação · política contábil · natureza e extensão
->
 
 **Palavras-chave:** condições · recebimento · reserva de incentivos fiscais · subvenção · subvenção governamental · razoável segurança · prova conclusiva · subvenção para investimentos
 
@@ -7764,21 +6166,6 @@ Para fins das normas de auditoria, os termos abaixo têm os seguintes significad
 > 📌 ==Teste de controle== avalia a eficácia operacional dos controles na prevenção ou detecção de distorções; ==testes substantivos== é que incluem testes de detalhes e procedimentos analíticos, e não ~~testes de controle~~.
 >
 > 🔑 teste de controle · distorções relevantes · testes de detalhes · procedimentos analíticos substantivos
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Acerca de registro de receitas e despesas, julgue o item a seguir. Conforme a NBC TA 330, procedimento substantivo é o procedimento de auditoria planejado para detectar distorções relevantes no nível de afirmações. Esses procedimentos incluem os testes de detalhes, de classes de transações, de saldos de contas e de divulgações, e os procedimentos analíticos substantivos.
->
-> **Gabarito:** Certo
->
-> **Resolução**
->
-> ⚖️ **Item 4** · NBC TA 330
->
-> 📌 ==Procedimento substantivo== detecta distorções relevantes nas afirmações, por ==testes de detalhes== e procedimentos analíticos substantivos.
->
-> 🔑 procedimento substantivo · testes de detalhes · procedimentos analíticos substantivos · afirmações
 >
 
 **Art. 2 · NBC TA 240**
@@ -7872,44 +6259,10 @@ Ao planejar e executar os testes de controle, o auditor deve obter evidência de
 O auditor deve planejar e implementar respostas gerais para tratar dos riscos avaliados de distorção relevante no nível das demonstrações contábeis (ver itens A1 a A3).
 
 
-> **Como já foi cobrado (questão inédita)**
->
-> Acerca de registro de receitas e despesas, julgue o item a seguir. A NBC TA 330 exige que o auditor planeje e implemente respostas gerais para tratar dos riscos avaliados de distorção relevante no nível das demonstrações contábeis. Exige também que planeje e realize procedimentos adicionais de auditoria, cuja natureza, época e extensão se baseiam nos riscos avaliados no nível das afirmações e respondem a eles.
->
-> **Gabarito:** Certo
->
-> **Resolução**
->
-> ⚖️ **Item 5** · NBC TA 330
->
-> 📌 Exige ==respostas gerais== no nível das demonstrações e ==procedimentos adicionais== (natureza, época e extensão) baseados nos riscos no nível das afirmações.
->
-> 🔑 respostas gerais · procedimentos adicionais de auditoria · natureza, época e extensão · nível das afirmações
->
-> 💡 Geral nas demonstrações; adicional nas afirmações.
->
-
 **Art. 1 · NBC TA 240**
 
 Esta Norma trata da responsabilidade do auditor no que se refere à ==fraude== na auditoria de demonstrações contábeis e das implicações para o relatório do auditor. Os requisitos e as orientações nesta Norma referem-se à aplicação de outras normas de auditoria relevantes, ou as detalham, em particular a NBC TA 200, NBC TA 220, NBC TA 315, ==NBC TA 330==, e NBC TA 701. Dessa forma, esta Norma deve ser aplicada juntamente com outras normas de auditoria relevantes.
 
-
-> **Como já foi cobrado (questão inédita)**
->
-> Acerca de registro de receitas e despesas, julgue o item a seguir. A NBC TA 240, que trata da responsabilidade do auditor quanto à fraude, é autossuficiente. Por isso, deve ser aplicada isoladamente, sem relação com outras normas de auditoria, como a NBC TA 200, a NBC TA 315 e a NBC TA 330.
->
-> **Gabarito:** Errado
->
-> **Resolução**
->
-> ⚖️ **Item 1** · NBC TA 240
->
-> 📌 A NBC TA 240 ==não é autossuficiente==: deve ser aplicada em conjunto com ==outras normas==, como NBC TA 200, 315 e 330, e não ~~isoladamente~~.
->
-> 🔑 NBC TA 240 · autossuficiente · NBC TA 200 · NBC TA 315 · NBC TA 330
->
-> 💡 Fraude exige leitura conjunta com 200, 315 e 330.
->
 
 **Art. 8 · NBC TA 330**
 
@@ -7923,23 +6276,6 @@ O auditor deve planejar e realizar testes de controle para obter evidência de a
 
 (b) somente os procedimentos substantivos não conseguem fornecer evidência de auditoria apropriada e suficiente no nível da afirmação (ver itens de A20 a A24). (Alterado pela Revisão NBC 11)
 
-
-> **Como já foi cobrado (questão inédita)**
->
-> Acerca de registro de receitas e despesas, julgue o item a seguir. Segundo a NBC TA 330, o auditor deve planejar e realizar testes de controle para obter evidência apropriada e suficiente quanto à efetividade operacional dos controles relevantes quando a avaliação de riscos de distorção relevante no nível das afirmações incluir a expectativa de que os controles estão operando efetivamente.
->
-> **Gabarito:** Certo
->
-> **Resolução**
->
-> ⚖️ **Item 8** · NBC TA 330
->
-> 📌 Se a avaliação de risco ==espera controles efetivos==, o auditor deve realizar ==testes de controle== para obter evidência sobre a efetividade operacional.
->
-> 🔑 testes de controle · efetividade operacional · controles relevantes · NBC TA 330
->
-> 💡 Confiar no controle exige testá-lo.
->
 
 **Palavras-chave:** nbc ta 330 · fraude · testes de detalhes · procedimentos analíticos substantivos · procedimentos adicionais de auditoria · regime de caixa · despesas antecipadas · seguros anuais
 
@@ -8008,23 +6344,6 @@ As distorções nas demonstrações contábeis podem originar-se de ==fraude== o
 > 💡 Fraude = intenção.
 >
 
-> **Como já foi cobrado (questão inédita)**
->
-> Acerca de ocultação de receitas, julgue o item a seguir. De acordo com a NBC TA 240, a distinção entre fraude e erro depende da relevância do valor da distorção: distorções de valor elevado são classificadas como fraude, e as de valor reduzido, como erro.
->
-> **Gabarito:** Errado
->
-> **Resolução**
->
-> ⚖️ **Item 4** · NBC TA 240
->
-> 📌 A distinção entre fraude e erro depende da ==intencionalidade== do ato que causa a distorção, e não do ~~valor~~ da distorção.
->
-> 🔑 fraude e erro · relevância do valor · distorções de valor elevado · NBC TA 240
->
-> 💡 Fraude = ato intencional; erro = não intencional.
->
-
 **Art. 9 · NBC TA 240**
 
 Embora o risco de não detectar uma ==distorção== relevante decorrente de ==fraude== seja maior do que o risco de não detectar uma decorrente de erro, isso não diminui a responsabilidade do auditor de planejar e executar a auditoria para obter segurança razoável de que as demonstrações contábeis como um todo estão livres de ==distorção== relevante decorrente de fraude. Segurança razoável é um nível elevado, mas não absoluto, de segurança (ver item 5 da NBC TA 200).
@@ -8043,21 +6362,6 @@ Embora o risco de não detectar uma ==distorção== relevante decorrente de ==fr
 > 📌 O risco de não detectar fraude é ==maior== que o de erro, mas o auditor continua responsável por obter ==segurança razoável==.
 >
 > 🔑 não detectar · fraude · erro · segurança razoável
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Acerca de ocultação de receitas, julgue o item a seguir. A responsabilidade primária pela prevenção e detecção de fraude cabe ao auditor independente, que deve planejar a auditoria de modo a obter segurança absoluta de que as demonstrações contábeis estão livres de distorção relevante decorrente de fraude.
->
-> **Gabarito:** Errado
->
-> **Resolução**
->
-> ⚖️ **Item 9** · NBC TA 240
->
-> 📌 A responsabilidade primária pela prevenção e detecção de fraude é da ==administração== e dos responsáveis pela governança; auditor obtém segurança ==razoável==, e não ~~absoluta~~.
->
-> 🔑 responsabilidade primária · prevenção e detecção de fraude · segurança absoluta · auditor independente
 >
 
 **Art. 5 · NBC TA 240**
@@ -8127,66 +6431,15 @@ O auditor pode identificar ==fraude== ou suspeita de ==fraude== ao executar proc
 Devido à importância das limitações inerentes de uma auditoria na medida em que elas se relacionem com ==fraude==, há um risco inevitável de que algumas distorções relevantes nas demonstrações contábeis possam não ser detectadas, mesmo que a auditoria seja devidamente planejada e executada de acordo com as normas de auditoria (ver itens A56 e A57 da NBC TA 200). Entretanto, as limitações inerentes de uma auditoria não são uma justificativa para que o auditor fique satisfeito com evidência de auditoria menos que persuasiva (ver item A57 da NBC TA 200) (ver item A12).
 
 
-> **Como já foi cobrado (questão inédita)**
->
-> Acerca de ocultação de receitas, julgue o item a seguir. As limitações inerentes de uma auditoria, no que se refere à fraude, justificam que o auditor se satisfaça com evidência de auditoria menos que persuasiva quando houver risco de ocultação de receitas.
->
-> **Gabarito:** Errado
->
-> **Resolução**
->
-> ⚖️ **Item 10** · NBC TA 240
->
-> 📌 Limitações inerentes ==não== autorizam evidência menos que persuasiva; o auditor deve obter evidência ==suficiente e apropriada==, e não ~~menos persuasiva~~.
->
-> 🔑 limitações inerentes · evidência de auditoria · ocultação de receitas · menos que persuasiva
->
-> 💡 Limitação inerente não reduz o padrão de evidência.
->
-
 **Art. 11 · NBC TA 240**
 
 Além disso, o risco de o auditor não detectar uma ==distorção== relevante decorrente de ==fraude== da administração é maior do que no caso de ==fraude== cometida por empregados, porque a administração frequentemente tem condições de manipular, direta ou indiretamente, os registros contábeis, apresentar informações financeiras fraudulentas ou burlar controles planejados para prevenir fraudes semelhantes por outros empregados. SAUS – Quadra 5 – Lote 3 – Bloco J – Edifício CFC Telefone: (61) 3314-9600 – CEP: 70070-920 – Brasília/DF cfc@cfc.org.br – www.cfc.org.br 5
 
 
-> **Como já foi cobrado (questão inédita)**
->
-> Acerca de ocultação de receitas, julgue o item a seguir. O risco de o auditor não detectar distorção relevante decorrente de fraude da administração é maior do que no caso de fraude cometida por empregados, pois a administração frequentemente tem condições de manipular registros contábeis ou burlar controles planejados para prevenir fraudes por outros empregados.
->
-> **Gabarito:** Certo
->
-> **Resolução**
->
-> ⚖️ **Item 11** · NBC TA 240
->
-> 📌 Fraude da ==administração== é mais difícil de detectar, pois ela pode ==manipular registros== ou burlar controles.
->
-> 🔑 fraude da administração · empregados · manipular registros contábeis · burlar controles
->
-> 💡 Quem controla pode burlar.
->
-
 **Art. 8 · NBC TA 240**
 
 A determinação do auditor sobre se a ==fraude== ou suspeita de ==fraude== é relevante para as demonstrações contábeis envolve o exercício de julgamento profissional. Para ==distorção==(ões) identificada(s) decorrentes de fraude, isso inclui a consideração da natureza das circunstâncias que dá origem à fraude. Julgamentos quanto à relevância envolvem tanto considerações qualitativas como quantitativas (ver item A11).
 
-
-> **Como já foi cobrado (questão inédita)**
->
-> Acerca de ocultação de receitas, julgue o item a seguir. Segundo a NBC TA 240, a determinação de o auditor considerar relevante a fraude ou suspeita de fraude para as demonstrações contábeis envolve julgamento profissional e deve basear-se exclusivamente em considerações quantitativas.
->
-> **Gabarito:** Errado
->
-> **Resolução**
->
-> ⚖️ **Item 8** · NBC TA 240
->
-> 📌 A relevância da fraude envolve julgamento profissional com considerações ==qualitativas== e ==quantitativas==, e não ~~exclusivamente quantitativas~~.
->
-> 🔑 julgamento profissional · relevante · exclusivamente · considerações quantitativas
->
-> 💡 Materialidade: valor e natureza.
->
 
 **Palavras-chave:** nbc ta 240 · fraude e erro · fraude · intencional ou não intencional · distorção · relevância do valor · distorções de valor elevado · distorções intencionais
 
@@ -8354,62 +6607,25 @@ A entidade deve contabilizar os efeitos de um contrato com um cliente que esteja
 A entidade deve considerar os termos do contrato e suas práticas de negócios usuais para determinar o ==preço da transação==. O ==preço da transação== é o valor da contraprestação à qual a entidade espera ter direito em troca da transferência dos bens ou serviços prometidos ao cliente, excluindo quantias cobradas em nome de terceiros (por exemplo, alguns impostos sobre vendas). A contraprestação prometida em contrato com o cliente pode incluir valores fixos, valores variáveis ou ambos.
 
 
-> **Como já foi cobrado (questão inédita)**
->
-> Acerca de preço da transação e valores de terceiros, julgue o item a seguir. O preço da transação deve incluir as quantias cobradas em nome de terceiros, como os impostos sobre vendas, por integrarem a contraprestação paga pelo cliente.
->
-> **Gabarito:** Errado
->
-> **Resolução**
->
-> ⚖️ **Item 47** · NBC TG 47
->
-> 📌 O preço da transação ==exclui== quantias cobradas em nome de terceiros; ~~inclui~~ é o erro.
->
-> 🔑 preço da transação · terceiros · impostos sobre vendas
->
-> ⚠️ Misturar tributo de terceiros com receita distorce o valor da receita reconhecida.
->
-
 **Art. 66 · NBC TG 47**
 
 Para determinar o preço de transação para contratos nos quais o cliente promete contraprestação na forma que não seja pagamento em dinheiro, a entidade deve mensurar a contraprestação não monetária (ou promessa de contraprestação não monetária) pelo valor justo.
 
-
-> **Como já foi cobrado (questão inédita)**
->
-> Acerca de contraprestação não monetária, julgue o item a seguir. Em contratos nos quais o cliente promete contraprestação em forma diversa de dinheiro, a entidade deve mensurar a contraprestação não monetária pelo valor justo para determinar o preço da transação.
->
-> **Gabarito:** Certo
->
-> **Resolução**
->
-> ⚖️ **Item 66** · NBC TG 47
->
-> 📌 Contraprestação que não seja dinheiro é mensurada ao ==valor justo==.
->
-> 🔑 contraprestação não monetária · valor justo · preço da transação
->
 
 **Art. 74 · NBC TG 47**
 
 Para atingir o objetivo de alocação, a entidade deve alocar o ==preço da transação== a cada ==obrigação de performance== identificada no contrato com base no preço de venda individual, de acordo com os itens 76 a 80, exceto conforme especificado nos itens 81 a 83 (para a alocação de descontos) e nos itens 84 a 86 (para a alocação de contraprestação que inclua valores variáveis).
 
 
-> **Como já foi cobrado (questão inédita)**
->
-> Acerca de alocação do preço da transação, julgue o item a seguir. O preço da transação deve ser alocado em partes iguais a cada obrigação de performance identificada no contrato, sem considerar o preço de venda individual dos bens ou serviços.
->
-> **Gabarito:** Errado
->
-> **Resolução**
->
-> ⚖️ **Item 74** · NBC TG 47
->
-> 📌 A alocação se faz com base no ==preço de venda individual== de cada obrigação de performance; ~~partes iguais~~ é o erro.
->
-> 🔑 alocação · preço de venda individual · obrigação de performance
->
+**Art. 60 · NBC TG 47**
+
+Ao determinar o ==preço da transação==, a entidade deve ajustar o valor prometido da contraprestação para refletir os efeitos do valor do dinheiro no tempo, se a época dos pagamentos pactuada pelas partes do contrato (seja expressa ou implicitamente) fornecer ao cliente ou à entidade um benefício significativo de financiamento da transferência de bens ou serviços ao cliente. Nessas circunstâncias, o contrato contém componente de financiamento significativo. Componente de financiamento significativo pode existir, independentemente, se a promessa de financiamento é expressamente declarada no contrato ou implícita pelos termos de pagamento pactuados pelas partes do contrato.
+
+
+**Art. 22 · NBC TA 240**
+
+Caso as condições identificadas durante a auditoria levem o auditor a acreditar que um registro ou documento possa não ser autêntico ou que os termos no documento foram modificados, mas não divulgados para o auditor, ele deve investigar mais a fundo (ver itens A34 a A37).
+
 
 **Palavras-chave:** preço da transação · obrigação de performance · fraude · reconhecimento de receita · presunção de risco · afirmações · receita · transferência de controle
 
@@ -8487,21 +6703,6 @@ A responsabilidade do auditor em relação à ==fraude== na condução da audito
 > 💡 Auditor também comunica a fraude.
 >
 
-> **Como já foi cobrado (questão inédita)**
->
-> Acerca de superavaliação de custos e despesas, julgue o item a seguir. A responsabilidade do auditor quanto à fraude, nos termos da NBC TA 240, inclui a identificação e a avaliação dos riscos de distorção relevante nas demonstrações contábeis decorrente de fraude, bem como o planejamento e a implementação de respostas para tratar os riscos avaliados.
->
-> **Gabarito:** Certo
->
-> **Resolução**
->
-> ⚖️ **Item 2** · NBC TA 240
->
-> 📌 A responsabilidade do auditor inclui ==identificar e avaliar riscos== de distorção por fraude e ==planejar e implementar respostas== a eles.
->
-> 🔑 identificação e avaliação dos riscos · fraude · respostas · riscos avaliados
->
-
 **Art. 2 · NBC TA 540**
 
 As ==estimativas contábeis== variam, significativamente, em sua natureza e devem ser feitas pela ==administração== quando os valores monetários não puderem ser diretamente observados. A mensuração desses valores monetários está sujeita a uma ==incerteza da estimativa==, o que reflete em limitações inerentes de conhecimento ou dados. Essas limitações dão origem à subjetividade e à variação inerentes nos resultados da mensuração. O processo de elaboração das estimativas contábeis envolve a seleção e a aplicação de método que utiliza premissas e dados que requerem o julgamento da administração e podem dar origem à complexidade na mensuração. Os efeitos da complexidade, subjetividade ou outros fatores de risco inerente na mensuração desses valores monetários afetam sua susceptibilidade à distorção (ver itens de A1 a A6 e Apêndice 1).
@@ -8522,21 +6723,6 @@ As ==estimativas contábeis== variam, significativamente, em sua natureza e deve
 > 🔑 estimativas contábeis · NBC TA 540 · incerteza da estimativa · procedimentos de avaliação de risco
 >
 > 💡 Estimativa sempre tem incerteza a avaliar.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Acerca de superavaliação de custos e despesas, julgue o item a seguir. A NBC TA 540 estabelece que as estimativas contábeis são feitas pela administração quando os valores monetários não puderem ser diretamente observados, e a mensuração desses valores está sujeita à incerteza da estimativa, que reflete limitações inerentes de conhecimento ou dados e dá origem à subjetividade e à variação nos resultados da mensuração.
->
-> **Gabarito:** Certo
->
-> **Resolução**
->
-> ⚖️ **Item 2** · NBC TA 540
->
-> 📌 Estimativas são feitas quando valores ==não podem ser diretamente observados==; a ==incerteza da estimativa== gera subjetividade e variação nos resultados.
->
-> 🔑 estimativas contábeis · incerteza da estimativa · subjetividade · NBC TA 540
 >
 
 **Art. 9 · NBC TA 240**
@@ -8606,42 +6792,10 @@ A ==responsabilidade primária== pela prevenção e detecção de ==fraude== é 
 Embora esta Norma se aplique a todas as ==estimativas contábeis==, o grau de incerteza ao qual uma estimativa contábil está sujeita à ==incerteza da estimativa== varia substancialmente. A natureza, a época e a extensão da avaliação de risco e os procedimentos adicionais de auditoria exigidos por esta Norma variam em relação à ==incerteza da estimativa== e à avaliação dos riscos relacionados de distorção relevante. Para algumas estimativas contábeis, a incerteza da estimativa, com base em sua natureza, e a complexidade e a subjetividade envolvidas na sua elaboração podem ser muito baixas. Para essas estimativas contábeis, não se espera que os procedimentos de avaliação de risco e os procedimentos adicionais de auditoria exigidos por esta Norma sejam extensos. Quando a incerteza da estimativa, sua complexidade ou subjetividade são muito altas, é esperado que esses procedimentos sejam mais extensos. Esta Norma contém orientação sobre o modo como os requisitos desta Norma podem ser escalonados (ver item A7).
 
 
-> **Como já foi cobrado (questão inédita)**
->
-> Acerca de superavaliação de custos e despesas, julgue o item a seguir. Segundo a NBC TA 540, a natureza, a época e a extensão da avaliação de risco e dos procedimentos adicionais de auditoria são uniformes para todas as estimativas contábeis, independentemente do grau de incerteza da estimativa, da complexidade e da subjetividade envolvidas.
->
-> **Gabarito:** Errado
->
-> **Resolução**
->
-> ⚖️ **Item 3** · NBC TA 540
->
-> 📌 Natureza, época e extensão dos procedimentos ==variam== conforme incerteza, complexidade e subjetividade, e não são ~~uniformes~~.
->
-> 🔑 NBC TA 540 · grau de incerteza · complexidade · subjetividade
->
-
 **Art. 4 · NBC TA 540**
 
 Esta Norma requer a avaliação separada do risco inerente para fins da avaliação dos riscos de distorção relevante no nível de afirmações para ==estimativas contábeis==. Dependendo da natureza da estimativa contábil específica, a susceptibilidade de distorção em uma afirmação que possa ser relevante pode estar sujeita ou ser afetada pela incerteza, complexidade ou ==subjetividade== da estimativa ou outros fatores de risco inerente, bem como a inter-relação entre eles. Conforme explicado no item A40 da NBC TA 200, o risco inerente é maior para algumas afirmações e respectivas classes de transações, saldos contábeis e divulgações do que para outras. Da mesma forma, a avaliação do risco inerente depende do grau no qual os fatores de risco inerente afetam a probabilidade ou magnitude da distorção e varia de acordo com uma escala que é tratada nesta Norma como spectrum de níveis de risco inerente (ver itens A8, A9, A65, A66 e Apêndice 1).
 
-
-> **Como já foi cobrado (questão inédita)**
->
-> Acerca de superavaliação de custos e despesas, julgue o item a seguir. A NBC TA 540 requer a avaliação separada do risco inerente, para fins da avaliação dos riscos de distorção relevante no nível de afirmações para estimativas contábeis, e a susceptibilidade à distorção de uma afirmação pode ser afetada pela incerteza, complexidade ou subjetividade da estimativa, ou outros fatores de risco inerente, bem como pela inter-relação entre eles.
->
-> **Gabarito:** Certo
->
-> **Resolução**
->
-> ⚖️ **Item 4** · NBC TA 540
->
-> 📌 A NBC TA 540 exige avaliação ==separada== do risco inerente, e a susceptibilidade à distorção sofre efeito de incerteza, complexidade, subjetividade e da ==inter-relação== entre eles.
->
-> 🔑 NBC TA 540 · risco inerente · estimativas contábeis · subjetividade
->
-> 💡 Incerteza, complexidade e subjetividade: os três fatores clássicos.
->
 
 **Palavras-chave:** nbc ta 540 · estimativas contábeis · subjetividade · responsabilidade primária · fraude · incerteza da estimativa · administração · governança
 
@@ -8719,23 +6873,6 @@ A companhia só pode pagar ==dividendos== à conta de lucro líquido do exercíc
 > 🔑 distribuição irregular · responsabilidade solidária · administradores e fiscais
 >
 
-> **Como já foi cobrado (questão inédita)**
->
-> Acerca de restituição de dividendos recebidos, julgue o item a seguir. Os acionistas não são obrigados a restituir os dividendos recebidos de boa-fé, presumindo-se a má-fé quando a distribuição ocorrer sem o levantamento do balanço ou em desacordo com os resultados deste.
->
-> **Gabarito:** Certo
->
-> **Resolução**
->
-> ⚖️ **Art. 201, § 2º** · Lei 6.404/1976
->
-> 📌 Dividendos recebidos de ==boa-fé não são restituídos==; presume-se ==má-fé== sem balanço ou em desacordo com os resultados.
->
-> 🔑 restituição · boa-fé · má-fé presumida · balanço
->
-> ⚠️ Distribuir bens por valor acima do mercado, sem balanço que o sustente, atrai a presunção de má-fé.
->
-
 **Art. 202 · Lei 6.404**
 
 **Art. 202.** Os acionistas têm direito de receber como dividendo obrigatório, em cada exercício, a parcela dos lucros estabelecida no estatuto ou, se este for omisso, a importância determinada de acordo com as seguintes normas: (“Caput” do artigo com redação dada pela Lei nº 10.303, de 31/10/2001)
@@ -8752,7 +6889,19 @@ III - os lucros registrados na ==reserva de lucros== a realizar, quando realizad
 
 § 1º O estatuto poderá estabelecer o dividendo como porcentagem do lucro ou do capital social, ou fixar outros critérios para determiná-lo, desde que sejam regulados com precisão e minúcia e não sujeitem os acionistas minoritários ao arbítrio dos órgãos de administração ou da maioria.
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+§ 2º Quando o estatuto for omisso e a assembléia-geral deliberar alterá-lo para introduzir norma sobre a matéria, o dividendo obrigatório não poderá ser inferior a 25% (vinte e cinco por cento) do ==lucro líquido== ajustado nos termos do inciso I deste artigo. (Parágrafo com redação dada pela Lei nº 10.303, de 31/10/2001)
+
+§ 3º A assembléia-geral pode, desde que não haja oposição de qualquer acionista presente, deliberar a distribuição de dividendo inferior ao obrigatório, nos termos deste artigo, ou a retenção de todo o ==lucro líquido==, nas seguintes sociedades: ("Caput" do parágrafo com redação dada pela Lei nº 10.303, de 31/10/2001)
+
+I - companhias abertas exclusivamente para a captação de recursos por debêntures não conversíveis em ações; (Inciso acrescido pela Lei nº 10.303, de 31/10/2001)
+
+II - companhias fechadas, exceto nas controladas por companhias abertas que não se enquadrem na condição prevista no inciso I. (Inciso acrescido pela Lei nº 10.303, de 31/10/2001)
+
+§ 4º O dividendo previsto neste artigo não será obrigatório no exercício social em que os órgãos da administração informarem à assembléia-geral ordinária ser ele incompatível com a situação financeira da companhia. O conselho fiscal, se em funcionamento, deverá dar parecer sobre essa informação e, na companhia aberta, seus administradores encaminharão à Comissão de Valores Mobiliários, dentro de 5 (cinco) dias da realização da assembléia-geral, exposição justificativa da informação transmitida à assembléia.
+
+§ 5º Os lucros que deixarem de ser distribuídos nos termos do § 4º serão registrados como reserva especial e, se não absorvidos por prejuízos em exercícios subseqüentes, deverão ser pagos como dividendo assim que o permitir a situação financeira da companhia.
+
+§ 6º Os lucros não destinados nos termos dos arts. 193 a 197 deverão ser distribuídos como ==dividendos==. (Parágrafo acrescido pela Lei nº 10.303, de 31/10/2001)
 
 
 > **Como já foi cobrado (questão inédita)**
@@ -8768,21 +6917,6 @@ III - os lucros registrados na ==reserva de lucros== a realizar, quando realizad
 > 📌 Os lucros não destinados às reservas previstas na lei ==devem ser distribuídos como dividendos==.
 >
 > 🔑 lucros não destinados · reservas · dividendos
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Acerca de dividendo obrigatório quando o estatuto é omisso, julgue o item a seguir. Quando o estatuto for omisso e a assembleia-geral deliberar alterá-lo para introduzir norma sobre a matéria, o dividendo obrigatório não poderá ser inferior a 10% do lucro líquido ajustado nos termos do inciso I do art. 202.
->
-> **Gabarito:** Errado
->
-> **Resolução**
->
-> ⚖️ **Art. 202, § 2º** · Lei 6.404/1976
->
-> 📌 O piso do dividendo obrigatório nessa hipótese é de ==25% do lucro líquido ajustado==; ~~10%~~ é erro.
->
-> 🔑 dividendo obrigatório · estatuto omisso · 25% · lucro líquido ajustado
 >
 
 **Art. 24 · NBC TA 550**
@@ -8865,21 +6999,6 @@ Para transações significativas com ==partes relacionadas== fora do curso norma
 A menos que todos os responsáveis pela governança estejam envolvidos na administração da entidade (NBC TA 260 – Comunicação com os Responsáveis pela Governança, item 13), o auditor deve comunicar aos responsáveis pela governança todos os assuntos significativos relativos a ==partes relacionadas== da entidade que sejam levantados durante a auditoria (ver item A50).
 
 
-> **Como já foi cobrado (questão inédita)**
->
-> Acerca de comunicação de assuntos de partes relacionadas à governança, julgue o item a seguir. O auditor deve comunicar à administração os assuntos significativos sobre partes relacionadas levantados na auditoria, mas está dispensado de comunicá-los aos responsáveis pela governança.
->
-> **Gabarito:** Errado
->
-> **Resolução**
->
-> ⚖️ **Item 27** · NBC TA 550
->
-> 📌 Assuntos significativos devem ser comunicados aos ==responsáveis pela governança==, salvo se todos estiverem na administração; ~~dispensa geral~~ é erro.
->
-> 🔑 partes relacionadas · comunicação · responsáveis pela governança
->
-
 **Art. 26 · NBC TA 550**
 
 Quando a estrutura de relatório financeiro estabelece exigências para ==partes relacionadas==, o auditor deve obter representações formais da administração e, quando apropriado, dos responsáveis pela governança, no sentido de que (ver itens A48 e A49):
@@ -8888,21 +7007,6 @@ Quando a estrutura de relatório financeiro estabelece exigências para ==partes
 
 (b) eles contabilizaram e divulgaram tais relacionamentos e transações em conformidade com as exigências da estrutura de relatório financeiro que seja aplicável.
 
-
-> **Como já foi cobrado (questão inédita)**
->
-> Acerca de representações formais sobre partes relacionadas, julgue o item a seguir. Mesmo quando a estrutura de relatório financeiro aplicável estabelece exigências para partes relacionadas, o auditor pode dispensar as representações formais da administração, por já ter inspecionado os contratos.
->
-> **Gabarito:** Errado
->
-> **Resolução**
->
-> ⚖️ **Item 26** · NBC TA 550
->
-> 📌 Com exigências na estrutura de relatório, o auditor ==deve obter representações formais== da administração; ~~pode dispensar~~ é erro.
->
-> 🔑 representações formais · partes relacionadas · estrutura de relatório
->
 
 **Palavras-chave:** partes relacionadas · dividendos · lucro líquido · lucros acumulados · reserva de lucros · distribuição irregular · responsabilidade solidária · administradores e fiscais
 
@@ -8964,7 +7068,19 @@ III - os lucros registrados na ==reserva de lucros== a realizar, quando realizad
 
 § 1º O estatuto poderá estabelecer o dividendo como porcentagem do lucro ou do capital social, ou fixar outros critérios para determiná-lo, desde que sejam regulados com precisão e minúcia e não sujeitem os acionistas minoritários ao arbítrio dos órgãos de administração ou da maioria.
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+§ 2º Quando o estatuto for omisso e a assembléia-geral deliberar alterá-lo para introduzir norma sobre a matéria, o ==dividendo obrigatório== não poderá ser inferior a 25% (vinte e cinco por cento) do ==lucro líquido== ajustado nos termos do inciso I deste artigo. (Parágrafo com redação dada pela Lei nº 10.303, de 31/10/2001)
+
+§ 3º A assembléia-geral pode, desde que não haja oposição de qualquer acionista presente, deliberar a distribuição de dividendo inferior ao obrigatório, nos termos deste artigo, ou a retenção de todo o ==lucro líquido==, nas seguintes sociedades: ("Caput" do parágrafo com redação dada pela Lei nº 10.303, de 31/10/2001)
+
+I - companhias abertas exclusivamente para a captação de recursos por debêntures não conversíveis em ações; (Inciso acrescido pela Lei nº 10.303, de 31/10/2001)
+
+II - companhias fechadas, exceto nas controladas por companhias abertas que não se enquadrem na condição prevista no inciso I. (Inciso acrescido pela Lei nº 10.303, de 31/10/2001)
+
+§ 4º O dividendo previsto neste artigo não será obrigatório no exercício social em que os órgãos da administração informarem à assembléia-geral ordinária ser ele incompatível com a situação financeira da companhia. O conselho fiscal, se em funcionamento, deverá dar parecer sobre essa informação e, na companhia aberta, seus administradores encaminharão à Comissão de Valores Mobiliários, dentro de 5 (cinco) dias da realização da assembléia-geral, exposição justificativa da informação transmitida à assembléia.
+
+§ 5º Os lucros que deixarem de ser distribuídos nos termos do § 4º serão registrados como reserva especial e, se não absorvidos por prejuízos em exercícios subseqüentes, deverão ser pagos como dividendo assim que o permitir a situação financeira da companhia.
+
+§ 6º Os lucros não destinados nos termos dos arts. 193 a 197 deverão ser distribuídos como ==dividendos==. (Parágrafo acrescido pela Lei nº 10.303, de 31/10/2001)
 
 
 > **Como já foi cobrado (questão inédita)**
@@ -8984,23 +7100,6 @@ III - os lucros registrados na ==reserva de lucros== a realizar, quando realizad
 > ⚠️ Não confunda os 50% (base supletiva) com o piso de 25%.
 >
 > 💡 Metade = regra supletiva; 25% = piso ao alterar o estatuto.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Acerca de dispensa do dividendo obrigatório, julgue o item a seguir. A assembleia-geral pode deliberar a distribuição de dividendo inferior ao obrigatório, ou a retenção de todo o lucro líquido, por maioria dos presentes, ainda que haja oposição de acionista, em qualquer companhia.
->
-> **Gabarito:** Errado
->
-> **Resolução**
->
-> ⚖️ **Art. 202, § 3º** · Lei 6.404/1976
->
-> 📌 Dividendo inferior ao obrigatório só com ==ausência de oposição== de qualquer acionista presente e nas sociedades de tipo previsto na lei; ~~maioria vence a oposição~~ é errado.
->
-> 🔑 dividendo inferior ao obrigatório · sem oposição · companhia fechada · debêntures não conversíveis
->
-> ⚠️ A regra tem dois filtros: unanimidade dos presentes e tipo de companhia.
 >
 
 **Art. 201 · Lei 6.404**
@@ -9027,23 +7126,6 @@ III - os lucros registrados na ==reserva de lucros== a realizar, quando realizad
 > 🔑 dividendos · fonte de pagamento · lucro líquido · reserva de lucros · reserva de capital
 >
 > ⚠️ Ao auditar pagamento de dividendos, confirme a conta de origem do lucro.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Acerca de distribuição de dividendos e sua auditoria, julgue o item a seguir. A distribuição de dividendos em desacordo com o art. 201 acarreta responsabilidade apenas dos acionistas que os receberam, ficando afastada a responsabilidade dos administradores e fiscais.
->
-> **Gabarito:** Errado
->
-> **Resolução**
->
-> ⚖️ **Art. 201, § 1º** · Lei 6.404/1976
->
-> 📌 Dividendo irregular gera ==responsabilidade solidária== de administradores e fiscais, com reposição à caixa social; ~~só os acionistas respondem~~ é errado.
->
-> 🔑 responsabilidade solidária · administradores · fiscais · reposição à caixa social
->
-> ⚠️ A ação penal cabível não fica prejudicada pela reposição.
 >
 
 **Art. 24 · NBC TA 550**
@@ -9195,23 +7277,6 @@ O ==custo de aquisição== dos estoques compreende o preço de compra, os impost
 > ⚠️ Tributo recuperável é tratado como ativo de impostos a recuperar, não como custo.
 >
 
-> **Como já foi cobrado (questão inédita)**
->
-> Acerca de custo de aquisição de estoques importados, julgue o item a seguir. O custo de aquisição de mercadorias importadas compreende o preço de compra, os impostos de importação e outros tributos, exceto os recuperáveis perante o fisco, além de transporte, seguro e manuseio diretamente atribuíveis; descontos comerciais e abatimentos são deduzidos.
->
-> **Gabarito:** Certo
->
-> **Resolução**
->
-> ⚖️ **Item 11** · NBC TG 16
->
-> 📌 Custo de aquisição = preço de compra + ==impostos de importação== e tributos ==não recuperáveis== + transporte, seguro e manuseio − descontos comerciais.
->
-> 🔑 custo de aquisição · imposto de importação · tributos recuperáveis · frete · seguro
->
-> ⚠️ Na auditoria, teste o tratamento de cada tributo da DI: recuperável ou não.
->
-
 **Art. 21 · NBC TG 02**
 
 Uma transação em moeda estrangeira deve ser reconhecida contabilmente, no momento inicial, pela ==moeda funcional==, mediante a aplicação da taxa de câmbio à vista entre a ==moeda funcional== e a moeda estrangeira, na data da transação, sobre o montante em moeda estrangeira.
@@ -9232,23 +7297,6 @@ Uma transação em moeda estrangeira deve ser reconhecida contabilmente, no mome
 > 🔑 reconhecimento inicial · taxa da data da transação · taxa de fechamento
 >
 > ⚠️ Distinga a taxa da transação da taxa de fechamento.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Acerca de transação em moeda estrangeira, julgue o item a seguir. Uma importação faturada em moeda estrangeira deve ser reconhecida inicialmente na moeda funcional da entidade, aplicando-se ao montante em moeda estrangeira a taxa de câmbio à vista entre as duas moedas na data da transação.
->
-> **Gabarito:** Certo
->
-> **Resolução**
->
-> ⚖️ **Item 21** · NBC TG 02
->
-> 📌 Reconhecimento inicial na ==moeda funcional== pela taxa de câmbio ==à vista da data da transação==.
->
-> 🔑 moeda funcional · taxa à vista · data da transação · reconhecimento inicial
->
-> ⚠️ No teste, compare a taxa usada com a taxa da data do embarque/reconhecimento.
 >
 
 **Art. 23 · NBC TG 02**
@@ -9277,23 +7325,6 @@ Ao término da cada período de reporte:
 > 🔑 item não monetário · custo histórico · taxa da data da transação · estoque
 >
 > ⚠️ O estoque a custo não sofre variação cambial após o reconhecimento.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Acerca de conversão de itens ao término do período, julgue o item a seguir. Ao término do período de reporte, o saldo a pagar ao fornecedor estrangeiro de uma importação, por ser item monetário em moeda estrangeira, deve ser convertido pela taxa de câmbio de fechamento.
->
-> **Gabarito:** Certo
->
-> **Resolução**
->
-> ⚖️ **Item 23, (a)** · NBC TG 02
->
-> 📌 Itens ==monetários== em moeda estrangeira: taxa de ==fechamento== ao fim do período.
->
-> 🔑 item monetário · taxa de fechamento · fornecedor estrangeiro · conversão
->
-> ⚠️ Contas a pagar em moeda estrangeira são o exemplo clássico de item monetário.
 >
 
 **Art. 28 · NBC TG 02**
@@ -9357,23 +7388,6 @@ Ao usar informações apresentadas pela entidade, o auditor deve avaliar se as i
 (b) avaliar se as informações são suficientemente precisas e detalhadas para os fins da auditoria (ver item A51).
 
 
-> **Como já foi cobrado (questão inédita)**
->
-> Acerca de documentos externos como evidência, julgue o item a seguir. Ao utilizar informações apresentadas pela entidade, como relatório extraído do sistema de controle de importações, o auditor deve avaliar se são suficientemente confiáveis, obtendo evidência sobre sua exatidão e integridade e avaliando se são precisas e detalhadas o bastante para os fins da auditoria.
->
-> **Gabarito:** Certo
->
-> **Resolução**
->
-> ⚖️ **Item 9** · NBC TA 500
->
-> 📌 Informação da entidade: ==exatidão e integridade== e ==precisão== suficiente para o objetivo da auditoria.
->
-> 🔑 informação da entidade · exatidão · integridade · precisão · evidência
->
-> ⚠️ Concilie o relatório do sistema com a documentação externa.
->
-
 **Art. 11 · NBC TA 500**
 
 Se:
@@ -9382,23 +7396,6 @@ Se:
 
 (b) o auditor tem dúvidas quanto à confiabilidade das informações a serem utilizadas como evidência de auditoria, ele deve determinar quais modificações ou acréscimos aos procedimentos de auditoria são necessários para solucionar o assunto e deve considerar o efeito desse assunto, se houver, sobre outros aspectos da auditoria (ver item A57). Brasília, 19 de agosto de 2016. Contador José Martonio Alves Coelho Presidente
 
-
-> **Como já foi cobrado (questão inédita)**
->
-> Acerca de documentos externos como evidência, julgue o item a seguir. Se a evidência obtida da declaração de importação for inconsistente com a obtida dos registros do fornecedor, o auditor pode manter os procedimentos já planejados, sem necessidade de modificações ou acréscimos, desde que considere a primeira fonte mais confiável.
->
-> **Gabarito:** Errado
->
-> **Resolução**
->
-> ⚖️ **Item 11** · NBC TA 500
->
-> 📌 Evidências inconsistentes (ou dúvida sobre confiabilidade) ==exigem== modificar ou acrescentar procedimentos e considerar o efeito em outros aspectos; ~~manter o plano~~ é errado.
->
-> 🔑 evidências inconsistentes · confiabilidade · modificação de procedimentos · outros aspectos da auditoria
->
-> ⚠️ Divergência entre DI e fatura do fornecedor não se resolve por escolha da fonte.
->
 
 **Palavras-chave:** custo de aquisição · imposto de importação · tributos recuperáveis · moeda funcional · reconhecimento inicial · taxa da data da transação · taxa de fechamento · item monetário
 
@@ -9490,7 +7487,35 @@ II - o fornecimento de informações constantes de cadastro de emitentes de cheq
 
 III - o fornecimento das informações de que trata o § 2º do art. 11 da Lei nº 9.311, de 24 de outubro de 1996;
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+IV - a comunicação, às autoridades competentes, da prática de ilícitos penais ou administrativos, abrangendo o fornecimento de informações sobre operações que envolvam recursos provenientes de qualquer prática criminosa;
+
+V - a revelação de informações sigilosas com o ==consentimento expresso== dos interessados;
+
+VI - a prestação de informações nos termos e condições estabelecidos nos artigos 2º, 3º, 4º, 5º, 6º, 7º e 9 desta Lei Complementar;
+
+VII - o fornecimento de dados financeiros e de pagamentos, relativos a operações de crédito e obrigações de pagamento adimplidas ou em andamento de pessoas naturais ou jurídicas, a gestores de bancos de dados, para formação de histórico de crédito, nos termos de lei específica. (Inciso acrescido pela Lei Complementar nº 166, de 8/4/2019, publicada no DOU de 9/4/2019, em vigor 91 dias após a publicação)
+
+VIII - a prestação ou publicação de informações relativas à identificação dos beneficiários pessoas jurídicas e dos valores aproveitados na concessão de incentivo ou benefício de natureza tributária, financeira ou creditícia que implique diminuição de receita ou aumento de despesa. (Inciso acrescido pela Lei Complementar nº 224, de 26/12/2025, publicada na Edição Extra B do DOU de 26/12/2025, produzindo efeitos a partir de 1º/1/2026)
+
+§ 4º A quebra de sigilo poderá ser decretada, quando necessária para apuração de ocorrência de qualquer ilícito, em qualquer fase do inquérito ou do processo judicial, e especialmente nos seguintes crimes:
+
+I - de terrorismo;
+
+II - de tráfico ilícito de substâncias entorpecentes ou drogas afins;
+
+III - de contrabando ou tráfico de armas, munições ou material destinado a sua produção;
+
+IV - de extorsão mediante seqüestro;
+
+V - contra o sistema financeiro nacional;
+
+VI - contra a Administração Pública;
+
+VII - contra a ordem tributária e a previdência social;
+
+VIII - lavagem de dinheiro ou ocultação de bens, direitos e valores;
+
+IX - praticado por organização criminosa.
 
 
 > **Como já foi cobrado (questão inédita)**
@@ -9508,23 +7533,6 @@ III - o fornecimento das informações de que trata o § 2º do art. 11 da Lei n
 > 🔑 sigilo financeiro · consentimento expresso · não violação
 >
 > ⚠️ O consentimento precisa ser expresso.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Acerca de sigilo das operações de instituições financeiras, julgue o item a seguir. A comunicação às autoridades competentes da prática de ilícitos penais ou administrativos, com o fornecimento de informações sobre operações que envolvam recursos provenientes de prática criminosa, constitui violação do dever de sigilo das instituições financeiras.
->
-> **Gabarito:** Errado
->
-> **Resolução**
->
-> ⚖️ **Art. 1º, § 3º, IV** · LC 105/2001
->
-> 📌 Comunicar ilícitos penais ou administrativos às autoridades ==não viola== o sigilo; ~~constitui violação~~ é errado.
->
-> 🔑 sigilo financeiro · comunicação de ilícitos · não violação
->
-> ⚠️ O rol legal = situações que não são violação.
 >
 
 **Art. 6 · LC 105**
@@ -9549,23 +7557,6 @@ Parágrafo único. O resultado dos exames, as informações e os documentos a qu
 > 🔑 agentes fiscais · conveniência · processo administrativo · indispensável
 >
 > ⚠️ Conveniência não equivale a indispensabilidade.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Acerca de sigilo das operações de instituições financeiras, julgue o item a seguir. As autoridades e os agentes fiscais tributários da União, dos Estados, do Distrito Federal e dos Municípios somente podem examinar documentos, livros e registros de instituições financeiras quando houver processo administrativo instaurado ou procedimento fiscal em curso e tais exames sejam considerados indispensáveis pela autoridade administrativa competente.
->
-> **Gabarito:** Certo
->
-> **Resolução**
->
-> ⚖️ **Art. 6º** · LC 105/2001
->
-> 📌 Exame de documentos de instituições financeiras: ==processo administrativo== ou ==procedimento fiscal em curso== + exame ==indispensável==.
->
-> 🔑 agentes fiscais · processo administrativo · procedimento fiscal em curso · indispensabilidade
->
-> ⚠️ O resultado dos exames é conservado em sigilo.
 >
 
 **Art. 5 · LC 105**
@@ -9606,7 +7597,11 @@ XV - quaisquer outras operações de natureza semelhante que venham a ser autori
 
 § 2º As informações transferidas na forma do caput deste artigo restringir-se-ão a informes relacionados com a identificação dos titulares das operações e os montantes globais mensalmente movimentados, vedada a inserção de qualquer elemento que permita identificar a sua origem ou a natureza dos gastos a partir deles efetuados.
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+§ 3º Não se incluem entre as informações de que trata este artigo as operações financeiras efetuadas pelas administrações direta e indireta da União, dos Estados, do Distrito Federal e dos Municípios.
+
+§ 4º Recebidas as informações de que trata este artigo, se detectados indícios de falhas, incorreções ou omissões, ou de cometimento de ilícito fiscal, a autoridade interessada poderá requisitar as informações e os documentos de que necessitar, bem como realizar fiscalização ou auditoria para a adequada apuração dos fatos.
+
+§ 5º As informações a que refere este artigo serão conservadas sob sigilo fiscal, na forma da legislação em vigor.
 
 
 > **Como já foi cobrado (questão inédita)**
@@ -9624,23 +7619,6 @@ XV - quaisquer outras operações de natureza semelhante que venham a ser autori
 > 🔑 dever de informar · administração direta e indireta · exclusão
 >
 > ⚠️ Pegadinha de inversão: a lei exclui essas operações.
->
-
-> **Como já foi cobrado (questão inédita)**
->
-> Acerca de sigilo das operações de instituições financeiras, julgue o item a seguir. As informações que as instituições financeiras transferem à administração tributária da União, na forma do art. 5º, restringem-se à identificação dos titulares das operações e aos montantes globais mensalmente movimentados, sendo vedada a inserção de elemento que permita identificar a origem ou a natureza dos gastos.
->
-> **Gabarito:** Certo
->
-> **Resolução**
->
-> ⚖️ **Art. 5º, § 2º** · LC 105/2001
->
-> 📌 Informes à administração tributária: ==titulares== e ==montantes globais mensais==; vedado indicar origem ou natureza dos gastos.
->
-> 🔑 informes · titulares · montantes globais · vedação de origem e natureza
->
-> ⚠️ O detalhamento só vem por requisição posterior.
 >
 
 **Art. 3 · LC 105**
@@ -9691,7 +7669,13 @@ I - com outros órgãos públicos fiscalizadores de instituições financeiras, 
 
 II - com bancos centrais ou entidades fiscalizadoras de outros países, objetivando:
 
-(…) trecho; veja o artigo completo no ⚖️ da questão.
+a) a fiscalização de filiais e subsidiárias de instituições financeiras estrangeiras, em funcionamento no Brasil e de filiais e subsidiárias, no exterior, de instituições financeiras brasileiras;
+
+b) a cooperação mútua e o intercâmbio de informações para a investigação de atividades ou operações que impliquem aplicação, negociação, ocultação ou transferência de ativos financeiros e de valores mobiliários relacionados com a prática de condutas ilícitas.
+
+§ 5º O dever de sigilo de que trata esta Lei Complementar estende-se aos órgãos fiscalizadores mencionados no § 4º e a seus agentes.
+
+§ 6º O Banco Central do Brasil, a Comissão de Valores Mobiliários e os demais órgãos de fiscalização, nas áreas de suas atribuições, fornecerão ao Conselho de Controle de Atividades Financeiras COAF, de que trata o art. 14 da Lei nº 9.613, de 3 de março de 1998, as informações cadastrais e de movimento de valores relativos às operações previstas no inciso I do art. 11 da referida Lei.
 
 
 > **Como já foi cobrado (questão inédita)**
@@ -9720,46 +7704,12 @@ II - com bancos centrais ou entidades fiscalizadoras de outros países, objetiva
 § 2º As solicitações de que trata este artigo deverão ser previamente aprovadas pelo Plenário da Câmara dos Deputados, do Senado Federal, ou do plenário de suas respectivas comissões parlamentares de inquérito.
 
 
-> **Como já foi cobrado (questão inédita)**
->
-> Acerca de sigilo das operações de instituições financeiras, julgue o item a seguir. As solicitações de informações sigilosas feitas pelo Poder Legislativo Federal às instituições financeiras dispensam aprovação prévia do Plenário da Câmara dos Deputados, do Senado Federal ou do plenário de suas comissões parlamentares de inquérito.
->
-> **Gabarito:** Errado
->
-> **Resolução**
->
-> ⚖️ **Art. 4º, § 2º** · LC 105/2001
->
-> 📌 Pedidos do Legislativo exigem ==aprovação prévia do plenário== da Câmara, do Senado ou da CPI; ~~dispensa~~ é errado.
->
-> 🔑 Poder Legislativo · CPI · aprovação prévia do plenário · informações sigilosas
->
-> ⚠️ A lei exige fundamentação da necessidade.
->
-
 **Art. 10 · LC 105**
 
 **Art. 10.** A quebra de sigilo, fora das hipóteses autorizadas nesta Lei Complementar, constitui crime e sujeita os responsáveis à pena de reclusão, de um a quatro anos, e multa, aplicando-se, no que couber, o Código Penal, sem prejuízo de outras sanções cabíveis.
 
 Parágrafo único. Incorre nas mesmas penas quem omitir, retardar injustificadamente ou prestar falsamente as informações requeridas nos termos desta Lei Complementar.
 
-
-> **Como já foi cobrado (questão inédita)**
->
-> Acerca de sigilo das operações de instituições financeiras, julgue o item a seguir. A quebra de sigilo fora das hipóteses autorizadas pela LC nº 105/2001 constitui crime punido com reclusão de seis meses a dois anos, sem previsão de multa, sendo punível apenas quem efetivamente divulgar a informação.
->
-> **Gabarito:** Errado
->
-> **Resolução**
->
-> ⚖️ **Art. 10** · LC 105/2001
->
-> 📌 Quebra ilegal de sigilo: ==reclusão de um a quatro anos e multa==; mesmas penas para quem ==omitir, retardar ou prestar falsamente== informações requeridas; ~~seis meses a dois anos~~ é errado.
->
-> 🔑 quebra de sigilo · crime · reclusão de um a quatro anos · multa · omissão
->
-> ⚠️ Pena e conduta: ambos foram alterados no enunciado.
->
 
 **Palavras-chave:** sigilo financeiro · não violação · agentes fiscais · processo administrativo · consentimento expresso · comunicação de ilícitos · procedimento fiscal em curso · indispensabilidade
 
