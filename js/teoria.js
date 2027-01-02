@@ -247,6 +247,8 @@ const TEORIA_LEI_URL = {
   'Decreto 6.814':'https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2009/decreto/d6814.htm',
   'Lei 9.716':'https://www.planalto.gov.br/ccivil_03/leis/l9716.htm',
   'Lei 8.032':'https://www.planalto.gov.br/ccivil_03/leis/l8032.htm',
+  'Lei 12.546':'https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12546.htm',
+  'Portaria Secex 87':'https://www.gov.br/siscomex/pt-br/legislacao/portaria-secex-no-87-de-2021-alterada-pelas-portarias-94-de-2021_352-de-2024-e-480-de-2026.pdf',
   'Decreto 70.235':'https://www.planalto.gov.br/ccivil_03/decreto/d70235cons.htm',
   'LC 87':'https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp87.htm',
   'LC 105':'https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp105.htm',
@@ -554,6 +556,8 @@ const LEI_FONTES = {
   'Decreto 6.814':{ arquivo:'js/d6814-texto.js', global:'D6814_TEXTO', titulo:'Decreto 6.814/2009 · Regulamento das ZPE (compilado do Planalto, 31/12/2026)', max:15 },
   'Lei 9.716':{ arquivo:'js/l9716-texto.js', global:'L9716_TEXTO', titulo:'Lei 9.716/1998 · Taxa de utilização do Siscomex (compilado do Planalto, 31/12/2026)', max:7 },
   'Lei 8.032':{ arquivo:'js/l8032-texto.js', global:'L8032_TEXTO', titulo:'Lei 8.032/1990 · Isenção e redução do imposto de importação (compilado do Planalto, 31/12/2026)', max:11 },
+  'Lei 12.546':{ arquivo:'js/l12546-texto.js', global:'L12546_TEXTO', titulo:'Lei 12.546/2011 · Verificação de origem não preferencial, arts. 28 a 46 (compilado do Planalto, 2/1/2027)', max:56 },
+  'Portaria Secex 87':{ arquivo:'js/ps87-texto.js', global:'PS87_TEXTO', titulo:'Portaria SECEX 87/2021 · Procedimento de verificação de origem não preferencial (texto consolidado do Siscomex, com alterações até a Portaria Secex 553/2026)', max:55 },
 };
 function teoriaLeisDaQuestao(q){
   if(!q) return [];
